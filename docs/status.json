@@ -6,7 +6,7 @@
       "phase": 0,
       "name": "Setup",
       "check": "/opt/homebrew/bin/python3.14 -X utf8 tools/check.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 1,

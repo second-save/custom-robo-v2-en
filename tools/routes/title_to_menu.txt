@@ -1,0 +1,8 @@
+# Cold boot through logos, press Start at title, press A into File Select
+490 -
+8 start
+45 -
+8 start
+45 -
+8 a
+60 -
