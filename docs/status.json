@@ -11,8 +11,8 @@
     {
       "phase": 1,
       "name": "Research and recon",
-      "check": null,
-      "passes": false
+      "check": "/opt/homebrew/bin/python3.14 -X utf8 tools/check.py",
+      "passes": true
     },
     {
       "phase": 2,
