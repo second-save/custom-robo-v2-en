@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ロクドウ？$R　ソイツがボスか。$R　この先にいるってわけだな」$W",
-  "en": "$F05Genta: \"Rokudo? So he's the$Rboss, huh? And he's up ahead.\"$W"
+  "en": "$F05Genta: \"Rokudo? So he's the$Rboss, huh? And he's up ahead,$Rright?\"$W"
  },
  {
   "id": "ch29_00C84",

@@ -231,20 +231,39 @@ class TestRoundtrip(unittest.TestCase):
             self.assertNotIn(forbid, flat_jps, f"Internal key {forbid} leaked into overlays")
         self.assertFalse(any("うかきくけこ" in j for j in all_jps[0]), "ov0 dakuten table leaked")
 
+    def test_07_empty_strings_stay_empty(self) -> None:
+        """Empty strings sit in other strings' padding; a longer English text over one made "Mansion of Monkeys" show as "ys"."""
+        built = (ROOT / "build" / "crv2_en.z64")
+        if not built.is_file():
+            self.skipTest("no English build")
+        en = built.read_bytes()
+        for ov in self.overlays:
+            for off in range(ov.rom_start + ov.data_start - ov.text_start, ov.rom_end - 3, 4):
+                ptr = struct.unpack_from(">I", self.rom, off)[0]
+                if not ov.data_start < ptr < ov.bss_start or self.rom[off : off + 4] != en[off : off + 4]:
+                    continue
+                at = ov.ram_to_rom(ptr)
+                if self.rom[at - 1 : at + 2] == b"\0\0\0":  # two zeros from here on: not a colour code
+                    self.assertEqual(en[at], 0, f"ov{ov.index:02d} 0x{ptr:08X}: {en[at - 12 : at + 8]}")
+
     def test_06_gfx_roundtrip(self) -> None:
         manifest = json.loads((GFX_DIR / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(manifest), 23)
+        self.assertEqual(len(manifest), 27)
 
         unpacked = {
             "ov0_ui_gfx": crv2_rom.unpack_archive(self.rom, crv2_rom.ARCHIVES["ov0_ui_gfx"], self.overlays, decompress=True)[0],
             "ov4_field_tex": crv2_rom.unpack_archive(self.rom, crv2_rom.ARCHIVES["ov4_field_tex"], self.overlays, decompress=True)[0],
         }
+        unpacked["ov6_stage_tex"], spans = crv2_rom.unpack_stage_tex(self.rom)
+        self.assertEqual((len(spans), sum(spans[-1])), (208, crv2_rom.STAGE_TEX_ROM[1]))
         for entry in manifest:
             png_path = ROOT / entry["orig_png"]
             self.assertTrue(png_path.is_file(), f"Missing PNG {png_path}")
             with Image.open(png_path) as im:
                 if entry["format"] == "ci8_tlut":
                     re_raw = crv2_gfx.encode_ci8_tlut(im, entry)
+                elif entry["format"] == "ci4_tlut":
+                    re_raw = crv2_gfx.encode_ci4_tlut(im, entry)
                 elif entry["format"] == "rgba16_hdr":
                     re_raw = crv2_gfx.encode_rgba16_hdr(im, entry)
                 else:

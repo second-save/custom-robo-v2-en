@@ -48,6 +48,11 @@ Every block below uses **512-byte RGB5A1 TLUT + W×H CI8 pixels** (`ui[i]`) or *
 |---:|---|---|---|---|
 | **`187`** | `DRK_WARNING` | `64×32` RGBA16 (`+8` hdr) | Inverted/flipped UV red sign: `関係者以外 / 立入禁止` | Flip vertically to match UV: **RESTRICTED / KEEP OUT** |
 | **`191`** | `DRK_SIYOU` | `16×32` RGBA16 (`+8` hdr) | Rotated/flipped vertical red sign: `使用禁止` | Match UV orientation: **OUT OF ORDER** (or **DO NOT USE**) |
+| **`212`** | Marine Park arena banner | RGBA16 (`+8` hdr) | Missed at first: the header bytes give the size as powers of two, and the survey showed it at the wrong width | Redrawn |
+
+### C. Battle stage textures (`0x1A6230`, 208 chained LZSS blocks)
+
+16-colour TLUT + CI4 pixels, stored upside down. The compressed stage models hold offsets to them, so `tools/insert.py` writes each block back in place and fails if it no longer fits. All 208 were viewed; only the sushi stage has readable Japanese: `86` (tea cup), `91` (menu board), `99` (sign), all redrawn.
 
 ---
 

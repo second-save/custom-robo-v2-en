@@ -2553,7 +2553,7 @@
   "format": "cstr",
   "ram_addr": "0x80132AD4",
   "rom_off": "0x06B524",
-  "slot_cap": 8,
+  "slot_cap": 4,
   "ptr_sites": [
    "0x06AD60"
   ],
@@ -2723,7 +2723,7 @@
   "format": "cstr",
   "ram_addr": "0x80132B00",
   "rom_off": "0x06B550",
-  "slot_cap": 8,
+  "slot_cap": 4,
   "ptr_sites": [
    "0x06AD8C"
   ],

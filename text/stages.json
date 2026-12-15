@@ -1807,7 +1807,7 @@
    {
     "rom_off": "0x147138",
     "ram_addr": "0x802A0118",
-    "slot_cap": 16,
+    "slot_cap": 12,
     "ptr_sites": [
      "0x145A18"
     ],
@@ -1885,7 +1885,7 @@
    {
     "rom_off": "0x0CEF8C",
     "ram_addr": "0x80166C9C",
-    "slot_cap": 28,
+    "slot_cap": 24,
     "ptr_sites": [
      "0x0CA7A0"
     ],
@@ -5947,7 +5947,7 @@
    {
     "rom_off": "0x147030",
     "ram_addr": "0x802A0010",
-    "slot_cap": 16,
+    "slot_cap": 14,
     "ptr_sites": [
      "0x1459B0"
     ],

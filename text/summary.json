@@ -21,7 +21,7 @@
  },
  "overlays": {
   "ov00": {
-   "total": 54,
+   "total": 55,
    "richtext": 0,
    "dual_key": 0
   },
@@ -71,7 +71,7 @@
    "dual_key": 0
   },
   "ov10": {
-   "total": 317,
+   "total": 320,
    "richtext": 8,
    "dual_key": 6
   },
@@ -93,7 +93,7 @@
   "ov00_sfx_bgm_or_printf": 2,
   "ov00_sfx_or_demo_key": 5,
   "ov00_table_internal_key": 627,
-  "ov01_debug_printf": 8,
+  "ov01_debug_printf": 9,
   "ov01_internal_asset_or_bgm": 3,
   "ov01_sfx_or_demo_key": 13,
   "ov01_table_internal_key": 5,
@@ -116,19 +116,19 @@
   "ov06_table_internal_key": 783,
   "ov07_ov7_internal_key": 85,
   "ov07_sfx_bgm_or_printf": 3,
-  "ov07_table_internal_key": 196,
-  "ov08_ov8_ai_key": 102,
+  "ov07_table_internal_key": 195,
+  "ov08_ov8_ai_key": 103,
   "ov08_table_internal_key": 5,
   "ov09_ov9_vfx_key": 5,
   "ov09_table_internal_key": 2,
   "ov10_c_format_ascii": 13,
-  "ov10_sfx_bgm_or_printf": 25,
-  "ov10_sfx_or_demo_key": 68,
-  "ov10_table_internal_key": 2,
+  "ov10_sfx_bgm_or_printf": 23,
+  "ov10_sfx_or_demo_key": 70,
+  "ov10_table_internal_key": 3,
   "ov11_debug_printf": 5,
   "ov11_table_internal_key": 257,
   "ov12_sfx_bgm_or_printf": 3,
-  "ov12_sfx_or_demo_key": 6,
+  "ov12_sfx_or_demo_key": 8,
   "ov12_table_internal_key": 1,
   "story_pool": 8737
  }

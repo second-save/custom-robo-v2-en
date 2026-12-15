@@ -966,7 +966,7 @@
   "format": "cstr",
   "ram_addr": "0x80074CC4",
   "rom_off": "0x0500C4",
-  "slot_cap": 28,
+  "slot_cap": 12,
   "ptr_sites": [],
   "text_refs": [
    {
@@ -1066,5 +1066,27 @@
   "dev_only": true,
   "jp": "End",
   "en": ""
+ },
+ {
+  "id": "ov00_800767BC",
+  "overlay": 0,
+  "format": "cstr",
+  "ram_addr": "0x800767BC",
+  "rom_off": "0x051BBC",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 231196,
+    "lo_rom": 231212,
+    "mode": "ADDIU",
+    "jal": "0x80058FD8"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "Inf",
+  "en": "Inf"
  }
 ]

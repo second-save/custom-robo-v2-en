@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「お兄$S09・・・$S99$Wお姉ちゃん、$R　また中で会うでしゅね、　キャハハ」$W",
-  "en": "$F00Futaba: \"See you inside, Big$RBr--$S09...$S99$W Big Sis! Kyahaha!\"$W"
+  "en": "$F00Futaba: \"See you inside, Big$RBr$S09...$S99$W Big Sis! Kyahaha!\"$W"
  },
  {
   "id": "ch62_00FB6",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「お兄$S09・・・$S99$A00子しゃん、$R　強いでしゅー。$W$R$F00　フーちゃん、　出なおしてきましゅね」$W",
-  "en": "$F02Futaba: \"Big Br--$S09...$S99 Miss$R$A00ko, you're so strong!$W$P$F00\"Fufu's gonna train and come$Rback for more!\"$W"
+  "en": "$F02Futaba: \"Big Br$S09...$S99 Miss$R$A00ko, you're so strong!$W$P$F00\"Fufu's gonna train and come$Rback for more!\"$W"
  },
  {
   "id": "ch62_01223",

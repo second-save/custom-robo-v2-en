@@ -121,6 +121,12 @@ def _slot_cap(rom: bytes, pos: int, end_lim: int, is_richtext: bool) -> int:
     return end - pos
 
 
+def _next_ref(end: int, d_ptrs, t_refs) -> int:
+    """First address after a string's text that the overlay points to. Its padding can hold an empty string that is
+    used on its own: a building's blank second name, the catch-all row that ends a table."""
+    return min((t for t in (*d_ptrs, *t_refs) if t > end), default=1 << 32)
+
+
 def _scan_ov_refs(rom: bytes, ov: crv2_rom.OverlayInfo):
     """Return (data_ptrs: ram->[ptr_rom_offs], text_refs: ram->[(hi_rom, lo_rom, kind, jal_tgt)])."""
     d_rom = ov.rom_start + (ov.data_start - ov.text_start)
@@ -141,17 +147,34 @@ def _scan_ov_refs(rom: bytes, ov: crv2_rom.OverlayInfo):
 
     lui_state: dict[int, tuple[int, int]] = {}
     text_refs: dict[int, list[dict]] = collections.defaultdict(list)
+    at_target: dict[int, dict[int, tuple[int, int]]] = {}  # registers as a forward branch leaves them
+    far_hi: dict[int, int] = {}  # LUI reached through a branch -> that branch's target; the low half follows at once
     for idx, w in enumerate(words):
         op = w >> 26
         rs = (w >> 21) & 0x1F
         rt = (w >> 16) & 0x1F
         imm = w & 0xFFFF
+        if idx in at_target:
+            prev = words[idx - 2]
+            if prev >> 16 == 0x1000 or prev >> 26 == 2 or prev == 0x03E00008:  # b, j, jr ra: no fall-through
+                lui_state.clear()
+            for reg, st in at_target[idx].items():
+                if reg not in lui_state:
+                    lui_state[reg] = st
+                    far_hi[st[1]] = idx
+        if op in (0x01, 0x04, 0x05, 0x06, 0x07, 0x14, 0x15, 0x16, 0x17) and 1 < imm < 0x8000:
+            left = dict(lui_state)
+            slot = words[idx + 1]
+            if slot >> 26 == 0x0F:
+                left[(slot >> 16) & 0x1F] = ((slot & 0xFFFF) << 16, idx + 1)
+            for reg, st in left.items():
+                at_target.setdefault(idx + 1 + imm, {}).setdefault(reg, st)
         if op == 0x0F:
             lui_state[rt] = ((imm << 16) & 0xFFFFFFFF, idx)
         elif op in (0x09, 0x08):
             if rs in lui_state:
                 hi, hi_idx = lui_state[rs]
-                if idx - hi_idx <= 24:
+                if idx - hi_idx <= 24 or idx - far_hi.get(hi_idx, -99) <= 2:
                     simm = imm - 0x10000 if (imm & 0x8000) else imm
                     addr = (hi + simm) & 0xFFFFFFFF
                     if ov.data_start <= addr < ov.bss_start:
@@ -173,7 +196,7 @@ def _scan_ov_refs(rom: bytes, ov: crv2_rom.OverlayInfo):
         elif op == 0x0D:
             if rs in lui_state:
                 hi, hi_idx = lui_state[rs]
-                if idx - hi_idx <= 24:
+                if idx - hi_idx <= 24 or idx - far_hi.get(hi_idx, -99) <= 2:
                     addr = (hi | imm) & 0xFFFFFFFF
                     if ov.data_start <= addr < ov.bss_start:
                         jal = None
@@ -251,6 +274,9 @@ def _build_ov_table_ranges(rom: bytes, ovs: list[crv2_rom.OverlayInfo], arena_na
     # 0x80178E2C: "no portrait" key compared by FUN_8014210c; translating it keeps the last speaker's face on screen
     internal_addrs[4].update({0x80178E2C, 0x80179748, 0x80179750, 0x8017ECDC})
 
+    # 0x801C4FE0: "０", the two-byte base the Robo stats panel adds each rating to; one-byte "0" crashes the game
+    internal_addrs[10].add(0x801C4FE0)
+
     # ov6 internal projectile/3D/anim keys
     ov6 = ovs[6]
     read_ptr_array(ov6, 0x8015AAD8, 19, 4)
@@ -324,7 +350,8 @@ def _is_internal_str(ov_idx: int, ram_addr: int, jp: str, raw: bytes, refs_info:
     if raw.startswith((b"DRU", b"EEE", b"RRD", b"btr_", b"select")):
         return "internal_asset_or_bgm"
     jals = {int(r["jal"], 16) for r in refs_info if r.get("jal")}
-    if jals and jals <= INTERNAL_CALLEE_TAGS:
+    # a polite sentence is a message: for two of them the next call happens to be a sound
+    if jals and jals <= INTERNAL_CALLEE_TAGS and not jp.endswith(("ます", "ました")):
         return "sfx_bgm_or_printf"
     if jp in (
         "カーソル移動", "決定音", "決定キャンセル", "ウィンドウオープン", "ウィンドウクローズ",
@@ -447,21 +474,14 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
     for ov_idx in (0, 1, 4, 6, 7, 10, 11, 12):
         ov = ovs[ov_idx]
         d_ptrs, t_refs = ov_scans[ov_idx]
-        d_rom = ov.rom_start + (ov.data_start - ov.text_start)
-        pos = d_rom
-        while pos < ov.rom_end:
-            if rom[pos] == 0:
-                pos += 1
-                continue
-            nul = rom.find(0, pos, ov.rom_end)
-            if nul < 0:
-                break
-            raw = rom[pos:nul]
+        # Start from the references: a walk from NUL to NUL misses a name that follows a table with no zero byte
+        for ram in sorted({*d_ptrs, *t_refs}):
+            pos = ov.rom_start + (ram - ov.text_start)
+            raw = rom[pos : max(pos, rom.find(0, pos, ov.rom_end))]
             if _is_valid_cstr(raw):
                 s = crv2_text.decode_crv2(raw)
-                ram = ov.text_start + (pos - ov.rom_start)
-                if s in part_name_set and (ram in d_ptrs or ram in t_refs):
-                    cap = _slot_cap(rom, pos, ov.rom_end, False)
+                if s in part_name_set:
+                    cap = min(_slot_cap(rom, pos, ov.rom_end, False), _next_ref(ram + len(raw), d_ptrs, t_refs) - ram)
                     part_ov_addrs[ov_idx].add(ram)
                     ov_part_sites[s].append({
                         "rom_off": f"0x{pos:06X}",
@@ -471,7 +491,6 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
                         "text_refs": t_refs.get(ram, []),
                         "source": f"ov{ov_idx:02d}",
                     })
-            pos = nul + 1
 
     parts_rows: list[dict] = []
     for kind, base, stride, cnt in crv2_rom.PARTS_TABLES:
@@ -502,7 +521,8 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
                         "ram_addr": f"0x{fptr:08X}",
                         "rom_off": f"0x{foff:06X}",
                         "ptr_site": f"0x{ptr_rom:06X}",
-                        "slot_cap": _slot_cap(rom, foff, ov10.rom_end, True),
+                        "slot_cap": min(_slot_cap(rom, foff, ov10.rom_end, True),
+                                        _next_ref(fptr + len(rt_raw), *ov_scans[10]) - fptr),
                         "jp": crv2_text.decode_richtext(rt_raw),
                         "en": "",
                     })
@@ -544,21 +564,13 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
     for ov_idx in (0, 6, 8, 10):
         ov = ovs[ov_idx]
         d_ptrs, t_refs = ov_scans[ov_idx]
-        d_rom = ov.rom_start + (ov.data_start - ov.text_start)
-        pos = d_rom
-        while pos < ov.rom_end:
-            if rom[pos] == 0:
-                pos += 1
-                continue
-            nul = rom.find(0, pos, ov.rom_end)
-            if nul < 0:
-                break
-            raw = rom[pos:nul]
+        for ram in sorted({*d_ptrs, *t_refs}):
+            pos = ov.rom_start + (ram - ov.text_start)
+            raw = rom[pos : max(pos, rom.find(0, pos, ov.rom_end))]
             if _is_valid_cstr(raw):
                 s = crv2_text.decode_crv2(raw)
-                ram = ov.text_start + (pos - ov.rom_start)
-                if s in stage_name_set and (ram in d_ptrs or ram in t_refs):
-                    cap = _slot_cap(rom, pos, ov.rom_end, False)
+                if s in stage_name_set:
+                    cap = min(_slot_cap(rom, pos, ov.rom_end, False), _next_ref(ram + len(raw), d_ptrs, t_refs) - ram)
                     stage_ov_addrs[ov_idx].add(ram)
                     stage_ov_sites[s].append({
                         "rom_off": f"0x{pos:06X}",
@@ -568,7 +580,6 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
                         "text_refs": t_refs.get(ram, []),
                         "source": f"ov{ov_idx:02d}",
                     })
-            pos = nul + 1
 
     # Also battle[] +0xA0 and demo_battles[] +0x20
     battle_stage_sites: dict[str, list[dict]] = collections.defaultdict(list)
@@ -806,7 +817,7 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
                 "format": "richtext" if is_rt else "cstr",
                 "ram_addr": f"0x{ram:08X}",
                 "rom_off": f"0x{off:06X}",
-                "slot_cap": _slot_cap(rom, off, ov.rom_end, is_rt),
+                "slot_cap": min(_slot_cap(rom, off, ov.rom_end, is_rt), _next_ref(ram + len(raw), d_ptrs, t_refs) - ram),
                 "ptr_sites": [f"0x{p:06X}" for p in d_ptrs.get(ram, [])],
                 "text_refs": refs_info,
                 "kind": kind,

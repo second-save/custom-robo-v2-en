@@ -103,6 +103,25 @@ def encode_ci8_tlut(img: Image.Image, meta: dict[str, Any] | None = None) -> byt
     return struct.pack(">256H", *lut) + quant.tobytes()
 
 
+def decode_ci4_tlut(raw: bytes, width: int, height: int) -> tuple[Image.Image, dict[str, Any]]:
+    """Decode a 16-colour RGB5A1 TLUT + CI4 pixels (battle stage textures) into a paletted PIL Image."""
+    if len(raw) != 32 + width * height // 2:
+        raise ValueError(f"CI4+TLUT length {len(raw)} != expected {32 + width * height // 2} ({width}x{height})")
+    rgb, alpha = _decode_tlut(raw[:32].ljust(512, b"\x00"))
+    img = Image.frombytes("P", (width, height), bytes(n for b in raw[32:] for n in (b >> 4, b & 15)))
+    img.putpalette(rgb, rawmode="RGB")
+    img.info["transparency"] = alpha
+    return img, {"format": "ci4_tlut", "width": width, "height": height, "tlut_hex": raw[:32].hex()}
+
+
+def encode_ci4_tlut(img: Image.Image, meta: dict[str, Any]) -> bytes:
+    """Encode a paletted PIL Image that keeps the original palette (gen_gfx.py's save() does)."""
+    pix = img.tobytes()
+    if img.mode != "P" or img.size != (meta["width"], meta["height"]) or max(pix) > 15:
+        raise ValueError(f"{img.mode} {img.size}: expected the original size and 16-colour palette")
+    return bytes.fromhex(meta["tlut_hex"]) + bytes(a << 4 | b for a, b in zip(pix[::2], pix[1::2]))
+
+
 def decode_rgba16_hdr(raw: bytes, width: int, height: int) -> tuple[Image.Image, dict[str, Any]]:
     """Decode N64 8-byte header + big-endian RGB5A1 pixels into RGBA PIL Image."""
     expected = 8 + width * height * 2

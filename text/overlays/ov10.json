@@ -1051,7 +1051,7 @@
   "format": "cstr",
   "ram_addr": "0x801B74BC",
   "rom_off": "0x11969C",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x1159E4"
   ],
@@ -1709,6 +1709,28 @@
   "en": "#1"
  },
  {
+  "id": "ov10_801B76C0",
+  "overlay": 10,
+  "format": "cstr",
+  "ram_addr": "0x801B76C0",
+  "rom_off": "0x1198A0",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1066984,
+    "lo_rom": 1067000,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#2",
+  "en": "#2"
+ },
+ {
   "id": "ov10_801B76C4",
   "overlay": 10,
   "format": "cstr",
@@ -1826,7 +1848,7 @@
   "format": "cstr",
   "ram_addr": "0x801B770C",
   "rom_off": "0x1198EC",
-  "slot_cap": 20,
+  "slot_cap": 4,
   "ptr_sites": [
    "0x115AA4"
   ],
@@ -2415,7 +2437,7 @@
   "format": "cstr",
   "ram_addr": "0x801B78C4",
   "rom_off": "0x119AA4",
-  "slot_cap": 12,
+  "slot_cap": 4,
   "ptr_sites": [
    "0x115B2C"
   ],
@@ -2836,7 +2858,7 @@
   "format": "cstr",
   "ram_addr": "0x801B7A4C",
   "rom_off": "0x119C2C",
-  "slot_cap": 20,
+  "slot_cap": 4,
   "ptr_sites": [
    "0x115BE8"
   ],
@@ -3108,7 +3130,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "          操作方法{br} {br}   #aで決定{br}   #bで一つ前にもどる{br} {br}      ［シークレットセレクト］{br}#iを押すごとに切りかわります{br}相手に知られずにホロセウムや{br}カスタマイズが設定できます{br} {br}      ［ランダムセレクト］{br}#zを押しながら#aで、ホロセウムや{br}カスタマイズをランダムに設定できます{br} {br}",
-  "en": "          Controls{br} {br}   #a Select{br}   #b Go back one step{br} {br}      [Secret Select]{br}Press #i to turn it on or off.{br}Choose your Holosseum and parts{br}without showing your rival.{br} {br}      [Random Select]{br}Hold #z and press #a to get a random{br}Holosseum or customization."
+  "en": "          Controls{br} {br}   #a Select{br}   #b Go back one step{br} {br}      [Secret Select]{br}Press #i to turn it on or off.{br}Choose your Holosseum and{br}parts in secret.{br} {br}      [Random Select]{br}Hold #z and press #a to pick{br}either one at random."
  },
  {
   "id": "ov10_801B7D74",
@@ -3309,7 +3331,7 @@
   "format": "cstr",
   "ram_addr": "0x801B8258",
   "rom_off": "0x11A438",
-  "slot_cap": 56,
+  "slot_cap": 48,
   "ptr_sites": [],
   "text_refs": [
    {
@@ -3323,7 +3345,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "「パーツ・ジェネレータ」で実体と交換できます！",
-  "en": "Materialize it at the Parts Generator!"
+  "en": "Materialize data at the Parts Generator!"
  },
  {
   "id": "ov10_801B8290",
@@ -3411,6 +3433,28 @@
   "en": "LEG"
  },
  {
+  "id": "ov10_801B82AC",
+  "overlay": 10,
+  "format": "cstr",
+  "ram_addr": "0x801B82AC",
+  "rom_off": "0x11A48C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1107068,
+    "lo_rom": 1107076,
+    "mode": "ADDIU",
+    "jal": "0x80031A60"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "実体化を始めます",
+  "en": "Materializing your new parts..."
+ },
+ {
   "id": "ov10_801B82DC",
   "overlay": 10,
   "format": "cstr",
@@ -3453,6 +3497,28 @@
   "dev_only": false,
   "jp": "「%s」を実体化しました",
   "en": "Materialized \"%s\"!"
+ },
+ {
+  "id": "ov10_801B831C",
+  "overlay": 10,
+  "format": "cstr",
+  "ram_addr": "0x801B831C",
+  "rom_off": "0x11A4FC",
+  "slot_cap": 40,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1109248,
+    "lo_rom": 1109256,
+    "mode": "ADDIU",
+    "jal": "0x80031B80"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "すべてのパーツの実体化が終了しました",
+  "en": "All parts have been materialized!"
  },
  {
   "id": "ov10_801B83A4",
@@ -4234,6 +4300,28 @@
     "lo_rom": 1120828,
     "mode": "ADDIU",
     "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "名前を入力してください",
+  "en": "Enter your name"
+ },
+ {
+  "id": "ov10_801B8A98",
+  "overlay": 10,
+  "format": "cstr",
+  "ram_addr": "0x801B8A98",
+  "rom_off": "0x11AC78",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1120672,
+    "lo_rom": 1120892,
+    "mode": "ADDIU",
+    "jal": "0x800407CC"
    }
   ],
   "kind": "display",
@@ -5331,28 +5419,6 @@
   "en": "Attack:"
  },
  {
-  "id": "ov10_801C4FE0",
-  "overlay": 10,
-  "format": "cstr",
-  "ram_addr": "0x801C4FE0",
-  "rom_off": "0x1271C0",
-  "slot_cap": 4,
-  "ptr_sites": [],
-  "text_refs": [
-   {
-    "hi_rom": 1133300,
-    "lo_rom": 1133304,
-    "mode": "ADDIU",
-    "jal": null
-   }
-  ],
-  "kind": "display",
-  "sync_group": "",
-  "dev_only": false,
-  "jp": "０",
-  "en": "0"
- },
- {
   "id": "ov10_801C4FE4",
   "overlay": 10,
   "format": "cstr",
@@ -6155,7 +6221,7 @@
   "format": "cstr",
   "ram_addr": "0x801C5128",
   "rom_off": "0x127308",
-  "slot_cap": 36,
+  "slot_cap": 4,
   "ptr_sites": [],
   "text_refs": [
    {

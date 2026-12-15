@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00妹のフタバ$R「ど、　どうしたでしゅか、$R　$A00お兄ちゃん！？$R　すごい音がしたでしゅよ・・・。$W$P「ああ・・・$R　ベッドからころげおちたんでしゅね。$W$P「また$C06カスタムロボ$C07のゆめでも$R　見てたんでしゅね。$W$P「・・・あ、　そうでしゅ！$W$R　そのカスタムロボでしゅよ。$W$P「お兄ちゃんあてに$R　ロボがとどいていましゅよ！$R　早くおりてくるでしゅ！」$W",
-  "en": "$F00Little Sister Futaba$R\"Wh-what's up, $A00?!$RThat was a huge crash, Big Bro!$W$P\"Oh...$RYou rolled out of bed again!$W$P\"Dreaming about$R$C06Custom Robo$C07 again, huh?$W$P\"...Oh, wait a second!$W$RSpeaking of Custom Robo...$W$P\"A brand-new Robo arrived$Rfor you, Big Bro! Hurry down!\"$W"
+  "en": "$F00Little Sister Futaba$R\"Wh-what's up, $A00?!$RWhat a huge crash, Big Bro!$W$P\"Oh...$RYou rolled out of bed again!$W$P\"Dreaming about$R$C06Custom Robo$C07 again, huh?$W$P\"...Oh, wait a second!$W$RSpeaking of Custom Robo...$W$P\"A brand-new Robo arrived$Rfor you, Big Bro! Hurry down!\"$W"
  },
  {
   "id": "ch01_0022C",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「まったく、$R　ママは何にもしらないんでしゅね。$W$P「これは　“$C06ロボキューブ$C07”　といって、$R　もちはこぶときは$R　こういう形をしてるのでしゅ。$W$P「使うときにカッコよく$R　ロボにへんしーん！$W$R　・・・ってするんでしゅ」$W",
-  "en": "$F00Futaba: \"Honestly, Mom!$RYou don't know a thing!$W$P\"This is called a \"$C06Robo Cube$C07\"-$Rit's how they stay compact!$W$P\"And when it's battle time,$Rthey transform in cool style!$W$R...Or so they say!\"$W"
+  "en": "$F00Futaba: \"Honestly, Mom!$RYou don't know a thing!$W$P\"This is called a \"$C06Robo Cube$C07\"-$Rit's how they stay compact!$W$P\"And when it's battle time,$Rthey go morphy-morph, so cool!$W$R...Or so they say!\"$W"
  },
  {
   "id": "ch01_0046B",

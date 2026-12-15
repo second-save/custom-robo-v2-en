@@ -5,7 +5,7 @@
   "format": "cstr",
   "ram_addr": "0x8027A8C0",
   "rom_off": "0x128F50",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127B10"
   ],
@@ -39,7 +39,7 @@
   "format": "cstr",
   "ram_addr": "0x8027A900",
   "rom_off": "0x128F90",
-  "slot_cap": 32,
+  "slot_cap": 28,
   "ptr_sites": [
    "0x127B30"
   ],
@@ -73,7 +73,7 @@
   "format": "cstr",
   "ram_addr": "0x8027A948",
   "rom_off": "0x128FD8",
-  "slot_cap": 36,
+  "slot_cap": 32,
   "ptr_sites": [
    "0x127B50"
   ],
@@ -107,7 +107,7 @@
   "format": "cstr",
   "ram_addr": "0x8027A998",
   "rom_off": "0x129028",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127B70"
   ],
@@ -141,7 +141,7 @@
   "format": "cstr",
   "ram_addr": "0x8027A9D8",
   "rom_off": "0x129068",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127B90"
   ],
@@ -175,7 +175,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AA18",
   "rom_off": "0x1290A8",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127BB0"
   ],
@@ -209,7 +209,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AA58",
   "rom_off": "0x1290E8",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127BD0"
   ],
@@ -243,7 +243,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AA98",
   "rom_off": "0x129128",
-  "slot_cap": 32,
+  "slot_cap": 28,
   "ptr_sites": [
    "0x127BF0"
   ],
@@ -277,7 +277,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AAE0",
   "rom_off": "0x129170",
-  "slot_cap": 32,
+  "slot_cap": 28,
   "ptr_sites": [
    "0x127C10"
   ],
@@ -311,7 +311,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AB28",
   "rom_off": "0x1291B8",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127C30"
   ],
@@ -345,7 +345,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AB60",
   "rom_off": "0x1291F0",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127C50"
   ],
@@ -379,7 +379,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AB98",
   "rom_off": "0x129228",
-  "slot_cap": 32,
+  "slot_cap": 28,
   "ptr_sites": [
    "0x127C70"
   ],
@@ -413,7 +413,7 @@
   "format": "cstr",
   "ram_addr": "0x8027ABE0",
   "rom_off": "0x129270",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127C90"
   ],
@@ -447,7 +447,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AC18",
   "rom_off": "0x1292A8",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127CB0"
   ],
@@ -481,7 +481,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AC50",
   "rom_off": "0x1292E0",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127CD0"
   ],
@@ -515,7 +515,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AC88",
   "rom_off": "0x129318",
-  "slot_cap": 36,
+  "slot_cap": 32,
   "ptr_sites": [
    "0x127CF0"
   ],
@@ -549,7 +549,7 @@
   "format": "cstr",
   "ram_addr": "0x8027ACD8",
   "rom_off": "0x129368",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127D10"
   ],
@@ -583,7 +583,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AD10",
   "rom_off": "0x1293A0",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x127D30"
   ],
@@ -617,7 +617,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AD40",
   "rom_off": "0x1293D0",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x127D50"
   ],
@@ -651,7 +651,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AD70",
   "rom_off": "0x129400",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127D70"
   ],
@@ -685,7 +685,7 @@
   "format": "cstr",
   "ram_addr": "0x8027ADA8",
   "rom_off": "0x129438",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127D90"
   ],
@@ -719,7 +719,7 @@
   "format": "cstr",
   "ram_addr": "0x8027ADE0",
   "rom_off": "0x129470",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x127DB0"
   ],
@@ -753,7 +753,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AE10",
   "rom_off": "0x1294A0",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127DD0"
   ],
@@ -787,7 +787,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AE48",
   "rom_off": "0x1294D8",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127DF0"
   ],
@@ -821,7 +821,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AE80",
   "rom_off": "0x129510",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127E10"
   ],
@@ -855,7 +855,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AEB8",
   "rom_off": "0x129548",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127E30"
   ],
@@ -889,7 +889,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AEF8",
   "rom_off": "0x129588",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x127E50"
   ],
@@ -923,7 +923,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AF28",
   "rom_off": "0x1295B8",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127E70"
   ],
@@ -957,7 +957,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AF60",
   "rom_off": "0x1295F0",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127E90"
   ],
@@ -991,7 +991,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AF98",
   "rom_off": "0x129628",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127EB0"
   ],
@@ -1025,7 +1025,7 @@
   "format": "cstr",
   "ram_addr": "0x8027AFD8",
   "rom_off": "0x129668",
-  "slot_cap": 20,
+  "slot_cap": 16,
   "ptr_sites": [
    "0x127ED0"
   ],
@@ -1059,7 +1059,7 @@
   "format": "cstr",
   "ram_addr": "0x8027B008",
   "rom_off": "0x129698",
-  "slot_cap": 28,
+  "slot_cap": 24,
   "ptr_sites": [
    "0x127EF0"
   ],
@@ -1093,7 +1093,7 @@
   "format": "cstr",
   "ram_addr": "0x8027B048",
   "rom_off": "0x1296D8",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127F10"
   ],
@@ -1127,7 +1127,7 @@
   "format": "cstr",
   "ram_addr": "0x8027B080",
   "rom_off": "0x129710",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127F30"
   ],
@@ -1161,7 +1161,7 @@
   "format": "cstr",
   "ram_addr": "0x8027B0B8",
   "rom_off": "0x129748",
-  "slot_cap": 24,
+  "slot_cap": 20,
   "ptr_sites": [
    "0x127F50"
   ],

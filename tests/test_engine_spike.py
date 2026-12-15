@@ -350,6 +350,23 @@ class MarkerBuildTests(unittest.TestCase):
         ref = ov4.ram_to_rom(0x8013F5E8)
         self.assertEqual(built[ref : ref + 8], orig[ref : ref + 8])
 
+    def test_part_info_finds_every_part(self) -> None:
+        """Part Info looks a part up by name, and adds ratings to a two-byte "０": a miss shows ???, a "0" freezes the game."""
+        parts = json.loads((ROOT / "text" / "parts.json").read_text(encoding="utf-8"))
+        own = [int(p["sync_sites"][0]["rom_off"], 16) for p in parts]
+        names, keys = [], []
+        for rom in (ROM_PATH.read_bytes(), MARKER_ROM.read_bytes()):
+            ov10 = crv2_rom.read_overlays(rom)[10]
+            cstr = lambda o: rom[o : rom.index(0, o)]
+            names.append([cstr(o) for o in own])
+            keys.append([cstr(ov10.ram_to_rom(struct.unpack_from(">I", rom, ov10.ram_to_rom(0x801B4F90) + i * 36)[0]))
+                         if struct.unpack_from(">I", rom, ov10.ram_to_rom(0x801B4F90) + i * 36)[0] < ov10.bss_start else None
+                         for i in range(226)])
+            self.assertEqual(cstr(ov10.ram_to_rom(0x801C4FE0)), "０".encode("euc_jp"))
+        for i, (jp, en) in enumerate(zip(*keys)):
+            if en is not None:  # None: moved to the resident arena, checked by the insert tests
+                self.assertIn(en, {names[1][k] for k, n in enumerate(names[0]) if n == jp}, f"row {i}")
+
     @unittest.skipIf(os.environ.get("CRV2_SKIP_EMU") == "1", "CRV2_SKIP_EMU=1 set")
     def test_cold_boot_marker_warp_scenes(self) -> None:
         emu_out = ROOT / "work" / "qa" / "test_marker_emu"

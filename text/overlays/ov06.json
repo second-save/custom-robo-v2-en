@@ -5,7 +5,7 @@
   "format": "cstr",
   "ram_addr": "0x80167E10",
   "rom_off": "0x0D0100",
-  "slot_cap": 32,
+  "slot_cap": 16,
   "ptr_sites": [],
   "text_refs": [
    {

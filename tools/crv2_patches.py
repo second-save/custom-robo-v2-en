@@ -388,6 +388,38 @@ def build_resident_code() -> tuple[bytes, dict[str, int]]:
         lw    $s0, 0x10($sp)
         jr    $ra
         addiu $sp, $sp, 0x30
+
+    # Rival name plate (ov1 0x8012EF20, also called by ov10): "COMMANDER" badge + a 72 px name.
+    # A wider name keeps its own width, moves to the plate's left edge and takes the badge's place.
+    # Entry: $a0=text object (width byte at 0x19, x byte at 0x15)
+    H_PLATE_SIZE:
+        lbu   $t0, 0x19($a0)
+        slti  $t0, $t0, 0x4D
+        beqz  $t0, plate_ret
+        nop
+        j     0x80042E24
+        nop
+    H_PLATE_X:
+        lbu   $t0, 0x19($a0)
+        slti  $t0, $t0, 0x4D
+        bnez  $t0, plate_x_set
+        nop
+        addiu $a1, $zero, 2
+    plate_x_set:
+        j     0x8002F1E4
+        addiu $v1, $a1, 2
+    # Entry: 0x2C($sp)=plate object, whose text object starts at +0x2C
+    H_PLATE_BADGE:
+        lw    $t0, 0x2C($sp)
+        lbu   $t0, 0x41($t0)
+        slti  $t0, $t0, 0x3C
+        bnez  $t0, plate_ret
+        nop
+        j     0x8002F2B8
+        nop
+    plate_ret:
+        jr    $ra
+        nop
     """)
     code, labels = asm.assemble()
     if len(code) > RESIDENT_CODE_SIZE:
@@ -620,12 +652,60 @@ def apply_engine_patches(
         (1, 0x8012D7D0, 0x6C, 0x7C, "ov1_pause_menu_width"),        # Grand Battle Rules
         (1, 0x8012DC48, 0x70, 0x84, "ov1_test_range_pause_width"),  # Return to Test Range
         (4, 0x80155000, 0x40, 0x48, "ov4_training_high_score_x"),   # after "High Score"
+        (4, 0x801555C0, 0x9C, 0xA4, "ov4_jump_tower_window_width"), # so "pt" is not cut there
+        (4, 0x80155500, 0xBE, 0xC8, "ov4_jump_window_width"),       # High Score, trophies and values 10 px further right
+        (4, 0x80154E10, 0x3C, 0x46, "ov4_jump_trophies_x"),
+        (4, 0x80154E30, 0x34, 0x39, "ov4_jump_target_score_x"),
+        (4, 0x80154D00, 0x64, 0x6E, "ov4_jump_high_score_x"),
+        (4, 0x80154EA8, 0x64, 0x6E, "ov4_jump_gold_x"),
+        (4, 0x80154F20, 0x64, 0x6E, "ov4_jump_silver_x"),
+        (4, 0x80154F98, 0x64, 0x6E, "ov4_jump_bronze_x"),
+        (4, 0x801556E8, 0x38, 0x2C, "ov4_jump_question_x"),        # Where do you want to jump?
         (4, 0x80156218, 0x66, 0x60, "ov4_result_handicap_none_x"),  # before ": Score x"
+        (4, 0x80156AEC, 0x20, 0x28, "ov4_overall_battle_number_x"), # after "Battle", two digits in the towers
         (7, 0x801BE0E8, 0x58, 0x68, "ov7_battle_pause_width"),      # Return to Battle
         (7, 0x801BE604, 0x70, 0x8C, "ov7_free_battle_pause_width"), # Return to Stage Select
         (10, 0x8019FC64, 0x58, 0x68, "ov10_pre_battle_menu_width"), # Holosseum Info
         (10, 0x801A08D0, 0x1C, 0x31, "ov10_unused_parts_x"),        # after "Yellow:"
+        # Part Info (FUN_801b2f1c): each half 12 px wider, then labels and values re-spaced inside it
+        (10, 0x801B33EC, 0xF0, 0x108, "ov10_info_width"),
+        (10, 0x801B2F74, 0x78, 0x84, "ov10_info_left_width"),
+        (10, 0x801B33FC, 0x78, 0x84, "ov10_info_text_width"),
+        (10, 0x801B3428, 0x76, 0x82, "ov10_info_text_x"),
+        (10, 0x801B3440, 0x78, 0x84, "ov10_info_legs_right_x"),
+        (10, 0x801B3488, 0x74, 0x80, "ov10_info_legs_only_width"),
+        (10, 0x801B28FC, 0x2C, 0x30, "ov10_info_robo_attack_x"),    # after "Attack:"
+        (10, 0x801B303C, 0x42, 0x3C, "ov10_info_gun_bars_width"),
+        (10, 0x801B3094, 0x30, 0x48, "ov10_info_gun_bars_x"),       # after "Knockdown"
+        (10, 0x801B2B64, 0x36, 0x2E, "ov10_info_gun_range_x"),      # "Close to Mid"
+        (10, 0x801B30DC, 0x18, 0x2A, "ov10_info_bomb_power_width"), # "Normal"
+        (10, 0x801B3104, 0x26, 0x28, "ov10_info_bomb_power_x"),
+        (10, 0x801B2CC8, 0x42, 0x54, "ov10_info_bomb_shots_label_x"),
+        (10, 0x801B312C, 0x18, 0x0B, "ov10_info_bomb_shots_width"),
+        (10, 0x801B3154, 0x5A, 0x79, "ov10_info_bomb_shots_x"),
+        (10, 0x801B317C, 0x24, 0x2A, "ov10_info_bomb_speed_width"),
+        (10, 0x801B31A4, 0x26, 0x28, "ov10_info_bomb_speed_x"),
+        (10, 0x801B31B8, 0x70, 0x7C, "ov10_info_bomb_flight_width"),
+        (10, 0x801B323C, 0x18, 0x0B, "ov10_info_pod_shots_width"),
+        (10, 0x801B3264, 0x19, 0x24, "ov10_info_pod_shots_x"),
+        (10, 0x801B2DD0, 0x35, 0x31, "ov10_info_pod_speed_label_x"),
+        (10, 0x801B32B4, 0x5A, 0x56, "ov10_info_pod_speed_x"),
+        (10, 0x801B328C, 0x18, 0x2A, "ov10_info_pod_speed_width"),
+        (10, 0x801B32DC, 0x24, 0x2A, "ov10_info_pod_homing_width"),
+        (10, 0x801B3304, 0x3F, 0x30, "ov10_info_pod_homing_x"),
+        (10, 0x801B3318, 0x70, 0x7C, "ov10_info_pod_flight_width"),
     ):
         patch_words(writer, overlays[ov_idx], ram_va, [li_a1(old)], [li_a1(new)], reason)
+    patch_words(writer, overlays[10], 0x801B2C38, [0x2631000D], [0x2631000B], "ov10_info_gun_bar_step")  # 5 bars in 60 px
+    for ram_va, old, new in (
+        (0x8012EFE0, encode_jal(0x80042E24), encode_jal(labels["H_PLATE_SIZE"])),
+        (0x8012EFFC, encode_jal(0x8002F1E4), encode_jal(labels["H_PLATE_X"])),
+        (0x8012F014, 0x24A5003E, 0x00A32821),  # plate width: text width + $v1 (text x + 2) instead of + 0x3E
+        (0x8012EF08, encode_jal(0x8002F2B8), encode_jal(labels["H_PLATE_BADGE"])),
+    ):
+        patch_words(writer, overlays[1], ram_va, [old], [new], "ov1_rival_name_plate")
+    # Dialogue A-button icon: from width-8, height-8 into the corner, clear of a full third line (text ends at width-4)
+    patch_words(writer, ov4, 0x801420B8, [0x24A5FFF8], [0x24A5FFFC], "ov4_dialogue_icon_x")
+    patch_words(writer, ov4, 0x801420C0, [0x24C6FFF8], [0x24C6FFFA], "ov4_dialogue_icon_y")
     # Yes/No boxes are exactly as wide as their text: add 4 px so the last letter doesn't touch the frame.
     patch_words(writer, ov0, 0x800405D4, [0x00402825], [0x24450004], "ov0_confirm_box_margin")

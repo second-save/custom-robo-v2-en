@@ -320,5 +320,61 @@
   "orig_png": "gfx/orig/ftex_191_drk_siyou.png",
   "en_png": "gfx/en/ftex_191_drk_siyou.png",
   "notes": "DRK_SIYOU sign (使用禁止)"
+ },
+ {
+  "id": "ftex_212_mrn_banner",
+  "archive": "ov4_field_tex",
+  "index": 212,
+  "format": "rgba16_hdr",
+  "width": 128,
+  "height": 16,
+  "header_hex": "0000100807040001",
+  "decomp_len": 4104,
+  "orig_sha1": "34b5cb79d09afb0d2df67d0825386c97c2bf6275",
+  "orig_png": "gfx/orig/ftex_212_mrn_banner.png",
+  "en_png": "gfx/en/ftex_212_mrn_banner.png",
+  "notes": "Marine Park arena rail banner (マリンパーク フェスティバル)"
+ },
+ {
+  "id": "stex_086_tea",
+  "archive": "ov6_stage_tex",
+  "index": 86,
+  "format": "ci4_tlut",
+  "width": 16,
+  "height": 16,
+  "tlut_hex": "ffff000100000000000000000000000000000000000000000000000000000000",
+  "decomp_len": 160,
+  "orig_sha1": "31426a698a9ad2d5a407e7fa8e96d2a91d315f58",
+  "orig_png": "gfx/orig/stex_086_tea.png",
+  "en_png": "gfx/en/stex_086_tea.png",
+  "notes": "Sushi stage: tea cup (茶)"
+ },
+ {
+  "id": "stex_091_menu",
+  "archive": "ov6_stage_tex",
+  "index": 91,
+  "format": "ci4_tlut",
+  "width": 64,
+  "height": 64,
+  "tlut_hex": "e553eddde511d4cfcc0bbb89ab07a285cbcbdc8fa38bd44dd48dc44d1083520d",
+  "decomp_len": 2080,
+  "orig_sha1": "db8764d555a967597915ee27f8153c90e36eaa2b",
+  "orig_png": "gfx/orig/stex_091_menu.png",
+  "en_png": "gfx/en/stex_091_menu.png",
+  "notes": "Sushi stage: menu board (トロ うに 玉お カッパ様 えび)"
+ },
+ {
+  "id": "stex_099_sushi",
+  "archive": "ov6_stage_tex",
+  "index": 99,
+  "format": "ci4_tlut",
+  "width": 16,
+  "height": 16,
+  "tlut_hex": "ffff000100000000000000000000000000000000000000000000000000000000",
+  "decomp_len": 160,
+  "orig_sha1": "0aeb8eab9eb9354b2ad71e69fe6f23fa8b563f4b",
+  "orig_png": "gfx/orig/stex_099_sushi.png",
+  "en_png": "gfx/en/stex_099_sushi.png",
+  "notes": "Sushi stage: sign (すし)"
  }
 ]

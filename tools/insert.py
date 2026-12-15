@@ -417,6 +417,10 @@ def write_overlay_slot(
     reason: str,
 ) -> bool:
     """Write in-place if fitting slot_cap, else relocate to ResidentArenaAllocator. Returns True if relocated."""
+    # Rich-text boxes read NUL + byte as a colour code and only stop at two NULs. Every Japanese string had two.
+    two_nul = payload_with_term + b"\x00" * (not payload_with_term.endswith(b"\x00\x00"))
+    if ptr_sites or text_refs:
+        payload_with_term = two_nul
     if len(payload_with_term) <= slot_cap:
         writer.put(rom_off, payload_with_term.ljust(slot_cap, b"\x00"), reason)
         return False
@@ -734,6 +738,15 @@ def apply_all(
         en_png = GFX_DIR / "en" / Path(entry["orig_png"]).name
         if en_png.is_file():
             edited_by_archive.setdefault(entry["archive"], []).append(entry)
+    stage_spans = crv2_rom.unpack_stage_tex(orig)[1]
+    for entry in edited_by_archive.pop("ov6_stage_tex", []):
+        pos, size = stage_spans[entry["index"]]
+        with Image.open(GFX_DIR / "en" / Path(entry["orig_png"]).name) as im:
+            packed = crv2_lz.compress(crv2_gfx.encode_ci4_tlut(im, entry))
+        if len(packed) > size:
+            raise ValueError(f"{entry['id']}: {len(packed)} bytes compressed, slot holds {size}")
+        # keep the block's own size word: the next block is found with it
+        writer.put(pos + 4, packed[4:].ljust(size - 4, b"\x00"), f"gfx:{entry['id']}")
     for arch_name, entries in edited_by_archive.items():
         spec = crv2_rom.ARCHIVES[arch_name]
         arch_blocks, _ = crv2_rom.unpack_archive(orig, spec, overlays, decompress=True)

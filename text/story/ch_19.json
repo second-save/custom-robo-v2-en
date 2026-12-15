@@ -1117,7 +1117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「えへへ、$R　今こそおしえてあげるね。$R　今回のボクたちの作戦を」$W",
-  "en": "$F00Genta: \"Hehehe! Now we can$Rfinally tell you our plan for$Rtoday.\"$W"
+  "en": "$F00Taihei: \"Hehehe! Genta and I$Rcan finally tell you our plan$Rfor today.\"$W"
  },
  {
   "id": "ch19_00E9C",
@@ -2586,7 +2586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「それではぁ、　これよりぃ$S09・・・$S99、$W$R　$C06ラムダ・コーポレーション$C07しゅさぁい$S09・・・$S99、$W$P「マリンパーク$S09・$S99フェスティバルをぅ$S09・・・$S99、$W$R　かいさい$S09、　$S99いたしまぁす！$W$P「ではぁ$S09、　$S99全デッキいっせいにぃ$S09・・・$S99、$W$R　レディーーーー$S09　　　　　$S99$R　ゴーーッ！」$V40　$W",
-  "en": "Attendant: \"Laaadies and$Rgentlemen$S09...$S99!$W$RHosted by $C06Lambda Corp.$C07$S09...$S99!$W$P\"The Marine Park$S09 $S99Festival$S09...$S99$W$Ris now$S09, $S99offficially open!$W$P\"And now$S09, $S99on all decks at once$S09...$S99$W$RReadyyyy$S09...$S99 GOOOO!\"$V40$W"
+  "en": "Attendant: \"Laaadies and$Rgentlemen$S09...$S99!$W$RHosted by $C06Lambda Corp.$C07$S09, $S99$W$P\"the Marine Park$S09 $S99Festival$S09...$S99$W$Ris now$S09 $S99officially open!$W$P\"And now$S09, $S99on all decks at once$S09...$S99$W$RReadyyyy$S09...$S99 GOOOO!\"$V40$W"
  },
  {
   "id": "ch19_042D4",

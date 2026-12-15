@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「へえ、　転校生かい。$W$R　オレはゲンタってんだ。$R　この町のことなら何でもきいてくれよ。$W$P「・・・で、$R　そっちの小さいのは何だい？」$W",
-  "en": "$F00Boy: \"Aha, transfer kid!$W$RName's Genta. Ask me anything$Rya wanna know about this town!$W$P\"...So, who's the little squirt$Rya got with ya?\"$W"
+  "en": "$F00Boy: \"Aha, transfer kid!$W$RName's Genta. Ask me anything$Rya wanna know about the town!$W$P\"...So, who's the little squirt$Rya got with ya?\"$W"
  },
  {
   "id": "ch02_00610",
@@ -505,7 +505,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「これって$R　限定生産品〔げんていせいさんひん〕って$R　ヤツだよね！$W$P「$A00君、$R　プレゼントのちゅうせんで$R　あたったんだね！」$W",
-  "en": "$F00Taihei: \"Whoa, that's the$Rlimited-edition model!$W$P\"You won that $A00...$Rfrom the sweepstakes?!\"$W"
+  "en": "$F00Taihei: \"Whoa, that's the$Rlimited-edition model!$W$P\"$A00, so you$Rwon the sweepstakes?!\"$W"
  },
  {
   "id": "ch02_01239",

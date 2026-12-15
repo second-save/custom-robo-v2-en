@@ -9,9 +9,10 @@
   python -X utf8 tools/debug/play.py SESSION debug                 open the developer menu (field only)
 
 Buttons: a b z l r start, cu cd cl cr, up down left right (the stick, combine as up+left), each with *FRAMES (default 8).
-SESSION holds NNNN.png, NNNN.state and log.tsv.
+SESSION holds NNNN.png, the last 10 NNNN.state.gz and log.tsv.
 """
 import argparse
+import gzip
 import struct
 import subprocess
 import sys
@@ -26,6 +27,7 @@ import warp
 STICK = {"up": "ay=-28000", "down": "ay=28000", "left": "ax=-28000", "right": "ax=28000"}
 HP = [0x802022FC + 0x3D2B8 * i for i in range(4)]  # float health of 1P..4P (1.0 = 1000), only meaningful in a battle
 DEBUG_FLAG = "0x801352A0"
+KEEP = 10  # savestates kept per session (17 MB each before gzip), so --back reaches 9 steps
 
 
 def press(token: str) -> str:
@@ -34,7 +36,7 @@ def press(token: str) -> str:
 
 
 def steps_done(sess: Path) -> int:
-    return max((int(p.stem) for p in sess.glob("[0-9][0-9][0-9][0-9].state")), default=-1)
+    return max((int(p.stem) for p in sess.glob("[0-9][0-9][0-9][0-9].png")), default=-1)
 
 
 def emulate(sess: Path, state: Path | None, route: str, *extra: str) -> Path:
@@ -128,7 +130,9 @@ def main() -> int:
     elif n < 0:
         raise SystemExit("start the session with --chapter N or --state FILE")
     else:
-        last = sess / f"{n:04d}.state"
+        (sess / "_run").mkdir(exist_ok=True)
+        last = sess / "_run" / "in.state"
+        last.write_bytes(gzip.decompress((sess / f"{n:04d}.state.gz").read_bytes()))
         if a.presses == ["talk"]:
             sheet = talk(sess, last)
             shot = sess / "_run" / "final.png"
@@ -140,7 +144,10 @@ def main() -> int:
             route = f";{a.gap} -;".join(press(p) for p in a.presses)
             shot = emulate(sess, last, f"{route};{a.wait} -" if route else f"{a.wait} -")
 
-    (sess / "_run" / "out.state").replace(sess / f"{new:04d}.state")
+    (sess / f"{new:04d}.state.gz").write_bytes(gzip.compress((sess / "_run" / "out.state").read_bytes(), 1))
+    (sess / f"{new - KEEP:04d}.state.gz").unlink(missing_ok=True)
+    for p in (sess / "_run").glob("*.state"):
+        p.unlink()
     png = sess / f"{new:04d}.png"
     if sheet:
         out = Image.new("RGB", (4 * 320, (len(sheet) + 3) // 4 * 240))

@@ -181,6 +181,21 @@ def unpack_archive(
     return blocks, rel_offs
 
 
+STAGE_TEX_ROM = (0x1A6230, 0x1E8C88)  # "ov6_stage_tex": chained blocks; the compressed stage models hold their offsets
+
+
+def unpack_stage_tex(rom: bytes) -> tuple[list[bytes], list[tuple[int, int]]]:
+    """Return (decompressed blocks, [(ROM offset, size)])."""
+    blocks, spans = [], []
+    pos, end = STAGE_TEX_ROM
+    while pos < end:
+        size = struct.unpack_from(">I", rom, pos)[0]
+        blocks.append(crv2_lz.decompress(rom[pos : pos + size]))
+        spans.append((pos, size))
+        pos += size
+    return blocks, spans
+
+
 class RomWriter:
     """Tracks every ROM modification against clean original bytes for romdiff.py auditing."""
 

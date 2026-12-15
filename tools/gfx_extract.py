@@ -41,6 +41,10 @@ ASSETS: list[tuple[str, str, int, str, int, int, str]] = [
     ("ui_085_ending_b", "ov0_ui_gfx", 85, "ci8_tlut", 320, 240, "Ending B illustration with corner logo"),
     ("ftex_187_drk_warning", "ov4_field_tex", 187, "rgba16_hdr", 64, 32, "DRK_WARNING sign (関係者以外 立入禁止)"),
     ("ftex_191_drk_siyou", "ov4_field_tex", 191, "rgba16_hdr", 16, 32, "DRK_SIYOU sign (使用禁止)"),
+    ("ftex_212_mrn_banner", "ov4_field_tex", 212, "rgba16_hdr", 128, 16, "Marine Park arena rail banner (マリンパーク フェスティバル)"),
+    ("stex_086_tea", "ov6_stage_tex", 86, "ci4_tlut", 16, 16, "Sushi stage: tea cup (茶)"),
+    ("stex_091_menu", "ov6_stage_tex", 91, "ci4_tlut", 64, 64, "Sushi stage: menu board (トロ うに 玉お カッパ様 えび)"),
+    ("stex_099_sushi", "ov6_stage_tex", 99, "ci4_tlut", 16, 16, "Sushi stage: sign (すし)"),
 ]
 
 
@@ -49,7 +53,8 @@ def extract_all(rom_path: Path = ROM_PATH) -> list[dict]:
     ovs = crv2_rom.read_overlays(rom)
     ui_blocks, _ = crv2_rom.unpack_archive(rom, crv2_rom.ARCHIVES["ov0_ui_gfx"], ovs, decompress=True)
     ftex_blocks, _ = crv2_rom.unpack_archive(rom, crv2_rom.ARCHIVES["ov4_field_tex"], ovs, decompress=True)
-    archives_map = {"ov0_ui_gfx": ui_blocks, "ov4_field_tex": ftex_blocks}
+    archives_map = {"ov0_ui_gfx": ui_blocks, "ov4_field_tex": ftex_blocks,
+                    "ov6_stage_tex": crv2_rom.unpack_stage_tex(rom)[0]}
 
     GFX_ORIG_DIR.mkdir(parents=True, exist_ok=True)
     entries: list[dict] = []
@@ -57,6 +62,8 @@ def extract_all(rom_path: Path = ROM_PATH) -> list[dict]:
         raw = archives_map[archive][index]
         if fmt == "ci8_tlut":
             img, meta = crv2_gfx.decode_ci8_tlut(raw, w, h)
+        elif fmt == "ci4_tlut":
+            img, meta = crv2_gfx.decode_ci4_tlut(raw, w, h)
         elif fmt == "rgba16_hdr":
             img, meta = crv2_gfx.decode_rgba16_hdr(raw, w, h)
         else:

@@ -120,8 +120,8 @@ def load(name: str, stride: int | None = None) -> Image.Image:
 
 # --- Buttons and banners -------------------------------------------------------------------------------------------
 
-def text_mask(text: str, w: int, h: int) -> Image.Image:
-    """Crisp text mask exactly h px tall (cap height), squeezed to at most w px wide."""
+def text_mask(text: str, w: int, h: int, crisp: bool = True) -> Image.Image:
+    """Text mask exactly h px tall (cap height), squeezed to at most w px wide; crisp: no soft edges (palette images)."""
     font = ImageFont.truetype(BOLD, 160)
     x0, _, x1, _ = font.getbbox(text)
     _, top, _, base = font.getbbox("H")
@@ -130,7 +130,8 @@ def text_mask(text: str, w: int, h: int) -> Image.Image:
     ImageDraw.Draw(big).text((-x0, -top), text, font=font, fill=255)
     k = h / (base - top)
     size = (min(w, round(big.width * k)), round(big.height * k))
-    return big.resize(size, Image.Resampling.LANCZOS).point(lambda v: 255 if v > 118 else 0)
+    small = big.resize(size, Image.Resampling.LANCZOS)
+    return small.point(lambda v: 255 if v > 118 else 0) if crisp else small
 
 
 def bevel(img: Image.Image, text: str, box, h: int, main, light, shadow: int = 2) -> None:
@@ -232,6 +233,75 @@ def gen_signs() -> None:
         m = text_mask(word, 10, 7)
         im.paste((255, 255, 255, 255), (3 + (10 - m.width) // 2, 3 + i * 9), m)
     save("ftex_191_drk_siyou", orig, im.transpose(Image.Transpose.FLIP_TOP_BOTTOM))
+    orig = load("ftex_212_mrn_banner")
+    im = orig.convert("RGBA").transpose(Image.Transpose.FLIP_TOP_BOTTOM)
+    for y in range(im.height):  # wipe the lettering (its red is never 0) with the last clean pixel of the row
+        clean = im.getpixel((0, y))
+        for x in range(im.width):
+            if im.getpixel((x, y))[0] < 8:
+                clean = im.getpixel((x, y))
+            im.putpixel((x, y), clean)
+    m = text_mask("MARINE  PARK  FESTIVAL", 122, 9, crisp=False)
+    im.paste((255, 255, 255, 255), ((im.width - m.width) // 2, 4), m)
+    save("ftex_212_mrn_banner", orig, im.transpose(Image.Transpose.FLIP_TOP_BOTTOM))
+
+
+TEA = """
+................
+................
+................
+................
+.####.####..##..
+..##..##...#..#.
+..##..##...#..#.
+..##..###..#..#.
+..##..##...####.
+..##..##...#..#.
+..##..##...#..#.
+..##..####.#..#.
+................
+................
+................
+................"""
+# plain shapes on purpose: the slot holds 72 compressed bytes
+SUSHI = """
+................
+................
+...###..#.#.....
+...#....#.#.....
+...###..#.#.....
+.....#..#.#.....
+...###..###.....
+................
+................
+...###..#.#..#..
+...#....#.#..#..
+...###..###..#..
+.....#..#.#..#..
+...###..#.#..#..
+................
+................"""
+
+
+def gen_sushi_stage() -> None:
+    for name, art in (("stex_086_tea", TEA), ("stex_099_sushi", SUSHI)):
+        orig = load(name)
+        im = Image.new("RGBA", orig.size, (255, 255, 255, 255))
+        for y, row in enumerate(art.split()):
+            for x, c in enumerate(row):
+                if c == "#":
+                    im.putpixel((x, y), (0, 0, 0, 255))
+        save(name, orig, im.transpose(Image.Transpose.FLIP_TOP_BOTTOM))
+    orig = load("stex_091_menu")
+    im = orig.convert("RGBA").transpose(Image.Transpose.FLIP_TOP_BOTTOM)
+    im.paste(im.crop((34, 31, 50, 64)), (10, 31))  # clean wood over the lower lettering, then over the top half
+    im.paste(im.crop((0, 32, 64, 64)), (0, 0))
+    for i, word in enumerate(("TUNA", "URCHIN", "EGG", "CUCUMBER", "SHRIMP")):
+        m = text_mask(word, 58, 8)
+        at = ((64 - m.width) // 2, 3 + i * 12)
+        im.paste((239, 189, 115, 255), (at[0] + 1, at[1] + 1), m)
+        im.paste((16, 16, 8, 255), at, m)
+    save("stex_091_menu", orig, im.transpose(Image.Transpose.FLIP_TOP_BOTTOM))
 
 
 # --- Logo ------------------------------------------------------------------------------------------------------------
@@ -346,6 +416,7 @@ def main() -> None:
     gen_plates()
     gen_controls()
     gen_signs()
+    gen_sushi_stage()
     gen_logo()
     gen_title_animation()
     print(f"wrote {len(list(EN.glob('*.png')))} images to {EN}")

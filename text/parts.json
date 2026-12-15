@@ -69,6 +69,21 @@
     "source": "ov01"
    },
    {
+    "rom_off": "0x058F34",
+    "ram_addr": "0x8012F834",
+    "slot_cap": 8,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 348352,
+      "lo_rom": 348516,
+      "mode": "ADDIU",
+      "jal": "0x8003BF70"
+     }
+    ],
+    "source": "ov01"
+   },
+   {
     "rom_off": "0x059480",
     "ram_addr": "0x8012FD80",
     "slot_cap": 8,
@@ -176,7 +191,7 @@
     "ram_addr": "0x801C1D40",
     "rom_off": "0x123F20",
     "ptr_site": "0x118824",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -319,7 +334,7 @@
     "ram_addr": "0x801C1DFC",
     "rom_off": "0x123FDC",
     "ptr_site": "0x118848",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -427,7 +442,7 @@
     "ram_addr": "0x801C1EB8",
     "rom_off": "0x124098",
     "ptr_site": "0x11886C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -585,7 +600,7 @@
     "ram_addr": "0x801C1F74",
     "rom_off": "0x124154",
     "ptr_site": "0x118890",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -703,7 +718,7 @@
     "ram_addr": "0x801C2030",
     "rom_off": "0x124210",
     "ptr_site": "0x1188B4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -896,7 +911,7 @@
     "ram_addr": "0x801C20F4",
     "rom_off": "0x1242D4",
     "ptr_site": "0x1188D8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -1054,7 +1069,7 @@
     "ram_addr": "0x801C21B4",
     "rom_off": "0x124394",
     "ptr_site": "0x1188FC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -1227,7 +1242,7 @@
     "ram_addr": "0x801C2274",
     "rom_off": "0x124454",
     "ptr_site": "0x118920",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -1390,7 +1405,7 @@
     "ram_addr": "0x801C2334",
     "rom_off": "0x124514",
     "ptr_site": "0x118944",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -1568,7 +1583,7 @@
     "ram_addr": "0x801C23F4",
     "rom_off": "0x1245D4",
     "ptr_site": "0x118968",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -1721,7 +1736,7 @@
     "ram_addr": "0x801C24BC",
     "rom_off": "0x12469C",
     "ptr_site": "0x11898C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -1874,7 +1889,7 @@
     "ram_addr": "0x801C257C",
     "rom_off": "0x12475C",
     "ptr_site": "0x1189B0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -2017,7 +2032,7 @@
     "ram_addr": "0x801C2644",
     "rom_off": "0x124824",
     "ptr_site": "0x1189D4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -2180,7 +2195,7 @@
     "ram_addr": "0x801C270C",
     "rom_off": "0x1248EC",
     "ptr_site": "0x1189F8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -2298,7 +2313,7 @@
     "ram_addr": "0x801C27D0",
     "rom_off": "0x1249B0",
     "ptr_site": "0x118A1C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -2451,7 +2466,7 @@
     "ram_addr": "0x801C28A8",
     "rom_off": "0x124A88",
     "ptr_site": "0x118A40",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -2594,7 +2609,7 @@
     "ram_addr": "0x801C297C",
     "rom_off": "0x124B5C",
     "ptr_site": "0x118A64",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -2762,7 +2777,7 @@
     "ram_addr": "0x801C2A54",
     "rom_off": "0x124C34",
     "ptr_site": "0x118A88",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -2900,7 +2915,7 @@
     "ram_addr": "0x801C2B28",
     "rom_off": "0x124D08",
     "ptr_site": "0x118AAC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -3048,7 +3063,7 @@
     "ram_addr": "0x801C2C04",
     "rom_off": "0x124DE4",
     "ptr_site": "0x118AD0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -3211,7 +3226,7 @@
     "ram_addr": "0x801C2CCC",
     "rom_off": "0x124EAC",
     "ptr_site": "0x118AF4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -3359,7 +3374,7 @@
     "ram_addr": "0x801C2D94",
     "rom_off": "0x124F74",
     "ptr_site": "0x118B18",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -3542,7 +3557,7 @@
     "ram_addr": "0x801C2E5C",
     "rom_off": "0x12503C",
     "ptr_site": "0x118B3C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -3690,7 +3705,7 @@
     "ram_addr": "0x801C2F24",
     "rom_off": "0x125104",
     "ptr_site": "0x118B60",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -3833,7 +3848,7 @@
     "ram_addr": "0x801C2FF0",
     "rom_off": "0x1251D0",
     "ptr_site": "0x118B84",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -3996,7 +4011,7 @@
     "ram_addr": "0x801C30C0",
     "rom_off": "0x1252A0",
     "ptr_site": "0x118BA8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -4134,7 +4149,7 @@
     "ram_addr": "0x801C318C",
     "rom_off": "0x12536C",
     "ptr_site": "0x118BCC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -4287,7 +4302,7 @@
     "ram_addr": "0x801C3260",
     "rom_off": "0x125440",
     "ptr_site": "0x118BF0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -4460,7 +4475,7 @@
     "ram_addr": "0x801C3334",
     "rom_off": "0x125514",
     "ptr_site": "0x118C14",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -4608,7 +4623,7 @@
     "ram_addr": "0x801C3408",
     "rom_off": "0x1255E8",
     "ptr_site": "0x118C38",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -4766,7 +4781,7 @@
     "ram_addr": "0x801C34D4",
     "rom_off": "0x1256B4",
     "ptr_site": "0x118C5C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -4919,7 +4934,7 @@
     "ram_addr": "0x801C3598",
     "rom_off": "0x125778",
     "ptr_site": "0x118C80",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -5092,7 +5107,7 @@
     "ram_addr": "0x801C3660",
     "rom_off": "0x125840",
     "ptr_site": "0x118CA4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -5240,7 +5255,7 @@
     "ram_addr": "0x801C372C",
     "rom_off": "0x12590C",
     "ptr_site": "0x118CC8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -5398,7 +5413,7 @@
     "ram_addr": "0x801C37F8",
     "rom_off": "0x1259D8",
     "ptr_site": "0x118CEC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -5551,7 +5566,7 @@
     "ram_addr": "0x801C38B8",
     "rom_off": "0x125A98",
     "ptr_site": "0x118D10",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -5709,7 +5724,7 @@
     "ram_addr": "0x801C3970",
     "rom_off": "0x125B50",
     "ptr_site": "0x118D34",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -5862,7 +5877,7 @@
     "ram_addr": "0x801C3A2C",
     "rom_off": "0x125C0C",
     "ptr_site": "0x118D58",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -6005,7 +6020,7 @@
     "ram_addr": "0x801C3AE8",
     "rom_off": "0x125CC8",
     "ptr_site": "0x118D7C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -6173,7 +6188,7 @@
     "ram_addr": "0x801C3BA4",
     "rom_off": "0x125D84",
     "ptr_site": "0x118DA0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "対空タイプ",
     "en": "Anti-Air Type"
    }
@@ -6321,7 +6336,7 @@
     "ram_addr": "0x801C3C60",
     "rom_off": "0x125E40",
     "ptr_site": "0x118DC4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -6464,7 +6479,7 @@
     "ram_addr": "0x801C3D18",
     "rom_off": "0x125EF8",
     "ptr_site": "0x118DE8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -6617,7 +6632,7 @@
     "ram_addr": "0x801C3DD4",
     "rom_off": "0x125FB4",
     "ptr_site": "0x118E0C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -6750,7 +6765,7 @@
     "ram_addr": "0x801C3E90",
     "rom_off": "0x126070",
     "ptr_site": "0x118E30",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -6898,7 +6913,7 @@
     "ram_addr": "0x801C3F4C",
     "rom_off": "0x12612C",
     "ptr_site": "0x118E54",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -7061,7 +7076,7 @@
     "ram_addr": "0x801C4004",
     "rom_off": "0x1261E4",
     "ptr_site": "0x118E78",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -7239,7 +7254,7 @@
     "ram_addr": "0x801C40B8",
     "rom_off": "0x126298",
     "ptr_site": "0x118E9C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -7407,7 +7422,7 @@
     "ram_addr": "0x801C4170",
     "rom_off": "0x126350",
     "ptr_site": "0x118EC0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -7555,7 +7570,7 @@
     "ram_addr": "0x801C4228",
     "rom_off": "0x126408",
     "ptr_site": "0x118EE4",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -7723,7 +7738,7 @@
     "ram_addr": "0x801C42DC",
     "rom_off": "0x1264BC",
     "ptr_site": "0x118F08",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -7841,7 +7856,7 @@
     "ram_addr": "0x801C42F8",
     "rom_off": "0x1264D8",
     "ptr_site": "0x118F20",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
     "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
@@ -7861,7 +7876,7 @@
     "ram_addr": "0x801C4398",
     "rom_off": "0x126578",
     "ptr_site": "0x118F2C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -7949,7 +7964,7 @@
     "ram_addr": "0x801C43B4",
     "rom_off": "0x126594",
     "ptr_site": "0x118F44",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
     "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
@@ -7969,7 +7984,7 @@
     "ram_addr": "0x801C4450",
     "rom_off": "0x126630",
     "ptr_site": "0x118F50",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -8092,7 +8107,7 @@
     "ram_addr": "0x801C4470",
     "rom_off": "0x126650",
     "ptr_site": "0x118F68",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
     "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
@@ -8112,7 +8127,7 @@
     "ram_addr": "0x801C4510",
     "rom_off": "0x1266F0",
     "ptr_site": "0x118F74",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -8240,7 +8255,7 @@
     "ram_addr": "0x801C452C",
     "rom_off": "0x12670C",
     "ptr_site": "0x118F8C",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
     "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
@@ -8260,7 +8275,7 @@
     "ram_addr": "0x801C45CC",
     "rom_off": "0x1267AC",
     "ptr_site": "0x118F98",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -8368,7 +8383,7 @@
     "ram_addr": "0x801C45EC",
     "rom_off": "0x1267CC",
     "ptr_site": "0x118FB0",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
     "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
@@ -8388,7 +8403,7 @@
     "ram_addr": "0x801C468C",
     "rom_off": "0x12686C",
     "ptr_site": "0x118FBC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -8511,7 +8526,7 @@
     "ram_addr": "0x801C46AC",
     "rom_off": "0x12688C",
     "ptr_site": "0x118FD4",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -8531,7 +8546,7 @@
     "ram_addr": "0x801C4758",
     "rom_off": "0x126938",
     "ptr_site": "0x118FE0",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -8639,7 +8654,7 @@
     "ram_addr": "0x801C4778",
     "rom_off": "0x126958",
     "ptr_site": "0x118FF8",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -8659,7 +8674,7 @@
     "ram_addr": "0x801C4820",
     "rom_off": "0x126A00",
     "ptr_site": "0x119004",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -8757,7 +8772,7 @@
     "ram_addr": "0x801C4840",
     "rom_off": "0x126A20",
     "ptr_site": "0x11901C",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -8777,7 +8792,7 @@
     "ram_addr": "0x801C48EC",
     "rom_off": "0x126ACC",
     "ptr_site": "0x119028",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -8900,7 +8915,7 @@
     "ram_addr": "0x801C490C",
     "rom_off": "0x126AEC",
     "ptr_site": "0x119040",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -8920,7 +8935,7 @@
     "ram_addr": "0x801C49B8",
     "rom_off": "0x126B98",
     "ptr_site": "0x11904C",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -8978,7 +8993,7 @@
    {
     "rom_off": "0x04F1B4",
     "ram_addr": "0x80073DB4",
-    "slot_cap": 20,
+    "slot_cap": 16,
     "ptr_sites": [
      "0x049EC4"
     ],
@@ -9033,7 +9048,7 @@
     "ram_addr": "0x801C49DC",
     "rom_off": "0x126BBC",
     "ptr_site": "0x119064",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -9053,7 +9068,7 @@
     "ram_addr": "0x801C4A88",
     "rom_off": "0x126C68",
     "ptr_site": "0x119070",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -9146,7 +9161,7 @@
     "ram_addr": "0x801C4AAC",
     "rom_off": "0x126C8C",
     "ptr_site": "0x119088",
-    "slot_cap": 132,
+    "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:L}全ての能力が低い{col:N}{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう",
     "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:L}Low in every stat{col:N}{br}- Sure of your skills?{br}Try fighting with this!"
    },
@@ -9156,7 +9171,7 @@
     "ram_addr": "0x801C4B30",
     "rom_off": "0x126D10",
     "ptr_site": "0x119094",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -9254,7 +9269,7 @@
     "ram_addr": "0x801C4B54",
     "rom_off": "0x126D34",
     "ptr_site": "0x1190AC",
-    "slot_cap": 156,
+    "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ５回{col:N}までできる{br}・空中ダッシュは{col:M}ステ{br} ルス機能{col:N}がついている{br}・{col:M}アタックは連続{col:N}して{br} 使え、{col:M}無敵時間も長い{col:N}",
     "en": "{col:N}- {col:M}Up to 5 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}{br}- {col:M}Attacks can chain{col:N}{br}and have {col:M}long{br}invincibility{col:N}"
    },
@@ -9264,7 +9279,7 @@
     "ram_addr": "0x801C4BF0",
     "rom_off": "0x126DD0",
     "ptr_site": "0x1190B8",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -9357,7 +9372,7 @@
     "ram_addr": "0x801C4C14",
     "rom_off": "0x126DF4",
     "ptr_site": "0x1190D0",
-    "slot_cap": 148,
+    "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が４回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで遠く{br} まで移動{col:N}できる{br}・{col:M}ジャンプは速く高い{col:N}",
     "en": "{col:N}- {col:M}Up to 4 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
@@ -9367,7 +9382,7 @@
     "ram_addr": "0x801C4CA8",
     "rom_off": "0x126E88",
     "ptr_site": "0x1190DC",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "移動タイプ",
     "en": "Movement Type"
    }
@@ -9485,7 +9500,7 @@
     "ram_addr": "0x801C4CCC",
     "rom_off": "0x126EAC",
     "ptr_site": "0x1190F4",
-    "slot_cap": 108,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}地上でも空中でも{br} すばやく動く{col:N}ことが{br} できる{br}",
     "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Moves quickly both{br}on the ground and in{br}the air{col:N}"
    },
@@ -9495,7 +9510,7 @@
     "ram_addr": "0x801C4D38",
     "rom_off": "0x126F18",
     "ptr_site": "0x119100",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "攻撃タイプ",
     "en": "Assault Type"
    }
@@ -9593,7 +9608,7 @@
     "ram_addr": "0x801C4D5C",
     "rom_off": "0x126F3C",
     "ptr_site": "0x119118",
-    "slot_cap": 132,
+    "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力がものすごく{br} 高く{col:N}、どんな攻撃でも{br} 少ししかダメージを{br} うけない",
     "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Incredibly high{br}defense{col:N}: takes only{br}light damage from{br}any attack"
    },
@@ -9603,7 +9618,7 @@
     "ram_addr": "0x801C4DE0",
     "rom_off": "0x126FC0",
     "ptr_site": "0x119124",
-    "slot_cap": 20,
+    "slot_cap": 12,
     "jp": "回避タイプ",
     "en": "Evasion Type"
    }
@@ -9759,6 +9774,16 @@
     ],
     "text_refs": [],
     "source": "ov07"
+   },
+   {
+    "rom_off": "0x11B010",
+    "ram_addr": "0x801B8E30",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x117170"
+    ],
+    "text_refs": [],
+    "source": "ov10"
    }
   ],
   "fields": [
@@ -9788,7 +9813,7 @@
     "ram_addr": "0x801B8ECC",
     "rom_off": "0x11B0AC",
     "ptr_site": "0x11717C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -9991,7 +10016,7 @@
     "ram_addr": "0x801B8F8C",
     "rom_off": "0x11B16C",
     "ptr_site": "0x1171A0",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -10254,7 +10279,7 @@
     "ram_addr": "0x801B90FC",
     "rom_off": "0x11B2DC",
     "ptr_site": "0x1171E8",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -10477,7 +10502,7 @@
     "ram_addr": "0x801B9040",
     "rom_off": "0x11B220",
     "ptr_site": "0x1171C4",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -10640,7 +10665,7 @@
     "ram_addr": "0x801B91B8",
     "rom_off": "0x11B398",
     "ptr_site": "0x11720C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -10778,7 +10803,7 @@
     "ram_addr": "0x801B9B4C",
     "rom_off": "0x11BD2C",
     "ptr_site": "0x1173E0",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -10996,7 +11021,7 @@
     "ram_addr": "0x801B96BC",
     "rom_off": "0x11B89C",
     "ptr_site": "0x117308",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -11229,7 +11254,7 @@
     "ram_addr": "0x801B9324",
     "rom_off": "0x11B504",
     "ptr_site": "0x117254",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -11452,7 +11477,7 @@
     "ram_addr": "0x801B9270",
     "rom_off": "0x11B450",
     "ptr_site": "0x117230",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -11625,7 +11650,7 @@
     "ram_addr": "0x801B9788",
     "rom_off": "0x11B968",
     "ptr_site": "0x11732C",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "近〜中距離",
     "en": "Close to Mid"
    }
@@ -11728,7 +11753,7 @@
     "ram_addr": "0x801B99D4",
     "rom_off": "0x11BBB4",
     "ptr_site": "0x117398",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -11881,7 +11906,7 @@
     "ram_addr": "0x801B9A98",
     "rom_off": "0x11BC78",
     "ptr_site": "0x1173BC",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -12074,7 +12099,7 @@
     "ram_addr": "0x801B948C",
     "rom_off": "0x11B66C",
     "ptr_site": "0x11729C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -12242,7 +12267,7 @@
     "ram_addr": "0x801B93E8",
     "rom_off": "0x11B5C8",
     "ptr_site": "0x117278",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -12420,7 +12445,7 @@
     "ram_addr": "0x801B9910",
     "rom_off": "0x11BAF0",
     "ptr_site": "0x117374",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -12533,7 +12558,7 @@
     "ram_addr": "0x801B9844",
     "rom_off": "0x11BA24",
     "ptr_site": "0x117350",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -12701,7 +12726,7 @@
     "ram_addr": "0x801B9604",
     "rom_off": "0x11B7E4",
     "ptr_site": "0x1172E4",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -12799,7 +12824,7 @@
     "ram_addr": "0x801B9544",
     "rom_off": "0x11B724",
     "ptr_site": "0x1172C0",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -12967,7 +12992,7 @@
     "ram_addr": "0x801B9B70",
     "rom_off": "0x11BD50",
     "ptr_site": "0x1173FC",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}３本のレーザー{col:N}が、{br} {col:M}タテに３列にならんで{br} まっすぐ{col:N}にとぶ{br}・当たった{col:M}相手は上に{br} とぶ{col:N}のでそこにおい{br} 撃ちをねらう",
     "en": "{col:N}- {col:M}3 lasers{col:N} {col:M}fly{br}straight in a vertical{br}stack{col:N}{br}- Hits {col:M}knock foes{br}upward{col:N}: follow up{br}there"
    },
@@ -12977,7 +13002,7 @@
     "ram_addr": "0x801B9BFC",
     "rom_off": "0x11BDDC",
     "ptr_site": "0x117404",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -13070,7 +13095,7 @@
     "ram_addr": "0x801B9F08",
     "rom_off": "0x11C0E8",
     "ptr_site": "0x1174B0",
-    "slot_cap": 148,
+    "slot_cap": 144,
     "jp": "{col:N}・地上では{col:M}タテ{col:N}に、空中{br} では{col:M}一度止まってから{br} ヨコ{col:N}に、{col:M}５発にわかれる{br} 弾{col:N}がとぶ{br}{col:N}・{col:L}近くでは当たりづらい{col:N}{br} ので離れて使う",
     "en": "{col:N}- {col:M}Splits into 5{col:N}{br}- Ground: {col:M}vertically{col:N}{br}- Air: {col:M}pauses, then{br}splits sideways{col:N}{br}{col:N}- {col:L}Misses up close{col:N}:{br}use from afar"
    },
@@ -13080,7 +13105,7 @@
     "ram_addr": "0x801B9F9C",
     "rom_off": "0x11C17C",
     "ptr_site": "0x1174B8",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -13198,7 +13223,7 @@
     "ram_addr": "0x801B9D98",
     "rom_off": "0x11BF78",
     "ptr_site": "0x117468",
-    "slot_cap": 148,
+    "slot_cap": 144,
     "jp": "{col:N}・地上では{col:M}少しとんで{br} から止まる弾{col:N}、空中{br} では{col:M}左右にホーミング{br} が高い弾が２発{col:N}とぶ{br}{col:N}・{col:L}近くでは当てづらい{col:N}{br} ので離れて使う",
     "en": "{col:N}- Ground: {col:M}flies out a{br}bit, then stops{col:N}{br}- Air: {col:M}2 side shots{br}with high homing{col:N}{br}{col:N}- {col:L}Misses up close{col:N}:{br}use from afar"
    },
@@ -13208,7 +13233,7 @@
     "ram_addr": "0x801B9E2C",
     "rom_off": "0x11C00C",
     "ptr_site": "0x117470",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -13371,7 +13396,7 @@
     "ram_addr": "0x801B9C20",
     "rom_off": "0x11BE00",
     "ptr_site": "0x117420",
-    "slot_cap": 144,
+    "slot_cap": 140,
     "jp": "{col:N}・地上では{col:M}タテ{col:N}に、空中{br} では{col:M}ヨコにわかれて{br} 広がる弾{col:N}がとぶ{br}{col:N}・弾が広がったあとは{br} 相手に当たりやすく{br} なるので離れて使う",
     "en": "{col:N}- Ground: {col:M}splits tall{col:N}{br}- Air: {col:M}splits wide{col:N}{br}{col:N}- Hits more easily{br}once it spreads: use{br}from afar"
    },
@@ -13381,7 +13406,7 @@
     "ram_addr": "0x801B9CB0",
     "rom_off": "0x11BE90",
     "ptr_site": "0x117428",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -13509,7 +13534,7 @@
     "ram_addr": "0x801B9E50",
     "rom_off": "0x11C030",
     "ptr_site": "0x11748C",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・地上では{col:M}少しおくれて{br} 発射される７発の弾{col:N}{br} 空中では{col:M}まっすぐに{br} ５発の弾{col:N}がとぶ{br}{col:N}・スライドショットで{br} ばらまいて使う",
     "en": "{col:N}- Ground: {col:M}7 delayed{br}shots{col:N}{br}- Air: {col:M}5 shots fly{br}straight{col:N}{br}{col:N}- Scatter them with{br}Slide Shots"
    },
@@ -13519,7 +13544,7 @@
     "ram_addr": "0x801B9EDC",
     "rom_off": "0x11C0BC",
     "ptr_site": "0x117494",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -13692,7 +13717,7 @@
     "ram_addr": "0x801BA054",
     "rom_off": "0x11C234",
     "ptr_site": "0x1174F8",
-    "slot_cap": 136,
+    "slot_cap": 132,
     "jp": "{col:N}・{col:M}ドリルの形をした弾が{br} まっすぐ連続{col:N}してとぶ{br}{col:N}・当たった{col:M}相手は手前{br} にひっぱられる{col:N}ので{br} そこを他の攻撃で{br} ねらう",
     "en": "{col:N}- {col:M}Drill-shaped shots{br}fly straight in a{br}stream{col:N}{br}{col:N}- Hits {col:M}pull foes in{col:N}:{br}strike with another{br}attack"
    },
@@ -13702,7 +13727,7 @@
     "ram_addr": "0x801BA0DC",
     "rom_off": "0x11C2BC",
     "ptr_site": "0x117500",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "近〜中距離",
     "en": "Close to Mid"
    }
@@ -13835,7 +13860,7 @@
     "ram_addr": "0x801BA560",
     "rom_off": "0x11C740",
     "ptr_site": "0x1175F4",
-    "slot_cap": 124,
+    "slot_cap": 120,
     "jp": "{col:N}・{col:M}巨大{col:N}だが{col:L}攻撃力の{br} 低い{col:N}弾を撃つ{br}・{col:L}弾のスピードが遅く{br} ホーミング力も低い{col:N}{br} ので相手に近づいて{br} 使う",
     "en": "{col:N}- {col:M}Huge{col:N} but{br}{col:L}low-power{col:N} shot{br}- {col:L}Slow with low{br}homing{col:N}, so get in{br}close first"
    },
@@ -13845,7 +13870,7 @@
     "ram_addr": "0x801BA5DC",
     "rom_off": "0x11C7BC",
     "ptr_site": "0x1175FC",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -13933,7 +13958,7 @@
     "ram_addr": "0x801B9CD4",
     "rom_off": "0x11BEB4",
     "ptr_site": "0x117444",
-    "slot_cap": 160,
+    "slot_cap": 156,
     "jp": "{col:N}・{col:M}ツメの形をした弾{col:N}が{br} 地上では{col:M}ななめ上{col:N}に、{br} 空中では{col:M}まっすぐ{col:N}とぶ{br}{col:N}・当たった{col:M}相手は手前{br} にひっぱられる{col:N}のでそ{br} こを他の攻撃でねらう",
     "en": "{col:N}- {col:M}Claw-shaped shot{col:N}{br}- Ground: {col:M}angles up{col:N}{br}- Air: {col:M}flies straight{col:N}{br}{col:N}- Hits {col:M}pull foes in{col:N}:{br}strike with another{br}attack"
    },
@@ -13943,7 +13968,7 @@
     "ram_addr": "0x801B9D74",
     "rom_off": "0x11BF54",
     "ptr_site": "0x11744C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -14091,7 +14116,7 @@
     "ram_addr": "0x801BA1B8",
     "rom_off": "0x11C398",
     "ptr_site": "0x117540",
-    "slot_cap": 160,
+    "slot_cap": 156,
     "jp": "{col:N}・当たった相手を、地上{br} では{col:M}上{col:N}に、空中では{br} {col:M}遠くにとばす弾{col:N}がとぶ{br}{col:N}・{col:M}攻撃力は高い{col:N}が{col:L}射程{br} が短い{col:N}のでうまく相手{br} に近づいてから使う",
     "en": "{col:N}- Ground: {col:M}knocks{br}foes upward{col:N}{br}- Air: {col:M}far away{col:N}{br}{col:N}- {col:M}High power{col:N}, but{br}{col:L}short range{col:N}: get in{br}close first"
    },
@@ -14101,7 +14126,7 @@
     "ram_addr": "0x801BA258",
     "rom_off": "0x11C438",
     "ptr_site": "0x117548",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -14259,7 +14284,7 @@
     "ram_addr": "0x801BA104",
     "rom_off": "0x11C2E4",
     "ptr_site": "0x11751C",
-    "slot_cap": 140,
+    "slot_cap": 136,
     "jp": "{col:N}・{col:M}だんだん速くなる{br} 弾が４発{col:N}とぶ{br}{col:N}・{col:L}近くでは弾のスピード{br} がおそく当てづらい{col:N}{br} のでスライドショット{br} で離れながら使う",
     "en": "{col:N}- {col:M}4 shots that speed{br}up as they fly{col:N}{br}{col:N}- {col:L}Slow and misses{br}up close{col:N}: back away{br}with Slide Shots"
    },
@@ -14269,7 +14294,7 @@
     "ram_addr": "0x801BA190",
     "rom_off": "0x11C370",
     "ptr_site": "0x117524",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -14342,7 +14367,7 @@
     "ram_addr": "0x801BA4A0",
     "rom_off": "0x11C680",
     "ptr_site": "0x1175D0",
-    "slot_cap": 148,
+    "slot_cap": 144,
     "jp": "{col:N}・{col:M}剣の形をした弾が{br} まっすぐ{col:N}にとぶ{br}{col:N}・{col:M}連射{col:N}ができるが{col:L}ホーミ{br} ング力が低く当てづら{br} い{col:N}ので他の攻撃で動き{br} を止めたあとねらう",
     "en": "{col:N}- {col:M}Sword-shaped{br}shot flies straight{col:N}{br}{col:N}- {col:M}Rapid fire{col:N}, but {col:L}low{br}homing{col:N}: stop foes{br}with another attack{br}first"
    },
@@ -14352,7 +14377,7 @@
     "ram_addr": "0x801BA534",
     "rom_off": "0x11C714",
     "ptr_site": "0x1175D8",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "近〜中距離",
     "en": "Close to Mid"
    }
@@ -14455,7 +14480,7 @@
    {
     "rom_off": "0x04F2B8",
     "ram_addr": "0x80073EB8",
-    "slot_cap": 24,
+    "slot_cap": 20,
     "ptr_sites": [
      "0x049F08"
     ],
@@ -14520,7 +14545,7 @@
     "ram_addr": "0x801B9FC4",
     "rom_off": "0x11C1A4",
     "ptr_site": "0x1174D4",
-    "slot_cap": 112,
+    "slot_cap": 108,
     "jp": "{col:N}・{col:M}小さい弾がタテヨコ{br} に広く連続{col:N}でとぶ{br}{col:N}・広がってとぶので{br} 相手の逃げ道を{br} ふさぐように使う{br}",
     "en": "{col:N}- {col:M}Small shots spray{br}out wide and tall{col:N}{br}{col:N}- Use the spread to{br}cut off escape{br}routes"
    },
@@ -14530,7 +14555,7 @@
     "ram_addr": "0x801BA034",
     "rom_off": "0x11C214",
     "ptr_site": "0x1174DC",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -14633,7 +14658,7 @@
     "ram_addr": "0x801BA338",
     "rom_off": "0x11C518",
     "ptr_site": "0x117588",
-    "slot_cap": 148,
+    "slot_cap": 144,
     "jp": "{col:N}・地上では{col:M}山なり{col:N}に、{br} 空中では{col:M}まっすぐに{br} 連続{col:N}で弾を撃つ{br}{col:N}・{col:M}地上撃ちは攻撃力が{br} 高い{col:N}が{col:L}当てづらい{col:N}ので{br} 距離を考えて使う",
     "en": "{col:N}- Ground: {col:M}arcs{col:N}{br}- Air: {col:M}rapid, straight{col:N}{br}{col:N}- {col:M}Arcs have high{br}power{col:N} but {col:L}miss{br}easily{col:N}: mind your{br}distance"
    },
@@ -14643,7 +14668,7 @@
     "ram_addr": "0x801BA3CC",
     "rom_off": "0x11C5AC",
     "ptr_site": "0x117590",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -14731,7 +14756,7 @@
     "ram_addr": "0x801BA27C",
     "rom_off": "0x11C45C",
     "ptr_site": "0x117564",
-    "slot_cap": 152,
+    "slot_cap": 148,
     "jp": "{col:N}・地上では{col:M}直線{col:N}、空中{br} では{col:M}ななめ上にとんだ{br} あと、少しの間大きく{br} なって止まる弾{col:N}がとぶ{br}{col:N}・空中ショットで相手{br} のジャンプをねらう",
     "en": "{col:N}- Ground: {col:M}straight{col:N}{br}- Air: {col:M}angles up, then{br}swells and hovers a{br}bit{col:N}{br}{col:N}- Catch jumping foes{br}with the air shot"
    },
@@ -14741,7 +14766,7 @@
     "ram_addr": "0x801BA314",
     "rom_off": "0x11C4F4",
     "ptr_site": "0x11756C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -14834,7 +14859,7 @@
     "ram_addr": "0x801BA3F4",
     "rom_off": "0x11C5D4",
     "ptr_site": "0x1175AC",
-    "slot_cap": 136,
+    "slot_cap": 132,
     "jp": "{col:N}・地上では{col:M}山なりに{br} ２本のレーザー{col:N}が、{br} 空中では{col:M}鳥形の{br} 大きな弾が１発{col:N}とぶ{br}{col:N}・近くでは当てづらい{br} ので離れて使う",
     "en": "{col:N}- Ground: {col:M}2 arcing{br}lasers{col:N}{br}- Air: {col:M}1 big{br}bird-shaped shot{col:N}{br}{col:N}- Misses up close:{br}use from afar"
    },
@@ -14844,7 +14869,7 @@
     "ram_addr": "0x801BA47C",
     "rom_off": "0x11C65C",
     "ptr_site": "0x1175B4",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -14907,7 +14932,7 @@
     "ram_addr": "0x801BA600",
     "rom_off": "0x11C7E0",
     "ptr_site": "0x117618",
-    "slot_cap": 104,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:L}全ての能力が低い{col:N}{br} 最弱のガン{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう{br}",
     "en": "{col:N}- {col:L}Low in every stat{col:N}:{br}the weakest Gun{br}- Sure of your skills?{br}Try fighting with this!"
    },
@@ -14917,7 +14942,7 @@
     "ram_addr": "0x801BA668",
     "rom_off": "0x11C848",
     "ptr_site": "0x117620",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -15005,7 +15030,7 @@
     "ram_addr": "0x801BA710",
     "rom_off": "0x11C8F0",
     "ptr_site": "0x117644",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -15098,7 +15123,7 @@
     "ram_addr": "0x801BA7C8",
     "rom_off": "0x11C9A8",
     "ptr_site": "0x117668",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -15201,7 +15226,7 @@
     "ram_addr": "0x801BA888",
     "rom_off": "0x11CA68",
     "ptr_site": "0x11768C",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -15294,7 +15319,7 @@
     "ram_addr": "0x801BA944",
     "rom_off": "0x11CB24",
     "ptr_site": "0x1176B0",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -15382,7 +15407,7 @@
     "ram_addr": "0x801BA9E4",
     "rom_off": "0x11CBC4",
     "ptr_site": "0x1176D4",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -15455,7 +15480,7 @@
     "ram_addr": "0x801BAA0C",
     "rom_off": "0x11CBEC",
     "ptr_site": "0x1176F0",
-    "slot_cap": 148,
+    "slot_cap": 144,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}フェニックスガン{br}{col:N}・{col:M}地上撃ちの弾が２本{br} から３本{col:N}になり当たっ{br} た{col:M}相手を後ろにとばす{col:N}{br} ようになっている",
     "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Phoenix Gun{br}{col:N}- {col:M}3 ground shots, up{br}from 2{col:N}, that {col:M}knock{br}foes back{col:N}"
    },
@@ -15465,7 +15490,7 @@
     "ram_addr": "0x801BAAA0",
     "rom_off": "0x11CC80",
     "ptr_site": "0x1176F8",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -15538,7 +15563,7 @@
     "ram_addr": "0x801BAAC4",
     "rom_off": "0x11CCA4",
     "ptr_site": "0x117714",
-    "slot_cap": 116,
+    "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ニードルガン{br}{col:N}・{col:M}弾が３発から４発{col:N}に{br} なり、{col:M}攻撃力も強く{col:N}{br} なっている{br}",
     "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Needle Gun{br}{col:N}- {col:M}4 shots, up from 3{col:N},{br}with {col:M}higher power{col:N}"
    },
@@ -15548,7 +15573,7 @@
     "ram_addr": "0x801BAB38",
     "rom_off": "0x11CD18",
     "ptr_site": "0x11771C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -15646,7 +15671,7 @@
     "ram_addr": "0x801BAB5C",
     "rom_off": "0x11CD3C",
     "ptr_site": "0x117738",
-    "slot_cap": 88,
+    "slot_cap": 84,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ナックルガン{br}{col:N}・{col:M}射程距離が長く{col:N}{br} なっている{br}{br}",
     "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Knuckle Gun{br}{col:N}- {col:M}Longer range{col:N}"
    },
@@ -15656,7 +15681,7 @@
     "ram_addr": "0x801BABB4",
     "rom_off": "0x11CD94",
     "ptr_site": "0x117740",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "近距離",
     "en": "Close"
    }
@@ -15724,7 +15749,7 @@
     "ram_addr": "0x801BABD8",
     "rom_off": "0x11CDB8",
     "ptr_site": "0x11775C",
-    "slot_cap": 108,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}スターレイヤーガン{br}{col:N}・{col:M}弾が太く{col:N}なり、{col:M}攻撃力{br} も強く{col:N}なっている{br}{br}",
     "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Starlayer Gun{br}{col:N}- {col:M}Thicker shots{col:N} with{br}{col:M}higher power{col:N}"
    },
@@ -15734,7 +15759,7 @@
     "ram_addr": "0x801BAC44",
     "rom_off": "0x11CE24",
     "ptr_site": "0x117764",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "遠距離",
     "en": "Long"
    }
@@ -15802,7 +15827,7 @@
     "ram_addr": "0x801BAC68",
     "rom_off": "0x11CE48",
     "ptr_site": "0x117780",
-    "slot_cap": 128,
+    "slot_cap": 124,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}スターダストガン{br}{col:N}・{col:M}弾がレーザー{col:N}になり{br} {col:M}攻撃力とホーミング力{br} も強く{col:N}なっている{br}",
     "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Stardust Gun{br}{col:N}- {col:M}Fires lasers{col:N} with{br}{col:M}higher power and{br}homing{col:N}"
    },
@@ -15812,7 +15837,7 @@
     "ram_addr": "0x801BACE8",
     "rom_off": "0x11CEC8",
     "ptr_site": "0x117788",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -15880,7 +15905,7 @@
     "ram_addr": "0x801BAD10",
     "rom_off": "0x11CEF0",
     "ptr_site": "0x1177A4",
-    "slot_cap": 124,
+    "slot_cap": 120,
     "jp": "{col:N}・{col:M}輪っかの形をした{br} 弾が２列に並んで{br} まっすぐ{col:N}にとぶ{br}{col:N}・遠くで当てると相手は{br} 止まるのでおい撃ち{br} をねらう",
     "en": "{col:N}- {col:M}2 rows of{br}ring-shaped shots{br}fly straight{col:N}{br}{col:N}- Stuns foes from{br}afar: follow up there"
    },
@@ -15890,7 +15915,7 @@
     "ram_addr": "0x801BAD8C",
     "rom_off": "0x11CF6C",
     "ptr_site": "0x1177AC",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "中距離",
     "en": "Mid"
    }
@@ -16018,7 +16043,7 @@
     "ram_addr": "0x801BADB0",
     "rom_off": "0x11CF90",
     "ptr_site": "0x1177C8",
-    "slot_cap": 136,
+    "slot_cap": 132,
     "jp": "{col:N}・{col:M}ジェイムスン専用{col:N}に{br} 作られたガン{br}{col:N}・地上では{col:M}広くたくさん{br} の弾{col:N}、空中では{col:M}ホーミ{br} ング力の高いレーザー{col:N}{br} を撃つ",
     "en": "{col:N}- Gun {col:M}made just for{br}Jameson{col:N}{br}{col:N}- Ground: {col:M}wide spray{br}of shots{col:N}{br}- Air: {col:M}lasers with{br}high homing{col:N}"
    },
@@ -16028,7 +16053,7 @@
     "ram_addr": "0x801BAE38",
     "rom_off": "0x11D018",
     "ptr_site": "0x1177D0",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "中〜遠距離",
     "en": "Mid to Long"
    }
@@ -16151,6 +16176,16 @@
     "source": "ov06"
    },
    {
+    "rom_off": "0x0FF280",
+    "ram_addr": "0x801CDD00",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0FD380"
+    ],
+    "text_refs": [],
+    "source": "ov07"
+   },
+   {
     "rom_off": "0x11D030",
     "ram_addr": "0x801BAE50",
     "slot_cap": 20,
@@ -16178,7 +16213,7 @@
     "ram_addr": "0x801BAED0",
     "rom_off": "0x11D0B0",
     "ptr_site": "0x1177F0",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -16341,7 +16376,7 @@
     "ram_addr": "0x801BAFC4",
     "rom_off": "0x11D1A4",
     "ptr_site": "0x117814",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -16514,7 +16549,7 @@
     "ram_addr": "0x801BB0B8",
     "rom_off": "0x11D298",
     "ptr_site": "0x117838",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{col:M}少し{br} の間動きが止まる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}briefly stuns{br}foes{col:N}"
    }
@@ -16697,7 +16732,7 @@
     "ram_addr": "0x801BB1AC",
     "rom_off": "0x11D38C",
     "ptr_site": "0x11785C",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -16885,7 +16920,7 @@
     "ram_addr": "0x801BB2B0",
     "rom_off": "0x11D490",
     "ptr_site": "0x117880",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -17023,7 +17058,7 @@
     "ram_addr": "0x801BB3B8",
     "rom_off": "0x11D598",
     "ptr_site": "0x1178A4",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{col:M}少し{br} の間動きが止まる{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast {col:M}briefly stuns{br}foes{col:N}"
    }
@@ -17176,7 +17211,7 @@
     "ram_addr": "0x801BB4BC",
     "rom_off": "0x11D69C",
     "ptr_site": "0x1178C8",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
@@ -17339,7 +17374,7 @@
     "ram_addr": "0x801BB5C0",
     "rom_off": "0x11D7A0",
     "ptr_site": "0x1178EC",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・地上では{col:M}右{col:N}、空中では{br} {col:M}左から弾{col:N}を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- Ground: {col:M}from right{col:N}{br}- Air: {col:M}from left{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -17497,7 +17532,7 @@
     "ram_addr": "0x801BB6D8",
     "rom_off": "0x11D8B8",
     "ptr_site": "0x117910",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・地上では{col:M}左{col:N}、空中では{br} {col:M}右から弾{col:N}を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- Ground: {col:M}from left{col:N}{br}- Air: {col:M}from right{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -17570,7 +17605,7 @@
     "ram_addr": "0x801BB7F0",
     "rom_off": "0x11D9D0",
     "ptr_site": "0x117934",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・地上では{col:M}右{col:N}、空中では{br} {col:M}左から弾{col:N}を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- Ground: {col:M}from right{col:N}{br}- Air: {col:M}from left{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -17688,7 +17723,7 @@
     "ram_addr": "0x801BB904",
     "rom_off": "0x11DAE4",
     "ptr_site": "0x117958",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・地上では{col:M}左{col:N}、空中では{br} {col:M}右から弾{col:N}を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- Ground: {col:M}from left{col:N}{br}- Air: {col:M}from right{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -17841,7 +17876,7 @@
     "ram_addr": "0x801BB9FC",
     "rom_off": "0x11DBDC",
     "ptr_site": "0x11797C",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}山なり{col:N}に撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} with a{br}{col:M}delayed blast{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -17964,7 +17999,7 @@
     "ram_addr": "0x801BBAF8",
     "rom_off": "0x11DCD8",
     "ptr_site": "0x1179A0",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}山なり{col:N}に撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} with a{br}{col:M}delayed blast{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -18137,7 +18172,7 @@
     "ram_addr": "0x801BBC10",
     "rom_off": "0x11DDF0",
     "ptr_site": "0x1179C4",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}動きが止まる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}stuns foes{col:N}"
    }
@@ -18340,7 +18375,7 @@
     "ram_addr": "0x801BBD0C",
     "rom_off": "0x11DEEC",
     "ptr_site": "0x1179E8",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
@@ -18503,7 +18538,7 @@
     "ram_addr": "0x801BBE08",
     "rom_off": "0x11DFE8",
     "ptr_site": "0x117A0C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -18611,7 +18646,7 @@
     "ram_addr": "0x801BBF00",
     "rom_off": "0x11E0E0",
     "ptr_site": "0x117A30",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
     "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
@@ -18809,7 +18844,7 @@
     "ram_addr": "0x801BBFEC",
     "rom_off": "0x11E1CC",
     "ptr_site": "0x117A54",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -18932,7 +18967,7 @@
     "ram_addr": "0x801BC0EC",
     "rom_off": "0x11E2CC",
     "ptr_site": "0x117A78",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} ゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Flies {col:M}straight and{br}slow{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -19050,7 +19085,7 @@
     "ram_addr": "0x801BC1E8",
     "rom_off": "0x11E3C8",
     "ptr_site": "0x117A9C",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} ゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Flies {col:M}straight and{br}slow{col:N} where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -19233,7 +19268,7 @@
     "ram_addr": "0x801BC2F8",
     "rom_off": "0x11E4D8",
     "ptr_site": "0x117AC0",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -19376,7 +19411,7 @@
     "ram_addr": "0x801BC40C",
     "rom_off": "0x11E5EC",
     "ptr_site": "0x117AE4",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
@@ -19469,7 +19504,7 @@
     "ram_addr": "0x801BC504",
     "rom_off": "0x11E6E4",
     "ptr_site": "0x117B08",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -19617,7 +19652,7 @@
     "ram_addr": "0x801BC608",
     "rom_off": "0x11E7E8",
     "ptr_site": "0x117B2C",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
@@ -19715,7 +19750,7 @@
     "ram_addr": "0x801BC6F4",
     "rom_off": "0x11E8D4",
     "ptr_site": "0x117B50",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・{col:M}すぐに足元で爆発{col:N}{br} する弾がとぶ{br}・爆風に当たると{br} {col:M}高く上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Blows up right at{br}your feet{col:N}{br}- Blast launches{br}you {col:M}high upward{col:N}"
    }
@@ -19868,7 +19903,7 @@
     "ram_addr": "0x801BC7F4",
     "rom_off": "0x11E9D4",
     "ptr_site": "0x117B74",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}三角の形に３つ{col:N}の{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Triangle of 3{col:N} that{br}{col:M}arcs{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
@@ -19971,7 +20006,7 @@
     "ram_addr": "0x801BC8E8",
     "rom_off": "0x11EAC8",
     "ptr_site": "0x117B98",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -20079,7 +20114,7 @@
     "ram_addr": "0x801BC9E4",
     "rom_off": "0x11EBC4",
     "ptr_site": "0x117BBC",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}真上にとび{col:N}、{col:M}すぐに{br} 爆発{col:N}する弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies straight up{col:N},{br}{col:M}then blows up{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
@@ -20237,7 +20272,7 @@
     "ram_addr": "0x801BCAEC",
     "rom_off": "0x11ECCC",
     "ptr_site": "0x117BE0",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}左右{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Delayed blasts{col:N} to{br}{col:M}left and right{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -20425,7 +20460,7 @@
     "ram_addr": "0x801BCBE8",
     "rom_off": "0x11EDC8",
     "ptr_site": "0x117C04",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -20488,7 +20523,7 @@
    {
     "rom_off": "0x04F48C",
     "ram_addr": "0x8007408C",
-    "slot_cap": 24,
+    "slot_cap": 20,
     "ptr_sites": [
      "0x049F6C"
     ],
@@ -20543,7 +20578,7 @@
     "ram_addr": "0x801BCCF0",
     "rom_off": "0x11EED0",
     "ptr_site": "0x117C28",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}高く山なりにゆっくり{col:N}{br} と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs high and{br}slow{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -20616,7 +20651,7 @@
     "ram_addr": "0x801BCDD0",
     "rom_off": "0x11EFB0",
     "ptr_site": "0x117C4C",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -20709,7 +20744,7 @@
     "ram_addr": "0x801BCEB4",
     "rom_off": "0x11F094",
     "ptr_site": "0x117C70",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -20782,7 +20817,7 @@
     "ram_addr": "0x801BCF9C",
     "rom_off": "0x11F17C",
     "ptr_site": "0x117C94",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -20875,7 +20910,7 @@
     "ram_addr": "0x801BD06C",
     "rom_off": "0x11F24C",
     "ptr_site": "0x117CB8",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -20953,7 +20988,7 @@
     "ram_addr": "0x801BD148",
     "rom_off": "0x11F328",
     "ptr_site": "0x117CDC",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
     "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
@@ -21036,7 +21071,7 @@
     "ram_addr": "0x801BD228",
     "rom_off": "0x11F408",
     "ptr_site": "0x117D00",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -21124,7 +21159,7 @@
     "ram_addr": "0x801BD314",
     "rom_off": "0x11F4F4",
     "ptr_site": "0x117D24",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{col:N}{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Wall-piercing{col:N} blast{br}knocks foes {col:M}upward{col:N}"
    }
@@ -21217,7 +21252,7 @@
     "ram_addr": "0x801BD404",
     "rom_off": "0x11F5E4",
     "ptr_site": "0x117D48",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}左右{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Delayed blasts{col:N} to{br}{col:M}left and right{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -21310,7 +21345,7 @@
     "ram_addr": "0x801BD4D0",
     "rom_off": "0x11F6B0",
     "ptr_site": "0x117D6C",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
@@ -21393,7 +21428,7 @@
     "ram_addr": "0x801BD5B4",
     "rom_off": "0x11F794",
     "ptr_site": "0x117D90",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}左右に山なり{col:N}にとぶ{br} 弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Arcs left & right{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -21476,7 +21511,7 @@
     "ram_addr": "0x801BD68C",
     "rom_off": "0x11F86C",
     "ptr_site": "0x117DB4",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}動きが止まる{col:N}",
     "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}stuns foes{col:N}"
    }
@@ -21549,7 +21584,7 @@
     "ram_addr": "0x801BD768",
     "rom_off": "0x11F948",
     "ptr_site": "0x117DD8",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}高く山なりにゆっくり{col:N}{br} と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs high and{br}slow{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -21627,7 +21662,7 @@
     "ram_addr": "0x801BD84C",
     "rom_off": "0x11FA2C",
     "ptr_site": "0x117DFC",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} に４つ{col:N}弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}上にのびる{col:N}",
     "en": "{col:N}- {col:M}4 shots arc{col:N} where{br}aimed{br}- {col:M}Big{col:N} and {col:M}tall{col:N} blast"
    }
@@ -21797,7 +21832,7 @@
     "ram_addr": "0x801BD944",
     "rom_off": "0x11FB24",
     "ptr_site": "0x117E20",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -21950,7 +21985,7 @@
     "ram_addr": "0x801BDA28",
     "rom_off": "0x11FC08",
     "ptr_site": "0x117E44",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}長い間相手をおいか{br} ける{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Long chase time{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -22093,7 +22128,7 @@
     "ram_addr": "0x801BDB18",
     "rom_off": "0x11FCF8",
     "ptr_site": "0x117E68",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}長い間相手をおいか{br} ける{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Long chase time{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -22266,7 +22301,7 @@
     "ram_addr": "0x801BDC18",
     "rom_off": "0x11FDF8",
     "ptr_site": "0x117E8C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -22374,7 +22409,7 @@
     "ram_addr": "0x801BDD18",
     "rom_off": "0x11FEF8",
     "ptr_site": "0x117EB0",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -22477,7 +22512,7 @@
     "ram_addr": "0x801BDE0C",
     "rom_off": "0x11FFEC",
     "ptr_site": "0x117ED4",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -22630,7 +22665,7 @@
     "ram_addr": "0x801BDF08",
     "rom_off": "0x1200E8",
     "ptr_site": "0x117EF8",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -22793,7 +22828,7 @@
     "ram_addr": "0x801BE718",
     "rom_off": "0x1208F8",
     "ptr_site": "0x118018",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}{br} 弾を撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -22886,7 +22921,7 @@
     "ram_addr": "0x801BE80C",
     "rom_off": "0x1209EC",
     "ptr_site": "0x11803C",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}{br} 弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -23029,7 +23064,7 @@
     "ram_addr": "0x801BE8F8",
     "rom_off": "0x120AD8",
     "ptr_site": "0x118060",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -23112,7 +23147,7 @@
     "ram_addr": "0x801BE9EC",
     "rom_off": "0x120BCC",
     "ptr_site": "0x118084",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -23260,7 +23295,7 @@
     "ram_addr": "0x801BEAF4",
     "rom_off": "0x120CD4",
     "ptr_site": "0x1180A8",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風が当たると{br} {col:M}動きが止まる{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast {col:M}stuns foes{col:N}"
    }
@@ -23373,7 +23408,7 @@
     "ram_addr": "0x801BEBF0",
     "rom_off": "0x120DD0",
     "ptr_site": "0x1180CC",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風が当たると{br} {col:M}動きが止まる{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- Blast {col:M}stuns foes{col:N}"
    }
@@ -23596,7 +23631,7 @@
     "ram_addr": "0x801BE004",
     "rom_off": "0x1201E4",
     "ptr_site": "0x117F1C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -23714,7 +23749,7 @@
     "ram_addr": "0x801BE0FC",
     "rom_off": "0x1202DC",
     "ptr_site": "0x117F40",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -23902,7 +23937,7 @@
     "ram_addr": "0x801BE1FC",
     "rom_off": "0x1203DC",
     "ptr_site": "0x117F64",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}相手にむかってとび頭{br} の上で回る{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies at foes and{br}circles overhead{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -24135,7 +24170,7 @@
     "ram_addr": "0x801BE318",
     "rom_off": "0x1204F8",
     "ptr_site": "0x117F88",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
@@ -24278,7 +24313,7 @@
     "ram_addr": "0x801BE414",
     "rom_off": "0x1205F4",
     "ptr_site": "0x117FAC",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -24506,7 +24541,7 @@
     "ram_addr": "0x801BE508",
     "rom_off": "0x1206E8",
     "ptr_site": "0x117FD0",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -24684,7 +24719,7 @@
     "ram_addr": "0x801BE618",
     "rom_off": "0x1207F8",
     "ptr_site": "0x117FF4",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -24807,7 +24842,7 @@
     "ram_addr": "0x801BECE0",
     "rom_off": "0x120EC0",
     "ptr_site": "0x1180F0",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -24890,7 +24925,7 @@
     "ram_addr": "0x801BEDD4",
     "rom_off": "0x120FB4",
     "ptr_site": "0x118114",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -25053,7 +25088,7 @@
     "ram_addr": "0x801BEED8",
     "rom_off": "0x1210B8",
     "ptr_site": "0x118138",
-    "slot_cap": 124,
+    "slot_cap": 108,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}とび上がる{col:N}{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}leaps up{col:N}{br}at foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -25181,7 +25216,7 @@
     "ram_addr": "0x801BEFE8",
     "rom_off": "0x1211C8",
     "ptr_site": "0x11815C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}撃ったあとにすぐに{br} 爆発{col:N}する弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Blows up right{br}after firing{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
@@ -25254,7 +25289,7 @@
     "ram_addr": "0x801BF0E4",
     "rom_off": "0x1212C4",
     "ptr_site": "0x118180",
-    "slot_cap": 124,
+    "slot_cap": 108,
     "jp": "{col:N}・{col:M}３発{col:N}の弾が{col:M}ヨコになら{br} んでまっすぐ{col:N}にとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}3{col:N} straight shots,{br}{col:M}side by side{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -25392,7 +25427,7 @@
     "ram_addr": "0x801BF1F8",
     "rom_off": "0x1213D8",
     "ptr_site": "0x1181A4",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}長い間とぶ{col:N}弾を{br} {col:M}３方向{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Long-flying{col:N} shots{br}in {col:M}3 directions{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -25505,7 +25540,7 @@
     "ram_addr": "0x801BF2FC",
     "rom_off": "0x1214DC",
     "ptr_site": "0x1181C8",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・撃った方向とは{col:M}逆の{br} 方にまっすぐ{col:N}弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight,{br}opposite your aim{col:N}{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
@@ -25588,7 +25623,7 @@
     "ram_addr": "0x801BF40C",
     "rom_off": "0x1215EC",
     "ptr_site": "0x1181EC",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向とは{col:M}逆の{br} 方にまっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight,{br}opposite your aim{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
@@ -25751,7 +25786,7 @@
     "ram_addr": "0x801BF510",
     "rom_off": "0x1216F0",
     "ptr_site": "0x118210",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}左右にとんでから直角{br} にまがる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies to the sides,{br}then turns sharply{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -25874,7 +25909,7 @@
     "ram_addr": "0x801BF620",
     "rom_off": "0x121800",
     "ptr_site": "0x118234",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}左右にとんでから直角{br} にまがる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies to the sides,{br}then turns sharply{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -26032,7 +26067,7 @@
     "ram_addr": "0x801BF70C",
     "rom_off": "0x1218EC",
     "ptr_site": "0x118258",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}真上にとびすぐに爆発{col:N}{br} する{col:M}３発{col:N}の弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}3{col:N} shots: {col:M}straight{br}up, then blow up{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
@@ -26120,7 +26155,7 @@
    {
     "rom_off": "0x04F660",
     "ram_addr": "0x80074260",
-    "slot_cap": 28,
+    "slot_cap": 24,
     "ptr_sites": [
      "0x049FC8"
     ],
@@ -26195,7 +26230,7 @@
     "ram_addr": "0x801BF804",
     "rom_off": "0x1219E4",
     "ptr_site": "0x11827C",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}山なりに遠く{col:N}まで{br} とぶ弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs a long way{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -26268,7 +26303,7 @@
     "ram_addr": "0x801BF8F8",
     "rom_off": "0x121AD8",
     "ptr_site": "0x1182A0",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・{col:M}山なりに遠く{col:N}まで{br} とぶ弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Arcs a long way{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -26356,7 +26391,7 @@
     "ram_addr": "0x801BF9F4",
     "rom_off": "0x121BD4",
     "ptr_site": "0x1182C4",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}２発の速い{col:N}弾が{br} {col:M}左右{col:N}にとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- {col:M}2 fast{col:N} shots fly{br}{col:M}left and right{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -26439,7 +26474,7 @@
     "ram_addr": "0x801BFAFC",
     "rom_off": "0x121CDC",
     "ptr_site": "0x1182E8",
-    "slot_cap": 116,
+    "slot_cap": 100,
     "jp": "{col:N}・{col:M}撃ったあとすぐに爆発{col:N}{br} する大きな弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- Large; {col:M}blows up{br}right after firing{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -26512,7 +26547,7 @@
     "ram_addr": "0x801BFBE4",
     "rom_off": "0x121DC4",
     "ptr_site": "0x11830C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}小さく{col:N}、当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Small{col:N} blast knocks{br}foes {col:M}diagonally up{col:N}"
    }
@@ -26595,7 +26630,7 @@
     "ram_addr": "0x801BFCC4",
     "rom_off": "0x121EA4",
     "ptr_site": "0x118330",
-    "slot_cap": 104,
+    "slot_cap": 88,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
@@ -26683,7 +26718,7 @@
     "ram_addr": "0x801BFDAC",
     "rom_off": "0x121F8C",
     "ptr_site": "0x118354",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}相手にむかってとび頭{br} の上で回る{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Flies at foes and{br}circles overhead{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -26771,7 +26806,7 @@
     "ram_addr": "0x801BFEA0",
     "rom_off": "0x122080",
     "ptr_site": "0x118378",
-    "slot_cap": 124,
+    "slot_cap": 108,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}とび上がる{col:N}{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Set type{col:N}: {col:M}leaps up{col:N}{br}at foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -26854,7 +26889,7 @@
     "ram_addr": "0x801BFF8C",
     "rom_off": "0x12216C",
     "ptr_site": "0x11839C",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
@@ -26947,7 +26982,7 @@
     "ram_addr": "0x801C0080",
     "rom_off": "0x122260",
     "ptr_site": "0x1183C0",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
@@ -27040,7 +27075,7 @@
     "ram_addr": "0x801C0178",
     "rom_off": "0x122358",
     "ptr_site": "0x1183E4",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
@@ -27128,7 +27163,7 @@
     "ram_addr": "0x801C026C",
     "rom_off": "0x12244C",
     "ptr_site": "0x118408",
-    "slot_cap": 100,
+    "slot_cap": 84,
     "jp": "{col:N}・{col:M}長い間とぶ弾を{br} ３方向{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Long-flying shots{br}in 3 directions{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -27206,7 +27241,7 @@
     "ram_addr": "0x801C0350",
     "rom_off": "0x122530",
     "ptr_site": "0x11842C",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・{col:M}左右と後ろに３発{col:N}の{br} 弾を撃つ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}3 shots: left, right{br}and behind{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
@@ -27319,7 +27354,7 @@
     "ram_addr": "0x801C0420",
     "rom_off": "0x122600",
     "ptr_site": "0x118450",
-    "slot_cap": 96,
+    "slot_cap": 80,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
@@ -27397,7 +27432,7 @@
     "ram_addr": "0x801C04E8",
     "rom_off": "0x1226C8",
     "ptr_site": "0x118474",
-    "slot_cap": 120,
+    "slot_cap": 104,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
     "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
@@ -27480,7 +27515,7 @@
     "ram_addr": "0x801C05EC",
     "rom_off": "0x1227CC",
     "ptr_site": "0x118498",
-    "slot_cap": 112,
+    "slot_cap": 96,
     "jp": "{col:N}・{col:M}しばらくとんでから{br} ３方向にとぶ{col:N}弾を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
     "en": "{col:N}- {col:M}Flies a while, then{br}splits 3 ways{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
@@ -27568,7 +27603,7 @@
     "ram_addr": "0x801C06E0",
     "rom_off": "0x1228C0",
     "ptr_site": "0x1184BC",
-    "slot_cap": 108,
+    "slot_cap": 92,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 大きな{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
     "en": "{col:N}- {col:M}Big, straight shot{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
@@ -27943,7 +27978,7 @@
     "ram_addr": "0x801C07E4",
     "rom_off": "0x1229C4",
     "ptr_site": "0x1184E4",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "・なし",
     "en": "- None"
    }
@@ -30455,7 +30490,7 @@
    {
     "rom_off": "0x04F740",
     "ram_addr": "0x80074340",
-    "slot_cap": 28,
+    "slot_cap": 24,
     "ptr_sites": [
      "0x049FF4"
     ],
@@ -30633,7 +30668,7 @@
     "ram_addr": "0x801C1140",
     "rom_off": "0x123320",
     "ptr_site": "0x11864C",
-    "slot_cap": 20,
+    "slot_cap": 8,
     "jp": "・なし",
     "en": "- None"
    }
@@ -31996,7 +32031,7 @@
     "ram_addr": "0x801C1BE0",
     "rom_off": "0x123DC0",
     "ptr_site": "0x1187D8",
-    "slot_cap": 28,
+    "slot_cap": 16,
     "jp": "・全てのタイプ",
     "en": "- All types"
    }
@@ -32084,7 +32119,7 @@
     "ram_addr": "0x801C1C80",
     "rom_off": "0x123E60",
     "ptr_site": "0x1187FC",
-    "slot_cap": 24,
+    "slot_cap": 12,
     "jp": "・？？？",
     "en": "- ???"
    }
