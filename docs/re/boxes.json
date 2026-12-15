@@ -134,6 +134,12 @@
    "max_bytes": null,
    "provenance": "File Select top-left tab header; verified visually in file_select.png."
   },
+  "file_select_prompt": {
+   "max_px": 134,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov10_801B86B4: English was clipped at x=233 in a file_select shot; box interior runs from x=95 (JP text ends at x=223)."
+  },
   "menu_ui_short": {
    "max_px": 108,
    "max_lines": 1,

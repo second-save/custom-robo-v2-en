@@ -49,6 +49,7 @@ OPTIONS_LABEL_IDS = {
 # Unambiguous terms excluded from strict story-prose substring matching if generic EN words differ slightly
 # (e.g. generic stage words or single-kana false triggers; character names & core terms ARE strictly checked)
 SOFT_GLOSSARY_SECTIONS = {
+    "General terms (advisory: use these unless the sentence needs another word)",
     "Parts (`parts.json` - 231 items, max 112 px / 31 B)",
     "Robos (66)",
     "Guns (47)",
@@ -75,6 +76,8 @@ def _ov_box_name(ov_idx: int, row: dict) -> tuple[str, int | None]:
     jp = row["jp"]
     if rid == "ov10_801B86D4":
         return "file_tab_header", None
+    if rid == "ov10_801B86B4":
+        return "file_select_prompt", None
     if rid in OPTIONS_TOGGLE_IDS:
         return "options_toggle", None
     if rid in OPTIONS_LABEL_IDS:
@@ -407,7 +410,86 @@ def group_of(e: dict) -> str:
     sg = e.get("sync_group", "")
     if sg in ("ov1_topics", "ov11_arenas"):
         return f"{sg}:{e['jp']}"
+    # Identical JP in the same kind of box shares one translation (split emits only the first copy, merge fills the rest).
+    # Ch 1/2 keep exact $W/$P counts for the warp routes, so they stay separate.
+    if e["jp"].strip() and (e["store"] in ("part_fields", "overlays") or e.get("chapter", 0) > 2):
+        return f"{e['store']}:{e['box']}:{e['jp']}"
     return e["id"]
+
+
+def _greedy(text: str, max_px: int, metrics) -> list[str]:
+    lines = [""]
+    for word in text.split():
+        cand = f"{lines[-1]} {word}" if lines[-1] else word
+        if lines[-1] and fit.measure_line_px(cand, metrics) > max_px:
+            lines.append(word)
+        else:
+            lines[-1] = cand
+    return lines
+
+
+def wrap_text(en: str, *, richtext: bool, max_px: int, max_lines: int, metrics) -> str:
+    """Reflow only the pages that overflow. A break after $W, or after a name-only header line, is kept."""
+    br = "{br}" if richtext else "$R"
+    out: list[str] = []
+    for pi, page in enumerate([en] if richtext else en.split("$P")):
+        lines = page.split(br)
+        fits = all(fit.measure_line_px(ln, metrics) <= max_px for ln in lines)
+        if fits and len(lines) <= max_lines:
+            out.append(page)
+            continue
+        if richtext:
+            # Each authored line is its own item (lists, labels): wrap inside it, never join items
+            out.append(br.join(w for ln in lines for w in (_greedy(ln, max_px, metrics) if fit.measure_line_px(ln, metrics) > max_px else [ln])))
+            continue
+        segs = [lines[0]]
+        for i, ln in enumerate(lines[1:], 1):
+            header = pi == 0 and i == 1 and '"' not in lines[0] and fit.ZERO_WIDTH_RE.sub("", ln).startswith('"')
+            if header or lines[i - 1].endswith("$W"):
+                segs.append(ln)
+            else:
+                segs[-1] += " " + ln
+        rows = [r for s in segs for r in _greedy(s, max_px, metrics)]
+        quoted = '"' in en
+        while rows:
+            k = min(max_lines, len(rows))
+            if len(rows) > max_lines:
+                k = next((n for n in range(max_lines, 1, -1) if re.search(r'[.!?]"?(?:\$W)*$', rows[n - 1])), max_lines)
+            chunk, rows = br.join(rows[:k]), rows[k:]
+            if rows:
+                chunk += "" if chunk.endswith("$W") else "$W"
+                if quoted and not rows[0].startswith('"'):
+                    rows[0] = '"' + rows[0]
+                    if fit.measure_line_px(rows[0], metrics) > max_px:
+                        head, _, tail = rows[0].rpartition(" ")
+                        rows[0:1] = [head, tail]
+            out.append(chunk)
+    return "$P".join(out)
+
+
+def cmd_wrap(entries: list[dict], batch_names: list[str]) -> int:
+    by_id = {e["id"]: e for e in entries}
+    boxes, metrics = fit.load_boxes(), crv2_text.get_tuned_metrics()
+    for name in batch_names:
+        p = TL_DIR / f"{name}.out.tsv"
+        rows, changed = [], 0
+        for line in p.read_text(encoding="utf-8").splitlines():
+            rid, tab, en = line.partition("\t")
+            e = by_id.get(rid)
+            if e and (e["richtext"] or e["box"].startswith("story_dialogue")) and not is_dev_stamp(e):
+                spec = boxes[e["box"]]
+                new = wrap_text(en, richtext=e["richtext"], max_px=spec["max_px"],
+                                max_lines=e["max_lines"] or spec["max_lines"], metrics=metrics)
+                changed += new != en
+                en = new
+            rows.append(rid + tab + en)
+        p.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+        print(f"wrapped {name}: {changed} entries reflowed")
+    return 0
+
+
+def is_dev_stamp(e: dict) -> bool:
+    return ".act" in e["jp"] or "．ａｃｔ" in e["jp"]
 
 
 def existing_batches() -> list[Path]:
@@ -419,7 +501,9 @@ def existing_batches() -> list[Path]:
 def cmd_status(entries: list[dict]) -> int:
     by_store: dict[str, list[dict]] = {}
     for e in entries:
-        by_store.setdefault(e["store"], []).append(e)
+        by_store.setdefault("dev_labels" if is_dev_stamp(e) else e["store"], []).append(e)
+    dev = by_store.pop("dev_labels", [])
+    print(f"  (developer .act labels, not counted: {len(dev)})")
     tot_done = 0
     tot_all = 0
     for st, rows in by_store.items():
@@ -464,11 +548,11 @@ def cmd_split(entries: list[dict], size: int, only: str | None) -> int:
     for store, grp in groups:
         lead = grp[0]
         c = len(STORY_CTRL_RE.sub("", RT_CTRL_RE.sub("", lead["jp"])))
-        if cur and (store != cur_store or chars + c > size or len(cur) + len(grp) > MAX_ENTRIES):
+        if cur and (store != cur_store or chars + c > size or len(cur) >= MAX_ENTRIES):
             batches.append(cur)
             cur, chars = [], 0
         cur_store = store
-        cur.extend(grp)
+        cur.append(lead)
         chars += c
     if cur:
         batches.append(cur)
@@ -556,6 +640,10 @@ def cmd_check(entries: list[dict], batch_names: list[str]) -> int:
                 print(f"OK {name} ({len(want_ids)} entries)")
     else:
         checked = 0
+        missing = [e for e in entries if e["jp"].strip() and not e["en"].strip()]
+        if missing:
+            print(f"FAIL: {len(missing)} entries untranslated (first: {', '.join(e['id'] for e in missing[:5])})")
+            total_errs += 1
         for e in entries:
             if not e["en"].strip():
                 continue
@@ -582,14 +670,41 @@ def cmd_merge(entries: list[dict], batch_names: list[str], overwrite: bool) -> i
             if line.strip():
                 rid, en = line.split("\t", 1)
                 merged_map[rid] = en
+    return apply_map(entries, merged_map, overwrite)
 
+
+def cmd_fix(entries: list[dict], path: Path, dry: bool) -> int:
+    """Apply reviewer fixes from an id<TAB>EN file, replacing existing English (and every identical-JP copy)."""
     by_id = {e["id"]: e for e in entries}
-    # Propagate sync groups across ov1_topics and ov11_arenas
-    sync_en: dict[tuple[str, str], str] = {}
+    terms, boxes = load_glossary(), fit.load_boxes()
+    metrics = crv2_text.get_tuned_metrics()
+    en_tbl = crv2_text.load_table(crv2_text.EN_TBL_PATH)
+    fixes: dict[str, str] = {}
+    errs = 0
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        rid, _, en = line.partition("\t")
+        found = ["unknown id"] if rid not in by_id else check_entry(by_id[rid], en, terms, boxes, metrics, en_tbl)
+        if rid in fixes:
+            found.append("duplicate id")
+        for err in found:
+            print(f"FAIL {rid}: {err}")
+        errs += len(found)
+        fixes[rid] = en
+    if errs:
+        return 1
+    print(f"OK ({len(fixes)} fixes valid)")
+    return 0 if dry else apply_map(entries, fixes, True)
+
+
+def apply_map(entries: list[dict], merged_map: dict[str, str], overwrite: bool) -> int:
+    by_id = {e["id"]: e for e in entries}
+    sync_en: dict[str, str] = {}
     for rid, en in merged_map.items():
-        e = by_id[rid]
-        if e["sync_group"] in ("ov1_topics", "ov11_arenas"):
-            sync_en[(e["sync_group"], e["jp"])] = en
+        gk = group_of(by_id[rid])
+        if gk != rid:
+            sync_en[gk] = en
 
     touched_files: dict[Path, object] = {}
 
@@ -602,8 +717,8 @@ def cmd_merge(entries: list[dict], batch_names: list[str], overwrite: bool) -> i
     for e in entries:
         rid = e["id"]
         new_en = merged_map.get(rid)
-        if new_en is None and (e["sync_group"], e["jp"]) in sync_en:
-            new_en = sync_en[(e["sync_group"], e["jp"])]
+        if new_en is None:
+            new_en = sync_en.get(group_of(e))
         if new_en is None:
             continue
         if e["en"].strip() and not overwrite and e["en"] != new_en:
@@ -651,6 +766,11 @@ def main() -> int:
     p_mg = sub.add_parser("merge", help="Check and merge batches into text/*.json.")
     p_mg.add_argument("batches", nargs="+")
     p_mg.add_argument("--overwrite", action="store_true")
+    p_wr = sub.add_parser("wrap", help="Reflow overflowing pages of work/tl/bNNN.out.tsv to their boxes.")
+    p_wr.add_argument("batches", nargs="+")
+    p_fx = sub.add_parser("fix", help="Check and apply an id<TAB>EN file of corrections.")
+    p_fx.add_argument("file", type=Path)
+    p_fx.add_argument("--dry", action="store_true")
     args = ap.parse_args()
 
     entries = load_all_entries()
@@ -660,6 +780,10 @@ def main() -> int:
         return cmd_split(entries, args.size, args.only)
     if args.cmd == "check":
         return cmd_check(entries, args.batches)
+    if args.cmd == "wrap":
+        return cmd_wrap(entries, args.batches)
+    if args.cmd == "fix":
+        return cmd_fix(entries, args.file, args.dry)
     return cmd_merge(entries, args.batches, args.overwrite)
 
 

@@ -102,6 +102,69 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | シルバー・タワー | Silver Tower | | Tower 2 | |
 | ゴールド・タワー | Gold Tower | | Tower 3 | |
 
+## Battle Rules & System
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ノンリミット・バトル | No-Limit Battle | | Any parts allowed | Non-Limit Battle |
+| パーツとりあげバトル | Parts Forfeit Battle | | Parts used in a win are lost for the rest of the set | |
+| パーツレンタル・バトル | Parts Rental Battle | | Uses parts supplied by the guide | |
+| プログラム・バトル | Program Battle | | Opponent is a program | |
+| ロボバトル | Robo Battle | | | |
+| やみバトル | Dark Battle | | Illegal underground battles | |
+| ステルスきのう | Stealth Function / Stealth | | Some Robos vanish while dashing or attacking | |
+| ダウン・システム | Down System | | | |
+| スコア・システム | Score System | | | |
+| ノルマスコア | Target Score | | | Quota Score |
+| バトルフォート | Battle Fort | | | |
+| ロボ・ショップ | Robo Shop | | | |
+| カスタムロボ・ワールド | Custom Robo World | | | |
+| メイジェル | Majell | | Illegal Robo | |
+| ジェイムスン | Jameson | | Rokudo's illegal Robo | |
+| ベイオネット | Bayonet | | Illegal Robo | |
+| レイⅡダーク / レイＩＩダーク | Ray Mk II Dark | | `$B00`'s Robo | |
+| ヒロシ | Hiroshi | | Boy Commander | |
+| ヨシオ | Yoshio | | Boy Commander | |
+| サザエ | Sazae | | NPC | |
+
+## General terms (advisory: use these unless the sentence needs another word)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 少年 | Boy | | As a speaker label: always `Boy:` | |
+| 少女 | Girl | | As a speaker label: always `Girl:` | |
+| 青年 | Young Man | | Speaker label | |
+| 大男 | Big Man | | Speaker label | |
+| 男 | Man | | Speaker label | |
+| 女の人 / 女 | Woman | | Speaker label | |
+| 老人 / じい | Old Man | | Speaker label | |
+| 父おや | Father | | Speaker label | |
+| 小さな子 | Little Kid | | Speaker label | |
+| 係員 | Attendant | | Speaker label | |
+| 門番 | Gatekeeper | | Speaker label | |
+| 番人 | Guard | | Speaker label | |
+| 団員 | Henchman | | Speaker label; syndicate member | |
+| 研究員 | Researcher | | Speaker label | |
+| 会長 | Chairman | | Speaker label | |
+| チャンピオン | Champion | | | |
+| キャップ | Cap | | Speaker label | |
+| ？？？ | ??? | | Speaker label | |
+| デッキ / ホロセウム・デッキ | deck / Holosseum deck | | The machine you stand at to battle | |
+| バトル | battle | | Lowercase in prose | |
+| カスタマイズ | customize / customization | | | |
+| ガン / ボム / ポッド / レッグ | Gun / Bomb / Pod / Legs | | Parts; capitalized | |
+| ロボ | Robo | | Plural `Robos` | robot |
+| ダッシュ / 空中ダッシュ | dash / air dash | | | |
+| アタック | attack | | The Robo's dash attack | |
+| ダウン | knockdown / down | | | |
+| ホーミング | homing | | | |
+| ホログラム | hologram | | | |
+| さいみん | hypnosis | | | |
+| コテージ | Cottage | | | |
+| 激闘編ルール | The Grand Battle Rules | | | |
+| 巻 | Volume | | | |
+| アニキ | Bro / Big Bro | | Yaiba to Tsurugi: `Bro`; Kengo: `Kengo` | Aniki |
+
+Sex of recurring characters (for pronouns). Women and girls: Futaba, Mom, Yurie, Karin, Nanase, Cattleya, Minamo, Mari, Sachiko, Sarue, Iku. Men and boys: the hero, Genta, Taihei, Kusama, Jiro, Mamoru, Takuma, Kengo, Tsurugi, Yaiba, Shinichi, Fukashi, Toraji, Licht, Jake, Caesar, Robokichi, Hayao, Goro, Lambda, Rokudo, Borongi, Kotengu, Roga, Shinonome, Gosetsu, Subaru, Homura, Hiroshi, Yoshio. If the script contradicts this list, follow the script and report it.
+
 ## Robo Model Families
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|

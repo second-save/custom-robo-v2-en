@@ -35,6 +35,7 @@ MARKER_WRITES = ROOT / "work" / "qa" / "test_writes_marker.txt"
 JP_RE = re.compile(r"[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u3005\uFF01-\uFF60]")
 
 EXPECTED_BOX_KEYS = {
+    "file_select_prompt",
     "story_dialogue_portrait",
     "story_dialogue_noportrait",
     "story_choice",
