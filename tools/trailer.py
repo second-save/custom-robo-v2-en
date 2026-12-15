@@ -135,7 +135,7 @@ def shots():
     yield clip("fight3", 20, 190)
     yield clip("fight3", 800, 2190)
     yield clip("fight", 1500, 1960)
-    yield card(6, ("Custom Robo V2: English patch v0.9 beta", 64, yellow), ("github.com/second-save/custom-robo-v2-en", 48, white),
+    yield card(6, ("Custom Robo V2: English patch v1.0", 64, yellow), ("github.com/second-save/custom-robo-v2-en", 48, white),
                ("", 30, grey), ("Fan translation by Second Save", 42, grey),
                ("Patch only: bring your own copy of the game", 36, grey), music=("title", 700))
 

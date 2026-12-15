@@ -1,4 +1,4 @@
-Custom Robo V2 (Nintendo 64): English translation v{VERSION}, beta
+Custom Robo V2 (Nintendo 64): English translation v{VERSION}
 https://github.com/second-save/custom-robo-v2-en
 
 You need your own dump of the Japanese game in .z64 format:

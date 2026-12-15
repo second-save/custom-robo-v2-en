@@ -35,7 +35,7 @@ If your dump is a `.v64` or `.n64` file, convert it to `.z64` first. Apply the `
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or [xdelta3](https://github.com/jmacd/xdelta):
 
 ```
-xdelta3 -d -s "Custom Robo V2 (Japan).z64" Custom_Robo_V2_EN_v0.9.xdelta "Custom Robo V2 (English).z64"
+xdelta3 -d -s "Custom Robo V2 (Japan).z64" Custom_Robo_V2_EN_v1.0.xdelta "Custom Robo V2 (English).z64"
 ```
 
 Start the patched game from a cold boot: savestates made with the Japanese game will not work. The game saves to a
@@ -45,7 +45,7 @@ Tested only in the ParaLLEl N64 emulator core (software renderer). Not tested on
 
 ## Known issues
 
-This is a beta. Every story chapter was opened and nearly all were played to their end, but:
+Every story chapter was opened and nearly all were played to their end, but:
 
 - many optional lines (bystanders, "No" answers, lines after a lost battle) were checked by tools and reviewers, not
   read in the game;
