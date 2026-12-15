@@ -4209,7 +4209,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%3d.%1d秒 = %7d点",
-  "en": "%3d.%1d sec = %7dpt"
+  "en": "%3d.%1ds = %7dpt"
  },
  {
   "id": "ov04_80180958",

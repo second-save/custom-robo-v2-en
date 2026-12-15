@@ -26,10 +26,14 @@ def frames_of(route: str) -> int:
     return sum(int(step.split()[0]) for step in route.split(";") if step)
 
 
-def run(chapter: int, rom: str, out: Path, keys: str | None, base: dict, shots: int) -> Path:
+def jump_route(chapter: int, base: dict) -> str:
     move = chapter - START_CHAPTER
-    jump = (base["route"] + ";20 -;" + DOWN * MAIN_ROW + OK + "40 -;" + (DOWN if move > 0 else UP) * abs(move)
+    return (base["route"] + ";20 -;" + DOWN * MAIN_ROW + OK + "40 -;" + (DOWN if move > 0 else UP) * abs(move)
             + OK + "90 -;" + UP * MAIN_ROW + OK + "60 -;")
+
+
+def run(chapter: int, rom: str, out: Path, keys: str | None, base: dict, shots: int) -> Path:
+    jump = jump_route(chapter, base)
     route = jump + (keys or ";".join(["100 -;6 a"] * shots))
     route = route.rstrip(";")
     start, end = frames_of(jump), frames_of(route)

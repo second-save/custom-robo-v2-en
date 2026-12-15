@@ -620,9 +620,12 @@ def apply_engine_patches(
         (1, 0x8012D7D0, 0x6C, 0x7C, "ov1_pause_menu_width"),        # Grand Battle Rules
         (1, 0x8012DC48, 0x70, 0x84, "ov1_test_range_pause_width"),  # Return to Test Range
         (4, 0x80155000, 0x40, 0x48, "ov4_training_high_score_x"),   # after "High Score"
+        (4, 0x80156218, 0x66, 0x60, "ov4_result_handicap_none_x"),  # before ": Score x"
         (7, 0x801BE0E8, 0x58, 0x68, "ov7_battle_pause_width"),      # Return to Battle
         (7, 0x801BE604, 0x70, 0x8C, "ov7_free_battle_pause_width"), # Return to Stage Select
         (10, 0x8019FC64, 0x58, 0x68, "ov10_pre_battle_menu_width"), # Holosseum Info
         (10, 0x801A08D0, 0x1C, 0x31, "ov10_unused_parts_x"),        # after "Yellow:"
     ):
         patch_words(writer, overlays[ov_idx], ram_va, [li_a1(old)], [li_a1(new)], reason)
+    # Yes/No boxes are exactly as wide as their text: add 4 px so the last letter doesn't touch the frame.
+    patch_words(writer, ov0, 0x800405D4, [0x00402825], [0x24450004], "ov0_confirm_box_margin")

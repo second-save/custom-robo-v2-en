@@ -826,6 +826,9 @@ int main(int argc, char **argv) {
     bool swap_resolved = (swap_mode >= 0);
     bool word_swap = (swap_mode == 1);
 
+    /* A loaded state already has the game in RAM; a cold boot needs a few frames */
+    const int swap_from = state_in ? 1 : 10;
+
     for (int f = 1; f <= total_frames; f++) {
         /* Resolve current input */
         if (step_idx < nsteps) {
@@ -856,7 +859,7 @@ int main(int argc, char **argv) {
         uint8_t *ram = (uint8_t *)p_retro_get_memory_data(RETRO_MEMORY_SYSTEM_RAM);
         size_t ram_sz = p_retro_get_memory_size(RETRO_MEMORY_SYSTEM_RAM);
         if (ram && ram_sz > 0) {
-            if (!swap_resolved && f >= 10) {
+            if (!swap_resolved && f >= swap_from) {
                 word_swap = detect_rdram_word_swap(ram, ram_sz, rom_buf, rom_sz);
                 swap_resolved = true;
                 log_msg("rdram size=%zu word_swap=%d", ram_sz, (int)word_swap);
@@ -876,7 +879,7 @@ int main(int argc, char **argv) {
         ram = (uint8_t *)p_retro_get_memory_data(RETRO_MEMORY_SYSTEM_RAM);
         ram_sz = p_retro_get_memory_size(RETRO_MEMORY_SYSTEM_RAM);
         if (ram && ram_sz > 0) {
-            if (!swap_resolved && f >= 10) {
+            if (!swap_resolved && f >= swap_from) {
                 word_swap = detect_rdram_word_swap(ram, ram_sz, rom_buf, rom_sz);
                 swap_resolved = true;
                 log_msg("rdram size=%zu word_swap=%d", ram_sz, (int)word_swap);
