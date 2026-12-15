@@ -2568,7 +2568,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W$D",
-  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W$D"
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. So$Ryou don't know what it is?\"$W$D"
  },
  {
   "id": "ch03_04D17",
@@ -3232,7 +3232,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こわい話・・・、　ききたい？」$W$D",
-  "en": "Boy: \"Like scary stories?\"$W$D"
+  "en": "Boy: \"Want a scary story?\"$W$D"
  },
  {
   "id": "ch03_06A81",
@@ -3844,7 +3844,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W",
-  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W"
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. So$Ryou don't know what it is?\"$W"
  },
  {
   "id": "ch03_088AC",
@@ -4338,7 +4338,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こわい話・・・、　ききたい？」$W",
-  "en": "Boy: \"Like scary stories?\"$W"
+  "en": "Boy: \"Want a scary story?\"$W"
  },
  {
   "id": "ch03_09452",

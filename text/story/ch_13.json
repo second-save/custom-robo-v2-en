@@ -1193,7 +1193,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「わかった、　わかった。$W$R$F00　$A00のママからもらった$R　チョコチップ・クッキーわけてやるよ」$W",
-  "en": "$F05Genta: \"Okay, okay, I hear ya.$W$R$F00$A00's Mom$Rgave me cookies. Have some.\"$W"
+  "en": "$F05Genta: \"Okay, okay, I hear ya.$W$P$F00\"I'll give ya some of the$Rchocolate chip cookies$R$A00's mom gave me.\"$W"
  },
  {
   "id": "ch13_01054",
@@ -1388,7 +1388,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ええっ！？$W$R　あの３年れんぞくグレート・ロボカップ・$R　チャンピオンの・・・！？」$W",
-  "en": "$F05Taihei: \"Whaaat?!$W$RThe three-time straight$RGreat Robo Cup Champion...?!\"$W"
+  "en": "$F05Taihei: \"Whaaat?!$W$RThe Great Robo Cup Champion$Rthree years running...?!\"$W"
  },
  {
   "id": "ch13_014EE",
@@ -2077,7 +2077,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「そうかしら？$W$R　だいたいケンゴさんの遺体も$R　発見されてないってへんじゃない？$W$P「急流の訓練場で$R　ながされたっていうけど、$R　すっごくふしぜんな話よね」$W",
-  "en": "$F05Yurie: \"Oh, is there?$W$RIsn't it odd that they never even$Rfound Kengo's body?$W$P\"Swept away at the rapids$Rtraining ground, they say. That$Rsounds awfully fishy to me.\"$W"
+  "en": "$F05Yurie: \"Oh, isn't there?$W$RDon't you think it's odd that they$Rnever even found Kengo's body?$W$P\"Swept away at the rapids$Rtraining ground, they say. That$Rsounds awfully fishy to me.\"$W"
  },
  {
   "id": "ch13_029DB",

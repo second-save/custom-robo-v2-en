@@ -88,7 +88,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ちょっとたよりない$R　親友〔しんゆう〕という気もしましゅが$S09・・・$S99$W$P「まずはお友だちができて$R　よかったでしゅね、　お兄ちゃん。$W$P「じゃ、　今日はもうおそいから$R　かえるでしゅ。$W$P「みなしゃん、　また明日、$R　さよならでしゅ」$W",
-  "en": "$F00Futaba: \"Though I feel like his$Rbest pal isn't too bright...$S09$S99$W$P\"Still, I'm glad you made a$Rfriend already, Big Bro!$W$P\"Well, it's getting late, so$Rwe'd better head home!$W$P\"Bye-bye, everyone! See you$Ragain tomorrow!\"$W"
+  "en": "$F00Futaba: \"He seems a bit$Runreliable for a best pal, but$S09...$S99$W$P\"Still, I'm glad you made a$Rfriend already, Big Bro!$W$P\"Well, it's getting late, so$Rwe'd better head home!$W$P\"Bye-bye, everyone! See you$Ragain tomorrow!\"$W"
  },
  {
   "id": "ch02_004D4",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「へえ、　転校生かい。$W$R　オレはゲンタってんだ。$R　この町のことなら何でもきいてくれよ。$W$P「・・・で、$R　そっちの小さいのは何だい？」$W",
-  "en": "$F00Boy: \"Aha, transfer kid!$W$RName's Genta. Ask me anything$Ryou want about this town!$W$P\"...Wait, what's that tiny$Rthing you're holding?\"$W"
+  "en": "$F00Boy: \"Aha, transfer kid!$W$RName's Genta. Ask me anything$Rya wanna know about this town!$W$P\"...So, who's the little squirt$Rya got with ya?\"$W"
  },
  {
   "id": "ch02_00610",
@@ -179,7 +179,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「なるほど、　まかせてくれよ〜！$W$R　カスタムロボのことなら、$R　ゲンタさまが何でもおしえてやらあ！」$W",
-  "en": "$F00Genta: \"Gotcha! Leave it to me~$W$RI'll teach ya Custom Robo!\"$W"
+  "en": "$F00Genta: \"Gotcha! Leave it to me~!$W$RThe great Genta'll teach ya all$Rabout Custom Robo!\"$W"
  },
  {
   "id": "ch02_006EB",
@@ -192,7 +192,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「何ならオレが$R　かわりにすませてやってもいいぜ？」$W",
-  "en": "$F00Genta: \"Want me to do it for$Ryou instead?\"$W"
+  "en": "$F00Genta: \"Want me to do it for$Rya instead?\"$W"
  },
  {
   "id": "ch02_0072C",
@@ -270,7 +270,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02つぎは#bボタンのボム攻撃、$R　#zトリガーのポッド攻撃も使ってみな。$W$P$C07「$C02とくにポッドは、　いくらうっても$R　自分のうごきがとまらないから$R　べんりだぞ。$W$P$C07「$C02あいての方へはしりながら$R　どんどん#zをおしてみるといいぜ！$W$P$C07「$C02ただし、$R　爆風〔ばくふう〕にまきこまれると$R　ダメージをうけるから気をつけな。$W$P「こんどはこっちからも攻撃するから、$R　せめるばかりじゃなくて、$R　あぶないときはにげるんだぜ。$W$P$C07「・・・もういっぺん説明するかい？」$W$D",
-  "en": "$F00Genta: \"$C02Next, try #b for Bombs$Rand the #z trigger for Pods.$W$P$C07\"$C02Pods are awesome 'cause$Rfiring 'em never stops your$Rmovement!$W$P$C07\"$C02Just mash #z while dashing$Rstraight toward your rival!$W$P$C07\"$C02Careful though--get caught in$Rthe blast and you'll take damage.$W$P\"Now I'm shooting back too, so$Rdodge when things get hairy!$W$P$C07\"...Need me to repeat that?\"$W$D"
+  "en": "$F00Genta: \"$C02Next, try #b for Bombs$Rand the #z trigger for Pods.$W$P$C07\"$C02Pods are awesome 'cause$Rfirin' 'em never stops your$Rmovement!$W$P$C07\"$C02Just mash #z while runnin'$Rstraight toward your rival!$W$P$C07\"$C02Careful, though--get caught in$Rthe blast and you'll take damage.$W$P\"This time I'm attackin' too, so$Rdon't just charge in. Run when$Rthings get hairy!$W$P$C07\"...Need me to repeat that?\"$W$D"
  },
  {
   "id": "ch02_00B2A",
@@ -310,7 +310,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「何だい、$R　ちょっと足でかき回したぐらいで、$R　しょうがねえなぁ」$W",
-  "en": "$F00Genta: \"Aw man, gettin' tripped$Rup by my own legs... No fair!\"$W"
+  "en": "$F00Genta: \"C'mon, all I did was$Rrun a few rings around ya! Ya$Rgotta do better than that!\"$W"
  },
  {
   "id": "ch02_00BC8",
@@ -362,7 +362,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うーん、　$A00、$R　オマエ、　すごい才能〔さいのう〕が$R　あるんじゃないか？」$W",
-  "en": "$F00Genta: \"Hmm, $A00...$RMaybe you've got real talent!\"$W"
+  "en": "$F00Genta: \"Hmm, $A00...$RI think ya might have some$Rserious talent!\"$W"
  },
  {
   "id": "ch02_00DED",
@@ -414,7 +414,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へっへっへ、$R　こりゃおもしろいヤツと$R　知り合いになったぜ。$W$P「よーし、$R　今日からオレたちは友だちだ！$W$R　な、　$A00？」$W$D",
-  "en": "$F00Genta: \"Heh-heh, I sure met$Ran interesting guy today!$W$P\"Alright! We're friends from$Rtoday on!$W$RRight, $A00?\"$W$D"
+  "en": "$F00Genta: \"Heh-heh-heh! Looks like$RI met myself a fun one!$W$P\"Alright! Startin' today, we're$Rfriends!$W$RRight, $A00?\"$W$D"
  },
  {
   "id": "ch02_00F25",
@@ -453,7 +453,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「う〜し、$R　明日からさっそく特訓〔とっくん〕だ！$W$P「バッチリいい情報〔じょうほう〕$R　おしえてやるぜ。$R　またここに来な！」$W",
-  "en": "$F00Genta: \"Alright! Tomorrow we$Rstart serious training!$W$P\"I'll hook you up with prime$Rintel, so swing back by here!\"$W"
+  "en": "$F00Genta: \"Alright! Tomorrow we$Rstart some serious trainin'!$W$P\"I'll hook ya up with prime$Rintel, so swing back by here!\"$W"
  },
  {
   "id": "ch02_01075",
@@ -518,7 +518,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「あ、　$A00君、$R　これ、　まだ$C06アイ・コンタクト・$R　レジスター$C07をすませてないね。$W$P「これじゃまだ$R　キミのロボになってないよ。$W$P「ロボはさいしょに目を合わせた人が$R　もちぬしとして登録〔とうろく〕$R　されるんだ。$W$P「そして、　その人の命令〔めいれい〕しか、$R　うけつけなくなるんだよ。$W$P「さあ、　$A00君、$R　ロボを変形させて、　アイ・コンタクト・$R　レジスターをすませるんだ」$W",
-  "en": "$F00Taihei: \"Oh, $A00! You$Rstill need your $C06Eye Contact$RRegister$C07!\"$W$P\"Until you do, it's not truly$Rbonded to you as your Robo.$W$P\"Whoever makes eye contact$Rfirst becomes its official owner.$W$P\"After that, it'll only obey$Rthat Commander's orders.$W$P\"Hurry, $A00!$RTransform it now and complete$Ryour Eye Contact Register!\"$W"
+  "en": "$F00Taihei: \"Oh, $A00! You$Rstill need your $C06Eye Contact$RRegister$C07!$W$P\"Until you do, it's not truly$Rbonded to you as your Robo.$W$P\"Whoever makes eye contact$Rfirst becomes its official owner.$W$P\"After that, it'll only obey$Rthat person's orders.$W$P\"Go on, $A00!$RTransform it and complete$Ryour Eye Contact Register!\"$W"
  },
  {
   "id": "ch02_013D2",
@@ -544,7 +544,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「何いってるんだい。$R　それじゃゲンちゃんのモノに$R　なっちゃうじゃないか！」$W",
-  "en": "$F00Taihei: \"What are you saying?!$RThen it'd imprint on Gen!\"$W"
+  "en": "$F00Taihei: \"What are you saying?!$RThen it'd end up being yours,$RGen!\"$W"
  },
  {
   "id": "ch02_0144C",
@@ -597,7 +597,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、　かんたんに$R　あそび方を説明するね。$W$P「$C02うまくあいてを攻撃〔こうげき〕して、$R　エネルギーをゼロにすれば$R　キミの勝ちだよ。$W$P$C07「$C02そうさは#tスティックで移動〔いどう〕、$R　#aボタンでガン攻撃。$R$C07　まずはこれだけおぼえてね。$W$P「じゃ、　てきとうにうごき回って$R　あいてをしてあげるから、$R　ボクをたおしてごらん。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": "$F00Taihei: \"Okay, let me walk you$Rthrough how battles work.$W$P\"$C02Land hits to drop your foe's$RHP to zero and you win!$W$P$C07\"$C02Move with the #t Stick,$Rand press #a for your Gun.$R$C07Start with those two basics!$W$P\"I'll run around to give you a$Rtarget--try knocking me out!$W$P$C07\"...Should I explain it again?\"$W$D"
+  "en": "$F00Taihei: \"Okay, let me walk you$Rthrough how battles work.$W$P\"$C02Land hits to drop your foe's$Renergy to zero and you win!$W$P$C07\"$C02Move with the #t Stick,$Rand press #a for your Gun.$R$C07Start with those two basics!$W$P\"I'll run around to give you a$Rtarget--try knocking me out!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch02_016F0",
@@ -702,7 +702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02こんどは#iトリガーの$R　ジャンプも使ってごらん。$W$P$C07「$C02今、　キミが使ってるロボなら、$R　ジャンプ中にさらに#iをおせば、$R　２回まで空中ダッシュができるよ。$W$P$C07「$C02それと、　#cボタンで$R　アタックも出してごらん。$W$P$C07「$C02１発であいてをダウンさせることの$R　できる攻撃だよ。$W$P$C07「$C02ダウンというのは、$R　たおれてしばらくの間$R　うごけなくなることだよ。$W$P$C07「$C02アタックは$R　地上でしか出せないから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i button!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you Air Dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c for$Ra close-range Attack!$W$P$C07\"$C02One clean Attack can knock$Ryour opponent Down instantly.$W$P$C07\"$C02Being Down means staying$Rflat on the floor a moment.$W$P$C07\"$C02Just remember--Attacks only$Rwork while you're grounded!$W$P$C07\"...Should I explain it again?\"$W$D"
+  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i trigger!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you air dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c to$Rattack!$W$P$C07\"$C02One clean attack can knock$Ryour opponent down instantly.$W$P$C07\"$C02Being down means you're flat$Ron the floor and can't move.$W$P$C07\"$C02Just remember--attacks only$Rwork while you're grounded!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch02_01BF0",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ごういんだな〜、$R　ゲンちゃん。$W$R　でも、　よろしくね、　$A00君！」$W",
-  "en": "$F00Taihei: \"Always pushy,$W$RGen... Glad to meet you,$R$A00!\"$W"
+  "en": "$F00Taihei: \"Pushy as always, Gen...$W$RBut I'm glad to meet you,$R$A00!\"$W"
  },
  {
   "id": "ch02_01F1A",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「まあ、　そんなところだ。$W$R　それより、　その子は新しい友だちか？」$W",
-  "en": "$F00Professor: \"Hah, roughly true.$W$RNew friend of yours?\"$W"
+  "en": "$F00Professor: \"Hah, something$Rlike that.$W$RNew friend of yours, eh?\"$W"
  },
  {
   "id": "ch02_01FA6",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「うむ、　センスを感じる。$W$R　今はまだまだだが、$R　きっとすごいコマンダーになるぞ。$W$P「ワシの研究ターゲットにさせてもらおう、$R　ムハハ」$W",
-  "en": "$F00Professor: \"Hmm, real flair!$W$RStill green, but you'll make$Ra great Commander!$W$P\"Let me study your battle$Rstyle closely! Muhaha!\"$W"
+  "en": "$F00Professor: \"Hmm, real flair!$W$RStill green, but you'll make$Ra great Commander!$W$P\"I believe I'll make you my next$Rresearch subject! Muhaha!\"$W"
  },
  {
   "id": "ch02_021BB",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「まあまあ、$R　ゲンタの口の悪さはいつものことじゃん。$W$R　いいぜ、　あいてしてやるぜ」$W",
-  "en": "Boy: \"Heh, Genta's mouth$W$Ralways runs off! I'll fight!\"$W"
+  "en": "Boy: \"Easy, now. Genta's always$Rhad a big mouth.$W$RFine, I'll take you on!\"$W"
  },
  {
   "id": "ch02_0221A",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「まあ、　負けちゃったけど$R　楽しかったぜ。$W$R　またこんど戦おうな」$W",
-  "en": "Boy: \"Lost, huh?$W$RStill a blast! Let's fight again!\"$W"
+  "en": "Boy: \"Well, I lost, but it was fun!$W$RLet's battle again sometime.\"$W"
  },
  {
   "id": "ch02_022F7",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": "Parts Generator$R\"Materialize your part data$Rnow?\"$W$D"
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch02_02544",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": "Parts Generator$R\"Thank you! Please come again.\"$W"
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch02_02595",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": "Parts Generator$R\"All part data materialized.\"$W"
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch02_025D0",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": "Parts Generator$R\"$S09...$S99No part data held.$RPlease bring data to exchange.\"$W"
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch02_02675",
@@ -1067,7 +1067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02つぎは#bボタンのボム攻撃、$R　#zトリガーのポッド攻撃も使ってみな。$W$P$C07「$C02とくにポッドは、　いくらうっても$R　自分のうごきがとまらないから$R　べんりだぞ。$W$P$C07「$C02あいての方へはしりながら$R　どんどん#zをおしてみるといいぜ！$W$P$C07「$C02ただし、$R　爆風〔ばくふう〕にまきこまれると$R　ダメージをうけるから気をつけな。$W$P「こんどはこっちからも攻撃するから、$R　せめるばかりじゃなくて、$R　あぶないときはにげるんだぜ。$W$P$C07「・・・もういっぺん説明するかい？」$W",
-  "en": "$F00Genta: \"$C02Next, try #b for Bombs$Rand the #z trigger for Pods.$W$P$C07\"$C02Pods are awesome 'cause$Rfiring 'em never stops your$Rmovement!$W$P$C07\"$C02Just mash #z while dashing$Rstraight toward your rival!$W$P$C07\"$C02Careful though--get caught in$Rthe blast and you'll take damage.$W$P\"Now I'm shooting back too, so$Rdodge when things get hairy!$W$P$C07\"...Need me to repeat that?\"$W"
+  "en": "$F00Genta: \"$C02Next, try #b for Bombs$Rand the #z trigger for Pods.$W$P$C07\"$C02Pods are awesome 'cause$Rfirin' 'em never stops your$Rmovement!$W$P$C07\"$C02Just mash #z while runnin'$Rstraight toward your rival!$W$P$C07\"$C02Careful, though--get caught in$Rthe blast and you'll take damage.$W$P\"This time I'm attackin' too, so$Rdon't just charge in. Run when$Rthings get hairy!$W$P$C07\"...Need me to repeat that?\"$W"
  },
  {
   "id": "ch02_02909",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へっへっへ、$R　こりゃおもしろいヤツと$R　知り合いになったぜ。$W$P「よーし、$R　今日からオレたちは友だちだ！$W$R　な、　$A00？」$W",
-  "en": "$F00Genta: \"Heh-heh, you're a fun$Rguy to have around!$W$P\"Alright! Starting today, we're$Rfriends!$W$RRight, $A00?\"$W"
+  "en": "$F00Genta: \"Heh-heh-heh! Looks like$RI met myself a fun one!$W$P\"Alright! Startin' today, we're$Rfriends!$W$RRight, $A00?\"$W"
  },
  {
   "id": "ch02_02998",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、　かんたんに$R　あそび方を説明するね。$W$P「$C02うまくあいてを攻撃〔こうげき〕して、$R　エネルギーをゼロにすれば$R　キミの勝ちだよ。$W$P$C07「$C02そうさは#tスティックで移動〔いどう〕、$R　#aボタンでガン攻撃。$R$C07　まずはこれだけおぼえてね。$W$P「じゃ、　てきとうにうごき回って$R　あいてをしてあげるから、$R　ボクをたおしてごらん。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": "$F00Taihei: \"Okay, let me walk you$Rthrough how battles work.$W$P\"$C02Land hits to drop your foe's$RHP to zero and you win!$W$P$C07\"$C02Move with the #t Stick,$Rand press #a for your Gun.$R$C07Start with those two basics!$W$P\"I'll run around to give you a$Rtarget--try knocking me out!$W$P$C07\"...Should I explain it again?\"$W"
+  "en": "$F00Taihei: \"Okay, let me walk you$Rthrough how battles work.$W$P\"$C02Land hits to drop your foe's$Renergy to zero and you win!$W$P$C07\"$C02Move with the #t Stick,$Rand press #a for your Gun.$R$C07Start with those two basics!$W$P\"I'll run around to give you a$Rtarget--try knocking me out!$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch02_02B62",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02こんどは#iトリガーの$R　ジャンプも使ってごらん。$W$P$C07「$C02今、　キミが使ってるロボなら、$R　ジャンプ中にさらに#iをおせば、$R　２回まで空中ダッシュができるよ。$W$P$C07「$C02それと、　#cボタンで$R　アタックも出してごらん。$W$P$C07「$C02１発であいてをダウンさせることの$R　できる攻撃だよ。$W$P$C07「$C02ダウンというのは、$R　たおれてしばらくの間$R　うごけなくなることだよ。$W$P$C07「$C02アタックは$R　地上でしか出せないから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i button!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you Air Dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c for$Ra close-range Attack!$W$P$C07\"$C02One clean Attack can knock$Ryour opponent Down instantly.$W$P$C07\"$C02Being Down means staying$Rflat on the floor a moment.$W$P$C07\"$C02Just remember--Attacks only$Rwork while you're grounded!$W$P$C07\"...Should I explain it again?\"$W"
+  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i trigger!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you air dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c to$Rattack!$W$P$C07\"$C02One clean attack can knock$Ryour opponent down instantly.$W$P$C07\"$C02Being down means you're flat$Ron the floor and can't move.$W$P$C07\"$C02Just remember--attacks only$Rwork while you're grounded!$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch02_02F14",
@@ -1223,7 +1223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": "Parts Generator$R\"Materialize your part data$Rnow?\"$W"
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch02_032F1",

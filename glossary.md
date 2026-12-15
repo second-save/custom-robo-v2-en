@@ -69,7 +69,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | カスタムロボ | Custom Robo | | Game & robot series name | Custom Robots |
 | カスタムロボＶ２ | Custom Robo V2 | | Full title | Custom Robo 2 |
 | 旅立ち編 | A New Journey | | Main campaign | Journey Mode, Departure Chapter |
-| 激闘編 | The Grand Battle | | Post-game campaign | Fierce Battle Mode |
+| 激闘編 | The Grand Battle / Grand Battle | | Post-game campaign (no article only in the menu item `Grand Battle Rules`) | Fierce Battle Mode |
 | ゴライアス | Goliath | | Main antagonist syndicate in V2 | |
 | ゴライアス三人衆 | Goliath Top Three | | Kotengu, Borongi, Roga | Goliath Trio |
 | ドレッド | Dread | | Returning syndicate from CR1 | |
@@ -180,7 +180,7 @@ Takuma Academy's `幹部` are `officers`. Blast types: Normal, Geyser, Horizon, 
 | ホログラム | hologram | | | |
 | さいみん | hypnosis | | | |
 | コテージ | Cottage | | | |
-| 激闘編ルール | The Grand Battle Rules | | | |
+| 激闘編ルール | Grand Battle Rules | | | |
 | 巻 | Volume | | | |
 | アニキ | Bro / Big Bro | | Yaiba to Tsurugi: `Bro`; Kengo: `Kengo` | Aniki |
 

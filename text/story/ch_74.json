@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「出たなー、$R　イモ$A00！$R　さっきはよくもやってくれたな！$W$P$F00「ひみつへいきの$R　キャッチガンをもってきたから$R　こんどこそ負けないぞ！$W$P$F01「行くぜ、　コンニャロー！　勝負だ！」$W$D",
-  "en": "$F02Kotengu: \"There you are,$R$A00 the bumpkin! You're$Rgonna pay for before!$W$P$F00\"I brought my secret weapon, the$RCatch Gun, so there's no way I'm$Rlosing this time!$W$P$F01\"Take this, ya jerk! Let's fight!\"$W$D"
+  "en": "$F02Kotengu: \"There you are,$R$A00 the bumpkin! You'll$Rpay for what you did back there!$W$P$F00\"I brought my secret weapon, the$RCatch Gun, so there's no way I'm$Rlosing this time!$W$P$F01\"Take this, ya jerk! Let's fight!\"$W$D"
  },
  {
   "id": "ch74_01191",
@@ -690,6 +690,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「出たなー、$R　イモ$A00！$R　さっきはよくもやってくれたな！$W$P$F00「ひみつへいきの$R　キャッチガンをもってきたから$R　こんどこそ負けないぞ！$W$P$F01「行くぜ、　コンニャロー！　勝負だ！」$W",
-  "en": "$F02Kotengu: \"There you are,$R$A00 the bumpkin! You're$Rgonna pay for before!$W$P$F00\"I brought my secret weapon, the$RCatch Gun, so there's no way I'm$Rlosing this time!$W$P$F01\"Take this, ya jerk! Let's fight!\"$W"
+  "en": "$F02Kotengu: \"There you are,$R$A00 the bumpkin! You'll$Rpay for what you did back there!$W$P$F00\"I brought my secret weapon, the$RCatch Gun, so there's no way I'm$Rlosing this time!$W$P$F01\"Take this, ya jerk! Let's fight!\"$W"
  }
 ]

@@ -14,7 +14,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -22,6 +22,15 @@ from skill import SCRIPTS
 
 SCENES_TSV = Path(__file__).resolve().parent / "scenes.tsv"
 EMU_PY = ROOT / "tools" / "n64_emu.py"
+BASE_ROM = ROOT / "rom" / "crv2.z64"
+# Mean colour difference of 16x12 thumbnails. Same scene in both languages: up to 38 (a live battle); wrong scene: 55.
+# shortcut: one limit for all scenes, give a scene its own if a real one ever lands between those.
+MAX_DIFF = 45
+
+
+def scene_diff(a: Path, b: Path) -> float:
+    thumbs = [Image.open(p).convert("RGB").resize((16, 12), Image.Resampling.BOX) for p in (a, b)]
+    return sum(ImageStat.Stat(ImageChops.difference(*thumbs)).mean) / 3
 
 
 def load_scenes(tsv_path: Path = SCENES_TSV) -> list[dict]:
@@ -53,12 +62,18 @@ def run_scene(
 
     shot_f = int(scene["shot_frame"])
     frames = int(scene["frames"])
+    route = scene["route"]
+    translated = rom.resolve() != BASE_ROM.resolve()
+    if translated and scene.get("route_en"):  # longer dialogue needs other timing
+        route = scene["route_en"]
+        frames = sum(int(step.split()[0]) for step in route.split(";"))
+        shot_f = frames - 5
     cmd = [
         sys.executable, "-X", "utf8", str(EMU_PY), str(rom),
         "--out", str(out_dir),
         "--frames", str(frames),
         "--shots", str(shot_f),
-        "--route-str", scene["route"],
+        "--route-str", route,
     ]
     for p in [x.strip() for x in scene.get("pokes", "").split(";") if x.strip()]:
         cmd += ["--poke", p]
@@ -77,6 +92,12 @@ def run_scene(
         shot_png = out_dir / "final.png"
     if is_flat_image(shot_png):
         return name, 3, shot_png, f"flat/missing proof image {shot_png}"
+    if translated:
+        _, rc, base_png, msg = run_scene(scene, BASE_ROM, out_root / "base")
+        if rc:
+            return name, rc, shot_png, f"original ROM: {msg}"
+        if (diff := scene_diff(shot_png, base_png)) > MAX_DIFF:
+            return name, 4, shot_png, f"not the same scene as the original ROM (difference {diff:.0f})"
 
     proof_png = out_root / f"{name}.png"
     shutil.copy2(shot_png, proof_png)

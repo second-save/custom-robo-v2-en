@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P$F05「・・・ワタシのごきげんは$S09・・・$S99$W$R　さいあく・・・。$W$P$F02「あのね、　ワタシ、$R　自分の地区で予選に出たんだけど・・・$R　負けちゃった。$W$P「準決勝でいちばんなかよしの子と$R　あたって負けちゃったの。$W$R　カリンよ。$W$P$F05「カリンがあそこまで$R　ウデを上げてたなんて・・・$R　ショックだったわ。$W$P「本選であたったらちゅういしなさい。$W$R　彼女、　かなりできるわよ。$W$P$F00「・・・というわけで、$R　アナタの練習のあいてをしに$R　来てあげたよ。$W$P「自分が出られないからって$R　何にもしないのもたいくつだしね、$R　エヘヘ。$W$P$F01「じゃ、　行くわよ！」$W$D",
-  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P$F05\"...As for me$S09...$S99$W$RI'm just awful...$W$P$F02\"You see, I entered the qualifiers$Rin my own district...and I lost.$W$P\"In the semifinal, I ran into my$Rvery best friend and lost to her.$W$RIt was Karin.$W$P$F05\"I had no idea Karin had gotten$Rthat good... It was quite a shock.$W$P\"If you meet her in the finals, be$Rcareful.$W$RShe's really something.$W$P$F00\"...So anyway, I've come to be$Ryour practice partner!$W$P\"I can't enter, but it'd be$Rboring to just sit around$Rdoing nothing. Hehe.$W$P$F01\"Well, here I come!\"$W$D"
+  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P$F05\"...As for me$S09...$S99$W$RI'm just awful...$W$P$F02\"You see, I entered the qualifiers$Rin my own district...and I lost.$W$P\"In the semifinal, I ran into my$Rvery best friend and lost to her.$W$RIt was Karin.$W$P$F05\"I had no idea Karin had gotten$Rthat good... It was quite a shock.$W$P\"If you meet her in the finals, be$Rcareful.$W$RShe's really something.$W$P$F00\"...So anyway, I've come to be$Ryour practice partner!$W$P\"I may be out of the running, but$Rit'd be boring to just sit around$Rdoing nothing. Hehe.$W$P$F01\"Well, here I come!\"$W$D"
  },
  {
   "id": "ch66_00F37",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「ふはーーーっ！！$W$R　ごっつあんです！！$W$P$F00「本選、　きたいしてるぞ！$R　リーダーとあたるとおもしろいな、$R　ふふふ」$W",
-  "en": "$F02Toraji: \"Phewwww!!$W$RMuch obliged!!$W$P$F00\"I'm expecting big things from$Ryou in the finals!$W$P\"It'd be a hoot if you ran into our$Rleader! Heh heh heh.\"$W"
+  "en": "$F02Toraji: \"Phewwww!!$W$RMuch obliged, champ!!$W$P$F00\"I'm expecting big things from$Ryou in the finals!$W$P\"It'd be a hoot if you ran into our$Rleader! Heh heh heh.\"$W"
  },
  {
   "id": "ch66_01C8F",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P$F05「・・・ワタシのごきげんは$S09・・・$S99$W$R　さいあく・・・。$W$P$F02「あのね、　ワタシ、$R　自分の地区で予選に出たんだけど・・・$R　負けちゃった。$W$P「準決勝でいちばんなかよしの子と$R　あたって負けちゃったの。$W$R　カリンよ。$W$P$F05「カリンがあそこまで$R　ウデを上げてたなんて・・・$R　ショックだったわ。$W$P「本選であたったらちゅういしなさい。$W$R　彼女、　かなりできるわよ。$W$P$F00「・・・というわけで、$R　アナタの練習のあいてをしに$R　来てあげたよ。$W$P「自分が出られないからって$R　何にもしないのもたいくつだしね、$R　エヘヘ。$W$P$F01「じゃ、　行くわよ！」$W",
-  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P$F05\"...As for me$S09...$S99$W$RI'm just awful...$W$P$F02\"You see, I entered the qualifiers$Rin my own district...and I lost.$W$P\"In the semifinal, I ran into my$Rvery best friend and lost to her.$W$RIt was Karin.$W$P$F05\"I had no idea Karin had gotten$Rthat good... It was quite a shock.$W$P\"If you meet her in the finals, be$Rcareful.$W$RShe's really something.$W$P$F00\"...So anyway, I've come to be$Ryour practice partner!$W$P\"I can't enter, but it'd be$Rboring to just sit around$Rdoing nothing. Hehe.$W$P$F01\"Well, here I come!\"$W"
+  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P$F05\"...As for me$S09...$S99$W$RI'm just awful...$W$P$F02\"You see, I entered the qualifiers$Rin my own district...and I lost.$W$P\"In the semifinal, I ran into my$Rvery best friend and lost to her.$W$RIt was Karin.$W$P$F05\"I had no idea Karin had gotten$Rthat good... It was quite a shock.$W$P\"If you meet her in the finals, be$Rcareful.$W$RShe's really something.$W$P$F00\"...So anyway, I've come to be$Ryour practice partner!$W$P\"I may be out of the running, but$Rit'd be boring to just sit around$Rdoing nothing. Hehe.$W$P$F01\"Well, here I come!\"$W"
  },
  {
   "id": "ch66_02847",

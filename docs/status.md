@@ -2,8 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6 (Translate & Graphics Redraw) next — Phase 5 (Engine spike & marker build) complete.
-- **Done:** Phases 0–5 complete: isolated git repo + hooks, `rom/crv2.z64` SHA-1 + CIC-6102 checks, headless emulator (`tools/n64emu/n64_headless` + `tools/n64_emu.py`), 4-view PyGhidra DB (`work/ghidra/crv2`), `tools/crv2_lz.py` + `tests/test_compression.py` (1,098/1,098 LZSS blocks), cold-boot warp harness (`tools/debug/warp.py` + `tools/debug/scenes.tsv`, 21/21 scenes), identity build & archive repacker (`tools/crv2_rom.py`, `build.py`, `tests/test_identity_build.py`, `b"EDJ\x20"` 16-Kbit EEPROM header), full extractor & roundtrip test suite (`tbl/`, `tools/crv2_text.py`, `tools/crv2_gfx.py`, `tools/extract.py`, `tools/gfx_extract.py`, `tests/test_roundtrip.py`), and Phase 5 engine spike & marker build (`tools/crv2_patches.py`, `tools/insert.py`, 1-byte ASCII MIPS hooks, `0x80300000` resident string/code arena DMA, 1,024-entry glyph queue relocation at `0x80334000`, VWF width/left-shift/punctuation tuning reducing EN avg width `7.30 -> 6.33 px/char`, `21/21` marker warp verification, `romdiff.py` clean pass, `0` unintended JP leftovers, `docs/re/boxes.json`, `docs/fonts.md`, and `tests/test_engine_spike.py` 8/8 passing).
-- **Next:** Phase 6 — seed `glossary.md`, author `docs/synopsis.md` + `docs/style-reference.md` + `docs/translator-brief.md` + `docs/reviewer-brief.md`, build `tools/batches.py` + `tools/fit.py`, run parallel text translation/review waves, and redraw all 23 Japanese graphics assets (`gfx/en/*.png`).
-- **Open bugs:** none.
-- **Waiting on the user:** none (all decisions pre-approved in `docs/decisions.md`).
+- **Phase:** 7 (Insert, fit, check) and 8 (QA in the emulator), under way. Phase 6 (translate + redraw graphics) complete on 2026-12-15.
+- **Done:** all text translated and reviewed by 11 independent reviewers (Critical/Important fixes applied); surveyed graphics redrawn (`gfx/en/`); menu windows widened for English (end of `apply_engine_patches`); warp tour 21/21 scenes against the original game; openings of chapters 2-30 and 43-79 looked at on screen (`tools/debug/chapters.py`).
+- **Next:**
+  1. See on screen: story pause menu, battle and free-battle pause menus (ov7), enemy-strength box (ov1 `0x8012C3A8`), score and trophy screens (ov4 `0x80155E88`), signs. Their widths are patched from the code and measured, not seen.
+  2. Phase 8 gates: visual-QA manifest, story-pass manifest, `textcover.py`, agent playtest of each chapter. None set up yet.
+  3. Phase 9: `tools/release.py` (not written yet). Never publish without the user's approval.
+- **Tools:** correct a line with `tools/batches.py fix FILE.tsv` (id, TAB, full English); it wraps and updates identical lines.
+- **Open questions:** `ch19_00E4D` is labelled Genta in the original but sounds like Taihei (kept as Genta); `part_gun_01` "3 rows of 3 shots" not checked in play.
+- **Known quirk:** name entry opens on the Katakana tab; Letters is two R presses away.
+- **Waiting on the user:** none.

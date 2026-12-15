@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
+  "en": "$F05Professor: \"When you're ready,$Rstep up to the deck, eh?\"$W"
  },
  {
   "id": "ch60_006DC",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君！$R　さっそくバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99もしかして、$R　いいかげん、　ムッとしてる・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W$D",
-  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! Let's get straight to$Rbattling, eh?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An old $C04eagle$C07 like me flying a$R$C04hawk$C07? How does that work, eh?$W$P$F02\"$S09...$S99Could it be you're getting$Rrather fed up with me...?$W$P$F01\"Now then, are you ready?\"$W$D"
+  "en": "$F00Professor: \"Why, hello,$R$A00! Let's get straight to$Rbattling, eh?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"What's an old $C04buzzard$C07 like me$Rdoing with a $C04Hawk$C07, eh?$W$P$F02\"$S09...$S99Could it be you're getting$Rrather fed up with me...?$W$P$F01\"Now then, are you ready?\"$W$D"
  },
  {
   "id": "ch60_00806",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「$A00よ、$R　今こそあかそう！$W$P「$S09・・・$S99ワシはオマエのじつの$S09・・・$S99$W$R　母おやだ！$W$P「$S09・・・$S99$W$R$F02　ひ・・・ひねってみたんだけど、$R　ダメ？　このギャグ？」$W",
-  "en": "$F05Prof. Kusama:$R\"$A00! The time has$Rcome to reveal the truth!$W$P\"$S09...$S99I am your real$S09...$S99$W$Rmother!$W$P\"$S09...$S99$W$R$F02I-I was trying to put a twist on it.$RNo good? My little joke?\"$W"
+  "en": "$F05Professor: \"$A00!$RThe time has come to$Rreveal the truth!$W$P\"$S09...$S99I am your real$S09...$S99$W$Rmother!$W$P\"$S09...$S99$W$R$F02I-I was trying to put a twist on it.$RNo good? My little joke?\"$W"
  },
  {
   "id": "ch60_00932",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02博士「しばらく研究室にもどって$R　ダイブはおやすみした方が$R　よいかのぅ・・・」$W",
-  "en": "$F02Prof. Kusama: \"Perhaps I should$Rreturn to my lab and not Dive for$Ra while...\"$W"
+  "en": "$F02Professor: \"Perhaps I should$Rreturn to my lab and not Dive for$Ra while...\"$W"
  },
  {
   "id": "ch60_009A0",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「ムフ〜ッ、　やるのお！$W$R　じつはけっこう気合を入れて$R　のぞんだのだが・・・」$W",
-  "en": "$F05Prof. Kusama: \"Mmmph! Not bad,$Rmy boy!$W$P\"And I'd put quite a lot of spirit$Rinto this one, too...\"$W"
+  "en": "$F05Professor: \"Mmmph! Not bad,$Rmy boy!$W$P\"And I'd put quite a lot of spirit$Rinto this one, too...\"$W"
  },
  {
   "id": "ch60_00A06",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「じつは今回のバトルセットは$R　あいてのロボがみんな$R　どうぶつ風だったんだが知ってた？」$W",
-  "en": "$F00Prof. Kusama: \"By the way, all$Rthe Robos in this battle set were$Ranimal-themed. Did you notice?\"$W"
+  "en": "$F00Professor: \"By the way, all$Rthe Robos in this battle set were$Ranimal-themed. Did you notice?\"$W"
  },
  {
   "id": "ch60_00A7B",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "大男「ワシのパワーバトルにおどろくズラ！$W$R　$S06・・・$S99ズラ$S06・・・$S99$W$P「・・・$C04スズメ$C07のくれた$C04つズラ$C07、$R　ボクなら大きい方をもらいますね、$R　ははは・・・」$W",
-  "en": "Big Man: \"Y'all are gonna be$Rfloored by my power battlin'!$W$R$S06...$S99Y'all$S06...$S99$W$P\"...Yawl! I said $C04yawl$C07! As in a$R$C04sailboat$C07! I'd pick the big one$Rmyself, ha ha ha...\"$W"
+  "en": "Big Man: \"My power$Rbattlin's gonna knock$Ryer socks off, I tell ya!$W$P\"$S06...$S99I tell ya$S06...$S99$W$P\"...$C04Italia$C07! I said $C04Italia$C07! I'd$Rlove to see it someday,$Rha ha ha...\"$W"
  },
  {
   "id": "ch60_0127E",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00大男「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！$W$P「$S09・・・$S99$W$R$F02　はうーっ！$R　ぜんぶしゃべっちゃったズラ！」$V90　$W",
-  "en": "$F00Big Man: \"Mwahaha! That$Rthere's the power of Gosetsu of$Rthe Dread Four!$W$P\"$S09...$S99$W$R$F02Waaagh! I went and blabbed the$Rwhole dang thing!\"$V90$W"
+  "en": "$F00Big Man: \"Mwehheheh! That$Rthere's the might of Gosetsu of$Rthe Dread Four, I tell ya!$W$P\"$S09...$S99$W$R$F02Waaagh! I went and blabbed the$Rwhole dang thing!\"$V90$W"
  },
  {
   "id": "ch60_0131B",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君！$R　さっそくバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99もしかして、$R　いいかげん、　ムッとしてる・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W",
-  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! Let's get straight to$Rbattling, eh?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An old $C04eagle$C07 like me flying a$R$C04hawk$C07? How does that work, eh?$W$P$F02\"$S09...$S99Could it be you're getting$Rrather fed up with me...?$W$P$F01\"Now then, are you ready?\"$W"
+  "en": "$F00Professor: \"Why, hello,$R$A00! Let's get straight to$Rbattling, eh?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"What's an old $C04buzzard$C07 like me$Rdoing with a $C04Hawk$C07, eh?$W$P$F02\"$S09...$S99Could it be you're getting$Rrather fed up with me...?$W$P$F01\"Now then, are you ready?\"$W"
  },
  {
   "id": "ch60_02062",

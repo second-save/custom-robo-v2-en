@@ -36,7 +36,7 @@ Every block below uses **512-byte RGB5A1 TLUT + W×H CI8 pixels** (`ui[i]`) or *
 | **`26`** | `4,608` (`0x1200`) | `128×32` CI8 (512B TLUT) | `ov12:0x8019EEE4` | `むげんバトル` (VS rule button, magenta) | **Endless Battle** |
 | **`65`** | `5,632` (`0x1600`) | `320×16` (160×32?) CI8 | `ov10:0x801A21E4` | `カスタマイズ完了` (`Customize Complete`) | **Customize Complete!** |
 | **`66`** | `2,048` (`0x800`) | `96×16` CI8 (512B TLUT) | `ov10:0x801A5D5C` | `完了` (`Complete`) | **Done** / **Complete** |
-| **`78`** | `36,352` (`0x8E00`) | `224×160` CI8 (512B TLUT) | `ov5:0x80140A10` | Controller Controls diagram (`チェンジ(2on2専用)`, `ジャンプ`, `アタック`, `ガン`, `ボム`, `ポッド`, `移動`, `ポーズ`) | Translate all 8 blue callout boxes: **Switch (2on2)**, **Jump**, **Attack**, **Gun**, **Bomb**, **Pod**, **Move**, **Pause** |
+| **`78`** | `36,352` (`0x8E00`) | `224×160` CI8 (512B TLUT) | `ov5:0x80140A10` | Controller Controls diagram (`チェンジ(2on2専用)`, `ジャンプ`, `アタック`, `ガン`, `ボム`, `ポッド`, `移動`, `ポーズ`) | Translate all 8 blue callout boxes: **Change (2-on-2 only)**, **Jump**, **Attack**, **Gun**, **Bomb**, **Pod**, **Move**, **Pause** |
 | **`84`** | `77,312` (`0x12E00`) | `320×240` CI8 (512B TLUT) | `ov4:0x80153CD0` | Ending/Credits illustration A w/ `カスタムロボ V2` logo | Replace corner logo with **Custom Robo V2** |
 | **`85`** | `77,312` (`0x12E00`) | `320×240` CI8 (512B TLUT) | `ov4` (Ending B) | Ending/Credits illustration B w/ `カスタムロボ V2` logo | Replace corner logo with **Custom Robo V2** |
 

@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
+  "en": "$F05Professor: \"When you're ready,$Rstep up to the deck, eh?\"$W"
  },
  {
   "id": "ch55_01903",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
-  "en": "$F00Prof. Kusama: \"Why,$Rhello, $A00!$RFancy meeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W$D"
+  "en": "$F00Professor: \"Why, hello,$R$A00! Fancy$Rmeeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W$D"
  },
  {
   "id": "ch55_01A46",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「もしかして、　$A00君、$R　スランプというやつではないかの？$W$P「そういうときは$R　しばらくロボバトルから$R　はなれてみるといいぞ。$W$P$F00「本をよむとか、$R　ほかのスポーツをするとか$R　気分をかえてみるのだ」$W",
-  "en": "$F05Prof. Kusama: \"Could it be$Ryou're in what they call a slump,$R$A00?$W$P\"When that happens, it's good to$Rstep away from Robo Battles for$Ra while.$W$P$F00\"Read a book, play some$Rother sport. A change of$Rpace, you see!\"$W"
+  "en": "$F05Professor: \"Could it be you're$Rin what they call a slump,$R$A00?$W$P\"When that happens, it's good to$Rstep away from Robo Battles for$Ra while.$W$P$F00\"Read a book, play some$Rother sport. A change of$Rpace, you see!\"$W"
  },
  {
   "id": "ch55_01B80",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「$A00、$R　キミの才能はすばらしいものだ。$W$P「けっしてその力を$R　おかしなほうこうに$R　使わないようにするのだぞ」$W",
-  "en": "$F00Prof. Kusama: \"$A00,$Ryour talent is a magnificent thing.$W$P\"See that you never$Ruse that power for$Rcrooked ends, my boy.\"$W"
+  "en": "$F00Professor: \"$A00,$Ryour talent is a magnificent thing.$W$P\"See that you never$Ruse that power for$Rcrooked ends, my boy.\"$W"
  },
  {
   "id": "ch55_01C06",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そうなんだよ、　$A00君。$W$R　ナナセ君がどうしても$R　メイジェルを使いたいというんだよ。$W$P「それで、　いろいろしらべて$R　コマンダーのふたんがへるよう、$R　なおしていたのだ」$W",
-  "en": "$F00Prof. Kusama: \"That's right,$R$A00.$W$P\"Nanase insists on using Majell,$Rno matter what anyone says.$W$P\"So I've been studying it, and$Rtinkering with it to lighten the$Rstrain on its Commander.\"$W"
+  "en": "$F00Professor: \"That's right,$R$A00.$W$P\"Nanase insists on using Majell,$Rno matter what anyone says.$W$P\"So I've been studying it, and$Rtinkering with it to lighten the$Rstrain on its Commander.\"$W"
  },
  {
   "id": "ch55_01CD0",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W",
-  "en": "$F00Prof. Kusama: \"Why,$Rhello, $A00!$RFancy meeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W"
+  "en": "$F00Professor: \"Why, hello,$R$A00! Fancy$Rmeeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W"
  },
  {
   "id": "ch55_0332E",

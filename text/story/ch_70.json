@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": "\"This transporter$Rleads out of the cave.$W$P\"If you go outside, you'll have to$Rstart all the battles here over$Ragain.$W$P\"Do you really want to go$Routside?\"$W$D"
+  "en": "\"This transporter will take you$Routside the cave.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch70_005C3",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W$D",
-  "en": "$F00Mamoru: \"Impressive,$R$A00.$W$P\"Those were tough$Ropponents, and you still$Rmade it all the way here.$W$P\"I've been hearing about you$Reverywhere. They say you're a$Rsuperb Commander.$W$P\"...That reminds me. I'm sorry$Rabout that time at the Battle$RSquare.$W$P$F05\"When it comes to Yurie, I just$Rcan't help getting touchy.$W$P\"I can't shake the image of her$Rback when she was frail.$W$P$F00\"Even though she's so full of life$Rnow! Haha.$W$P$F05\"...But$W$Rnow that she's doing so well,$Rmaybe she doesn't need me.$W$P$F02\"That makes me a little sad$S09...$S99$RSniff.$W$RI wonder what Yurie thinks...$W$P$F05\"Oh, whoops...$W$P$F00\"You came all this way. Let's get$Rright to our battle.$W$P\"I'm more back in form than I$Rwas last time. This should be a$Rgood fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W$D"
+  "en": "$F00Mamoru: \"Impressive,$R$A00. You beat all those$Rtough opponents to get here.$W$P\"I've been hearing about you$Reverywhere I go. They say$Ryou're a superb Commander.$W$P\"...Oh, that reminds me. I'm sorry$Rabout what happened at Battle$RSquare that time.$W$P$F05\"I can't help getting$Roverprotective when$Rit comes to Yurie.$W$P\"I still can't shake the$Rimage of her from back$Rwhen she was so frail.$W$P$F00\"And look how lively she is now!$RHahaha.$W$P$F05\"...But,$W$Rnow that she's so lively, maybe$Rshe doesn't need me anymore.$W$P$F02\"That makes me a little sad$S09...$S99$R*sniff*$W$RI wonder how Yurie feels...$W$P$F05\"Ah! Er...$W$R$F00You came all this way to see me.$RLet's get right to our battle.$W$P\"I'm in better form than$RI was last time. This$Rshould be a good fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W$D"
  },
  {
   "id": "ch70_0093A",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「マモルさん、$R　もうすぐポリス隊の二次しけんですよね。$W$R　がんばってくださいね！」$W",
-  "en": "$F00Karin: \"Mamoru, your second$RRobo Police exam's coming up$Rsoon, right?$W$P\"Good luck! I'm rooting for you!\"$W"
+  "en": "$F00Karin: \"Mamoru, the second$Rround of your Robo Police exam$Ris coming up soon, right?$W$P\"Good luck! I'm rooting for you!\"$W"
  },
  {
   "id": "ch70_012CE",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": "\"This is the transporter that$Rleads out of the cave.$W$P\"If you go outside, you'll have to$Rstart the battles here over from$Rthe beginning.$W$P\"Do you really want to leave?\"$W"
+  "en": "\"This transporter will take you$Routside the cave.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch70_02AF0",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W",
-  "en": "$F00Mamoru: \"Impressive,$R$A00. You beat all those$Rtough opponents to get here.$W$P\"I've been hearing about you$Reverywhere I go. They say$Ryou're quite the Commander.$W$P\"...Oh, that reminds me. I'm sorry$Rabout what happened at Battle$RSquare that time.$W$P$F05\"I can't help getting$Roverprotective when$Rit comes to Yurie.$W$P\"I still can't shake the$Rimage of her from back$Rwhen she was so frail.$W$P$F00\"And look how lively she is now!$RHahaha.$W$P$F05\"...But,$W$Rnow that she's so lively, maybe$Rshe doesn't need me anymore.$W$P$F02\"That makes me a little sad$S09...$S99$R*sniff*$W$RI wonder how Yurie feels...$W$P$F05\"Ah! Er...$W$R$F00You came all this way to see me.$RLet's get right to our battle.$W$P\"I'm in better form than$RI was last time. This$Rshould be a good fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W"
+  "en": "$F00Mamoru: \"Impressive,$R$A00. You beat all those$Rtough opponents to get here.$W$P\"I've been hearing about you$Reverywhere I go. They say$Ryou're a superb Commander.$W$P\"...Oh, that reminds me. I'm sorry$Rabout what happened at Battle$RSquare that time.$W$P$F05\"I can't help getting$Roverprotective when$Rit comes to Yurie.$W$P\"I still can't shake the$Rimage of her from back$Rwhen she was so frail.$W$P$F00\"And look how lively she is now!$RHahaha.$W$P$F05\"...But,$W$Rnow that she's so lively, maybe$Rshe doesn't need me anymore.$W$P$F02\"That makes me a little sad$S09...$S99$R*sniff*$W$RI wonder how Yurie feels...$W$P$F05\"Ah! Er...$W$R$F00You came all this way to see me.$RLet's get right to our battle.$W$P\"I'm in better form than$RI was last time. This$Rshould be a good fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W"
  },
  {
   "id": "ch70_02E58",

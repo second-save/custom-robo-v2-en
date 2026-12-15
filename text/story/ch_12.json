@@ -843,7 +843,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、$R　さっそくようすを見にきてやったぜ。$R　がんばれよ。$W$P$F05「・・・ところで、　ちょっとききたいんだが、$R　さいきん、　この町に来た$R　女の子を知らないかな。$W$P「ユリエっていう$R　オテンバで、　ちょっとナマイキな$R　コマンダーなんだが・・・？」$W$D",
-  "en": "$F00Jiro: \"Hey there. Came to check$Ron you already. Hang in there,$Rall right?$W$P$F05\"...By the way, have you seen a$Rgirl who came to this town not$Rlong ago?$W$P\"Her name's Yurie. She's a$Rtomboy, and a bit of a cheeky$RCommander...\"$W$D"
+  "en": "$F00Jiro: \"Yo! Came by to$Rsee how you're getting$Ron. Hang in there, kid.$W$P$F05\"...By the way, lemme ask you$Rsomething. Seen a girl who just$Rcame to this town?$W$P\"Name's Yurie. She's a$RCommander, a real tomboy, and$Ra bit of a smart aleck...?\"$W$D"
  },
  {
   "id": "ch12_0096E",
@@ -1392,7 +1392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ガンの中には、$R　弾がおそいかわりに、　かくじつに$R　あいてをおいかけるタイプもあるんだ。$W$P$C07「$C02そういうガンと戦うときのために$R　オーバーロード・システムを$R　知っておいた方がいいぞ。$W$P$C07「$C02両方のロボがガンをうちあったとき、$R　その弾でどちらかがダウンすると、$R　ダウンしたロボの弾はきえてしまうんだ。$W$P$C07「$C02つまり、　おそい弾がとんできたら、$R　それより先にこっちの速い弾をあてて$R　ダウンさせれば、$W$P$C07「$C02あいての弾をまったくうけずにすむ。$R　これをオーバーロードというのだ。$W$P$C07「$C02だいじなことだからくりかえすけど、$R　ガンでダウンさせないと$R　オーバーロードにはならないぞ！$W$P$C07「わはは、　もういちど説明するか？」$W$D",
-  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked Down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them Down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them Down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W$D"
+  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W$D"
  },
  {
   "id": "ch12_01D29",
@@ -1497,7 +1497,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02アタックはロボごとに$R　まったくちがうからちゅういするのよ。$W$P$C07「$C02アタックのしゅるいを$R　かんたんにわけると、$R　つぎの４つになるの。$W$P$C07「$C02攻撃系〔こうげきけい〕：$R　あいてにつっこんでいく。$W$P$C07「$C02対空系〔たいくうけい〕：$R　空中にとんでいく。$W$P$C07「$C02移動系〔いどうけい〕：$R　かべなどをのりこえる。$W$P$C07「$C02回避系〔かいひけい〕：$R　無敵で攻撃をかわす。$W$P$C07「・・・まあ、$R　これはさんこうにするくらいがいいわね。$W$P$C07「じっさいに使ってみて、$R　どんなときにやく立つか、$R　自分でかんがえてみるといいわよ。$W$P$C07「・・・もういちど説明しましょうか？」$W$D",
-  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W$D"
+  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-Air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch12_0213C",
@@ -2369,7 +2369,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、$R　さっそくようすを見にきてやったぜ。$R　がんばれよ。$W$P$F05「・・・ところで、　ちょっとききたいんだが、$R　さいきん、　この町に来た$R　女の子を知らないかな。$W$P「ユリエっていう$R　オテンバで、　ちょっとナマイキな$R　コマンダーなんだが・・・？」$W",
-  "en": "$F00Jiro: \"Yo! Came by to$Rsee how you're getting$Ron. Hang in there, kid.$W$P$F05\"...By the way, lemme ask you$Rsomething. Seen a girl who just$Rcame to this town?$W$P\"Name's Yurie. She's a$RCommander, a real wild one, and$Ra bit of a smart aleck...?\"$W"
+  "en": "$F00Jiro: \"Yo! Came by to$Rsee how you're getting$Ron. Hang in there, kid.$W$P$F05\"...By the way, lemme ask you$Rsomething. Seen a girl who just$Rcame to this town?$W$P\"Name's Yurie. She's a$RCommander, a real tomboy, and$Ra bit of a smart aleck...?\"$W"
  },
  {
   "id": "ch12_03B52",
@@ -2551,7 +2551,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ガンの中には、$R　弾がおそいかわりに、　かくじつに$R　あいてをおいかけるタイプもあるんだ。$W$P$C07「$C02そういうガンと戦うときのために$R　オーバーロード・システムを$R　知っておいた方がいいぞ。$W$P$C07「$C02両方のロボがガンをうちあったとき、$R　その弾でどちらかがダウンすると、$R　ダウンしたロボの弾はきえてしまうんだ。$W$P$C07「$C02つまり、　おそい弾がとんできたら、$R　それより先にこっちの速い弾をあてて$R　ダウンさせれば、$W$P$C07「$C02あいての弾をまったくうけずにすむ。$R　これをオーバーロードというのだ。$W$P$C07「$C02だいじなことだからくりかえすけど、$R　ガンでダウンさせないと$R　オーバーロードにはならないぞ！$W$P$C07「わはは、　もういちど説明するか？」$W",
-  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked Down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them Down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them Down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W"
+  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W"
  },
  {
   "id": "ch12_04460",
@@ -2590,7 +2590,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02アタックはロボごとに$R　まったくちがうからちゅういするのよ。$W$P$C07「$C02アタックのしゅるいを$R　かんたんにわけると、$R　つぎの４つになるの。$W$P$C07「$C02攻撃系〔こうげきけい〕：$R　あいてにつっこんでいく。$W$P$C07「$C02対空系〔たいくうけい〕：$R　空中にとんでいく。$W$P$C07「$C02移動系〔いどうけい〕：$R　かべなどをのりこえる。$W$P$C07「$C02回避系〔かいひけい〕：$R　無敵で攻撃をかわす。$W$P$C07「・・・まあ、$R　これはさんこうにするくらいがいいわね。$W$P$C07「じっさいに使ってみて、$R　どんなときにやく立つか、$R　自分でかんがえてみるといいわよ。$W$P$C07「・・・もういちど説明しましょうか？」$W",
-  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W"
+  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-Air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch12_0476F",

@@ -80,7 +80,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "今までどおりの強さ",
-  "en": "Same strength as before"
+  "en": "Same as before"
  },
  {
   "id": "ov01_8012F904",
@@ -148,7 +148,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "敵の強さが選べます！",
-  "en": "You can choose the enemy's strength!"
+  "en": "Choose enemy strength!"
  },
  {
   "id": "ov01_8012F998",
@@ -299,7 +299,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "激闘編ルール",
-  "en": "The Grand Battle Rules"
+  "en": "Grand Battle Rules"
  },
  {
   "id": "ov01_8012FA94",
@@ -2201,7 +2201,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "アタックで赤いときは無敵",
-  "en": "Glowing Red Is Invincible"
+  "en": "Invincible While Glowing Red"
  },
  {
   "id": "ov01_80131630",
@@ -3153,7 +3153,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ガンやボムの中には、　{col:M}ジャンプしながらうつと{br}性能がかわる{col:N}ものがある。{br}レイフォールガンなどは、　そのだいひょうれい。{br}地上と空中とでは、　弾があいてにとどくまでの{br}時間がまったくかわる。{br}こういう武器は、　{col:M}地上と空中をうまく{br}使いわける{col:N}と攻撃パターンがひろがる。{br}{col:M}空中と地上でれんぞくしてうつ{col:N}ことでワナを{br}はったり、　コンボをしかけることもできる。",
-  "en": "Some Guns and Bombs {col:M}change when{br}you fire them while jumping{col:N}. The Rayfall{br}Gun is a prime example: its shots take{br}a very different time to reach a foe.{br}With these, {col:M}mix ground and air fire{col:N} to{br}widen your attack patterns.{br}{col:M}Fire in the air, then on the ground{col:N}, to{br}set traps or start combos."
+  "en": "Some Guns and Bombs {col:M}change when{br}you fire them while jumping{col:N}. Ground{br}and air shots from the Rayfall Gun, for{br}example, take very different times to{br}reach a foe.{br}With these, {col:M}mix ground and air fire{col:N} to{br}widen your attack patterns.{br}{col:M}Fire in the air, then on the ground{col:N}, to{br}set traps or start combos."
  },
  {
   "id": "ov01_801345E0",

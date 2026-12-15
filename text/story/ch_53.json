@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ようこそ、$R　オレたち兄弟のバトルフォートへ！」$W",
-  "en": "$F00Tsurugi: \"Welcome to our Battle$RFort. The brothers' Battle Fort.\"$W"
+  "en": "$F00Tsurugi: \"Welcome to the Battle$RFort we brothers call our own.\"$W"
  },
  {
   "id": "ch53_0045D",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヨッ！$R　元気じるしのコマンダーむすめカリンだよ。$W$P「今回は、　自分のすきなカスタマイズで$R　まとめてみたよ。$W$P「きょねんのグレート・ロボカップ出場を$R　のがしたときに$R　使ってたカスタマイズなんだ。$W$P$F01「じゃ、　バトルしよっか？」$W$D",
-  "en": "$F00Karin: \"Yo! It's Karin, your$Rfriendly neighborhood bundle of$Renergy and Commander!$W$P\"This time I put together my very$Rown favorite customization.$W$P\"It's the one I was using when I$Rmissed my shot at last year's$RGreat Robo Cup.$W$P$F01\"So, wanna battle?\"$W$D"
+  "en": "$F00Karin: \"Yo! It's Karin, the$RCommander girl with pep to$Rspare!$W$P\"This time I put together my very$Rown favorite customization.$W$P\"It's the one I was using when I$Rmissed my shot at last year's$RGreat Robo Cup.$W$P$F01\"So, wanna battle?\"$W$D"
  },
  {
   "id": "ch53_009B8",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ！$W$P「ノンリミット・バトルだと$R　ついおなじそうびで$R　ずっとすすんじゃおうとするよね。$W$P$F05「でも、　それだとこれから先、$R　きびしくなってくると思うよ。$W$P「カスタマイズには$R　あいてとの相性というものが$R　あるからね。$W$P$F00「なかなか勝てないなと思ったら$R　そうびをかえてみるといいよ。$W$P$F01「じゃ、　はじめようか。$R　じゅんびはいい？」$W$D",
-  "en": "$F00Shinichi: \"Hi there! It's me,$RShinichi, the master of theory!$W$P\"In a No-Limit Battle, it's tempting$Rto just stick with the same gear$Rthe whole way, right?$W$P$F05\"But I think that's going$Rto get pretty tough for$Ryou from here on.$W$P\"You see, every customization$Rhas good and bad matchups.$W$P$F00\"So if you're having trouble$Rwinning, try changing your gear.$W$P$F01\"Okay, let's get started. Are you$Rready?\"$W$D"
+  "en": "$F00Shinichi: \"Hi there! It's me, 'Shin$Rthe Theorist.'$W$P\"In a No-Limit Battle, it's tempting$Rto just stick with the same gear$Rthe whole way, right?$W$P$F05\"But I think that's going$Rto get pretty tough for$Ryou from here on.$W$P\"You see, every customization$Rhas good and bad matchups.$W$P$F00\"So if you're having trouble$Rwinning, try changing your gear.$W$P$F01\"Okay, let's get started. Are you$Rready?\"$W$D"
  },
  {
   "id": "ch53_00D09",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「・・・ヌハハハハ！$R　ワシの名は人よんでロボキチ！$W$P$F01「オヌシのひょうばんは$R　このワシの耳にも入っておるぞ。$W$P「ワシはオヌシのような$R　ゆうぼうなコマンダーを見ると$R　戦わずにはいられないのじゃ！$W$P「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
-  "en": "$F00Robokichi: \"...Nwahahaha!$RRobokichi is what the$Rpeople call me!$W$P$F01\"Word of your exploits has$Rreached even these old ears.$W$P\"Whenever I spy a promising$RCommander such as yourself, I$Rsimply must do battle!$W$P\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W$D"
+  "en": "$F00Robokichi: \"...Nwahahaha!$RRobokichi is what the$Rpeople call me!$W$P$F01\"Word of your exploits has$Rreached even these old ears.$W$P\"Whenever I spy a promising$RCommander such as yourself, I$Rsimply must do battle!$W$P\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W$D"
  },
  {
   "id": "ch53_00FA8",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ワシがすきなのは$R　強いコマンダーの子どもじゃ！$W$P「このオジさんを$R　もっとワクワクさせてくれんかのぅ、$R　ヌハハハハ！」$W",
-  "en": "$F00Robokichi: \"What I adore is a$Rchild who is a strong$RCommander!$W$P\"Won't you give this old fellow a$Rbit more of a thrill? Nwahahaha!\"$W"
+  "en": "$F00Robokichi: \"What I adore are$Rstrong young Commanders!$W$P\"Won't you give this old fellow a$Rlittle more excitement?$RNwahahaha!\"$W"
  },
  {
   "id": "ch53_0107A",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヨッ！$R　元気じるしのコマンダーむすめカリンだよ。$W$P「今回は、　自分のすきなカスタマイズで$R　まとめてみたよ。$W$P「きょねんのグレート・ロボカップ出場を$R　のがしたときに$R　使ってたカスタマイズなんだ。$W$P$F01「じゃ、　バトルしよっか？」$W",
-  "en": "$F00Karin: \"Yo! It's Karin, your$Rfriendly neighborhood bundle of$Renergy and Commander!$W$P\"This time I put together my very$Rown favorite customization.$W$P\"It's the one I was using when I$Rmissed my shot at last year's$RGreat Robo Cup.$W$P$F01\"So, wanna battle?\"$W"
+  "en": "$F00Karin: \"Yo! It's Karin, the$RCommander girl with pep to$Rspare!$W$P\"This time I put together my very$Rown favorite customization.$W$P\"It's the one I was using when I$Rmissed my shot at last year's$RGreat Robo Cup.$W$P$F01\"So, wanna battle?\"$W"
  },
  {
   "id": "ch53_01AD5",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ！$W$P「ノンリミット・バトルだと$R　ついおなじそうびで$R　ずっとすすんじゃおうとするよね。$W$P$F05「でも、　それだとこれから先、$R　きびしくなってくると思うよ。$W$P「カスタマイズには$R　あいてとの相性というものが$R　あるからね。$W$P$F00「なかなか勝てないなと思ったら$R　そうびをかえてみるといいよ。$W$P$F01「じゃ、　はじめようか。$R　じゅんびはいい？」$W",
-  "en": "$F00Shinichi: \"Hi there! It's me,$RShinichi, the master of theory!$W$P\"In a No-Limit Battle, it's tempting$Rto just stick with the same gear$Rthe whole way, right?$W$P$F05\"But I think that's going$Rto get pretty tough for$Ryou from here on.$W$P\"You see, every customization$Rhas good and bad matchups.$W$P$F00\"So if you're having trouble$Rwinning, try changing your gear.$W$P$F01\"Okay, let's get started. Are you$Rready?\"$W"
+  "en": "$F00Shinichi: \"Hi there! It's me, 'Shin$Rthe Theorist.'$W$P\"In a No-Limit Battle, it's tempting$Rto just stick with the same gear$Rthe whole way, right?$W$P$F05\"But I think that's going$Rto get pretty tough for$Ryou from here on.$W$P\"You see, every customization$Rhas good and bad matchups.$W$P$F00\"So if you're having trouble$Rwinning, try changing your gear.$W$P$F01\"Okay, let's get started. Are you$Rready?\"$W"
  },
  {
   "id": "ch53_01CBD",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「・・・ヌハハハハ！$R　ワシの名は人よんでロボキチ！$W$P$F01「オヌシのひょうばんは$R　このワシの耳にも入っておるぞ。$W$P「ワシはオヌシのような$R　ゆうぼうなコマンダーを見ると$R　戦わずにはいられないのじゃ！$W$P「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
-  "en": "$F00Robokichi: \"...Nwahahaha!$RRobokichi is what the$Rpeople call me!$W$P$F01\"Word of your exploits has$Rreached even these old ears.$W$P\"Whenever I spy a promising$RCommander such as yourself, I$Rsimply must do battle!$W$P\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W"
+  "en": "$F00Robokichi: \"...Nwahahaha!$RRobokichi is what the$Rpeople call me!$W$P$F01\"Word of your exploits has$Rreached even these old ears.$W$P\"Whenever I spy a promising$RCommander such as yourself, I$Rsimply must do battle!$W$P\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W"
  },
  {
   "id": "ch53_01E33",

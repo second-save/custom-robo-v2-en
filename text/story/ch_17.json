@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「話があるから$R　ロボ博士の部屋まで来てくれって。$W$R　ようけんは来たらおしえてくれるってさ」$W",
-  "en": "$F00Taihei: \"He wants to talk, so he$Rsaid to come to the Robo$RDoctor's office.$W$P\"He'll tell us what it's about$Rwhen we get there.\"$W"
+  "en": "$F00Taihei: \"He wants to talk, so he$Rsaid to come to the Robo$RDoctor's room.$W$P\"He'll tell us what it's about$Rwhen we get there.\"$W"
  },
  {
   "id": "ch17_00BC9",
@@ -1012,7 +1012,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、　来たな。$W$R　ひさしぶりに家にもどって$R　ゆっくりできたか、　ふふ。$W$P「かえってきてそうそうだが、$R　話というのはな、$R　こんど大会がひらかれるんだ。$W$P「大会名は$R　“$C06マリンパーク・フェスティバル$C07”。$W$P「ウワサでは、　かなりの強豪が$R　あつまるらしいって話だ。$W$P「そこで、　$A00もさんかして$R　実力をためすといいと思うんだが・・・$W$P「タクマ塾で修行してる間に、$R　さんかうけつけが$R　おわってしまったんだな。$W$P「・・・でも、　この大会のしゅさい者は$R　オレの知り合いなんで、$R　今からねじこむこともできる」$W",
-  "en": "$F00Jiro: \"Yo, there you are.$W$RGet a nice rest, being home for a$Rchange? Heh.$W$P\"I know you only just got back,$Rbut here's the deal. There's a$Rtournament coming up.$W$P\"It's called the '$C06Marine Park$RFestival$C07.'$W$P\"Word is, some pretty heavy$Rhitters are gonna be there.$W$P\"I figured it'd be a good chance$Rfor $A00 to enter and see$Rhow you measure up, but...$W$P\"while you were off training at$RTakuma Academy, they closed$Rthe sign-ups.$W$P\"...Still, I know the guy running it,$Rso I could squeeze you in even$Rnow.\"$W"
+  "en": "$F00Jiro: \"Yo, there you are.$W$RGet a nice rest, being home for a$Rchange? Heh.$W$P\"I know you only just got back,$Rbut here's the deal. There's a$Rtournament coming up.$W$P\"It's called the '$C06Marine Park$RFestival$C07.'$W$P\"Word is, some pretty heavy$Rhitters are gonna be there.$W$P\"I figured you ought to enter,$R$A00, and see how you$Rmeasure up, but...$W$P\"while you were off training at$RTakuma Academy, they closed$Rthe sign-ups.$W$P\"...Still, I know the guy running it,$Rso I could squeeze you in even$Rnow.\"$W"
  },
  {
   "id": "ch17_00EBD",
@@ -2637,7 +2637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「あのね・・・、$R　この間はとりみだしちゃってゴメンね。$W$P「アナタがあんなにじょうたつするなんて$R　思ってもいなかったから、$R　ちょっとビックリしちゃって。$W$P「・・・ねえ、$R　ジロウさんの出したテストを$R　クリアしなくちゃいけないんでしょ？$W$P「ワタシにも協力させてほしいの。$W$R　いっしょに行ってもいいでしょ？」$W",
-  "en": "$F00Yurie: \"Um... I'm sorry I lost my$Rtemper the other day.$W$P\"I never dreamed you'd improve$Rthat much, so it caught me a little$Roff guard.$W$P\"...Say, you have to pass that$Rtest Jiro gave you, right?$W$P\"Let me help you out.$W$RYou don't mind if I come along,$Rdo you?\"$W"
+  "en": "$F00Yurie: \"Um... I'm sorry I lost my$Rcool the other day.$W$P\"I never dreamed you'd get that$Rmuch better, so it gave me a bit$Rof a shock.$W$P\"...So, you have to pass this test$Rof Jiro's, right?$W$P\"I'd like to help, too.$W$RI can come along, can't I?\"$W"
  },
  {
   "id": "ch17_046E3",

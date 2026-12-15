@@ -613,3 +613,16 @@ def apply_engine_patches(
         [encode_j(labels["H_DRAW_PLAIN_CRED"]), 0x00000000],
         "ov4_credits_draw_ascii",
     )
+    # Fixed menu widths were sized for the Japanese labels (li a1, WIDTH before FUN_8002f1f0); the menus centre themselves.
+    li_a1 = lambda v: 0x24050000 | v
+    for ov_idx, ram_va, old, new, reason in (
+        (1, 0x8012C3A8, 0x70, 0x94, "ov1_enemy_strength_width"),    # Choose enemy strength!
+        (1, 0x8012D7D0, 0x6C, 0x7C, "ov1_pause_menu_width"),        # Grand Battle Rules
+        (1, 0x8012DC48, 0x70, 0x84, "ov1_test_range_pause_width"),  # Return to Test Range
+        (4, 0x80155000, 0x40, 0x48, "ov4_training_high_score_x"),   # after "High Score"
+        (7, 0x801BE0E8, 0x58, 0x68, "ov7_battle_pause_width"),      # Return to Battle
+        (7, 0x801BE604, 0x70, 0x8C, "ov7_free_battle_pause_width"), # Return to Stage Select
+        (10, 0x8019FC64, 0x58, 0x68, "ov10_pre_battle_menu_width"), # Holosseum Info
+        (10, 0x801A08D0, 0x1C, 0x31, "ov10_unused_parts_x"),        # after "Yellow:"
+    ):
+        patch_words(writer, overlays[ov_idx], ram_va, [li_a1(old)], [li_a1(new)], reason)

@@ -2508,7 +2508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ケンゴか、$R　ひと足おそかったようだな。$W$R　いいデータをとらせてもらったぞ。$W$P「これからはふたご、$R　いやみつごでもよつごでも、$R　すぐれたコマンダーをつかまえて、$W$P「このマシンとくみ合わせて使えば、$R　強力なコマンダー部隊が生まれるな。$W$P「オマエら兄弟にしては、$R　やくに立ってくれたぞ。$R　ふはははは・・・」$W",
-  "en": "$F00Roga: \"Kengo. It seems you're a$Rstep too late.$W$RThey gave us some fine data.$W$P\"From now on, we'll hunt down$Rgifted twins... No, triplets,$Rquadruplets, any will do!$W$P\"Use them with this machine, and$Rwe'll have an army of mighty$RCommanders.$W$P\"For you brothers, that was$Ralmost useful. Fwahahaha...\"$W"
+  "en": "$F00Roga: \"Kengo. It seems you're a$Rstep too late.$W$RThey gave us some fine data.$W$P\"From now on, we'll hunt down$Rgifted twins... No, triplets,$Rquadruplets, any will do!$W$P\"Use them with this machine, and$Rwe'll have an army of mighty$RCommanders.$W$P\"For once, you brothers were$Ractually useful. Fwahahaha...\"$W"
  },
  {
   "id": "ch30_03A7B",
@@ -2651,7 +2651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ロウガ「こ・・・、　こんなこぞうに・・・$W$R　ロクドウさま$S09・・・$S99、$R　もうしわけ$S09・・・$S99ございません$S09・・・$S99」$W",
-  "en": "$F02Roga: \"H-how... could this$Rwhelp...$W$RRokudo, sir$S09...$S99 F-forgive$S09...$S99 me$S09...$S99\"$W"
+  "en": "$F02Roga: \"H-how... could this$Rwhelp...$W$RLord Rokudo$S09...$S99 F-forgive$S09...$S99 me$S09...$S99\"$W"
  },
  {
   "id": "ch30_03DFE",
@@ -2664,7 +2664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ロウガ「ロ、　ロクドウさま・・・、$R　もうしわけ・・・ございません・・・」$W",
-  "en": "$F02Roga: \"R-Rokudo, sir...$RF-forgive... me...\"$W"
+  "en": "$F02Roga: \"L-Lord Rokudo...$RF-forgive... me...\"$W"
  },
  {
   "id": "ch30_03E4F",
@@ -2716,7 +2716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$S09・・・$S99ふふふ・・・、$R　ふはははは・・・$W$P「それがどうした。$W$R　きまりにしたがわなければ、$R　ばつをうけるのがとうぜんだろう。$W$P「オレは最強のコマンダーになるために$R　ここに来た。$W$P「アニキがだつらくしたところで、$R　オレのもくてきは変わらない」$W",
-  "en": "$F00Tsurugi: \"$S09...$S99Heh-heh-heh...$RFwahahaha...$W$P\"What of it?$W$RBreak the rules, and you get$Rpunished. It's only natural.$W$P\"I came here to become the$Rstrongest Commander of all.$W$P\"Kengo may have gone soft, but$Rthat doesn't change my goal.\"$W"
+  "en": "$F00Tsurugi: \"$S09...$S99Heh-heh-heh...$RFwahahaha...$W$P\"What of it?$W$RBreak the rules, and you get$Rpunished. It's only natural.$W$P\"I came here to become the$Rstrongest Commander of all.$W$P\"Kengo may have$Rdropped out, but that$Rdoesn't change my goal.\"$W"
  },
  {
   "id": "ch30_040F9",
@@ -2963,7 +2963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ア、　アニキが見つかったのか・・・」$W",
-  "en": "$F00Yaiba: \"Th-they found Kengo...?\"$W"
+  "en": "$F00Yaiba: \"Y-you found Kengo...?\"$W"
  },
  {
   "id": "ch30_04768",
@@ -3275,7 +3275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ふっふっふ、$R　なかなかのウデじゃな。$W$P「キミの戦いは、$R　モニタで見せてもらっておるぞ。$W$P「おお、　自己紹介がおくれたな。$W$R　ワシはロクドウ、$R　ゴライアスの総統じゃ。$W$P「キミのななめ前に$R　高くなっているばしょがあろう。$W$R　その光るつつがトランスポータじゃ」$W",
-  "en": "???: \"Heh-heh-heh. You have$Rquite some skill.$W$P\"I've been watching your battles$Ron my monitor.$W$P\"Ah, but I haven't introduced$Rmyself.$W$P\"I am Rokudo, the Supreme$RCommander of Goliath.$W$P\"You'll see a raised platform just$Rahead of you.$W$P\"That glowing cylinder is a$Rtransporter.\"$W"
+  "en": "???: \"Heh-heh-heh. You have$Rquite some skill.$W$P\"I've been watching your battles$Ron my monitor.$W$P\"Ah, but I haven't introduced$Rmyself.$W$P\"I am Rokudo, the Supreme$RCommander of Goliath.$W$P\"You'll see a raised platform$Rdiagonally ahead of you.$W$P\"That glowing cylinder is a$Rtransporter.\"$W"
  },
  {
   "id": "ch30_04E7C",
@@ -3483,7 +3483,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「ナナセはワシの$R　たった１人のあととりじゃ。$W$P「おさないころから、$R　ゆくゆくはワシのあとをついで$R　総統となることがきまっておった。$W$P「外の世界へ出して、$R　タクマ塾に入門させたのは$R　ワシの指示じゃ。$W$P「おもての世界のコマンダーの$R　技術を学ぶことも、$R　きっとやくに立つとかんがえたからじゃ」$W",
-  "en": "$F00Rokudo: \"Nanase is my one and$Ronly heir.$W$P\"Ever since she was small, it$Rwas decided that she'd succeed$Rme as Supreme Commander.$W$P\"I was the one who sent her into$Rthe outside world to join Takuma$RAcademy.$W$P\"I thought learning the skills of$RCommanders up there would$Rsurely serve her well.\"$W"
+  "en": "$F00Rokudo: \"Nanase is my one and$Ronly heir.$W$P\"Ever since she was small, it$Rwas decided that she'd succeed$Rme as Supreme Commander.$W$P\"I was the one who sent her into$Rthe outside world to join Takuma$RAcademy.$W$P\"I thought learning the skills of$RCommanders out there would$Rsurely serve her well.\"$W"
  },
  {
   "id": "ch30_0594D",

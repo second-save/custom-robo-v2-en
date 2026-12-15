@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
-  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W$D"
+  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W$D"
  },
  {
   "id": "ch59_00727",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
-  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W"
+  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W"
  },
  {
   "id": "ch59_01AAD",

@@ -338,6 +338,18 @@ class MarkerBuildTests(unittest.TestCase):
 
         self.assertEqual(misses, [])
 
+    def test_no_portrait_key_untouched(self) -> None:
+        """The game compares the speaker's portrait name with these; a translated copy leaves the wrong face up."""
+        orig, built = ROM_PATH.read_bytes(), MARKER_ROM.read_bytes()
+        ov4 = crv2_rom.read_overlays(orig)[4]
+        for va in (0x80178E2C, 0x80179748, 0x80179750):
+            off = ov4.ram_to_rom(va)
+            self.assertEqual(built[off : off + 5], orig[off : off + 5], hex(va))
+            self.assertEqual(orig[off : off + 5], "なし".encode("euc_jp") + b"\0", hex(va))
+        # 0x8013F5E8 loads the first key: the instruction must still point at it
+        ref = ov4.ram_to_rom(0x8013F5E8)
+        self.assertEqual(built[ref : ref + 8], orig[ref : ref + 8])
+
     @unittest.skipIf(os.environ.get("CRV2_SKIP_EMU") == "1", "CRV2_SKIP_EMU=1 set")
     def test_cold_boot_marker_warp_scenes(self) -> None:
         emu_out = ROOT / "work" / "qa" / "test_marker_emu"

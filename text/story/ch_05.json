@@ -1442,7 +1442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「いまだにアニキの$R　“ジャベリン”　のデータを$R　はしらせているのか。$W$P「みれんがましいな・・・。$R　とむらいのつもりなのか・・・」$W",
-  "en": "$F00Tsurugi: \"So you're still running$Rthe data from our brother's$RJavelin.$W$P\"You just can't let go... Is this$Rsupposed to be some kind of$Rmemorial?\"$W"
+  "en": "$F00Tsurugi: \"So the data$Rfrom my brother's$RJavelin is still being run.$W$P\"Pathetic, not being able to let$Rgo... Is this supposed to be some$Rkind of memorial?\"$W"
  },
  {
   "id": "ch05_020D1",
@@ -1910,7 +1910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・$A00、$R　やってみろよ。$W$P「いちばんウデの立つコマンダーが$R　あいてしてやるのがいいだろう。$W$R　もちろん、　イヤとはいわねえよな？」$W",
-  "en": "$F05Genta: \"...$A00, why don't$Ryou do it?$W$P\"It oughta be our best$RCommander who$Rtakes this one on.$W$P\"And ya ain't gonna say no,$Rright?\"$W"
+  "en": "$F05Genta: \"...$A00, you take$Rthis one.$W$P\"It oughta be our very best$RCommander that fights him.$W$P\"And ya ain't gonna say no,$Rright?\"$W"
  },
  {
   "id": "ch05_032A4",
@@ -1923,7 +1923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・オマエさんには$R　場の空気〔くうき〕というものが$R　わからんのか！$W$P「オヤジさんのためにも$R　ＯＫしてやってくれよ！？」$W",
-  "en": "$F05Genta: \"...Sheesh! Can't ya read$Rthe room at all!?$W$P\"C'mon, say you'll do it! Do it for$Rtheir old man!\"$W"
+  "en": "$F05Genta: \"...Man, ya just can't read$Ra room, can ya!?$W$P\"C'mon, say yes! Do it for their$Rold man, will ya!?\"$W"
  },
  {
   "id": "ch05_03333",

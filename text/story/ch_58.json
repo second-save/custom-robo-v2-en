@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「まったく、$R　オマエにゃかなわないぜ、$R　$A00。$W$P$F00「最近、　オマエのニセモノが$R　出回ってるって話だけど、$R　本物の敵じゃねえよ。$W$P「オレがほしょうするぜ、　うしゃしゃ！」$W",
-  "en": "$F02Genta: \"Sheesh, I just can't beat$Rya, $A00!$W$P$F00\"I hear there's a fake you runnin'$Raround lately, but he ain't got$Rnothin' on the real one!$W$P\"Ya got the great Genta's$Rguarantee on that! Hyuk hyuk!\"$W"
+  "en": "$F02Genta: \"Sheesh, I just can't beat$Rya, $A00!$W$P$F00\"I hear there's a fake you runnin'$Raround lately, but he ain't got$Rnothin' on the real one!$W$P\"Ya got the great Genta's$Rguarantee on that! Nyaha!\"$W"
  },
  {
   "id": "ch58_00A50",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
-  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W$D"
+  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W$D"
  },
  {
   "id": "ch58_00FE0",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
-  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W"
+  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an$Relegant duel! Are you$Rready, body and soul?\"$W"
  },
  {
   "id": "ch58_01AB4",

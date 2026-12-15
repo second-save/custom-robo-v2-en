@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「やあ、　ボクはシンイチ。$R　このコテージのガイドだよ。$W$P「キミの名まえは$R　$A00君だったよね。$R　話はきいてるよ、　よろしくね。$W$P「ここのルールは$R　“パーツとりあげバトル”　だよ。$W$P「ここでは、　どのロボもパーツも$R　１回ずつしか使うことができないんだ。$W$P「だから、　勝ちすすむたびに、$R　使えるロボやパーツが$R　どんどんへっていくんだよ。$W$P「ただし、$R　$A00君が負けたバトルで$R　使ってたパーツはへらないよ。$W$P「勝ったときに使ってた$R　ロボやパーツだけが$R　そのあと使えなくなるんだ。$W$P「ただし、　レッグだけは例外〔れいがい〕で、$R　おなじものが何回でも使えるよ。$W$P「レッグは、　ほかのパーツとちがって$R　しゅるいが少ないからね。$W$P「この　“パーツとりあげバトル”　は、$R　激闘編のきほんともいえる$R　ルールなんだ。$W$P「このルールだと、$R　いろんなロボやパーツを$R　使いこなさなきゃならないから、$W$P「カスタムロボ・バトルをマスターするのに$R　もってこいなんだよ。$W$P「これからもどんどん出てくるから、$R　がんばってなれてね。$W$P「・・・もう１回説明する？」$W$D",
-  "en": "$F00Shinichi: \"Hi, I'm Shinichi. I'm the$Rguide for this cottage.$W$P\"You're $A00,$Rright? I've heard all about$Ryou. Nice to meet you!$W$P\"The rule here is 'Parts Forfeit$RBattle.'$W$P\"Here, you can only use each$RRobo and each part one time.$W$P\"So the more you win, the fewer$RRobos and parts you'll have left$Rto use.$W$P\"But when you lose a battle,$R$A00, you keep the parts$Ryou were using.$W$P\"Only the Robo and parts you$Rwin with become unusable$Rafterward.$W$P\"Legs are the one exception.$RYou can use the same ones as$Rmany times as you like.$W$P\"That's because there are fewer$Rkinds of Legs than other parts.$W$P\"This 'Parts Forfeit Battle' is the$Rbasic rule of The Grand Battle,$Ryou could say.$W$P\"It makes you master all sorts of$RRobos and parts.$W$P\"So it's the perfect way to get$Rreally good at Custom Robo$Rbattles!$W$P\"You'll be seeing it a lot from$Rnow on, so do your best to get$Rused to it.$W$P\"...Should I explain that again?\"$W$D"
+  "en": "$F00Shinichi: \"Hi, I'm Shinichi. I'm the$Rguide for this Cottage.$W$P\"You're $A00,$Rright? I've heard all about$Ryou. Nice to meet you!$W$P\"The rule here is 'Parts Forfeit$RBattle.'$W$P\"Here, you can only use each$RRobo and each part one time.$W$P\"So the more you win, the fewer$RRobos and parts you'll have left$Rto use.$W$P\"But when you lose a battle,$R$A00, you keep the parts$Ryou were using.$W$P\"Only the Robo and parts you$Rwin with become unusable$Rafterward.$W$P\"Legs are the one exception.$RYou can use the same ones as$Rmany times as you like.$W$P\"That's because there are fewer$Rkinds of Legs than other parts.$W$P\"This 'Parts Forfeit Battle' is the$Rbasic rule of The Grand Battle,$Ryou could say.$W$P\"It makes you master all sorts of$RRobos and parts.$W$P\"So it's the perfect way to get$Rreally good at Custom Robo$Rbattles!$W$P\"You'll be seeing it a lot from$Rnow on, so do your best to get$Rused to it.$W$P\"...Should I explain that again?\"$W$D"
  },
  {
   "id": "ch45_007BD",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「じゅんびがよければ$R　デッキの前に立つのだー！」$W",
-  "en": "$F00Fukashi: \"If thou art ready, step$Rup to the deck!\"$W"
+  "en": "$F00Fukashi: \"When you are ready,$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch45_01171",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F04「おお、　$A00よ、$R　ゴライアス基地では$R　チョイとばかりせわになったのだ。$W$P$F01「そのはたらきをみとめ、$R　ほうびとしてオレさまが$R　ちょくせつあいてしてやるのだ。$W$P$F03「ガハハ、　ありがたいだろう。$W$R$F01　さあ、　えんりょせずに$R　『はい』　といえ！」$W$D",
-  "en": "$F01Fukashi: \"Uooooryaaaah!!$W$RThe King of Commanders, the$Rmighty Fukashi, has arrived!!$V90$W$P$F04\"Ahh, $A00! Thou wert of$Rsome small service to me at the$RGoliath base.$W$P$F01\"In recognition of thy deeds, I$Rshall reward thee by facing thee$Rin person!$W$P$F03\"Gahaha! Art thou not honored?$W$R$F01Come, don't hold back--say$R'Yes'!\"$W$D"
+  "en": "$F01Fukashi: \"Uooooryaaaah!!$W$RThe King of Commanders, the$Rmighty Fukashi, has arrived!!$V90$W$P$F04\"Ahh, $A00! You were of$Rsome small service to me at the$RGoliath base.$W$P$F01\"In recognition of your deeds, I$Rshall reward you by facing you$Rin person!$W$P$F03\"Gahaha! Are you not honored?$W$R$F01Come, don't hold back--say$R'Yes'!\"$W$D"
  },
  {
   "id": "ch45_012EA",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04フカシ「おっと、　そうそう、$R　かんだいなるフカシさまが、$R　ありがたいアドバイスをしてやるのだ。$W$P$F00「さいしょに説明したとおり、$R　ここのルールは$R　“パーツとりあげバトル”　なのだ。$W$P「このあと、　ちゃんと$R　カスタマイズがめんを$R　ひらいてみるのだぞ。$W$P「さっきのバトルで$R　勝ったときに使っていたロボとパーツは、$W$P「名前のところがくらくなって、$R　使えなくなっているのだ。$W$P$F03「これからは、　とくいなカスタマイズを$R　ふやしていかないと$R　勝ちすすめないのだ、　ふふふ。$W$P$F04「レッグは例外だかんね。$W$R　レッグだけは、　つぎもおなじものが$R　使えるのだ。$W$P$F00「それでは$S09・・・$S99$W$R$F01　よっしゃあぁぁ、　達人のバトルに$R　おそれいるがいいのだあぁぁっ！」$V40　$W",
-  "en": "$F04Fukashi: \"Ah, yes, yes! The$Rgenerous Fukashi shall grant$Rthee some precious advice!$W$P$F00\"As explained at the start, the$Rrule here is 'Parts Forfeit Battle.'$W$P\"After this, be sure to open up$Rthy customize screen and look.$W$P\"The Robo and parts thou hadst$Rwhen thou won the last battle...$W$P\"Their names shall be dark, for$Rthey can be used no more!$W$P$F03\"Thou must learn to master$Rmore customizations, or thou$Rshalt not advance! Heh-heh-heh!$W$P$F04\"Legs are the exception, y'know.$W$RThe same Legs may be used$Ragain next time.$W$P$F00\"And now$S09...$S99$W$R$F01Yeeeaaaah! Tremble before the$Rbattling of a true master!\"$V40$W"
+  "en": "$F04Fukashi: \"Ah, yes, yes! The$Rgenerous Fukashi shall grant$Ryou some precious advice!$W$P$F00\"As explained at the start, the$Rrule here is 'Parts Forfeit Battle.'$W$P\"After this, be sure to open up$Ryour customize screen and look.$W$P\"The Robo and parts you used$Rto win the last battle...$W$P\"Their names will be dark, for$Rthey can be used no more!$W$P$F03\"You must learn to master$Rmore customizations, or you$Rshall not advance! Heh-heh-heh!$W$P$F04\"Legs are the exception, y'know.$W$RThe same Legs may be used$Ragain next time.$W$P$F00\"And now$S09...$S99$W$R$F01Yeeeaaaah! Tremble before the$Rbattling of a true master!\"$V40$W"
  },
  {
   "id": "ch45_015A9",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「ガハハハハーッ。$W$R$F01　まだまだこのフカシさまと$R　戦えるうつわじゃなかったようだな！」$W",
-  "en": "$F03Fukashi: \"Gahahahaha!$W$R$F01It seems thou art not yet worthy$Rof battling the mighty Fukashi!\"$W"
+  "en": "$F03Fukashi: \"Gahahahaha!$W$R$F01It seems you are not yet worthy$Rof battling the mighty Fukashi!\"$W"
  },
  {
   "id": "ch45_01612",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「$S09む$S99・む$S09む・・・$S99、$W$R$F01　うむ！　おみごとなのだ！$W$P$F03「ほうびとして、　オマエを$R　オレさまのえいえんのライバルに$R　にんていしてやるのだ！$W$P「$S09・・・$S99えっ？$W$R$F04　ホログラムのオレさまからも$R　同じことをいわれた？$W$P$F03「くぅ〜、　このフカシさまから$R　２回もライバルにんていされるとは$R　かほう者よのぉ！$W$P$F00「では、　さらばなのだ、$R　わがライバルよ！」$W",
-  "en": "$F02Fukashi: \"$S09Hm$S99-h$S09mmm...$S99$W$R$F01Yes! Splendidly done!$W$P$F03\"As thy reward, I hereby name$Rthee my eternal rival!$W$P\"$S09...$S99Eh?$W$R$F04My hologram told thee the very$Rsame thing?$W$P$F03\"Ohhh! To be named a rival$Rtwice by the mighty Fukashi!$RWhat a lucky soul thou art!$W$P$F00\"And now, farewell, my rival!\"$W"
+  "en": "$F02Fukashi: \"$S09Hm$S99-h$S09mmm...$S99$W$R$F01Yes! Splendidly done!$W$P$F03\"As your reward, I hereby name$Ryou my eternal rival!$W$P\"$S09...$S99Eh?$W$R$F04My hologram told you the very$Rsame thing?$W$P$F03\"Ohhh! To be named a rival$Rtwice by the mighty Fukashi!$RWhat a lucky soul you are!$W$P$F00\"And now, farewell, my rival!\"$W"
  },
  {
   "id": "ch45_017BB",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「やあ、　ボクはシンイチ。$R　このコテージのガイドだよ。$W$P「キミの名まえは$R　$A00君だったよね。$R　話はきいてるよ、　よろしくね。$W$P「ここのルールは$R　“パーツとりあげバトル”　だよ。$W$P「ここでは、　どのロボもパーツも$R　１回ずつしか使うことができないんだ。$W$P「だから、　勝ちすすむたびに、$R　使えるロボやパーツが$R　どんどんへっていくんだよ。$W$P「ただし、$R　$A00君が負けたバトルで$R　使ってたパーツはへらないよ。$W$P「勝ったときに使ってた$R　ロボやパーツだけが$R　そのあと使えなくなるんだ。$W$P「ただし、　レッグだけは例外〔れいがい〕で、$R　おなじものが何回でも使えるよ。$W$P「レッグは、　ほかのパーツとちがって$R　しゅるいが少ないからね。$W$P「この　“パーツとりあげバトル”　は、$R　激闘編のきほんともいえる$R　ルールなんだ。$W$P「このルールだと、$R　いろんなロボやパーツを$R　使いこなさなきゃならないから、$W$P「カスタムロボ・バトルをマスターするのに$R　もってこいなんだよ。$W$P「これからもどんどん出てくるから、$R　がんばってなれてね。$W$P「・・・もう１回説明する？」$W",
-  "en": "$F00Shinichi: \"Hi, I'm Shinichi. I'm the$Rguide for this cottage.$W$P\"You're $A00,$Rright? I've heard all about$Ryou. Nice to meet you!$W$P\"The rule here is 'Parts Forfeit$RBattle.'$W$P\"Here, you can only use each$RRobo and each part one time.$W$P\"So the more you win, the fewer$RRobos and parts you'll have left$Rto use.$W$P\"But when you lose a battle,$R$A00, you keep the parts$Ryou were using.$W$P\"Only the Robo and parts you$Rwin with become unusable$Rafterward.$W$P\"Legs are the one exception.$RYou can use the same ones as$Rmany times as you like.$W$P\"That's because there are fewer$Rkinds of Legs than other parts.$W$P\"This 'Parts Forfeit Battle' is the$Rbasic rule of The Grand Battle,$Ryou could say.$W$P\"It makes you master all sorts of$RRobos and parts.$W$P\"So it's the perfect way to get$Rreally good at Custom Robo$Rbattles!$W$P\"You'll be seeing it a lot from$Rnow on, so do your best to get$Rused to it.$W$P\"...Should I explain that again?\"$W"
+  "en": "$F00Shinichi: \"Hi, I'm Shinichi. I'm the$Rguide for this Cottage.$W$P\"You're $A00,$Rright? I've heard all about$Ryou. Nice to meet you!$W$P\"The rule here is 'Parts Forfeit$RBattle.'$W$P\"Here, you can only use each$RRobo and each part one time.$W$P\"So the more you win, the fewer$RRobos and parts you'll have left$Rto use.$W$P\"But when you lose a battle,$R$A00, you keep the parts$Ryou were using.$W$P\"Only the Robo and parts you$Rwin with become unusable$Rafterward.$W$P\"Legs are the one exception.$RYou can use the same ones as$Rmany times as you like.$W$P\"That's because there are fewer$Rkinds of Legs than other parts.$W$P\"This 'Parts Forfeit Battle' is the$Rbasic rule of The Grand Battle,$Ryou could say.$W$P\"It makes you master all sorts of$RRobos and parts.$W$P\"So it's the perfect way to get$Rreally good at Custom Robo$Rbattles!$W$P\"You'll be seeing it a lot from$Rnow on, so do your best to get$Rused to it.$W$P\"...Should I explain that again?\"$W"
  },
  {
   "id": "ch45_02222",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F04「おお、　$A00よ、$R　ゴライアス基地では$R　チョイとばかりせわになったのだ。$W$P$F01「そのはたらきをみとめ、$R　ほうびとしてオレさまが$R　ちょくせつあいてしてやるのだ。$W$P$F03「ガハハ、　ありがたいだろう。$W$R$F01　さあ、　えんりょせずに$R　『はい』　といえ！」$W",
-  "en": "$F01Fukashi: \"Uooooryaaaah!!$W$RThe King of Commanders, the$Rmighty Fukashi, has arrived!!$V90$W$P$F04\"Ahh, $A00! Thou wert of$Rsome small service to me at the$RGoliath base.$W$P$F01\"In recognition of thy deeds, I$Rshall reward thee by facing thee$Rin person!$W$P$F03\"Gahaha! Art thou not honored?$W$R$F01Come, don't hold back--say$R'Yes'!\"$W"
+  "en": "$F01Fukashi: \"Uooooryaaaah!!$W$RThe King of Commanders, the$Rmighty Fukashi, has arrived!!$V90$W$P$F04\"Ahh, $A00! You were of$Rsome small service to me at the$RGoliath base.$W$P$F01\"In recognition of your deeds, I$Rshall reward you by facing you$Rin person!$W$P$F03\"Gahaha! Are you not honored?$W$R$F01Come, don't hold back--say$R'Yes'!\"$W"
  },
  {
   "id": "ch45_02993",

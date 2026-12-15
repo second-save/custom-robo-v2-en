@@ -1298,7 +1298,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「いったい、$R　どんなことを・・・？」$W",
-  "en": "$F05Taihei: \"What in the world did$Rhe...?\"$W"
+  "en": "$F05Taihei: \"Just what kind of test$Ris it...?\"$W"
  },
  {
   "id": "ch16_01119",
@@ -2091,7 +2091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「うむ、　大したものだ。$W$R　このみじかい間に$R　ここまでウデを上げたか！$W$P「メタルベアーとレイフォールガンの$R　データはオレからのプレゼントだ。$W$R　気がむいたら使ってやってくれ。$W$P「メタルベアーの説明を$R　かんたんにしておいてやろう。$W$P「これはメタルグラップラー型といって$R　移動はおそいが$R　そのかわり防御力の高いロボだ。$W$P「ダウンもしにくいので$R　あいての攻撃に対して$R　反撃〔はんげき〕がしやすいぞ。$W$P「さらに、$R　ほかのタイプのロボにはない$R　長所がひとつある。$W$P「そうびした武器の攻撃力が$R　少しずつアップする。$R　ガン、　ボム、　ポッドすべてだ。$W$P「・・・もういちど説明してやろうか？」$W$D",
-  "en": "$F00Jiro: \"Well, well. Not bad at all.$W$RYou've come this$Rfar in no time flat!$W$P\"The data for Metal Bear$Rand the Rayfall Gun is my$Rpresent to you.$W$P\"Use 'em if you feel like it.$W$P\"Lemme give you a quick$Rrundown on Metal Bear.$W$P\"It's a Metal Grappler type. It$Rmoves slow, but it makes up for$Rit with high defense.$W$P\"It's hard to knock Down, too, so$Rit's easy to hit back when you're$Rattacked.$W$P\"And it's got one strong point$Rthat no other type of Robo has.$W$P\"Its equipped weapons all get a$Rsmall power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W$D"
+  "en": "$F00Jiro: \"Well, well. Not bad at all.$W$RYou've come this$Rfar in no time flat!$W$P\"The data for Metal Bear$Rand the Rayfall Gun is my$Rpresent to you.$W$P\"Use 'em if you feel like it.$W$P\"Lemme give you a quick$Rrundown on Metal Bear.$W$P\"It's a Metal Grappler type. It$Rmoves slow, but it makes up for$Rit with high defense.$W$P\"It's hard to knock down, too, so$Rit's easy to hit back when you're$Rattacked.$W$P\"And it's got one strong point$Rthat no other type of Robo has.$W$P\"Its equipped weapons all get a$Rsmall power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W$D"
  },
  {
   "id": "ch16_02A7A",
@@ -2104,7 +2104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「メタルグラップラー型は$R　移動はおそいが$R　そのかわり防御力の高いロボだ。$W$P「ダウンもしにくいので$R　あいての攻撃に対して$R　反撃〔はんげき〕がしやすいぞ。$W$P「さらに、$R　ほかのタイプのロボにはない$R　長所がひとつある。$W$P「そうびした武器の攻撃力が$R　少しずつアップする。$R　ガン、　ボム、　ポッドすべてだ。$W$P「・・・もういちど説明してやろうか？」$W$D",
-  "en": "$F00Jiro: \"Metal Grappler types$Rmove slow, but they make up for$Rit with high defense.$W$P\"They're hard to knock Down,$Rtoo, so it's easy to hit back$Rwhen you're attacked.$W$P\"And they've got one$Rstrong point that no$Rother type of Robo has.$W$P\"Their equipped weapons all get$Ra small power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W$D"
+  "en": "$F00Jiro: \"Metal Grappler types$Rmove slow, but they make up for$Rit with high defense.$W$P\"They're hard to knock down,$Rtoo, so it's easy to hit back$Rwhen you're attacked.$W$P\"And they've got one$Rstrong point that no$Rother type of Robo has.$W$P\"Their equipped weapons all get$Ra small power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W$D"
  },
  {
   "id": "ch16_02BEF",
@@ -3482,7 +3482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「うむ、　大したものだ。$W$R　このみじかい間に$R　ここまでウデを上げたか！$W$P「メタルベアーとレイフォールガンの$R　データはオレからのプレゼントだ。$W$R　気がむいたら使ってやってくれ。$W$P「メタルベアーの説明を$R　かんたんにしておいてやろう。$W$P「これはメタルグラップラー型といって$R　移動はおそいが$R　そのかわり防御力の高いロボだ。$W$P「ダウンもしにくいので$R　あいての攻撃に対して$R　反撃〔はんげき〕がしやすいぞ。$W$P「さらに、$R　ほかのタイプのロボにはない$R　長所がひとつある。$W$P「そうびした武器の攻撃力が$R　少しずつアップする。$R　ガン、　ボム、　ポッドすべてだ。$W$P「・・・もういちど説明してやろうか？」$W",
-  "en": "$F00Jiro: \"Well, well. Not bad at all.$W$RYou've come this$Rfar in no time flat!$W$P\"The data for Metal Bear$Rand the Rayfall Gun is my$Rpresent to you.$W$P\"Use 'em if you feel like it.$W$P\"Lemme give you a quick$Rrundown on Metal Bear.$W$P\"It's a Metal Grappler type. It$Rmoves slow, but it makes up for$Rit with high defense.$W$P\"It's hard to knock Down, too, so$Rit's easy to hit back when you're$Rattacked.$W$P\"And it's got one strong point$Rthat no other type of Robo has.$W$P\"Its equipped weapons all get a$Rsmall power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W"
+  "en": "$F00Jiro: \"Well, well. Not bad at all.$W$RYou've come this$Rfar in no time flat!$W$P\"The data for Metal Bear$Rand the Rayfall Gun is my$Rpresent to you.$W$P\"Use 'em if you feel like it.$W$P\"Lemme give you a quick$Rrundown on Metal Bear.$W$P\"It's a Metal Grappler type. It$Rmoves slow, but it makes up for$Rit with high defense.$W$P\"It's hard to knock down, too, so$Rit's easy to hit back when you're$Rattacked.$W$P\"And it's got one strong point$Rthat no other type of Robo has.$W$P\"Its equipped weapons all get a$Rsmall power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W"
  },
  {
   "id": "ch16_05AFB",
@@ -3495,7 +3495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「メタルグラップラー型は$R　移動はおそいが$R　そのかわり防御力の高いロボだ。$W$P「ダウンもしにくいので$R　あいての攻撃に対して$R　反撃〔はんげき〕がしやすいぞ。$W$P「さらに、$R　ほかのタイプのロボにはない$R　長所がひとつある。$W$P「そうびした武器の攻撃力が$R　少しずつアップする。$R　ガン、　ボム、　ポッドすべてだ。$W$P「・・・もういちど説明してやろうか？」$W",
-  "en": "$F00Jiro: \"Metal Grappler types$Rmove slow, but they make up for$Rit with high defense.$W$P\"They're hard to knock Down,$Rtoo, so it's easy to hit back$Rwhen you're attacked.$W$P\"And they've got one$Rstrong point that no$Rother type of Robo has.$W$P\"Their equipped weapons all get$Ra small power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W"
+  "en": "$F00Jiro: \"Metal Grappler types$Rmove slow, but they make up for$Rit with high defense.$W$P\"They're hard to knock down,$Rtoo, so it's easy to hit back$Rwhen you're attacked.$W$P\"And they've got one$Rstrong point that no$Rother type of Robo has.$W$P\"Their equipped weapons all get$Ra small power boost. Gun, Bomb,$Rand Pod alike.$W$P\"...Want me to explain it again?\"$W"
  },
  {
   "id": "ch16_05C6E",

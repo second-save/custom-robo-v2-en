@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W$D",
-  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W$D"
+  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this Cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W$D"
  },
  {
   "id": "ch48_0061E",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W$D",
-  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An $C04old bird$C07 like me flying a$R$C04Hawk$C07... Get it?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W$D"
+  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"What's an old $C04buzzard$C07 like me$Rdoing with a $C04Hawk$C07, eh?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W$D"
  },
  {
   "id": "ch48_00F75",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「あまい、　あますぎる！$W$R　まるでココアにさとう３ばいだ！」$W",
-  "en": "$F00Boy: \"Too soft!$RYou're way too soft!$W$P\"Sweeter than cocoa with triple$Rsugar!\"$W"
+  "en": "$F00Boy: \"Soft!$RYou're way too soft!$W$P\"Like a marshmallow in cocoa$Rwith triple sugar!\"$W"
  },
  {
   "id": "ch48_01200",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W",
-  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W"
+  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this Cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W"
  },
  {
   "id": "ch48_018D3",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W",
-  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An $C04old bird$C07 like me flying a$R$C04Hawk$C07... Get it?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W"
+  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"What's an old $C04buzzard$C07 like me$Rdoing with a $C04Hawk$C07, eh?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W"
  },
  {
   "id": "ch48_01D8C",

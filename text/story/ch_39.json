@@ -283,7 +283,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04シンイチ「いっけない。$R　わすれるところだったよ。$W$P$F00「そうなんだ。$R　２ｏｎ２は４人そろってなくても$R　楽しむことができるのさ。$W$P「$C06メンバーが２人のときは$R　『１Ｐｖｓ２Ｐ』$C07　をえらんでね。$W$P「このばあい、　どっちも１人で$R　２体のロボを使って戦うんだ」$W",
-  "en": "$F04Shinichi: \"Oh, shoot. I almost$Rforgot about that!$W$P$F00\"That's right. You can still enjoy$R2on2 even without a full group$Rof four.$W$P\"$C06If you have 2 players, choose$R'1P vs 2P'$C07.$W$P\"In that case, each player fights$Rsolo, using two Robos apiece.\"$W"
+  "en": "$F04Shinichi: \"Oh, shoot. I almost$Rforgot about that!$W$P$F00\"That's right. You can still enjoy$R2-on-2 even without a full group$Rof four.$W$P\"$C06If you have 2 players, choose$R'1P vs 2P'$C07.$W$P\"In that case, each player fights$Rsolo, using two Robos apiece.\"$W"
  },
  {
   "id": "ch39_00DB0",
@@ -413,7 +413,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「アタシはきき役のカリン。$W$R　元気じるしのコマンダーむすめよ。$R　よろしく。$W$P$F04「シンちゃん、　さっそくだけど$R　“２ｏｎ２”　ってどうよむの？」$W",
-  "en": "$F00Karin: \"I'm Karin, and I'll be$Rasking the questions!$W$P\"The Commander girl with pep to$Rspare. Nice to meet you!$W$P$F04\"So, Shin, right off the bat: how$Rdo you say '2on2'?\"$W"
+  "en": "$F00Karin: \"I'm Karin, and I'll be$Rasking the questions!$W$P\"The Commander girl with pep to$Rspare. Nice to meet you!$W$P$F04\"So, Shin, right off the bat: how$Rdo you say '2-on-2'?\"$W"
  },
  {
   "id": "ch39_0138C",
@@ -686,7 +686,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「あ、　そうだ、　シンちゃん！$W$P「さっき、　２ｏｎ２が$R　２人や３人でもあそべるとか$R　いってなかった？」$W",
-  "en": "$F00Karin: \"Oh, that's right, Shin!$W$P\"Didn't you say before that you$Rcan play 2on2 with two or three$Rpeople?\"$W"
+  "en": "$F00Karin: \"Oh, that's right, Shin!$W$P\"Didn't you say before$Rthat you can play 2-on-2$Rwith two or three people?\"$W"
  },
  {
   "id": "ch39_01AEF",
@@ -764,7 +764,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「へえ〜、　それってうまく使えば$R　ピンチをチャンスにかえることが$R　できるかもしれないね」$W",
-  "en": "$F00Karin: \"Wow! Use that right and$Ryou might turn a pinch into a$Rchance!\"$W"
+  "en": "$F00Karin: \"Wow! Use that right, and$Ryou might turn things around$Rjust when you're in trouble!\"$W"
  },
  {
   "id": "ch39_01D77",

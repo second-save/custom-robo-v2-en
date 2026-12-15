@@ -20,7 +20,7 @@
   "ov04_internal_symbol": 1,
   "ov04_sfx_bgm_or_printf": 12,
   "ov04_sfx_or_demo_key": 34,
-  "ov04_table_internal_key": 1746,
+  "ov04_table_internal_key": 1747,
   "ov05_sfx_or_demo_key": 2,
   "ov06_debug_printf": 9,
   "ov06_internal_symbol": 3,
@@ -45,7 +45,7 @@
   "ov12_table_internal_key": 1,
   "story_pool": 8737
  },
- "total": 13413,
+ "total": 13414,
  "entries": {
   "battle_keys": [
    {
@@ -5247,6 +5247,10 @@
    {
     "ram_addr": "0x80178C84",
     "jp": "SE予約がオーバーしました."
+   },
+   {
+    "ram_addr": "0x80178E2C",
+    "jp": "なし"
    },
    {
     "ram_addr": "0x80179070",

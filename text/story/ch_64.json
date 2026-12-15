@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、　$A00、$R　おうえんしてるぜ！$W$P「えっ、　オレたち？$W$R　オマエや３兄弟のあつまってる地区で$R　さんかしようなんざ思わんぜ。$W$P「今回はハナッからあきらめて、$R　おうえんに回らせてもらうよ、$R　うしゃしゃ」$W",
-  "en": "$F00Genta: \"Yo, $A00! We're$Rrootin' for ya!$W$P\"Huh? Us?$W$P\"No way I'm enterin' in the same$Rdistrict as you and those three$Rbrothers!$W$P\"This time I gave up from the$Rget-go. I'm just here to cheer!$RHyuk hyuk!\"$W"
+  "en": "$F00Genta: \"Yo, $A00! We're$Rrootin' for ya!$W$P\"Huh? Us?$W$P\"No way I'm enterin' in the same$Rdistrict as you and those three$Rbrothers!$W$P\"This time I gave up from the$Rget-go. I'm just here to cheer!$RNyaha!\"$W"
  },
  {
   "id": "ch64_00861",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
-  "en": "Attendant: \"Round two is next.$RPlease proceed to deck No. 4.\"$W"
+  "en": "Attendant: \"Round 2 is next.$RPlease proceed to Deck 4.\"$W"
  },
  {
   "id": "ch64_02134",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは準々決勝です。$R　３番のデッキにすすんでください」$W",
-  "en": "Attendant: \"The quarterfinals are$Rnext. Please go to deck No. 3.\"$W"
+  "en": "Attendant: \"The quarterfinal is$Rnext. Please proceed to Deck 3.\"$W"
  },
  {
   "id": "ch64_021FD",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは準決勝です。$R　２番のデッキにすすんでください」$W",
-  "en": "Attendant: \"The semifinals are$Rnext. Please go to deck No. 2.\"$W"
+  "en": "Attendant: \"The semifinal is next.$RPlease proceed to Deck 2.\"$W"
  },
  {
   "id": "ch64_022C7",
@@ -1340,7 +1340,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ピータロウ「ヒヨコグッズは$R　プレゼントするよ。$R　よかったら使ってみてくれ。$W$P「そのそうびでどれだけ戦えるか、$R　チャレンジしてみるのもおもしろいぜ。$W$P「弱いのはたしかだけど、$R　うまく使えば、　まったくダメなそうびと$R　いうわけでもないからね。$W$P「じゃ、　がんばれよな。$W$R　オレもいつかヒヨコいがいの$R　そうびをそろえて戦うぜ！」$W",
-  "en": "Pitaro: \"The Chick Gear is yours.$RGive it a try if you like.$W$P\"It could be fun to$Rchallenge yourself and$Rsee how far it'll take you.$W$P\"It's weak, no doubt. But in the$Rright hands, it's not completely$Ruseless.$W$P\"Well, good luck!$W$P\"One day I'll get some gear that$Risn't Chicks, and fight with that!\"$W"
+  "en": "Pitaro: \"The Chick Gear is yours.$RGive it a try if you like.$W$P\"It could be fun to$Rchallenge yourself and$Rsee how far it'll take you.$W$P\"It's weak, no doubt. But in the$Rright hands, it's not completely$Ruseless.$W$P\"Well, good luck!$W$P\"One day I'll get some gear$Rbesides this Chick stuff, and$Rfight with that!\"$W"
  },
  {
   "id": "ch64_03609",

@@ -248,7 +248,8 @@ def _build_ov_table_ranges(rom: bytes, ovs: list[crv2_rom.OverlayInfo], arena_na
         v = struct.unpack_from(">I", rom, o)[0]
         if ov4.data_start <= v < 0x8017FB40:
             internal_addrs[4].add(v)
-    internal_addrs[4].update({0x80179748, 0x80179750, 0x8017ECDC})
+    # 0x80178E2C: "no portrait" key compared by FUN_8014210c; translating it keeps the last speaker's face on screen
+    internal_addrs[4].update({0x80178E2C, 0x80179748, 0x80179750, 0x8017ECDC})
 
     # ov6 internal projectile/3D/anim keys
     ov6 = ovs[6]

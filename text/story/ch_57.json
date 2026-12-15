@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ワシのじゅんばんはまだだぞ」$W",
-  "en": "$F00Prof. Kusama: \"It's not my turn$Rjust yet!\"$W"
+  "en": "$F00Professor: \"It's not my turn$Rjust yet!\"$W"
  },
  {
   "id": "ch57_00BE6",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
+  "en": "$F05Professor: \"When you're ready,$Rstep up to the deck, eh?\"$W"
  },
  {
   "id": "ch57_00C1F",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W$D",
-  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W$D"
+  "en": "$F00Professor: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W$D"
  },
  {
   "id": "ch57_00CEE",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ワシ型ロボに勝てないのなら$R　スズメ型ロボでも出そうかの、　ムハハ」$W",
-  "en": "$F00Prof. Kusama: \"If you can't beat$Rmy eagle Robo, shall I bring out$Ra sparrow instead? Muhaha!\"$W"
+  "en": "$F00Professor: \"If you can't beat$Rmy hawk Robo, shall I bring out$Ra sparrow instead? Muhaha!\"$W"
  },
  {
   "id": "ch57_00D9C",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02博士「こう見えてもわかいころは$R　大型のうちゅうかいはつ用ロボを$R　そうさしてたこともあるのだが・・・。$W$P$F00「カスタムロボはかってがちがうわ、$R　ムハハ」$W",
-  "en": "$F02Prof. Kusama: \"Back in my day,$Ryou know, I used to pilot giant$Rrobots for space development...$W$P$F00\"But a Custom Robo is a whole$Rdifferent beast! Muhaha!\"$W"
+  "en": "$F02Professor: \"Back in my day,$Ryou know, I used to pilot giant$Rrobots for space development...$W$P$F00\"But a Custom Robo is a whole$Rdifferent beast! Muhaha!\"$W"
  },
  {
   "id": "ch57_00E48",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「これからも気をぬくことなく$R　がんばるのじゃぞ！」$W",
-  "en": "$F00Prof. Kusama: \"Keep$Rat it, my boy, and don't$Ryou go slacking off!\"$W"
+  "en": "$F00Professor: \"Keep at it, my boy,$Rand don't you go slacking off!\"$W"
  },
  {
   "id": "ch57_00E94",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「タイヘイ君、　元気にしてる？$W$R　たべすぎたりしてない？　ウフフ」$W",
-  "en": "Girl: \"Are you doing well, Taihei?$W$RNot overeating, I hope? Heehee!\"$W"
+  "en": "Girl: \"How's Taihei doing?$W$RNot overeating, I hope? Heehee!\"$W"
  },
  {
   "id": "ch57_0236B",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W",
-  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W"
+  "en": "$F00Professor: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W"
  },
  {
   "id": "ch57_02B22",

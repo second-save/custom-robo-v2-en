@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
-  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
+  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this Fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this Fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
  },
  {
   "id": "ch44_00618",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
-  "en": "$F00Genta: \"The rule in this fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
+  "en": "$F00Genta: \"The rule in this Fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
  },
  {
   "id": "ch44_00785",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
-  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
+  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this Fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this Fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
  },
  {
   "id": "ch44_0215F",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
-  "en": "$F00Genta: \"The rule in this fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
+  "en": "$F00Genta: \"The rule in this Fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
  },
  {
   "id": "ch44_022CA",

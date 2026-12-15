@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「ハーイ、　$A00、$R　また会いマシタネ！$R　ボクがこのフォートのガイドネ！$W$P「ここのルールは$R　“ノンリミット・バトル”　デース！$W$P$F01「思いっきり戦うがいいネ！$R　それじゃ、　さっそく行くネ！」$W",
-  "en": "$F00Jake: \"Hiii, $A00! We$Rmeet again! I am the guide for$Rthis fort, okay!$W$P\"The rule here is 'No-Limit$RBattle'!$W$P$F01\"You go all out, okay? Alrighty$Rthen, let's go!\"$W"
+  "en": "$F00Jake: \"Hiii, $A00! We$Rmeet again! I am the guide for$Rthis Fort, okay!$W$P\"The rule here is 'No-Limit$RBattle'!$W$P$F01\"You go all out, okay? Alrighty$Rthen, let's go!\"$W"
  },
  {
   "id": "ch50_004B9",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「あまい、　あますぎる！$R　まるでココアにさとう３ばいだ！」$W",
-  "en": "$F00Boy: \"Too soft! You're way too$Rsoft! Sweeter than cocoa with$Rtriple sugar!\"$W"
+  "en": "$F00Boy: \"Soft! You're way too soft!$RLike a marshmallow in cocoa$Rwith triple sugar!\"$W"
  },
  {
   "id": "ch50_00B76",

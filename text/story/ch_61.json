@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「じゅんびがよければ$R　デッキの前に立つのだー！」$W",
-  "en": "$F00Fukashi: \"If thou art ready, step$Rup to the deck!\"$W"
+  "en": "$F00Fukashi: \"When you are ready,$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch61_0157E",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「うおりゃあぁぁ！！$R　どっせぇぇぇい！！$V60　$W$P$F03「かがやくうちゅうの$R　スーパー・コマンダハァァァー・$R　フカシさまの登場なのだーっ！！$W$P$F01「今回もオレさまがあいてしてやるのだ！$W$R　さあ、　えんりょせずに　『はい』　といえ！」$W$D",
-  "en": "$F01Fukashi: \"Hyaaaaah!!$RHeave-HOOO!!$V60$W$P$F03\"Super Commandaaaaar of the$Rglittering cosmos! Lord Fukashi$Rhas arrived!!$W$P$F01\"The mighty Fukashi shall take$Ryou on once more!$W$RDon't hold back, just say 'Yes'!\"$W$D"
+  "en": "$F01Fukashi: \"Hyaaaaah!!$RHeave-HOOO!!$V60$W$P$F03\"Super Commandaaaaar of$Rthe glittering cosmos! The$Rmighty Fukashi has arrived!!$W$P$F01\"The mighty Fukashi shall take$Ryou on once more!$W$RDon't hold back, just say 'Yes'!\"$W$D"
  },
  {
   "id": "ch61_0167D",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「うおりゃあぁぁ！！$R　どっせぇぇぇい！！$V60　$W$P$F03「かがやくうちゅうの$R　スーパー・コマンダハァァァー・$R　フカシさまの登場なのだーっ！！$W$P$F01「今回もオレさまがあいてしてやるのだ！$W$R　さあ、　えんりょせずに　『はい』　といえ！」$W",
-  "en": "$F01Fukashi: \"Hyaaaaah!!$RHeave-HOOO!!$V60$W$P$F03\"Super Commandaaaaar of the$Rglittering cosmos! Lord Fukashi$Rhas arrived!!$W$P$F01\"The mighty Fukashi shall take$Ryou on once more!$W$RDon't hold back, just say 'Yes'!\"$W"
+  "en": "$F01Fukashi: \"Hyaaaaah!!$RHeave-HOOO!!$V60$W$P$F03\"Super Commandaaaaar of$Rthe glittering cosmos! The$Rmighty Fukashi has arrived!!$W$P$F01\"The mighty Fukashi shall take$Ryou on once more!$W$RDon't hold back, just say 'Yes'!\"$W"
  },
  {
   "id": "ch61_022C4",

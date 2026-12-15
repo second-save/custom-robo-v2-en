@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「はうわうわ〜$S09・・・$S99$W$R$F01　あくびも高貴な$R　フカシさまの登場なのだ！$W$P$F00「４戦もまたされたおかげで、$R　のうみそのニューロンが$R　かつどうていしのいねむりしてたのだ！$W$P$F01「では、　バトルでわっしょい、$R　ディープなダイブで$R　ともにトリップするのだ！」$W$D",
-  "en": "$F03Fukashi: \"Hwaaaahhh$S09...$S99$W$R$F01So noble, even his yawns are$Rregal! Lord Fukashi has arrived!$W$P$F00\"Thanks to you making me wait$Rfour whole matches, my brain's$Rneurons shut down for a nap!$W$P$F01\"Now then! Let us whoop it up in$Rbattle and trip out together on$Rone deep, deep Dive!\"$W$D"
+  "en": "$F03Fukashi: \"Hwaaaahhh$S09...$S99$W$P$F01\"Even his yawns are regal! The$Rmighty Fukashi has arrived!$W$P$F00\"Thanks to you making me wait$Rfour whole matches, my brain's$Rneurons shut down for a nap!$W$P$F01\"Now then! Let us whoop it up$Rin battle and trip out together$Ron one deep, deep Dive!\"$W$D"
  },
  {
   "id": "ch52_00907",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「よう、　$A00。$R　ファッティバイスげんていとは$R　たいへんだな。$W$P$F00「わかってると思うが、$R　ファッティバイス型しか使えないのは、$R　$A00だけだからな。$W$P「あいてをするオレたちは$R　いろいろなロボを出していくぜ。$W$R　そこのところ、　まちがえるなよ。$W$P$F01「さあ、　行くぜ、　じゅんびはいいか？」$W$D",
-  "en": "$F05Genta: \"Yo, $A00! Fatty$RVice only, huh? Tough break, pal.$W$P$F00\"Ya prob'ly know this already,$Rbut $A00's the only one$Rstuck with Fatty Vices.$W$P\"The rest of us get to bring out$Rall kinds of Robos.$W$RDon't go gettin' that mixed up!$W$P$F01\"All right, here I come! Ya$Rready?\"$W$D"
+  "en": "$F05Genta: \"Yo, $A00! Fatty$RVice only, huh? Tough break, pal.$W$P$F00\"Ya prob'ly know this already,$Rbut you're the only one stuck$Rwith Fatty Vices, $A00.$W$P\"The rest of us get to bring out$Rall kinds of Robos.$W$RDon't go gettin' that mixed up!$W$P$F01\"All right, here I come! Ya$Rready?\"$W$D"
  },
  {
   "id": "ch52_00D01",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「はうわうわ〜$S09・・・$S99$W$R$F01　あくびも高貴な$R　フカシさまの登場なのだ！$W$P$F00「４戦もまたされたおかげで、$R　のうみそのニューロンが$R　かつどうていしのいねむりしてたのだ！$W$P$F01「では、　バトルでわっしょい、$R　ディープなダイブで$R　ともにトリップするのだ！」$W",
-  "en": "$F03Fukashi: \"Hwaaaahhh$S09...$S99$W$R$F01So noble, even his yawns are$Rregal! Lord Fukashi has arrived!$W$P$F00\"Thanks to you making me wait$Rfour whole matches, my brain's$Rneurons shut down for a nap!$W$P$F01\"Now then! Let us whoop it up in$Rbattle and trip out together on$Rone deep, deep Dive!\"$W"
+  "en": "$F03Fukashi: \"Hwaaaahhh$S09...$S99$W$P$F01\"Even his yawns are regal! The$Rmighty Fukashi has arrived!$W$P$F00\"Thanks to you making me wait$Rfour whole matches, my brain's$Rneurons shut down for a nap!$W$P$F01\"Now then! Let us whoop it up$Rin battle and trip out together$Ron one deep, deep Dive!\"$W"
  },
  {
   "id": "ch52_01D0A",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「よう、　$A00。$R　ファッティバイスげんていとは$R　たいへんだな。$W$P$F00「わかってると思うが、$R　ファッティバイス型しか使えないのは、$R　$A00だけだからな。$W$P「あいてをするオレたちは$R　いろいろなロボを出していくぜ。$W$R　そこのところ、　まちがえるなよ。$W$P$F01「さあ、　行くぜ、　じゅんびはいいか？」$W",
-  "en": "$F05Genta: \"Yo, $A00! Fatty$RVice only, huh? Tough break, pal.$W$P$F00\"Ya prob'ly know this already,$Rbut $A00's the only one$Rstuck with Fatty Vices.$W$P\"The rest of us get to bring out$Rall kinds of Robos.$W$RDon't go gettin' that mixed up!$W$P$F01\"All right, here I come! Ya$Rready?\"$W"
+  "en": "$F05Genta: \"Yo, $A00! Fatty$RVice only, huh? Tough break, pal.$W$P$F00\"Ya prob'ly know this already,$Rbut you're the only one stuck$Rwith Fatty Vices, $A00.$W$P\"The rest of us get to bring out$Rall kinds of Robos.$W$RDon't go gettin' that mixed up!$W$P$F01\"All right, here I come! Ya$Rready?\"$W"
  },
  {
   "id": "ch52_01E88",

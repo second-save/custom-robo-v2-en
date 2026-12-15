@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「よう、　$A00。$R　おまちしていたぜ、　ふふふ。$W$P「本選に行くつもりなら$R　ここをクリアしてからにしてもらおうか？$W$P「ここにいるのは$R　みなオレがあつめたメンバーさ。$W$P「ちなみに$S09・・・$S99$W$R　ぜんいん違法パーツを使わせてもらう！$W$P「本選出場者の$A00大先生には$R　そのくらいでちょうどいいだろ、$R　ふふふ。$W$P「そして、　バトルのルールは$R　“パーツとりあげバトル”　だ！$W$P「・・・もう１回説明してやろうか？」$W$D",
-  "en": "$F00$B00: \"Hey, $A00.$RI've been waiting for you. Heh$Rheh heh.$W$P\"If you plan on going to the$Rfinals, you'll have to clear this$Rplace first.$W$P\"I gathered every member here$Rmyself.$W$P\"And by the way$S09...$S99$W$Revery one of us will be using$RIllegal Parts!$W$P\"That should be just about right$Rfor the great $A00, grand$Rfinalist! Heh heh heh.$W$P\"And the rules are those of a$R'Parts Forfeit Battle'!$W$P\"...Want me to explain it again?\"$W$D"
+  "en": "$F00$B00: \"Hey, $A00.$RI've been waiting for you. Heh$Rheh heh.$W$P\"If you plan on going to the$Rfinals, you'll have to clear this$Rplace first.$W$P\"I gathered every member here$Rmyself.$W$P\"And by the way$S09...$S99$W$Revery one of us will be using$RIllegal Parts!$W$P\"That should be just about right$Rfor the great $A00, bound$Rfor the finals! Heh heh heh.$W$P\"And the rules are those of a$R'Parts Forfeit Battle'!$W$P\"...Want me to explain it again?\"$W$D"
  },
  {
   "id": "ch67_006A4",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「よう、　$A00。$R　おまちしていたぜ、　ふふふ。$W$P「本選に行くつもりなら$R　ここをクリアしてからにしてもらおうか？$W$P「ここにいるのは$R　みなオレがあつめたメンバーさ。$W$P「ちなみに$S09・・・$S99$W$R　ぜんいん違法パーツを使わせてもらう！$W$P「本選出場者の$A00大先生には$R　そのくらいでちょうどいいだろ、$R　ふふふ。$W$P「そして、　バトルのルールは$R　“パーツとりあげバトル”　だ！$W$P「・・・もう１回説明してやろうか？」$W",
-  "en": "$F00$B00: \"Hey, $A00.$RI've been waiting for you. Heh$Rheh heh.$W$P\"If you plan on going to the$Rfinals, you'll have to clear this$Rplace first.$W$P\"I gathered every member here$Rmyself.$W$P\"And by the way$S09...$S99$W$Revery one of us will be using$RIllegal Parts!$W$P\"That should be just about right$Rfor the great $A00, grand$Rfinalist! Heh heh heh.$W$P\"And the rules are those of a$R'Parts Forfeit Battle'!$W$P\"...Want me to explain it again?\"$W"
+  "en": "$F00$B00: \"Hey, $A00.$RI've been waiting for you. Heh$Rheh heh.$W$P\"If you plan on going to the$Rfinals, you'll have to clear this$Rplace first.$W$P\"I gathered every member here$Rmyself.$W$P\"And by the way$S09...$S99$W$Revery one of us will be using$RIllegal Parts!$W$P\"That should be just about right$Rfor the great $A00, bound$Rfor the finals! Heh heh heh.$W$P\"And the rules are those of a$R'Parts Forfeit Battle'!$W$P\"...Want me to explain it again?\"$W"
  },
  {
   "id": "ch67_018EC",

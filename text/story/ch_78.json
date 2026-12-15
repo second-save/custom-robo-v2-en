@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00係員「ウェルカム・トゥ・ゴールド・タワー！$W$P「いよいよ、　ここがさいごのタワーよ！$W$R　きゅうきょくのバトルを楽しんでいってね！$W$P「ルールは　“パーツとりあげバトル”　よ！$W$R　さあ、　レッツ・チャレンジ！」$W",
-  "en": "$F00Attendant: \"Welcome to Gold$RTower!$W$P\"This is it! The very last tower!$W$REnjoy the ultimate in Robo$Rbattles!$W$P\"The rule is 'Parts Forfeit Battle'!$W$RAll right, let's challenge!\"$W"
+  "en": "$F00Attendant: \"Welcome to Gold$RTower!$W$P\"This is it! The very last tower!$W$REnjoy the ultimate in Robo$Rbattles!$W$P\"The rule is 'Parts Forfeit Battle'!$W$RAll right, take the challenge!\"$W"
  },
  {
   "id": "ch78_0068F",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00係員「さあ、　レッツ・チャレンジ！」$W",
-  "en": "$F00Attendant: \"All right, let's$Rchallenge!\"$W"
+  "en": "$F00Attendant: \"All right, take the$Rchallenge!\"$W"
  },
  {
   "id": "ch78_006BA",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
+  "en": "$F05Professor: \"When you're ready,$Rstep up to the deck, eh?\"$W"
  },
  {
   "id": "ch78_00ADB",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「心のじゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": "$F00$B00: \"When your heart's$Rready, get in front of the deck.\"$W"
+  "en": "$F00$B00: \"When you're$Rready, heart and soul, get$Rin front of the deck.\"$W"
  },
  {
   "id": "ch78_01C22",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「いよいよさいごだな。$R　全身全霊〔ぜんしんぜんれい〕を$R　かけて戦え！」$W",
-  "en": "$F00$B00: \"This is it. The last$Rone. Fight me with all your body$Rand soul!\"$W"
+  "en": "$F00$B00: \"This is it. The last$Rone. Fight me with everything$Ryou have, body and soul!\"$W"
  },
  {
   "id": "ch78_01EDC",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$B00「・・・すごーい！$W$R　むかうところ敵なしって感じね！$W$R　$S09・・・$S99なーんつってな！$W$P「ひさしぶりだな、　$A00。$W$R　またむしょうに勝負したくなって$R　ここまで来たぜ。$W$P「今こそオマエと$S09・・・$S99$W$R　さいごの戦いをするときだって、$R　そんな強い思いにかられてな。$W$P「このバトルがおわったら、$R　もうオレはオマエの前に$R　すがたをあらわさない。$W$P「おたがいのため、$R　それがいいだろう、　ふふふ。$W$R　じゃあ、　さいごのうたげと行こうか！」$W",
-  "en": "$B00: \"...Wooow!$W$RNobody stands a chance against$Ryou, do they!?$W$P\"$S09...$S99Just kidding!$W$P\"It's been a while, $A00.$W$RI got the crazy urge to fight you$Ragain, so here I am.$W$P\"The time has come for you and$Rme$S09...$S99$W$Rto have our final battle.$W$P\"That's what I feel, deep down.$W$P\"Once this battle is over, I'll$Rnever appear before you again.$W$P\"That's best for both of us. Heh$Rheh heh.$W$RNow, let the last party begin!\"$W"
+  "en": "$B00: \"...Wooow!$W$RNobody stands a chance against$Ryou, do they!?$W$P\"$S09...$S99Just kidding!$W$P\"It's been a while, $A00.$W$RI got the crazy urge to fight you$Ragain, so here I am.$W$P\"The time has come for you and$Rme$S09...$S99$W$Rto have our final battle.$W$P\"I felt it so strongly, I just had to$Rcome.$W$P\"Once this battle is over, I'll$Rnever appear before you again.$W$P\"That's best for both$Rof us. Heh heh heh.$W$P\"Now, let our last$Rcelebration begin!\"$W"
  },
  {
   "id": "ch78_020AD",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「すばらしい戦いだったな。$R　ありがとう。$W$P「さいごにいい勉強になったろう？$W$R　レイⅡダークはプレゼントするぜ！$W$P「じゃ、　やくそくどおり、$R　オレはオマエの前からすがたをけすよ。$W$P「じつはな、　すがたをかえたり、$R　分身する技術をおぼえてから$R　人生楽しくてなぁ！$W$P「だって、　こんなこと$R　人間にはできないだろ？$W$P「オレはホログラムだからこそ、$R　何人分もの人生を楽しむことができる。$W$R　それがわかったんだ。$W$P「ふふふ、　どこへ行こうかな？$W$R　北か南か、　東か西か？$W$P「何をしようか？$R　どんな人間になろうか？$W$R　ワクワクしてくるぜ。$W$P「おっと、　わかれはあっさりの方がいいな。$W$R　じゃあな、　けんとうをいのるぜ！」$W",
-  "en": "$F00$B00: \"That was a$Rmagnificent battle. Thank you.$W$P\"You learned something good$Rthere at the end, didn't you?$W$P\"Ray Mk II Dark is yours. A$Rpresent from me!$W$P\"Now, as promised, I'll disappear$Rfrom your life.$W$P\"You know, ever since I learned$Rto change my shape and clone$Rmyself, life's been so much fun!$W$P\"I mean, no human could ever do$Rthat, right?$W$P\"It's BECAUSE I'm a hologram$Rthat I can enjoy enough life for a$Rwhole bunch of people.$W$P\"That's what I finally understood.$W$P\"Heh heh heh. Now, where shall I$Rgo?$W$RNorth or south? East or west?$W$P\"What shall I do? What kind of$Rperson shall I become?$W$RI can't wait to find out.$W$P\"Whoops. Good-byes are best$Rkept short.$W$RSee you! I wish you luck!\"$W"
+  "en": "$F00$B00: \"That was a$Rmagnificent battle. Thank you.$W$P\"You learned something good$Rthere at the end, didn't you?$W$P\"Ray Mk II Dark is yours. A$Rpresent from me!$W$P\"Now, as promised, I'll disappear$Rfrom your life.$W$P\"You know, ever since I learned$Rto change my shape and clone$Rmyself, life's been so much fun!$W$P\"I mean, no human could ever do$Rthat, right?$W$P\"It's BECAUSE I'm a hologram$Rthat I get to enjoy many lives,$Rnot just one.$W$P\"That's what I finally understood.$W$P\"Heh heh heh. Now, where shall I$Rgo?$W$RNorth or south? East or west?$W$P\"What shall I do? What kind of$Rperson shall I become?$W$RI can't wait to find out.$W$P\"Whoops. Good-byes are best$Rkept short.$W$RSo long! I wish you luck!\"$W"
  },
  {
   "id": "ch78_026ED",

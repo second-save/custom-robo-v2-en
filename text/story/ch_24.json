@@ -1025,7 +1025,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「塾のなかまが$R　つかまってるんですよ！$W$R　ヤツらにはせわになったんだ。$W$P$F01「足手まといにはならねえ！$R　行かせてくれよ！」$W",
-  "en": "$F00Genta: \"They got our buddies$Rfrom the academy!$W$P\"And I owe those creeps some$Rpayback!$W$P$F01\"We won't slow ya down! Let us$Rcome with ya!\"$W"
+  "en": "$F00Genta: \"They got our$Rbuddies from the academy!$W$P\"Those guys were$Rreal good to us.$W$P$F01\"We won't slow ya down! Let us$Rcome with ya!\"$W"
  },
  {
   "id": "ch24_009B9",
@@ -2611,7 +2611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「$A00・・・・、$R　オマエも来てくれるな？」$W",
-  "en": "$F05Jiro: \"$A00... You're$Rcoming too, right?\"$W"
+  "en": "$F05Jiro: \"$A00... You'll come$Rwith us too, won't you?\"$W"
  },
  {
   "id": "ch24_02E4C",
@@ -2624,7 +2624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「今や、　オマエの実力は$R　オレやタクマにもひってきすると$R　いっていいだろう。$W$P「・・・オマエの力がひつようだ。$R　たのむ！」$W",
-  "en": "$F05Jiro: \"By now, I'd say you're$Revery bit a match for me or$RTakuma.$W$P\"...We need your strength. I'm$Rasking you!\"$W"
+  "en": "$F05Jiro: \"It's fair to say you're$Revery bit as good as me or$RTakuma now.$W$P\"...We need your strength. I'm$Rcounting on you!\"$W"
  },
  {
   "id": "ch24_02EDB",

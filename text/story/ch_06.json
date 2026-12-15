@@ -987,7 +987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ジャベリンは$R　ちゃんと実体化したかい？$W$P「オマエなら、　あのロボも$R　きっと使いこなせると思うぜ。$W$P「・・・今日はライバルどうしなのに、$R　こんなアドバイスするなんて、$R　あまいな、　オレも」$W",
-  "en": "$F00Genta: \"Did ya materialize that$RJavelin like I figured ya would?$W$P\"I bet you can handle that Robo$Rjust fine.$W$P\"...Givin' advice to a guy$Rwho's my rival today?$RHeck, I'm gettin' soft.\"$W"
+  "en": "$F00Genta: \"Did that Javelin$Rmaterialize okay?$W$P\"I bet you can handle that Robo$Rjust fine.$W$P\"...Givin' advice to a guy$Rwho's my rival today?$RHeck, I'm gettin' soft.\"$W"
  },
  {
   "id": "ch06_00ECB",
@@ -1078,7 +1078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「さいきん、　知らない女の子に$R　いろんなことをきかれたんだ。$W$P「タクマ塾のこととか、$R　なくなったケンゴさんのこととか・・・。$W$R　何だったんだろう？$W$P「目のクリッとした、$R　とてもかわいらしい子だったんで、$R　みょうにいんしょうにのこってね。$W$P「コマンダーみたいだったけど、$R　この町にあんな女の子いたかなぁ？」$W",
-  "en": "Attendant: \"Some girl I didn't$Rknow was asking me all sorts of$Rthings lately.$W$P\"About Takuma Academy, about$Rpoor Kengo who passed away...$W$RWhat was that all about?$W$P\"She was really cute, with these$Rbig bright eyes, so she kind of$Rstuck in my mind.$W$P\"She seemed to be a$RCommander, but did this town$Rever have a girl like that?\"$W"
+  "en": "Attendant: \"Some girl I didn't$Rknow was asking me all sorts of$Rthings lately.$W$P\"About Takuma Academy, about$Rpoor Kengo who passed away...$W$RWhat was that all about?$W$P\"She was really cute, with these$Rbig bright eyes, so she kind of$Rstuck in my mind.$W$P\"She seemed to be a$RCommander, but I don't recall$Rever seeing her around town.\"$W"
  },
  {
   "id": "ch06_01266",

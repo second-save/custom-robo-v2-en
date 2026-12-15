@@ -1,5 +1,8 @@
 # Skill gotchas
 
+- `SKILL.md` (Step 0): the plugin's `hooks.json` calls bare `python`. On macOS without one, every tool call prints "python: command not found" and the guard silently never runs. Fix: link `~/.local/bin/python` to Python 3, then retest the canary.
+- `pipeline.md` (Extract): a word like `なし` can be display text in one place and an internal key in another, in the same overlay. Translating the key made unnamed speakers keep the previous speaker's portrait. Compare unnamed-speaker boxes against the original game.
+
 Append one line per gotcha (reference file, then the fact) so future sessions and repos keep it.
 
 - `emulator-qa.md` (N64 / parallel_n64): `parallel_n64_libretro.dylib` returns false from `retro_unserialize()` until at least one `retro_run()` frame has initialized the core thread.

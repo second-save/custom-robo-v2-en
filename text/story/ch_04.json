@@ -1633,7 +1633,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「ママ〜、$R　そうやってチヤホヤしちゃ$R　いけないんでしゅよー。$W$P「本人の前では、$R　もっときびしくいわなきゃダメでしゅ」$W",
-  "en": "$F02Futaba: \"Mom!You can't go$Rand spoil him like that!$W$P\"You gotta be way stricter when$Rhe's right there listening!\"$W"
+  "en": "$F02Futaba: \"Mom! You can't go$Rand spoil him like that!$W$P\"You gotta be way stricter when$Rhe's right there listening!\"$W"
  },
  {
   "id": "ch04_02B21",
@@ -3525,7 +3525,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W$D",
-  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W$D"
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. So$Ryou don't know what it is?\"$W$D"
  },
  {
   "id": "ch04_0763F",
@@ -4799,7 +4799,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W",
-  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W"
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. So$Ryou don't know what it is?\"$W"
  },
  {
   "id": "ch04_0B2C5",

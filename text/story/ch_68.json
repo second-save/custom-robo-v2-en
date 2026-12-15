@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「や、　やった$S09・・・$S99！$W$R　アタシ、　本選で１勝しちゃった・・・！$W$P$F00「シンちゃん、　アタシ、　やったよ！$W$R　・・・うえええん、　うれしいよ〜〜っ！」$W",
-  "en": "$F04Karin: \"I-I did it$S09...$S99!$W$RI actually won a match in the$Rfinals...!$W$P$F00\"Shinichi, I did it!$W$R...Waaah, I'm so happyyy!\"$W"
+  "en": "$F04Karin: \"I-I did it$S09...$S99!$W$RI actually won a match in the$Rfinals...!$W$P$F00\"Shin, I did it!$W$R...Waaah, I'm so happyyy!\"$W"
  },
  {
   "id": "ch68_008D0",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W$D",
-  "en": "$F01Champion: \"So your heart's$Rready, too?\"$W$D"
+  "en": "$F01Champion: \"So you're ready,$Rheart and soul?\"$W$D"
  },
  {
   "id": "ch68_020C5",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「たいへんおまたせしました！$R　これよりグレート・ロボカップ本選を$R　かいしいたします！$W$P「今年もまた、$R　地区予選をとっぱしてきたゆうしゅうな$R　コマンダーたちがここにつどいました。$W$P「今年の見どころの一つは、$R　あのタクマ塾リーダー・タクマ君の$R　とくべつさんかといえるでしょう。$W$P「そして、　彼らとともにゴライアスを$R　かいめつさせた$A00君も、$R　ここまでコマをすすめています。$W$P「もちろん、　ここ数年の$R　じょうれんコマンダーも$R　多数さんかしており、$W$P「だれがチャンピオンへの$R　ちょうせんけんをえることができるか、$R　まったくよそくふかのうです！$W$P「さあ、　みなさんおまちかねですね！？$W$R　それではいよいよ１回戦、$R　かいしいたしましょう！$W$P「レディーーー、　$S09　　　　$S99$R　ゴーッ！！」$W",
-  "en": "Attendant: \"Thank you for$Rwaiting! We will now begin the$RGreat Robo Cup Finals!$W$P\"Once again, the finest$RCommanders to win their district$Rqualifiers have gathered here.$W$P\"One highlight this year is surely$Rthe special entry of Takuma$RAcademy's leader, Takuma!$W$P\"$A00, who joined with$Rthem to destroy Goliath, has$Rcome this far as well!$W$P\"And of course, many of our$Rregular Commanders from recent$Ryears are here.$W$P\"Who will win the right to$Rchallenge the Champion?$W$P\"It's absolutely impossible to$Rpredict!$W$P\"Now, is everyone ready!?$W$RThen at last, let Round 1 begin!$W$P\"Ready... $S09 $S99 GO!!\"$W"
+  "en": "Attendant: \"Thank you for$Rwaiting! We will now begin the$RGreat Robo Cup Finals!$W$P\"Once again, the finest$RCommanders to win their district$Rqualifiers have gathered here.$W$P\"One highlight this year is surely$Rthe special entry of Takuma$RAcademy's leader, Takuma!$W$P\"$A00, who helped the$RAcademy destroy Goliath, has$Rcome this far as well!$W$P\"And of course, many of our$Rregular Commanders from recent$Ryears are here.$W$P\"Who will win the right to$Rchallenge the Champion?$W$P\"It's absolutely impossible to$Rpredict!$W$P\"Now, is everyone ready!?$W$RThen at last, let Round 1 begin!$W$P\"Ready... $S09 $S99 GO!!\"$W"
  },
  {
   "id": "ch68_028A4",
@@ -1093,7 +1093,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「準決勝戦とっぱおめでとう！$W$R　決勝のあいてには、$R　タクマ君がすでに勝ち上がっています。$W$P「さあ、　こちらへどうぞ！」$W",
-  "en": "Attendant: \"Congratulations on$Rwinning the semifinal!$W$P\"Takuma has already won his$Rway through. He'll be your$Ropponent in the last match.$W$P\"Now, right this way!\"$W"
+  "en": "Attendant: \"Congratulations on$Rwinning the semifinal!$W$P\"Takuma has already won his$Rway through.$W$P\"He'll be your opponent in the$Rchampionship match.$W$P\"Now, right this way!\"$W"
  },
  {
   "id": "ch68_0308A",
@@ -1197,7 +1197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
-  "en": "Attendant: \"Round two is next.$RPlease proceed to deck No. 4.\"$W"
+  "en": "Attendant: \"Round 2 is next.$RPlease proceed to Deck 4.\"$W"
  },
  {
   "id": "ch68_032D9",
@@ -1808,7 +1808,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W",
-  "en": "$F01Champion: \"So your heart's$Rready, too?\"$W"
+  "en": "$F01Champion: \"So you're ready,$Rheart and soul?\"$W"
  },
  {
   "id": "ch68_04D65",
