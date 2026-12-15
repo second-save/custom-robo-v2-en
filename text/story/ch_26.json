@@ -1770,7 +1770,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$Rgenta.act$W"
  },
  {
   "id": "ch26_0227A",
@@ -1835,7 +1835,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/big_1.act$W"
  },
  {
   "id": "ch26_027C5",
@@ -1848,7 +1848,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/big_2.act$W"
  },
  {
   "id": "ch26_027FE",
@@ -1861,7 +1861,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/big_3.act$W"
  },
  {
   "id": "ch26_02837",
@@ -1874,7 +1874,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/room_1.act$W"
  },
  {
   "id": "ch26_02872",
@@ -1887,7 +1887,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/room_2.act$W"
  },
  {
   "id": "ch26_028AD",
@@ -1913,7 +1913,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/room_3.act$W"
  },
  {
   "id": "ch26_02903",
@@ -1939,7 +1939,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$RZAKO/room_4.act$W"
  },
  {
   "id": "ch26_029D3",
@@ -1965,7 +1965,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ１＿ｗｅｒｅ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$R../common/PartsGen/base_B1_were_L.act$W"
  },
  {
   "id": "ch26_02A89",
@@ -1991,6 +1991,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２１　「基地Ｂ１」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ１＿ｗｅｒｅ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv21 \"Base B1\"#t$R../common/PartsGen/base_B1_were_R.act$W"
  }
 ]

@@ -1312,7 +1312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$Rgenta.act$W"
  },
  {
   "id": "ch20_01378",
@@ -1351,7 +1351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch20_0144B",
@@ -1364,7 +1364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$Rｂｏｒｏｎｊｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$Rboronji.act$W"
  },
  {
   "id": "ch20_01488",
@@ -1377,7 +1377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$Rｋｏｔｅｎｇｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$Rkotengu.act$W"
  },
  {
   "id": "ch20_014C5",
@@ -1390,7 +1390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｓｕｎｄａｙ＿Ｎ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$R../common/AWARD/sunday_N.act$W"
  },
  {
   "id": "ch20_01524",
@@ -1403,6 +1403,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１５　「タイヘイをすくえ！」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｍａｒｉｎｅ＿Ｎ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv15 \"Save Taihei!\"#t$R../common/AWARD/marine_N.act$W"
  }
 ]

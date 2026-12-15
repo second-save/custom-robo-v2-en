@@ -4,7 +4,7 @@
   "index": 0,
   "sync_group": "stages",
   "jp": "ベーシックステージＶ２",
-  "en": "",
+  "en": "Basic Stage V2",
   "sync_sites": [
    {
     "rom_off": "0x04F75C",
@@ -207,7 +207,7 @@
   "index": 1,
   "sync_group": "stages",
   "jp": "クレバスコート",
-  "en": "",
+  "en": "Crevasse Court",
   "sync_sites": [
    {
     "rom_off": "0x04F774",
@@ -485,7 +485,7 @@
   "index": 2,
   "sync_group": "stages",
   "jp": "カプセルデッキＡ",
-  "en": "",
+  "en": "Capsule Deck A",
   "sync_sites": [
    {
     "rom_off": "0x04F784",
@@ -653,7 +653,7 @@
   "index": 3,
   "sync_group": "stages",
   "jp": "カプセルデッキＢ",
-  "en": "",
+  "en": "Capsule Deck B",
   "sync_sites": [
    {
     "rom_off": "0x04F798",
@@ -811,7 +811,7 @@
   "index": 4,
   "sync_group": "stages",
   "jp": "カプセルジェイルＡ",
-  "en": "",
+  "en": "Capsule Jail A",
   "sync_sites": [
    {
     "rom_off": "0x04F7AC",
@@ -954,7 +954,7 @@
   "index": 5,
   "sync_group": "stages",
   "jp": "カプセルジェイルＢ",
-  "en": "",
+  "en": "Capsule Jail B",
   "sync_sites": [
    {
     "rom_off": "0x04F7C0",
@@ -1092,7 +1092,7 @@
   "index": 6,
   "sync_group": "stages",
   "jp": "フローズンフィールド",
-  "en": "",
+  "en": "Frozen Field",
   "sync_sites": [
    {
     "rom_off": "0x04F7D4",
@@ -1235,7 +1235,7 @@
   "index": 7,
   "sync_group": "stages",
   "jp": "マグマインフェルノ",
-  "en": "",
+  "en": "Magma Inferno",
   "sync_sites": [
    {
     "rom_off": "0x04F7EC",
@@ -1363,7 +1363,7 @@
   "index": 8,
   "sync_group": "stages",
   "jp": "ゴライアスベーシック",
-  "en": "",
+  "en": "Goliath Basic",
   "sync_sites": [
    {
     "rom_off": "0x04F800",
@@ -1516,7 +1516,7 @@
   "index": 9,
   "sync_group": "stages",
   "jp": "ゴライアスグレート",
-  "en": "",
+  "en": "Goliath Great",
   "sync_sites": [
    {
     "rom_off": "0x04F818",
@@ -1654,7 +1654,7 @@
   "index": 10,
   "sync_group": "stages",
   "jp": "岩山ステージ",
-  "en": "",
+  "en": "Rocky Mountain",
   "sync_sites": [
    {
     "rom_off": "0x0CD64C",
@@ -1762,7 +1762,7 @@
   "index": 11,
   "sync_group": "stages",
   "jp": "男子トイレ",
-  "en": "",
+  "en": "Boys' Restroom",
   "sync_sites": [
    {
     "rom_off": "0x0CD65C",
@@ -1860,7 +1860,7 @@
   "index": 12,
   "sync_group": "stages",
   "jp": "プラクティスステージ",
-  "en": "",
+  "en": "Practice Stage",
   "sync_sites": [
    {
     "rom_off": "0x0CD668",
@@ -1958,7 +1958,7 @@
   "index": 13,
   "sync_group": "stages",
   "jp": "サドンデスステージ",
-  "en": "",
+  "en": "Sudden Death",
   "sync_sites": [
    {
     "rom_off": "0x0CD60C",
@@ -2056,7 +2056,7 @@
   "index": 14,
   "sync_group": "stages",
   "jp": "ギガンティックステージ",
-  "en": "",
+  "en": "Gigantic Stage",
   "sync_sites": [
    {
     "rom_off": "0x0CD620",
@@ -2154,7 +2154,7 @@
   "index": 15,
   "sync_group": "stages",
   "jp": "プレーンステージ",
-  "en": "",
+  "en": "Plain Stage",
   "sync_sites": [
    {
     "rom_off": "0x0CD638",
@@ -2237,7 +2237,7 @@
   "index": 16,
   "sync_group": "stages",
   "jp": "ベーシックステージ",
-  "en": "",
+  "en": "Basic Stage",
   "sync_sites": [
    {
     "rom_off": "0x0CF124",
@@ -2275,7 +2275,7 @@
   "index": 17,
   "sync_group": "stages",
   "jp": "アスレチックパーク",
-  "en": "",
+  "en": "Athletic Park",
   "sync_sites": [
    {
     "rom_off": "0x04F82C",
@@ -2438,7 +2438,7 @@
   "index": 18,
   "sync_group": "stages",
   "jp": "土管広場",
-  "en": "",
+  "en": "Pipe Plaza",
   "sync_sites": [
    {
     "rom_off": "0x04F840",
@@ -2566,7 +2566,7 @@
   "index": 19,
   "sync_group": "stages",
   "jp": "タートルアイランド",
-  "en": "",
+  "en": "Turtle Island",
   "sync_sites": [
    {
     "rom_off": "0x04F89C",
@@ -2689,7 +2689,7 @@
   "index": 20,
   "sync_group": "stages",
   "jp": "アイスバーン",
-  "en": "",
+  "en": "Ice Burn",
   "sync_sites": [
    {
     "rom_off": "0x04F8C4",
@@ -2822,7 +2822,7 @@
   "index": 21,
   "sync_group": "stages",
   "jp": "ブルーオーシャン",
-  "en": "",
+  "en": "Blue Ocean",
   "sync_sites": [
    {
     "rom_off": "0x04F8B0",
@@ -2950,7 +2950,7 @@
   "index": 22,
   "sync_group": "stages",
   "jp": "マウンテンストリーム",
-  "en": "",
+  "en": "Mountain Stream",
   "sync_sites": [
    {
     "rom_off": "0x04F978",
@@ -3058,7 +3058,7 @@
   "index": 23,
   "sync_group": "stages",
   "jp": "シルバーランド",
-  "en": "",
+  "en": "Silver Land",
   "sync_sites": [
    {
     "rom_off": "0x04F968",
@@ -3176,7 +3176,7 @@
   "index": 24,
   "sync_group": "stages",
   "jp": "マグマカタストロフィ",
-  "en": "",
+  "en": "Magma Cataclysm",
   "sync_sites": [
    {
     "rom_off": "0x04F990",
@@ -3309,7 +3309,7 @@
   "index": 25,
   "sync_group": "stages",
   "jp": "プレアデスインパクト",
-  "en": "",
+  "en": "Pleiades Impact",
   "sync_sites": [
    {
     "rom_off": "0x04F9A8",
@@ -3432,7 +3432,7 @@
   "index": 26,
   "sync_group": "stages",
   "jp": "フューチャーコロシアム",
-  "en": "",
+  "en": "Future Colosseum",
   "sync_sites": [
    {
     "rom_off": "0x0CD420",
@@ -3575,7 +3575,7 @@
   "index": 27,
   "sync_group": "stages",
   "jp": "チェックメイトエッジ",
-  "en": "",
+  "en": "Checkmate Edge",
   "sync_sites": [
    {
     "rom_off": "0x04F860",
@@ -3713,7 +3713,7 @@
   "index": 28,
   "sync_group": "stages",
   "jp": "スパークリングアリーナ",
-  "en": "",
+  "en": "Sparkling Arena",
   "sync_sites": [
    {
     "rom_off": "0x04F878",
@@ -3861,7 +3861,7 @@
   "index": 29,
   "sync_group": "stages",
   "jp": "Ｌフォーメーション",
-  "en": "",
+  "en": "L-Formation",
   "sync_sites": [
    {
     "rom_off": "0x04F84C",
@@ -4039,7 +4039,7 @@
   "index": 30,
   "sync_group": "stages",
   "jp": "グレイブヤード",
-  "en": "",
+  "en": "Graveyard",
   "sync_sites": [
    {
     "rom_off": "0x04F93C",
@@ -4187,7 +4187,7 @@
   "index": 31,
   "sync_group": "stages",
   "jp": "マグマホール",
-  "en": "",
+  "en": "Magma Hole",
   "sync_sites": [
    {
     "rom_off": "0x04F8D4",
@@ -4365,7 +4365,7 @@
   "index": 32,
   "sync_group": "stages",
   "jp": "王家の石室",
-  "en": "",
+  "en": "Royal Chamber",
   "sync_sites": [
    {
     "rom_off": "0x04F8F8",
@@ -4483,7 +4483,7 @@
   "index": 33,
   "sync_group": "stages",
   "jp": "王家の城塞",
-  "en": "",
+  "en": "Royal Fortress",
   "sync_sites": [
    {
     "rom_off": "0x0CD51C",
@@ -4601,7 +4601,7 @@
   "index": 34,
   "sync_group": "stages",
   "jp": "クレイジー飛行艇",
-  "en": "",
+  "en": "Crazy Airship",
   "sync_sites": [
    {
     "rom_off": "0x04F8E4",
@@ -4709,7 +4709,7 @@
   "index": 35,
   "sync_group": "stages",
   "jp": "リトル空母",
-  "en": "",
+  "en": "Little Carrier",
   "sync_sites": [
    {
     "rom_off": "0x0CD4F0",
@@ -4802,7 +4802,7 @@
   "index": 36,
   "sync_group": "stages",
   "jp": "回転寿司",
-  "en": "",
+  "en": "Sushi Conveyor",
   "sync_sites": [
    {
     "rom_off": "0x0CD4B0",
@@ -4900,7 +4900,7 @@
   "index": 37,
   "sync_group": "stages",
   "jp": "バースデイケーキ",
-  "en": "",
+  "en": "Birthday Cake",
   "sync_sites": [
    {
     "rom_off": "0x0CD4BC",
@@ -4993,7 +4993,7 @@
   "index": 38,
   "sync_group": "stages",
   "jp": "積み木列車",
-  "en": "",
+  "en": "Block Train",
   "sync_sites": [
    {
     "rom_off": "0x04E2F0",
@@ -5126,7 +5126,7 @@
   "index": 39,
   "sync_group": "stages",
   "jp": "パニックキューブ",
-  "en": "",
+  "en": "Panic Cube",
   "sync_sites": [
    {
     "rom_off": "0x04F904",
@@ -5264,7 +5264,7 @@
   "index": 40,
   "sync_group": "stages",
   "jp": "機械塔",
-  "en": "",
+  "en": "Machine Tower",
   "sync_sites": [
    {
     "rom_off": "0x04F94C",
@@ -5402,7 +5402,7 @@
   "index": 41,
   "sync_group": "stages",
   "jp": "ドレッドベーシック",
-  "en": "",
+  "en": "Dread Basic",
   "sync_sites": [
    {
     "rom_off": "0x04F954",
@@ -5540,7 +5540,7 @@
   "index": 42,
   "sync_group": "stages",
   "jp": "デッドライン",
-  "en": "",
+  "en": "Dead Line",
   "sync_sites": [
    {
     "rom_off": "0x04F92C",
@@ -5723,7 +5723,7 @@
   "index": 43,
   "sync_group": "stages",
   "jp": "ローリングウォール",
-  "en": "",
+  "en": "Rolling Wall",
   "sync_sites": [
    {
     "rom_off": "0x04F918",
@@ -5856,7 +5856,7 @@
   "index": 44,
   "sync_group": "stages",
   "jp": "体育倉庫",
-  "en": "",
+  "en": "Gym Storage",
   "sync_sites": [
    {
     "rom_off": "0x0CFDEC",
@@ -5894,7 +5894,7 @@
   "index": 45,
   "sync_group": "stages",
   "jp": "メディカルセンター",
-  "en": "",
+  "en": "Medical Center",
   "sync_sites": [
    {
     "rom_off": "0x0CFE2C",
@@ -5932,7 +5932,7 @@
   "index": 46,
   "sync_group": "stages",
   "jp": "ノジマビル裏",
-  "en": "",
+  "en": "Nojima Backlot",
   "sync_sites": [
    {
     "rom_off": "0x0CFE74",
@@ -5970,7 +5970,7 @@
   "index": 47,
   "sync_group": "stages",
   "jp": "スフィアステーション",
-  "en": "",
+  "en": "Sphere Station",
   "sync_sites": [
    {
     "rom_off": "0x04F9C0",
@@ -6090,7 +6090,7 @@
   "index": 48,
   "sync_group": "stages",
   "jp": "ダークスター",
-  "en": "",
+  "en": "Dark Star",
   "sync_sites": [
    {
     "rom_off": "0x04F9D8",
@@ -6198,7 +6198,7 @@
   "index": 49,
   "sync_group": "stages",
   "jp": "ローアングルステージＡ",
-  "en": "",
+  "en": "Low-Angle Stage A",
   "sync_sites": [
    {
     "rom_off": "0x0CFFA0",
@@ -6241,7 +6241,7 @@
   "index": 50,
   "sync_group": "stages",
   "jp": "ローアングルステージＢ",
-  "en": "",
+  "en": "Low-Angle Stage B",
   "sync_sites": [
    {
     "rom_off": "0x0D0018",
@@ -6284,7 +6284,7 @@
   "index": 51,
   "sync_group": "stages",
   "jp": "ローアングルステージＣ",
-  "en": "",
+  "en": "Low-Angle Stage C",
   "sync_sites": [
    {
     "rom_off": "0x0D0088",

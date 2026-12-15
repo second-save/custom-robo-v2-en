@@ -19,7 +19,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "マサアキ",
-  "en": ""
+  "en": "Masaaki"
  },
  {
   "id": "ov00_8006F3D0",
@@ -41,7 +41,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "コウジ",
-  "en": ""
+  "en": "Koji"
  },
  {
   "id": "ov00_800737E0",
@@ -858,7 +858,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "共用ファイルを削除",
-  "en": ""
+  "en": "Erase Shared Data"
  },
  {
   "id": "ov00_80074C38",
@@ -875,7 +875,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ov00_80074C40",
@@ -892,7 +892,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ov00_80074C48",
@@ -914,7 +914,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ov00_80074C94",
@@ -936,7 +936,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "INFORMATION",
-  "en": ""
+  "en": "INFORMATION"
  },
  {
   "id": "ov00_80074CC0",
@@ -958,7 +958,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "１",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "ov00_80074CC4",
@@ -980,7 +980,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "０",
-  "en": ""
+  "en": "0"
  },
  {
   "id": "ov00_80076360",

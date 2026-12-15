@@ -3428,7 +3428,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$Rgenta.act$W"
  },
  {
   "id": "ch03_07608",
@@ -3454,7 +3454,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch03_07728",
@@ -3558,7 +3558,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$Rｈｕｔａｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$Rhutaba.act$W"
  },
  {
   "id": "ch03_07FC0",
@@ -3571,7 +3571,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$Rｍａｍａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$Rmama.act$W"
  },
  {
   "id": "ch03_07FF5",
@@ -3584,7 +3584,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$Rdoctor.act$W"
  },
  {
   "id": "ch03_0802E",
@@ -3597,7 +3597,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＨＯＬＯＧＲＡＭ／ｓｈｉｎｉｃｈｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RHOLOGRAM/shinichi.act$W"
  },
  {
   "id": "ch03_0807D",
@@ -3636,7 +3636,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＨＯＬＯＧＲＡＭ／ｋａｒｉｎ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RHOLOGRAM/karin.act$W"
  },
  {
   "id": "ch03_081F0",
@@ -3675,7 +3675,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＨＯＬＯＧＲＡＭ／ｈｕｋａｓｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RHOLOGRAM/hukasi.act$W"
  },
  {
   "id": "ch03_083A9",
@@ -3714,7 +3714,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＺＡＫＯ／ｓｑｕａｒｅ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RZAKO/square_1.act$W"
  },
  {
   "id": "ch03_08630",
@@ -3740,7 +3740,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＺＡＫＯ／ｓｑｕａｒｅ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RZAKO/square_2.act$W"
  },
  {
   "id": "ch03_08692",
@@ -3766,7 +3766,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＺＡＫＯ／ｓｑｕａｒｅ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RZAKO/square_3.act$W"
  },
  {
   "id": "ch03_086F2",
@@ -3792,7 +3792,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＺＡＫＯ／ｓｑｕａｒｅ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RZAKO/square_4.act$W"
  },
  {
   "id": "ch03_08772",
@@ -3805,7 +3805,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＴＵＴＯ／ｓｑｕａｒｅ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RTUTO/square_1.act$W"
  },
  {
   "id": "ch03_087B9",
@@ -3818,7 +3818,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｓｔａｆｆ＿Ｆ１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/staff_F1.act$W"
  },
  {
   "id": "ch03_08806",
@@ -3831,7 +3831,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｓｔａｆｆ＿Ｍ１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/staff_M1.act$W"
  },
  {
   "id": "ch03_08853",
@@ -3857,7 +3857,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_01.act$W"
  },
  {
   "id": "ch03_088F5",
@@ -3870,7 +3870,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｄｅｂ＿０１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/deb_01.act$W"
  },
  {
   "id": "ch03_0893E",
@@ -3883,7 +3883,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_02.act$W"
  },
  {
   "id": "ch03_08987",
@@ -3909,7 +3909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｇｉｒｌ＿０１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/girl_01.act$W"
  },
  {
   "id": "ch03_08A77",
@@ -3922,7 +3922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_03.act$W"
  },
  {
   "id": "ch03_08AC0",
@@ -3935,7 +3935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_04.act$W"
  },
  {
   "id": "ch03_08B09",
@@ -3948,7 +3948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０５．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_05.act$W"
  },
  {
   "id": "ch03_08B52",
@@ -3987,7 +3987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０６．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_06.act$W"
  },
  {
   "id": "ch03_08C61",
@@ -4000,7 +4000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０７．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_07.act$W"
  },
  {
   "id": "ch03_08CAA",
@@ -4013,7 +4013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｄｅｂ＿０２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/deb_02.act$W"
  },
  {
   "id": "ch03_08CF3",
@@ -4026,7 +4026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０８．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_08.act$W"
  },
  {
   "id": "ch03_08D3C",
@@ -4039,7 +4039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿０９．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_09.act$W"
  },
  {
   "id": "ch03_08D85",
@@ -4052,7 +4052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿１０．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_10.act$W"
  },
  {
   "id": "ch03_08DCE",
@@ -4065,7 +4065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｄｅｂ＿０３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/deb_03.act$W"
  },
  {
   "id": "ch03_08E17",
@@ -4078,7 +4078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿１１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_11.act$W"
  },
  {
   "id": "ch03_08E60",
@@ -4091,7 +4091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｄｅｂ＿０４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/deb_04.act$W"
  },
  {
   "id": "ch03_08EA9",
@@ -4104,7 +4104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｇｉｒｌ＿０２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/girl_02.act$W"
  },
  {
   "id": "ch03_08EF4",
@@ -4117,7 +4117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｂｏｙ＿１２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/boy_12.act$W"
  },
  {
   "id": "ch03_08F3D",
@@ -4130,7 +4130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ｇｉｒｌ＿０３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/girl_03.act$W"
  },
  {
   "id": "ch03_08F88",
@@ -4143,7 +4143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／Ｆｂｏｙ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/Fboy_1.act$W"
  },
  {
   "id": "ch03_08FD1",
@@ -4182,7 +4182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／Ｆｄｅｂ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/Fdeb_1.act$W"
  },
  {
   "id": "ch03_09118",
@@ -4195,7 +4195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／Ｆｂｏｙ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/Fboy_2.act$W"
  },
  {
   "id": "ch03_09161",
@@ -4208,7 +4208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／Ｆｂｏｙ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/Fboy_3.act$W"
  },
  {
   "id": "ch03_091AA",
@@ -4234,7 +4234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ＰａｒｔｓＧｅｎ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/PartsGen_L.act$W"
  },
  {
   "id": "ch03_09234",
@@ -4260,7 +4260,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＴＡＴＩＯＮ／ＰａｒｔｓＧｅｎ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSTATION/PartsGen_R.act$W"
  },
  {
   "id": "ch03_092CC",
@@ -4273,7 +4273,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｈｉｒｏｓｈｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/hiroshi.act$W"
  },
  {
   "id": "ch03_09315",
@@ -4286,7 +4286,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｙｏｓｈｉｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/yoshio.act$W"
  },
  {
   "id": "ch03_0935C",
@@ -4299,7 +4299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_1.act$W"
  },
  {
   "id": "ch03_093A1",
@@ -4312,7 +4312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_2.act$W"
  },
  {
   "id": "ch03_093E6",
@@ -4325,7 +4325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_3.act$W"
  },
  {
   "id": "ch03_0942B",
@@ -4351,7 +4351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_4.act$W"
  },
  {
   "id": "ch03_09497",
@@ -4364,7 +4364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_5.act$W"
  },
  {
   "id": "ch03_094DC",
@@ -4377,7 +4377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ｂｏｙ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/boy_6.act$W"
  },
  {
   "id": "ch03_09521",
@@ -4390,7 +4390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ＰａｒｔｓＧｅｎ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/PartsGen_L.act$W"
  },
  {
   "id": "ch03_09570",
@@ -4403,7 +4403,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＳＱＵＡＲＥ／ＰａｒｔｓＧｅｎ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RSQUARE/PartsGen_R.act$W"
  },
  {
   "id": "ch03_095BF",
@@ -4416,7 +4416,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｄｏｃｔｏｒ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$R../common/PartsGen/doctor_L.act$W"
  },
  {
   "id": "ch03_09622",
@@ -4429,7 +4429,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｄｏｃｔｏｒ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$R../common/PartsGen/doctor_R.act$W"
  },
  {
   "id": "ch03_09685",
@@ -4442,7 +4442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０３　「バトルスクウェア」#t$RＡＤＤ／ｓｔａｔｉｏｎ＿ｄｅｂ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv03 \"Battle Square\"#t$RADD/station_deb_1.act$W"
  },
  {
   "id": "ch03_096D4",

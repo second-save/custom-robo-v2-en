@@ -2742,7 +2742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＦＬＡＧ／ｔｏｉｌｅｔ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RFLAG/toilet_L.act$W"
  },
  {
   "id": "ch28_044CB",
@@ -2768,7 +2768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＦＬＡＧ／ｔｏｉｌｅｔ＿Ｍ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RFLAG/toilet_M.act$W"
  },
  {
   "id": "ch28_04533",
@@ -2781,7 +2781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$Rｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$Ryurie.act$W"
  },
  {
   "id": "ch28_04562",
@@ -2820,7 +2820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$Rｈｕｋａｓｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$Rhukasi.act$W"
  },
  {
   "id": "ch28_047B5",
@@ -2833,7 +2833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$Rａｐｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$Rape.act$W"
  },
  {
   "id": "ch28_047E0",
@@ -2846,7 +2846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$Rｊｉｒｏｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$Rjirou.act$W"
  },
  {
   "id": "ch28_0480F",
@@ -2859,7 +2859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$Rｒｏｕｇａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$Rrouga.act$W"
  },
  {
   "id": "ch28_0483E",
@@ -2872,7 +2872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＺＡＫＯ／ｔｏｉｌｅｔ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RZAKO/toilet.act$W"
  },
  {
   "id": "ch28_04879",
@@ -2911,7 +2911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＺＡＫＯ／ｄｉｎｉｎｇ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RZAKO/dining_1.act$W"
  },
  {
   "id": "ch28_04918",
@@ -2937,7 +2937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＺＡＫＯ／ｄｉｎｉｎｇ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RZAKO/dining_2.act$W"
  },
  {
   "id": "ch28_04980",
@@ -2950,7 +2950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＺＡＫＯ／ｉｓｌｅ２＿ｂ１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RZAKO/isle2_b1.act$W"
  },
  {
   "id": "ch28_049BF",
@@ -2963,7 +2963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＺＡＫＯ／ｉｓｌｅ２＿ｂ４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RZAKO/isle2_b4.act$W"
  },
  {
   "id": "ch28_049FE",
@@ -2976,7 +2976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＢＥＤＲＯＯＭ／ｂｏｙ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RBEDROOM/boy_1.act$W"
  },
  {
   "id": "ch28_04A3D",
@@ -2989,7 +2989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＢＥＤＲＯＯＭ／ｂｏｙ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RBEDROOM/boy_2.act$W"
  },
  {
   "id": "ch28_04A7C",
@@ -3002,7 +3002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＢＥＤＲＯＯＭ／ｂｏｙ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RBEDROOM/boy_3.act$W"
  },
  {
   "id": "ch28_04ABB",
@@ -3015,7 +3015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＢＥＤＲＯＯＭ／ｇｉｒｌ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RBEDROOM/girl_1.act$W"
  },
  {
   "id": "ch28_04AFC",
@@ -3028,7 +3028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＢＥＤＲＯＯＭ／ｇｉｒｌ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RBEDROOM/girl_2.act$W"
  },
  {
   "id": "ch28_04B3D",
@@ -3041,7 +3041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＥＸＴＲＡ／ｐｌａｎｅｔｔａ＿ＬＵ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$REXTRA/planetta_LU.act$W"
  },
  {
   "id": "ch28_04B84",
@@ -3054,7 +3054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＥＸＴＲＡ／ｐｌａｎｅｔｔａ＿ＲＤ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$REXTRA/planetta_RD.act$W"
  },
  {
   "id": "ch28_04BCB",
@@ -3067,7 +3067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＥＸＴＲＡ／ｐｈｏｔｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$REXTRA/photo.act$W"
  },
  {
   "id": "ch28_04C06",
@@ -3080,7 +3080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＥＸＴＲＡ／ｒｏｂｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$REXTRA/robo.act$W"
  },
  {
   "id": "ch28_04C3F",
@@ -3106,7 +3106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＥＸＴＲＡ／ｓｔｒａｇｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$REXTRA/strage.act$W"
  },
  {
   "id": "ch28_04CAD",
@@ -3119,7 +3119,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＧＨＯＳＴ／ｈｕｋａｓｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RGHOST/hukasi.act$W"
  },
  {
   "id": "ch28_04CEA",
@@ -3132,7 +3132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ３＿ｄｉｎｎｉｎｇ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$R../common/PartsGen/base_B3_dinning_L.act$W"
  },
  {
   "id": "ch28_04D57",
@@ -3158,7 +3158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ３＿ｄｉｎｎｉｎｇ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$R../common/PartsGen/base_B3_dinning_R.act$W"
  },
  {
   "id": "ch28_04E0B",
@@ -3171,7 +3171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｉｓｌｅ２＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$R../common/PartsGen/arena_isle2_L.act$W"
  },
  {
   "id": "ch28_04E70",
@@ -3184,7 +3184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｉｓｌｅ２＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$R../common/PartsGen/arena_isle2_R.act$W"
  },
  {
   "id": "ch28_04ED5",
@@ -3197,7 +3197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｍａｌｅ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/male_1.act$W"
  },
  {
   "id": "ch28_04F0E",
@@ -3210,7 +3210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｍａｌｅ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/male_2.act$W"
  },
  {
   "id": "ch28_04F47",
@@ -3223,7 +3223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｓｔｒａｇｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/strage.act$W"
  },
  {
   "id": "ch28_04F80",
@@ -3236,7 +3236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｂ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_b_1.act$W"
  },
  {
   "id": "ch28_04FBB",
@@ -3249,7 +3249,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｂ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_b_2.act$W"
  },
  {
   "id": "ch28_04FF6",
@@ -3262,7 +3262,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｂ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_b_3.act$W"
  },
  {
   "id": "ch28_05031",
@@ -3275,7 +3275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｂ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_b_4.act$W"
  },
  {
   "id": "ch28_0506C",
@@ -3288,7 +3288,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｍ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_m_1.act$W"
  },
  {
   "id": "ch28_050A7",
@@ -3301,7 +3301,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｍ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_m_2.act$W"
  },
  {
   "id": "ch28_050E2",
@@ -3314,7 +3314,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｍ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_m_3.act$W"
  },
  {
   "id": "ch28_0511D",
@@ -3327,7 +3327,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｔｂ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_tb_1.act$W"
  },
  {
   "id": "ch28_0515A",
@@ -3340,7 +3340,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｔｂ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_tb_2.act$W"
  },
  {
   "id": "ch28_05197",
@@ -3353,7 +3353,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｔｂ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_tb_3.act$W"
  },
  {
   "id": "ch28_051D4",
@@ -3366,7 +3366,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｇ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_g_1.act$W"
  },
  {
   "id": "ch28_0520F",
@@ -3379,7 +3379,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｇ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_g_2.act$W"
  },
  {
   "id": "ch28_0524A",
@@ -3392,7 +3392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｇ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_g_3.act$W"
  },
  {
   "id": "ch28_05285",
@@ -3405,7 +3405,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｂｅｄ＿ｇ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/bed_g_4.act$W"
  },
  {
   "id": "ch28_052C0",
@@ -3418,7 +3418,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｄｉｎｉｎｇ＿ｍ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/dining_m_1.act$W"
  },
  {
   "id": "ch28_05301",
@@ -3431,7 +3431,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｄｉｎｉｎｇ＿ｍ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/dining_m_2.act$W"
  },
  {
   "id": "ch28_05342",
@@ -3444,7 +3444,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｄｉｎｉｎｇ＿ｍ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/dining_m_3.act$W"
  },
  {
   "id": "ch28_05383",
@@ -3457,6 +3457,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２３　「基地Ｂ３」#t$RＡＤＤ／ｒｏｂｏ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv23 \"Base B3\"#t$RADD/robo_1.act$W"
  }
 ]

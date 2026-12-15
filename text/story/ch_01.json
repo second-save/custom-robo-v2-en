@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00妹のフタバ$R「ど、　どうしたでしゅか、$R　$A00お兄ちゃん！？$R　すごい音がしたでしゅよ・・・。$W$P「ああ・・・$R　ベッドからころげおちたんでしゅね。$W$P「また$C06カスタムロボ$C07のゆめでも$R　見てたんでしゅね。$W$P「・・・あ、　そうでしゅ！$W$R　そのカスタムロボでしゅよ。$W$P「お兄ちゃんあてに$R　ロボがとどいていましゅよ！$R　早くおりてくるでしゅ！」$W",
-  "en": ""
+  "en": "$F00Little Sister Futaba$R\"Wh-what's up, $A00?!$RThat was a huge crash, Big Bro!$W$P\"Oh...$RYou rolled out of bed again!$W$P\"Dreaming about$R$C06Custom Robo$C07 again, huh?$W$P\"...Oh, wait a second!$W$RSpeaking of Custom Robo...$W$P\"A brand-new Robo arrived$Rfor you, Big Bro! Hurry down!\"$W"
  },
  {
   "id": "ch01_0022C",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「やりましたね、　お兄ちゃん！$R　プレゼントがあたったでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Way to go, Big Bro!$RYou won the sweepstakes prize!\"$W"
  },
  {
   "id": "ch01_00296",
@@ -49,7 +49,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「そうでしゅ！$W$R　今どきカスタムロボを$R　もってない子どもなんていないでしゅ。$W$P「ママがかってくれないから、$R　お兄ちゃんはプレゼントで$R　あてたんでしゅ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Yep, yep!$W$REvery kid around here has a$RCustom Robo nowadays!$W$P\"Mom wouldn't buy one, so Big$RBro won his in a prize drawing!\"$W"
  },
  {
   "id": "ch01_00343",
@@ -62,7 +62,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「フーちゃんも$R　見たい見たいでしゅー！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"I wanna see, too!$RShow Fufu, show Fufu!\"$W"
  },
  {
   "id": "ch01_0037A",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「まったく、$R　ママは何にもしらないんでしゅね。$W$P「これは　“$C06ロボキューブ$C07”　といって、$R　もちはこぶときは$R　こういう形をしてるのでしゅ。$W$P「使うときにカッコよく$R　ロボにへんしーん！$W$R　・・・ってするんでしゅ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Honestly, Mom!$RYou don't know a thing!$W$P\"This is called a \"$C06Robo Cube$C07\"-$Rit's how they stay compact!$W$P\"And when it's battle time,$Rthey transform in cool style!$W$R...Or so they say!\"$W"
  },
  {
   "id": "ch01_0046B",
@@ -101,7 +101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「・・・ママ、$R　ロボにくわしくないくせに、$R　ツッコミがするどいでしゅ。$W$P「さあ、　お兄ちゃん、$R　さっそく$C06ロボバトル$C07するでしゅ！$W$P「フーちゃんといっしょに$R　$C06ロボステーション$C07に行くでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"...Mom doesn't know$RRobos, yet she's so sharp!$W$P\"Come on, Big Bro! Let's go$Rhave a $C06Robo Battle$C07 right now!$W$P\"Take Fufu with you down to$Rthe $C06Robo Station$C07!\"$W"
  },
  {
   "id": "ch01_0055B",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「今、　はてしない$R　ぼうけんのとびらが$R　ひらかれたのでしゅ！$W$P「少年はなみだをこらえ、$R　ママにわかれをつげて$R　たびだつのでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Now, the doors to an$Rendless adventure swing wide!$W$P\"Holding back his tears, our$Rhero bids Mom farewell...!\"$W"
  },
  {
   "id": "ch01_00619",
@@ -153,7 +153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$A00のママ$R「おはよう、　$A00。$R　あいかわらずおねぼうさんね。$W$P「あのね、　アナタあてに$R　こづつみがとどいているのよ」$W",
-  "en": ""
+  "en": "$F00$A00's Mom$R\"Morning, $A00.$RSleepyhead as usual, I see.$W$P\"Listen, a package just arrived$Raddressed right to you.\"$W"
  },
  {
   "id": "ch01_0069C",
@@ -166,7 +166,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「はい、　これ」$W",
-  "en": ""
+  "en": "$F00Mom: \"Here you go.\"$W"
  },
  {
   "id": "ch01_006B7",
@@ -179,7 +179,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「これが前から$R　２人でさわいでいたカスタムロボなのね」$W",
-  "en": ""
+  "en": "$F00Mom: \"So this is the Custom$RRobo you kept raving about?\"$W"
  },
  {
   "id": "ch01_006FA",
@@ -192,7 +192,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「へぇ、　そうなんだ。$W$R　ゴメンね、　そんなにハヤッてるとは$R　しらなかったわ。$W$P「ねえ、　つつみをあけて$R　ママにも見せてよ」$W",
-  "en": ""
+  "en": "$F00Mom: \"Oh, is that right?$W$RSorry, I didn't realize they$Rwere such a big craze!$W$P\"Hey, open the box up and let$RMom take a look too.\"$W"
  },
  {
   "id": "ch01_00789",
@@ -205,7 +205,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「・・・何、　それ？$W$R　そのしかくいサイコロみたいなのが$R　カスタムロボなの？」$W",
-  "en": ""
+  "en": "$F00Mom: \"...Wait, what?$W$RThat little square dice thing$Ris a Custom Robo?\"$W"
  },
  {
   "id": "ch01_007E6",
@@ -218,7 +218,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「それをいうなら$R　変形〔へんけい〕でしょ？」$W",
-  "en": ""
+  "en": "$F00Mom: \"I think the word you're$Rlooking for is 'transform'!\"$W"
  },
  {
   "id": "ch01_0081F",
@@ -231,7 +231,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「がんばってらっしゃいね〜」$W",
-  "en": ""
+  "en": "$F00Mom: \"Have fun out there~!\"$W"
  },
  {
   "id": "ch01_0087A",
@@ -244,7 +244,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　パーツデータを実体化します。$W",
-  "en": ""
+  "en": "Materializing part data...$W"
  },
  {
   "id": "ch01_008B1",
@@ -257,7 +257,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　すべてのパーツの実体化が$R　おわりました。$W",
-  "en": ""
+  "en": "All parts finished$Rmaterializing.$W"
  },
  {
   "id": "ch01_008E0",
@@ -270,7 +270,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　実体化してないパーツは$R　ありませんでした。$W",
-  "en": ""
+  "en": "No unmaterialized parts$Rwere found.$W"
  },
  {
   "id": "ch01_0091A",
@@ -283,7 +283,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　$A00はつつみをひらいて$R　なかみをとり出した。$W",
-  "en": ""
+  "en": "$A00 opened the parcel$Rand took out what was inside.$W"
  },
  {
   "id": "ch01_0097A",
@@ -296,7 +296,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ０１］「レイＩＩきたる」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v01] \"Enter Ray Mk II\"$RListen?$D"
  },
  {
   "id": "ch01_009AB",
@@ -309,7 +309,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０１　「レイＩＩきたる」#t$Rｈｕｔａｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv01 \"Enter Ray Mk II\"#t$Rhutaba.act$W"
  },
  {
   "id": "ch01_009E2",
@@ -322,7 +322,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０１　「レイＩＩきたる」#t$Rｍａｍａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv01 \"Enter Ray Mk II\"#t$Rmama.act$W"
  },
  {
   "id": "ch01_00A15",
@@ -335,7 +335,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０１　「レイＩＩきたる」#t$RＧＨＯＳＴ／ｈｅｒｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv01 \"Enter Ray Mk II\"#t$RGHOST/hero.act$W"
  },
  {
   "id": "ch01_00A54",
@@ -348,6 +348,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０１　「レイＩＩきたる」#t$RＧＨＯＳＴ／ｈｅｒｏ２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv01 \"Enter Ray Mk II\"#t$RGHOST/hero2.act$W"
  }
 ]

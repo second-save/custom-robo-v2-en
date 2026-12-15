@@ -5,7 +5,7 @@
   "rom_off": "0x980424",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=初バトル１ＶＳタイヘイ"
  },
  {
@@ -14,7 +14,7 @@
   "rom_off": "0x98065C",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=初バトル２ＶＳゲンタ"
  },
  {
@@ -23,7 +23,7 @@
   "rom_off": "0x980894",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=初バトル３"
  },
  {
@@ -32,7 +32,7 @@
   "rom_off": "0x980ACC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=初バトル４"
  },
  {
@@ -41,7 +41,7 @@
   "rom_off": "0x980D04",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=バトルスクウェア１"
  },
  {
@@ -50,7 +50,7 @@
   "rom_off": "0x980F3C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=バトルスクウェア２"
  },
  {
@@ -59,7 +59,7 @@
   "rom_off": "0x981174",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=バトルスクウェア３"
  },
  {
@@ -68,7 +68,7 @@
   "rom_off": "0x9813AC",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=バトルスクウェア４"
  },
  {
@@ -77,7 +77,7 @@
   "rom_off": "0x9815E4",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=博士の部屋ＶＳシンイチ"
  },
  {
@@ -86,7 +86,7 @@
   "rom_off": "0x98181C",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=博士の部屋ＶＳカリン"
  },
  {
@@ -95,7 +95,7 @@
   "rom_off": "0x981A54",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=博士の部屋ＶＳフカシ"
  },
  {
@@ -104,7 +104,7 @@
   "rom_off": "0x981C8C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=闇バトル跡１"
  },
  {
@@ -113,7 +113,7 @@
   "rom_off": "0x981EC4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=闇バトル跡２"
  },
  {
@@ -122,7 +122,7 @@
   "rom_off": "0x9820FC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=闇バトル跡３"
  },
  {
@@ -131,7 +131,7 @@
   "rom_off": "0x982334",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=闇バトル跡４"
  },
  {
@@ -140,7 +140,7 @@
   "rom_off": "0x98256C",
   "slot_cap": 32,
   "jp": "シーザー",
-  "en": "",
+  "en": "Caesar",
   "notes": "battle_key=闇バトル跡５ＶＳシーザー"
  },
  {
@@ -149,7 +149,7 @@
   "rom_off": "0x9827A4",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=（ヤイバ）"
  },
  {
@@ -158,7 +158,7 @@
   "rom_off": "0x9829DC",
   "slot_cap": 32,
   "jp": "ロボキチ",
-  "en": "",
+  "en": "Robokichi",
   "notes": "battle_key=博士の部屋ＶＳロボキチ"
  },
  {
@@ -167,7 +167,7 @@
   "rom_off": "0x982C14",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=博士の部屋ＶＳカトレア"
  },
  {
@@ -176,7 +176,7 @@
   "rom_off": "0x982E4C",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=博士の部屋ＶＳジェイク"
  },
  {
@@ -185,7 +185,7 @@
   "rom_off": "0x983084",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=おばけロボ事件ＶＳケンゴ"
  },
  {
@@ -194,7 +194,7 @@
   "rom_off": "0x9832BC",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=サンデーマッチ１ＶＳゲンタ"
  },
  {
@@ -203,7 +203,7 @@
   "rom_off": "0x9834F4",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=サンデーマッチ２ＶＳタイヘイ"
  },
  {
@@ -212,7 +212,7 @@
   "rom_off": "0x98372C",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=サンデーマッチ３"
  },
  {
@@ -221,7 +221,7 @@
   "rom_off": "0x983964",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=サンデーマッチ４"
  },
  {
@@ -230,7 +230,7 @@
   "rom_off": "0x983B9C",
   "slot_cap": 32,
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "notes": "battle_key=なぞの少女ＶＳユリエ"
  },
  {
@@ -239,7 +239,7 @@
   "rom_off": "0x983DD4",
   "slot_cap": 32,
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "notes": "battle_key=博士の部屋ＶＳジロウ"
  },
  {
@@ -248,7 +248,7 @@
   "rom_off": "0x98400C",
   "slot_cap": 32,
   "jp": "マモル",
-  "en": "",
+  "en": "Mamoru",
   "notes": "battle_key=博士の部屋ＶＳマモル"
  },
  {
@@ -257,7 +257,7 @@
   "rom_off": "0x984244",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=博士の部屋ＶＳ博士"
  },
  {
@@ -266,7 +266,7 @@
   "rom_off": "0x98447C",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=入門試験１"
  },
  {
@@ -275,7 +275,7 @@
   "rom_off": "0x9846B4",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=入門試験２"
  },
  {
@@ -284,7 +284,7 @@
   "rom_off": "0x9848EC",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=入門試験３"
  },
  {
@@ -293,7 +293,7 @@
   "rom_off": "0x984B24",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=入門試験４"
  },
  {
@@ -302,7 +302,7 @@
   "rom_off": "0x984D5C",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=急流訓練場１"
  },
  {
@@ -311,7 +311,7 @@
   "rom_off": "0x984F94",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=急流訓練場２"
  },
  {
@@ -320,7 +320,7 @@
   "rom_off": "0x9851CC",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=急流訓練場３"
  },
  {
@@ -329,7 +329,7 @@
   "rom_off": "0x985404",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=急流訓練場４"
  },
  {
@@ -338,7 +338,7 @@
   "rom_off": "0x98563C",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=急流訓練場５"
  },
  {
@@ -347,7 +347,7 @@
   "rom_off": "0x985874",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=峡谷訓練場１"
  },
  {
@@ -356,7 +356,7 @@
   "rom_off": "0x985AAC",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=峡谷訓練場２"
  },
  {
@@ -365,7 +365,7 @@
   "rom_off": "0x985CE4",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=峡谷訓練場３"
  },
  {
@@ -374,7 +374,7 @@
   "rom_off": "0x985F1C",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=峡谷訓練場４ＶＳツルギ"
  },
  {
@@ -383,7 +383,7 @@
   "rom_off": "0x986154",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=峡谷訓練場５ＶＳトラジ"
  },
  {
@@ -392,7 +392,7 @@
   "rom_off": "0x98638C",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=鍾乳洞訓練場ＶＳヤイバ"
  },
  {
@@ -401,7 +401,7 @@
   "rom_off": "0x9865C4",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=卒業試験１"
  },
  {
@@ -410,7 +410,7 @@
   "rom_off": "0x9867FC",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=卒業試験２"
  },
  {
@@ -419,7 +419,7 @@
   "rom_off": "0x986A34",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=卒業試験３ＶＳトラジ"
  },
  {
@@ -428,7 +428,7 @@
   "rom_off": "0x986C6C",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=卒業試験４ＶＳジロウ"
  },
  {
@@ -437,7 +437,7 @@
   "rom_off": "0x986EA4",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=卒業試験５ＶＳユリエ"
  },
  {
@@ -446,7 +446,7 @@
   "rom_off": "0x9870DC",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=卒業試験６ＶＳナナセ"
  },
  {
@@ -455,7 +455,7 @@
   "rom_off": "0x987314",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=卒業試験７ＶＳタクマ"
  },
  {
@@ -464,7 +464,7 @@
   "rom_off": "0x98754C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=大会へのパスポート"
  },
  {
@@ -473,7 +473,7 @@
   "rom_off": "0x987784",
   "slot_cap": 32,
   "jp": "ーーー",
-  "en": "",
+  "en": "---",
   "notes": "battle_key=博士の部屋ＶＳ自律機動ロボ"
  },
  {
@@ -482,7 +482,7 @@
   "rom_off": "0x9879BC",
   "slot_cap": 32,
   "jp": "友情コンビ",
-  "en": "",
+  "en": "Best Friend Duo",
   "notes": "battle_key=マリンパーク１ＶＳゲン＆タイ"
  },
  {
@@ -491,7 +491,7 @@
   "rom_off": "0x987BF4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=マリンパーク２"
  },
  {
@@ -500,7 +500,7 @@
   "rom_off": "0x987E2C",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=マリンパーク３ＶＳユリエ"
  },
  {
@@ -509,7 +509,7 @@
   "rom_off": "0x988064",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=マリンパーク４ＶＳヤイバ"
  },
  {
@@ -518,7 +518,7 @@
   "rom_off": "0x98829C",
   "slot_cap": 32,
   "jp": "クレオパトラ",
-  "en": "",
+  "en": "Cleopatra",
   "notes": "battle_key=マリンパーク５ＶＳクレオパトラ"
  },
  {
@@ -527,7 +527,7 @@
   "rom_off": "0x9884D4",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=タイヘイをすくえ！ＶＳタイヘイ"
  },
  {
@@ -536,7 +536,7 @@
   "rom_off": "0x98870C",
   "slot_cap": 32,
   "jp": "ーーー",
-  "en": "",
+  "en": "---",
   "notes": "battle_key=狂気のうたげ１"
  },
  {
@@ -545,7 +545,7 @@
   "rom_off": "0x988944",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=狂気のうたげ２ＶＳトラジ"
  },
  {
@@ -554,7 +554,7 @@
   "rom_off": "0x988B7C",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=狂気のうたげ３ＶＳツルギ"
  },
  {
@@ -563,7 +563,7 @@
   "rom_off": "0x988DB4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ユリエをおって"
  },
  {
@@ -572,7 +572,7 @@
   "rom_off": "0x988FEC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ１＿１"
  },
  {
@@ -581,7 +581,7 @@
   "rom_off": "0x989224",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ１＿２"
  },
  {
@@ -590,7 +590,7 @@
   "rom_off": "0x98945C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ１＿３"
  },
  {
@@ -599,7 +599,7 @@
   "rom_off": "0x989694",
   "slot_cap": 32,
   "jp": "あやつられ少女",
-  "en": "",
+  "en": "Hypnotized Girl",
   "notes": "battle_key=基地Ｂ１＿４"
  },
  {
@@ -608,7 +608,7 @@
   "rom_off": "0x9898CC",
   "slot_cap": 32,
   "jp": "あやつられ少年",
-  "en": "",
+  "en": "Hypnotized Boy",
   "notes": "battle_key=基地Ｂ１＿５"
  },
  {
@@ -617,7 +617,7 @@
   "rom_off": "0x989B04",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ１＿６"
  },
  {
@@ -626,7 +626,7 @@
   "rom_off": "0x989D3C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ１＿７"
  },
  {
@@ -635,7 +635,7 @@
   "rom_off": "0x989F74",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ２＿１"
  },
  {
@@ -644,7 +644,7 @@
   "rom_off": "0x98A1AC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ２＿２"
  },
  {
@@ -653,7 +653,7 @@
   "rom_off": "0x98A3E4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地Ｂ２＿３"
  },
  {
@@ -662,7 +662,7 @@
   "rom_off": "0x98A61C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地ろうごく１"
  },
  {
@@ -671,7 +671,7 @@
   "rom_off": "0x98A854",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=基地ろうごく２ＶＳコテング"
  },
  {
@@ -680,7 +680,7 @@
   "rom_off": "0x98AA8C",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=基地ろうごく３ＶＳケンゴ"
  },
  {
@@ -689,7 +689,7 @@
   "rom_off": "0x98ACC4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地トイレ"
  },
  {
@@ -698,7 +698,7 @@
   "rom_off": "0x98AEFC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=基地食堂"
  },
  {
@@ -707,7 +707,7 @@
   "rom_off": "0x98B134",
   "slot_cap": 32,
   "jp": "ーーー",
-  "en": "",
+  "en": "---",
   "notes": "battle_key=基地通気こう１"
  },
  {
@@ -716,7 +716,7 @@
   "rom_off": "0x98B36C",
   "slot_cap": 32,
   "jp": "ーーー",
-  "en": "",
+  "en": "---",
   "notes": "battle_key=基地通気こう２"
  },
  {
@@ -725,7 +725,7 @@
   "rom_off": "0x98B5A4",
   "slot_cap": 32,
   "jp": "ーーー",
-  "en": "",
+  "en": "---",
   "notes": "battle_key=基地闘技場１"
  },
  {
@@ -734,7 +734,7 @@
   "rom_off": "0x98B7DC",
   "slot_cap": 32,
   "jp": "ホムラ",
-  "en": "",
+  "en": "Homura",
   "notes": "battle_key=基地闘技場２ＶＳホムラ１"
  },
  {
@@ -743,7 +743,7 @@
   "rom_off": "0x98BA14",
   "slot_cap": 32,
   "jp": "ホムラ",
-  "en": "",
+  "en": "Homura",
   "notes": "battle_key=基地闘技場３ＶＳホムラ２"
  },
  {
@@ -752,7 +752,7 @@
   "rom_off": "0x98BC4C",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=五重の塔１ＶＳコテング"
  },
  {
@@ -761,7 +761,7 @@
   "rom_off": "0x98BE84",
   "slot_cap": 32,
   "jp": "ボロンジ",
-  "en": "",
+  "en": "Borongi",
   "notes": "battle_key=五重の塔２ＶＳボロンジ"
  },
  {
@@ -770,7 +770,7 @@
   "rom_off": "0x98C0BC",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=五重の塔３ＶＳジロウ"
  },
  {
@@ -779,7 +779,7 @@
   "rom_off": "0x98C2F4",
   "slot_cap": 32,
   "jp": "ツルギ＆ヤイバ",
-  "en": "",
+  "en": "Tsurugi & Yaiba",
   "notes": "battle_key=五重の塔４ＶＳツル＆ヤイ"
  },
  {
@@ -788,7 +788,7 @@
   "rom_off": "0x98C52C",
   "slot_cap": 32,
   "jp": "ツルギ＆ヤイバ",
-  "en": "",
+  "en": "Tsurugi & Yaiba",
   "notes": "battle_key=五重の塔５ＶＳツル＆ヤイ"
  },
  {
@@ -797,7 +797,7 @@
   "rom_off": "0x98C764",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=五重の塔６ＶＳタクマ"
  },
  {
@@ -806,7 +806,7 @@
   "rom_off": "0x98C99C",
   "slot_cap": 32,
   "jp": "ロウガ",
-  "en": "",
+  "en": "Roga",
   "notes": "battle_key=五重の塔７ＶＳロウガ"
  },
  {
@@ -815,7 +815,7 @@
   "rom_off": "0x98CBD4",
   "slot_cap": 32,
   "jp": "ロクドウ",
-  "en": "",
+  "en": "Rokudo",
   "notes": "battle_key=五重の塔８ＶＳロクドウ"
  },
  {
@@ -824,7 +824,7 @@
   "rom_off": "0x98CE0C",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=五重の塔９ＶＳナナセ"
  },
  {
@@ -833,7 +833,7 @@
   "rom_off": "0x98D044",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＮＬ１＿１"
  },
  {
@@ -842,7 +842,7 @@
   "rom_off": "0x98D27C",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＮＬ１＿２"
  },
  {
@@ -851,7 +851,7 @@
   "rom_off": "0x98D4B4",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=ＮＬ１＿３"
  },
  {
@@ -860,7 +860,7 @@
   "rom_off": "0x98D6EC",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=ＮＬ１＿４"
  },
  {
@@ -869,7 +869,7 @@
   "rom_off": "0x98D924",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＮＬ１＿５"
  },
  {
@@ -878,7 +878,7 @@
   "rom_off": "0x98DB5C",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＮＬ１＿６"
  },
  {
@@ -887,7 +887,7 @@
   "rom_off": "0x98DD94",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=ＮＬ１＿７"
  },
  {
@@ -896,7 +896,7 @@
   "rom_off": "0x98DFCC",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＮＬ１＿８"
  },
  {
@@ -905,7 +905,7 @@
   "rom_off": "0x98E204",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ２＿１"
  },
  {
@@ -914,7 +914,7 @@
   "rom_off": "0x98E43C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ２＿２"
  },
  {
@@ -923,7 +923,7 @@
   "rom_off": "0x98E674",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ２＿３"
  },
  {
@@ -932,7 +932,7 @@
   "rom_off": "0x98E8AC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ２＿４"
  },
  {
@@ -941,7 +941,7 @@
   "rom_off": "0x98EAE4",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＮＬ２＿５"
  },
  {
@@ -950,7 +950,7 @@
   "rom_off": "0x98ED1C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＮＬ２＿６"
  },
  {
@@ -959,7 +959,7 @@
   "rom_off": "0x98EF54",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ２＿７"
  },
  {
@@ -968,7 +968,7 @@
   "rom_off": "0x98F18C",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=ＮＬ２＿８"
  },
  {
@@ -977,7 +977,7 @@
   "rom_off": "0x98F3C4",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＮＬ３＿１"
  },
  {
@@ -986,7 +986,7 @@
   "rom_off": "0x98F5FC",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=ＮＬ３＿２"
  },
  {
@@ -995,7 +995,7 @@
   "rom_off": "0x98F834",
   "slot_cap": 32,
   "jp": "ロボキチ",
-  "en": "",
+  "en": "Robokichi",
   "notes": "battle_key=ＮＬ３＿３"
  },
  {
@@ -1004,7 +1004,7 @@
   "rom_off": "0x98FA6C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ３＿４"
  },
  {
@@ -1013,7 +1013,7 @@
   "rom_off": "0x98FCA4",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=ＮＬ３＿７"
  },
  {
@@ -1022,7 +1022,7 @@
   "rom_off": "0x98FEDC",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=ＮＬ３＿８"
  },
  {
@@ -1031,7 +1031,7 @@
   "rom_off": "0x990114",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＮＬ３＿５"
  },
  {
@@ -1040,7 +1040,7 @@
   "rom_off": "0x99034C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＮＬ３＿６"
  },
  {
@@ -1049,7 +1049,7 @@
   "rom_off": "0x990584",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＮＬ４＿１"
  },
  {
@@ -1058,7 +1058,7 @@
   "rom_off": "0x9907BC",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＮＬ４＿２"
  },
  {
@@ -1067,7 +1067,7 @@
   "rom_off": "0x9909F4",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=ＮＬ４＿４"
  },
  {
@@ -1076,7 +1076,7 @@
   "rom_off": "0x990C2C",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＮＬ４＿６"
  },
  {
@@ -1085,7 +1085,7 @@
   "rom_off": "0x990E64",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＮＬ４＿７"
  },
  {
@@ -1094,7 +1094,7 @@
   "rom_off": "0x99109C",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＮＬ４＿８"
  },
  {
@@ -1103,7 +1103,7 @@
   "rom_off": "0x9912D4",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＮＬ４＿３"
  },
  {
@@ -1112,7 +1112,7 @@
   "rom_off": "0x99150C",
   "slot_cap": 32,
   "jp": "シーザー",
-  "en": "",
+  "en": "Caesar",
   "notes": "battle_key=ＮＬ４＿５"
  },
  {
@@ -1121,7 +1121,7 @@
   "rom_off": "0x991744",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＮＬ５＿１"
  },
  {
@@ -1130,7 +1130,7 @@
   "rom_off": "0x99197C",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＮＬ５＿２"
  },
  {
@@ -1139,7 +1139,7 @@
   "rom_off": "0x991BB4",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＮＬ５＿３"
  },
  {
@@ -1148,7 +1148,7 @@
   "rom_off": "0x991DEC",
   "slot_cap": 32,
   "jp": "ロボキチ",
-  "en": "",
+  "en": "Robokichi",
   "notes": "battle_key=ＮＬ５＿４"
  },
  {
@@ -1157,7 +1157,7 @@
   "rom_off": "0x992024",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＮＬ５＿７"
  },
  {
@@ -1166,7 +1166,7 @@
   "rom_off": "0x99225C",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＮＬ５＿８"
  },
  {
@@ -1175,7 +1175,7 @@
   "rom_off": "0x992494",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=ＮＬ５＿５"
  },
  {
@@ -1184,7 +1184,7 @@
   "rom_off": "0x9926CC",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=ＮＬ５＿６"
  },
  {
@@ -1193,7 +1193,7 @@
   "rom_off": "0x992904",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿１"
  },
  {
@@ -1202,7 +1202,7 @@
   "rom_off": "0x992B3C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿２"
  },
  {
@@ -1211,7 +1211,7 @@
   "rom_off": "0x992D74",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿３"
  },
  {
@@ -1220,7 +1220,7 @@
   "rom_off": "0x992FAC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿４"
  },
  {
@@ -1229,7 +1229,7 @@
   "rom_off": "0x9931E4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿５"
  },
  {
@@ -1238,7 +1238,7 @@
   "rom_off": "0x99341C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿６"
  },
  {
@@ -1247,7 +1247,7 @@
   "rom_off": "0x993654",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＮＬ６＿７"
  },
  {
@@ -1256,7 +1256,7 @@
   "rom_off": "0x99388C",
   "slot_cap": 32,
   "jp": "スバル",
-  "en": "",
+  "en": "Subaru",
   "notes": "battle_key=ＮＬ６＿８"
  },
  {
@@ -1265,7 +1265,7 @@
   "rom_off": "0x993AC4",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＮＬ７＿１"
  },
  {
@@ -1274,7 +1274,7 @@
   "rom_off": "0x993CFC",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＮＬ７＿２"
  },
  {
@@ -1283,7 +1283,7 @@
   "rom_off": "0x993F34",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＮＬ７＿３"
  },
  {
@@ -1292,7 +1292,7 @@
   "rom_off": "0x99416C",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＮＬ７＿４"
  },
  {
@@ -1301,7 +1301,7 @@
   "rom_off": "0x9943A4",
   "slot_cap": 32,
   "jp": "じいや",
-  "en": "",
+  "en": "Old Butler",
   "notes": "battle_key=ＮＬ７＿５"
  },
  {
@@ -1310,7 +1310,7 @@
   "rom_off": "0x9945DC",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=ＮＬ７＿６"
  },
  {
@@ -1319,7 +1319,7 @@
   "rom_off": "0x994814",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＮＬ７＿７"
  },
  {
@@ -1328,7 +1328,7 @@
   "rom_off": "0x994A4C",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=ＮＬ７＿８"
  },
  {
@@ -1337,7 +1337,7 @@
   "rom_off": "0x994C84",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＮＬ８＿１"
  },
  {
@@ -1346,7 +1346,7 @@
   "rom_off": "0x994EBC",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＮＬ８＿２"
  },
  {
@@ -1355,7 +1355,7 @@
   "rom_off": "0x9950F4",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=ＮＬ８＿３"
  },
  {
@@ -1364,7 +1364,7 @@
   "rom_off": "0x99532C",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=ＮＬ８＿４"
  },
  {
@@ -1373,7 +1373,7 @@
   "rom_off": "0x995564",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=ＮＬ８＿５"
  },
  {
@@ -1382,7 +1382,7 @@
   "rom_off": "0x99579C",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＮＬ９＿１"
  },
  {
@@ -1391,7 +1391,7 @@
   "rom_off": "0x9959D4",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=ＮＬ９＿２"
  },
  {
@@ -1400,7 +1400,7 @@
   "rom_off": "0x995C0C",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=ＮＬ９＿３"
  },
  {
@@ -1409,7 +1409,7 @@
   "rom_off": "0x995E44",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＮＬ９＿４"
  },
  {
@@ -1418,7 +1418,7 @@
   "rom_off": "0x99607C",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=ＮＬ９＿５"
  },
  {
@@ -1427,7 +1427,7 @@
   "rom_off": "0x9962B4",
   "slot_cap": 32,
   "jp": "ツルギ・ヤイバ",
-  "en": "",
+  "en": "Tsurugi & Yaiba",
   "notes": "battle_key=ＮＬ９＿６"
  },
  {
@@ -1436,7 +1436,7 @@
   "rom_off": "0x9964EC",
   "slot_cap": 32,
   "jp": "チャンピオン",
-  "en": "",
+  "en": "Champion",
   "notes": "battle_key=ＮＬ９＿７"
  },
  {
@@ -1445,7 +1445,7 @@
   "rom_off": "0x996724",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＭＰ１＿１"
  },
  {
@@ -1454,7 +1454,7 @@
   "rom_off": "0x99695C",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＭＰ１＿２"
  },
  {
@@ -1463,7 +1463,7 @@
   "rom_off": "0x996B94",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=ＭＰ１＿３"
  },
  {
@@ -1472,7 +1472,7 @@
   "rom_off": "0x996DCC",
   "slot_cap": 32,
   "jp": "シーザー",
-  "en": "",
+  "en": "Caesar",
   "notes": "battle_key=ＭＰ１＿４"
  },
  {
@@ -1481,7 +1481,7 @@
   "rom_off": "0x997004",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=ＭＰ１＿５"
  },
  {
@@ -1490,7 +1490,7 @@
   "rom_off": "0x99723C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１＿６"
  },
  {
@@ -1499,7 +1499,7 @@
   "rom_off": "0x997474",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１＿７"
  },
  {
@@ -1508,7 +1508,7 @@
   "rom_off": "0x9976AC",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=ＭＰ１＿８"
  },
  {
@@ -1517,7 +1517,7 @@
   "rom_off": "0x9978E4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ２＿１"
  },
  {
@@ -1526,7 +1526,7 @@
   "rom_off": "0x997B1C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ２＿２"
  },
  {
@@ -1535,7 +1535,7 @@
   "rom_off": "0x997D54",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＭＰ２＿３"
  },
  {
@@ -1544,7 +1544,7 @@
   "rom_off": "0x997F8C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ２＿４"
  },
  {
@@ -1553,7 +1553,7 @@
   "rom_off": "0x9981C4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ２＿５"
  },
  {
@@ -1562,7 +1562,7 @@
   "rom_off": "0x9983FC",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=ＭＰ２＿６"
  },
  {
@@ -1571,7 +1571,7 @@
   "rom_off": "0x998634",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＭＰ２＿７"
  },
  {
@@ -1580,7 +1580,7 @@
   "rom_off": "0x99886C",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＭＰ２＿８"
  },
  {
@@ -1589,7 +1589,7 @@
   "rom_off": "0x998AA4",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＭＰ３＿１"
  },
  {
@@ -1598,7 +1598,7 @@
   "rom_off": "0x998CDC",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＭＰ３＿２"
  },
  {
@@ -1607,7 +1607,7 @@
   "rom_off": "0x998F14",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ３＿３"
  },
  {
@@ -1616,7 +1616,7 @@
   "rom_off": "0x99914C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ３＿４"
  },
  {
@@ -1625,7 +1625,7 @@
   "rom_off": "0x999384",
   "slot_cap": 32,
   "jp": "ツルギ",
-  "en": "",
+  "en": "Tsurugi",
   "notes": "battle_key=ＭＰ３＿５"
  },
  {
@@ -1634,7 +1634,7 @@
   "rom_off": "0x9995BC",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=ＭＰ３＿６"
  },
  {
@@ -1643,7 +1643,7 @@
   "rom_off": "0x9997F4",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＭＰ３＿７"
  },
  {
@@ -1652,7 +1652,7 @@
   "rom_off": "0x999A2C",
   "slot_cap": 32,
   "jp": "マモル",
-  "en": "",
+  "en": "Mamoru",
   "notes": "battle_key=ＭＰ３＿８"
  },
  {
@@ -1661,7 +1661,7 @@
   "rom_off": "0x999C64",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＭＰ４＿１"
  },
  {
@@ -1670,7 +1670,7 @@
   "rom_off": "0x999E9C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ４＿２"
  },
  {
@@ -1679,7 +1679,7 @@
   "rom_off": "0x99A0D4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ４＿３"
  },
  {
@@ -1688,7 +1688,7 @@
   "rom_off": "0x99A30C",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=ＭＰ４＿４"
  },
  {
@@ -1697,7 +1697,7 @@
   "rom_off": "0x99A544",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＭＰ４＿５"
  },
  {
@@ -1706,7 +1706,7 @@
   "rom_off": "0x99A77C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ４＿６"
  },
  {
@@ -1715,7 +1715,7 @@
   "rom_off": "0x99A9B4",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=ＭＰ４＿７"
  },
  {
@@ -1724,7 +1724,7 @@
   "rom_off": "0x99ABEC",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＭＰ４＿８"
  },
  {
@@ -1733,7 +1733,7 @@
   "rom_off": "0x99AE24",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿１"
  },
  {
@@ -1742,7 +1742,7 @@
   "rom_off": "0x99B05C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿２"
  },
  {
@@ -1751,7 +1751,7 @@
   "rom_off": "0x99B294",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿３"
  },
  {
@@ -1760,7 +1760,7 @@
   "rom_off": "0x99B4CC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿４"
  },
  {
@@ -1769,7 +1769,7 @@
   "rom_off": "0x99B704",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿５"
  },
  {
@@ -1778,7 +1778,7 @@
   "rom_off": "0x99B93C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ５＿６"
  },
  {
@@ -1787,7 +1787,7 @@
   "rom_off": "0x99BB74",
   "slot_cap": 32,
   "jp": "ゴウセツ",
-  "en": "",
+  "en": "Gosetsu",
   "notes": "battle_key=ＭＰ５＿７"
  },
  {
@@ -1796,7 +1796,7 @@
   "rom_off": "0x99BDAC",
   "slot_cap": 32,
   "jp": "ミナモ",
-  "en": "",
+  "en": "Minamo",
   "notes": "battle_key=ＭＰ５＿８"
  },
  {
@@ -1805,7 +1805,7 @@
   "rom_off": "0x99BFE4",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＭＰ６＿１"
  },
  {
@@ -1814,7 +1814,7 @@
   "rom_off": "0x99C21C",
   "slot_cap": 32,
   "jp": "ヤイバ",
-  "en": "",
+  "en": "Yaiba",
   "notes": "battle_key=ＭＰ６＿３"
  },
  {
@@ -1823,7 +1823,7 @@
   "rom_off": "0x99C454",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ６＿４"
  },
  {
@@ -1832,7 +1832,7 @@
   "rom_off": "0x99C68C",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＭＰ６＿５"
  },
  {
@@ -1841,7 +1841,7 @@
   "rom_off": "0x99C8C4",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＭＰ６＿７"
  },
  {
@@ -1850,7 +1850,7 @@
   "rom_off": "0x99CAFC",
   "slot_cap": 32,
   "jp": "ロボキチ",
-  "en": "",
+  "en": "Robokichi",
   "notes": "battle_key=ＭＰ６＿８"
  },
  {
@@ -1859,7 +1859,7 @@
   "rom_off": "0x99CD34",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ６＿６"
  },
  {
@@ -1868,7 +1868,7 @@
   "rom_off": "0x99CF6C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＭＰ６＿２"
  },
  {
@@ -1877,7 +1877,7 @@
   "rom_off": "0x99D1A4",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=ＭＰ７＿１"
  },
  {
@@ -1886,7 +1886,7 @@
   "rom_off": "0x99D3DC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ７＿３"
  },
  {
@@ -1895,7 +1895,7 @@
   "rom_off": "0x99D614",
   "slot_cap": 32,
   "jp": "シーザー",
-  "en": "",
+  "en": "Caesar",
   "notes": "battle_key=ＭＰ７＿５"
  },
  {
@@ -1904,7 +1904,7 @@
   "rom_off": "0x99D84C",
   "slot_cap": 32,
   "jp": "あやしい大男",
-  "en": "",
+  "en": "Suspicious Bruiser",
   "notes": "battle_key=ＭＰ７＿６"
  },
  {
@@ -1913,7 +1913,7 @@
   "rom_off": "0x99DA84",
   "slot_cap": 32,
   "jp": "ロウガ",
-  "en": "",
+  "en": "Roga",
   "notes": "battle_key=ＭＰ７＿７"
  },
  {
@@ -1922,7 +1922,7 @@
   "rom_off": "0x99DCBC",
   "slot_cap": 32,
   "jp": "クレオパトラ",
-  "en": "",
+  "en": "Cleopatra",
   "notes": "battle_key=ＭＰ７＿８"
  },
  {
@@ -1931,7 +1931,7 @@
   "rom_off": "0x99DEF4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ７＿２"
  },
  {
@@ -1940,7 +1940,7 @@
   "rom_off": "0x99E12C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＭＰ７＿４"
  },
  {
@@ -1949,7 +1949,7 @@
   "rom_off": "0x99E364",
   "slot_cap": 32,
   "jp": "あやつられ少年",
-  "en": "",
+  "en": "Hypnotized Boy",
   "notes": "battle_key=ＭＰ８＿１"
  },
  {
@@ -1958,7 +1958,7 @@
   "rom_off": "0x99E59C",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＭＰ８＿２"
  },
  {
@@ -1967,7 +1967,7 @@
   "rom_off": "0x99E7D4",
   "slot_cap": 32,
   "jp": "あやつられ少女",
-  "en": "",
+  "en": "Hypnotized Girl",
   "notes": "battle_key=ＭＰ８＿３"
  },
  {
@@ -1976,7 +1976,7 @@
   "rom_off": "0x99EA0C",
   "slot_cap": 32,
   "jp": "あやつられ少女",
-  "en": "",
+  "en": "Hypnotized Girl",
   "notes": "battle_key=ＭＰ８＿４"
  },
  {
@@ -1985,7 +1985,7 @@
   "rom_off": "0x99EC44",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=ＭＰ８＿５"
  },
  {
@@ -1994,7 +1994,7 @@
   "rom_off": "0x99EE7C",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＭＰ８＿６"
  },
  {
@@ -2003,7 +2003,7 @@
   "rom_off": "0x99F0B4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ８＿７"
  },
  {
@@ -2012,7 +2012,7 @@
   "rom_off": "0x99F2EC",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=ＭＰ８＿８"
  },
  {
@@ -2021,7 +2021,7 @@
   "rom_off": "0x99F524",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＭＰ９＿１"
  },
  {
@@ -2030,7 +2030,7 @@
   "rom_off": "0x99F75C",
   "slot_cap": 32,
   "jp": "タイヘイ",
-  "en": "",
+  "en": "Taihei",
   "notes": "battle_key=ＭＰ９＿４"
  },
  {
@@ -2039,7 +2039,7 @@
   "rom_off": "0x99F994",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＭＰ９＿５"
  },
  {
@@ -2048,7 +2048,7 @@
   "rom_off": "0x99FBCC",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＭＰ９＿６"
  },
  {
@@ -2057,7 +2057,7 @@
   "rom_off": "0x99FE04",
   "slot_cap": 32,
   "jp": "あやしい大男",
-  "en": "",
+  "en": "Suspicious Bruiser",
   "notes": "battle_key=ＭＰ９＿７"
  },
  {
@@ -2066,7 +2066,7 @@
   "rom_off": "0x9A003C",
   "slot_cap": 32,
   "jp": "トラジ",
-  "en": "",
+  "en": "Toraji",
   "notes": "battle_key=ＭＰ９＿８"
  },
  {
@@ -2075,7 +2075,7 @@
   "rom_off": "0x9A0274",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＭＰ９＿２"
  },
  {
@@ -2084,7 +2084,7 @@
   "rom_off": "0x9A04AC",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＭＰ９＿３"
  },
  {
@@ -2093,7 +2093,7 @@
   "rom_off": "0x9A06E4",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＭＰ１０＿２"
  },
  {
@@ -2102,7 +2102,7 @@
   "rom_off": "0x9A091C",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=ＭＰ１０＿３"
  },
  {
@@ -2111,7 +2111,7 @@
   "rom_off": "0x9A0B54",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＭＰ１０＿４"
  },
  {
@@ -2120,7 +2120,7 @@
   "rom_off": "0x9A0D8C",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＭＰ１０＿６"
  },
  {
@@ -2129,7 +2129,7 @@
   "rom_off": "0x9A0FC4",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＭＰ１０＿７"
  },
  {
@@ -2138,7 +2138,7 @@
   "rom_off": "0x9A11FC",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＭＰ１０＿８"
  },
  {
@@ -2147,7 +2147,7 @@
   "rom_off": "0x9A1434",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=ＭＰ１０＿１"
  },
  {
@@ -2156,7 +2156,7 @@
   "rom_off": "0x9A166C",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=ＭＰ１０＿５"
  },
  {
@@ -2165,7 +2165,7 @@
   "rom_off": "0x9A18A4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１１＿１"
  },
  {
@@ -2174,7 +2174,7 @@
   "rom_off": "0x9A1ADC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１１＿２"
  },
  {
@@ -2183,7 +2183,7 @@
   "rom_off": "0x9A1D14",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１１＿３"
  },
  {
@@ -2192,7 +2192,7 @@
   "rom_off": "0x9A1F4C",
   "slot_cap": 32,
   "jp": "ゴウセツ",
-  "en": "",
+  "en": "Gosetsu",
   "notes": "battle_key=ＭＰ１１＿４"
  },
  {
@@ -2201,7 +2201,7 @@
   "rom_off": "0x9A2184",
   "slot_cap": 32,
   "jp": "ミナモ",
-  "en": "",
+  "en": "Minamo",
   "notes": "battle_key=ＭＰ１１＿５"
  },
  {
@@ -2210,7 +2210,7 @@
   "rom_off": "0x9A23BC",
   "slot_cap": 32,
   "jp": "ホムラ",
-  "en": "",
+  "en": "Homura",
   "notes": "battle_key=ＭＰ１１＿６"
  },
  {
@@ -2219,7 +2219,7 @@
   "rom_off": "0x9A25F4",
   "slot_cap": 32,
   "jp": "スバル",
-  "en": "",
+  "en": "Subaru",
   "notes": "battle_key=ＭＰ１１＿７"
  },
  {
@@ -2228,7 +2228,7 @@
   "rom_off": "0x9A282C",
   "slot_cap": 32,
   "jp": "シノノメ",
-  "en": "",
+  "en": "Shinonome",
   "notes": "battle_key=ＭＰ１１＿８"
  },
  {
@@ -2237,7 +2237,7 @@
   "rom_off": "0x9A2A64",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１２＿１"
  },
  {
@@ -2246,7 +2246,7 @@
   "rom_off": "0x9A2C9C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１２＿２"
  },
  {
@@ -2255,7 +2255,7 @@
   "rom_off": "0x9A2ED4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＭＰ１２＿３"
  },
  {
@@ -2264,7 +2264,7 @@
   "rom_off": "0x9A310C",
   "slot_cap": 32,
   "jp": "ホムラ",
-  "en": "",
+  "en": "Homura",
   "notes": "battle_key=ＭＰ１２＿４"
  },
  {
@@ -2273,7 +2273,7 @@
   "rom_off": "0x9A3344",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=ＭＰ１２＿５"
  },
  {
@@ -2282,7 +2282,7 @@
   "rom_off": "0x9A357C",
   "slot_cap": 32,
   "jp": "ボロンジ",
-  "en": "",
+  "en": "Borongi",
   "notes": "battle_key=ＭＰ１２＿６"
  },
  {
@@ -2291,7 +2291,7 @@
   "rom_off": "0x9A37B4",
   "slot_cap": 32,
   "jp": "ロウガ",
-  "en": "",
+  "en": "Roga",
   "notes": "battle_key=ＭＰ１２＿７"
  },
  {
@@ -2300,7 +2300,7 @@
   "rom_off": "0x9A39EC",
   "slot_cap": 32,
   "jp": "ロクドウ",
-  "en": "",
+  "en": "Rokudo",
   "notes": "battle_key=ＭＰ１２＿８"
  },
  {
@@ -2309,7 +2309,7 @@
   "rom_off": "0x9A3C24",
   "slot_cap": 32,
   "jp": "パンチ",
-  "en": "",
+  "en": "Punch",
   "notes": "battle_key=ＭＰ１３＿１"
  },
  {
@@ -2318,7 +2318,7 @@
   "rom_off": "0x9A3E5C",
   "slot_cap": 32,
   "jp": "ゴロー",
-  "en": "",
+  "en": "Goro",
   "notes": "battle_key=ＭＰ１３＿３"
  },
  {
@@ -2327,7 +2327,7 @@
   "rom_off": "0x9A4094",
   "slot_cap": 32,
   "jp": "ロディ",
-  "en": "",
+  "en": "Rody",
   "notes": "battle_key=ＭＰ１３＿５"
  },
  {
@@ -2336,7 +2336,7 @@
   "rom_off": "0x9A42CC",
   "slot_cap": 32,
   "jp": "ペペ",
-  "en": "",
+  "en": "Pepe",
   "notes": "battle_key=ＭＰ１３＿６"
  },
  {
@@ -2345,7 +2345,7 @@
   "rom_off": "0x9A4504",
   "slot_cap": 32,
   "jp": "シーザー",
-  "en": "",
+  "en": "Caesar",
   "notes": "battle_key=ＭＰ１３＿８"
  },
  {
@@ -2354,7 +2354,7 @@
   "rom_off": "0x9A473C",
   "slot_cap": 32,
   "jp": "サルエ",
-  "en": "",
+  "en": "Sarue",
   "notes": "battle_key=ＭＰ１３＿２"
  },
  {
@@ -2363,7 +2363,7 @@
   "rom_off": "0x9A4974",
   "slot_cap": 32,
   "jp": "サルヅカ",
-  "en": "",
+  "en": "Saruzuka",
   "notes": "battle_key=ＭＰ１３＿４"
  },
  {
@@ -2372,7 +2372,7 @@
   "rom_off": "0x9A4BAC",
   "slot_cap": 32,
   "jp": "サルムラ",
-  "en": "",
+  "en": "Sarumura",
   "notes": "battle_key=ＭＰ１３＿７"
  },
  {
@@ -2381,7 +2381,7 @@
   "rom_off": "0x9A4DE4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１４＿１"
  },
  {
@@ -2390,7 +2390,7 @@
   "rom_off": "0x9A501C",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＭＰ１４＿２"
  },
  {
@@ -2399,7 +2399,7 @@
   "rom_off": "0x9A5254",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１４＿３"
  },
  {
@@ -2408,7 +2408,7 @@
   "rom_off": "0x9A548C",
   "slot_cap": 32,
   "jp": "あやしい少女",
-  "en": "",
+  "en": "Suspicious Girl",
   "notes": "battle_key=ＭＰ１４＿４"
  },
  {
@@ -2417,7 +2417,7 @@
   "rom_off": "0x9A56C4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１４＿５"
  },
  {
@@ -2426,7 +2426,7 @@
   "rom_off": "0x9A58FC",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＭＰ１４＿６"
  },
  {
@@ -2435,7 +2435,7 @@
   "rom_off": "0x9A5B34",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＭＰ１４＿７"
  },
  {
@@ -2444,7 +2444,7 @@
   "rom_off": "0x9A5D6C",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＭＰ１４＿８"
  },
  {
@@ -2453,7 +2453,7 @@
   "rom_off": "0x9A5FA4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１４＿９"
  },
  {
@@ -2462,7 +2462,7 @@
   "rom_off": "0x9A61DC",
   "slot_cap": 32,
   "jp": "あやしい少女",
-  "en": "",
+  "en": "Suspicious Girl",
   "notes": "battle_key=ＭＰ１４＿１０"
  },
  {
@@ -2471,7 +2471,7 @@
   "rom_off": "0x9A6414",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＭＰ１４＿１１"
  },
  {
@@ -2480,7 +2480,7 @@
   "rom_off": "0x9A664C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＭＰ１４＿１２"
  },
  {
@@ -2489,7 +2489,7 @@
   "rom_off": "0x9A6884",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＲＰ１＿１"
  },
  {
@@ -2498,7 +2498,7 @@
   "rom_off": "0x9A6ABC",
   "slot_cap": 32,
   "jp": "あやしい少年",
-  "en": "",
+  "en": "Suspicious Boy",
   "notes": "battle_key=ＲＰ１＿２"
  },
  {
@@ -2507,7 +2507,7 @@
   "rom_off": "0x9A6CF4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＲＰ１＿３"
  },
  {
@@ -2516,7 +2516,7 @@
   "rom_off": "0x9A6F2C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＲＰ１＿４"
  },
  {
@@ -2525,7 +2525,7 @@
   "rom_off": "0x9A7164",
   "slot_cap": 32,
   "jp": "あやしい少女",
-  "en": "",
+  "en": "Suspicious Girl",
   "notes": "battle_key=ＲＰ１＿５"
  },
  {
@@ -2534,7 +2534,7 @@
   "rom_off": "0x9A739C",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＲＰ１＿６"
  },
  {
@@ -2543,7 +2543,7 @@
   "rom_off": "0x9A75D4",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＲＰ１＿７"
  },
  {
@@ -2552,7 +2552,7 @@
   "rom_off": "0x9A780C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＲＰ１＿８"
  },
  {
@@ -2561,7 +2561,7 @@
   "rom_off": "0x9A7A44",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＲＰ２＿２"
  },
  {
@@ -2570,7 +2570,7 @@
   "rom_off": "0x9A7C7C",
   "slot_cap": 32,
   "jp": "あやしい少女",
-  "en": "",
+  "en": "Suspicious Girl",
   "notes": "battle_key=ＲＰ２＿４"
  },
  {
@@ -2579,7 +2579,7 @@
   "rom_off": "0x9A7EB4",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＲＰ２＿５"
  },
  {
@@ -2588,7 +2588,7 @@
   "rom_off": "0x9A80EC",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＲＰ２＿６"
  },
  {
@@ -2597,7 +2597,7 @@
   "rom_off": "0x9A8324",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＲＰ２＿７"
  },
  {
@@ -2606,7 +2606,7 @@
   "rom_off": "0x9A855C",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=ＲＰ２＿８"
  },
  {
@@ -2615,7 +2615,7 @@
   "rom_off": "0x9A8794",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=ＲＰ２＿３"
  },
  {
@@ -2624,7 +2624,7 @@
   "rom_off": "0x9A89CC",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＲＰ２＿１"
  },
  {
@@ -2633,7 +2633,7 @@
   "rom_off": "0x9A8C04",
   "slot_cap": 32,
   "jp": "イク",
-  "en": "",
+  "en": "Iku",
   "notes": "battle_key=ＲＰ３＿１"
  },
  {
@@ -2642,7 +2642,7 @@
   "rom_off": "0x9A8E3C",
   "slot_cap": 32,
   "jp": "ナオキ",
-  "en": "",
+  "en": "Naoki",
   "notes": "battle_key=ＲＰ３＿２"
  },
  {
@@ -2651,7 +2651,7 @@
   "rom_off": "0x9A9074",
   "slot_cap": 32,
   "jp": "マリ",
-  "en": "",
+  "en": "Mari",
   "notes": "battle_key=ＲＰ３＿３"
  },
  {
@@ -2660,7 +2660,7 @@
   "rom_off": "0x9A92AC",
   "slot_cap": 32,
   "jp": "セイジ",
-  "en": "",
+  "en": "Seiji",
   "notes": "battle_key=ＲＰ３＿４"
  },
  {
@@ -2669,7 +2669,7 @@
   "rom_off": "0x9A94E4",
   "slot_cap": 32,
   "jp": "クレオパトラ",
-  "en": "",
+  "en": "Cleopatra",
   "notes": "battle_key=ＲＰ３＿５"
  },
  {
@@ -2678,7 +2678,7 @@
   "rom_off": "0x9A971C",
   "slot_cap": 32,
   "jp": "マモル",
-  "en": "",
+  "en": "Mamoru",
   "notes": "battle_key=ＲＰ３＿６"
  },
  {
@@ -2687,7 +2687,7 @@
   "rom_off": "0x9A9954",
   "slot_cap": 32,
   "jp": "じいや",
-  "en": "",
+  "en": "Old Butler",
   "notes": "battle_key=ＲＰ３＿７"
  },
  {
@@ -2696,7 +2696,7 @@
   "rom_off": "0x9A9B8C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＲＰ３＿８"
  },
  {
@@ -2705,7 +2705,7 @@
   "rom_off": "0x9A9DC4",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＲＰ４＿１"
  },
  {
@@ -2714,7 +2714,7 @@
   "rom_off": "0x9A9FFC",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＲＰ４＿３"
  },
  {
@@ -2723,7 +2723,7 @@
   "rom_off": "0x9AA234",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=ＲＰ４＿５"
  },
  {
@@ -2732,7 +2732,7 @@
   "rom_off": "0x9AA46C",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＲＰ４＿７"
  },
  {
@@ -2741,7 +2741,7 @@
   "rom_off": "0x9AA6A4",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＲＰ４＿８"
  },
  {
@@ -2750,7 +2750,7 @@
   "rom_off": "0x9AA8DC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ４＿２"
  },
  {
@@ -2759,7 +2759,7 @@
   "rom_off": "0x9AAB14",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ４＿４"
  },
  {
@@ -2768,7 +2768,7 @@
   "rom_off": "0x9AAD4C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ４＿６"
  },
  {
@@ -2777,7 +2777,7 @@
   "rom_off": "0x9AAF84",
   "slot_cap": 32,
   "jp": "タクマ塾少女",
-  "en": "",
+  "en": "Takuma Girl",
   "notes": "battle_key=ＲＰ５＿１"
  },
  {
@@ -2786,7 +2786,7 @@
   "rom_off": "0x9AB1BC",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=ＲＰ５＿３"
  },
  {
@@ -2795,7 +2795,7 @@
   "rom_off": "0x9AB3F4",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＲＰ５＿５"
  },
  {
@@ -2804,7 +2804,7 @@
   "rom_off": "0x9AB62C",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＲＰ５＿６"
  },
  {
@@ -2813,7 +2813,7 @@
   "rom_off": "0x9AB864",
   "slot_cap": 32,
   "jp": "カトレア",
-  "en": "",
+  "en": "Cattleya",
   "notes": "battle_key=ＲＰ５＿７"
  },
  {
@@ -2822,7 +2822,7 @@
   "rom_off": "0x9ABA9C",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=ＲＰ５＿８"
  },
  {
@@ -2831,7 +2831,7 @@
   "rom_off": "0x9ABCD4",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＲＰ５＿２"
  },
  {
@@ -2840,7 +2840,7 @@
   "rom_off": "0x9ABF0C",
   "slot_cap": 32,
   "jp": "タクマ塾少年",
-  "en": "",
+  "en": "Takuma Boy",
   "notes": "battle_key=ＲＰ５＿４"
  },
  {
@@ -2849,7 +2849,7 @@
   "rom_off": "0x9AC144",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿１"
  },
  {
@@ -2858,7 +2858,7 @@
   "rom_off": "0x9AC37C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿２"
  },
  {
@@ -2867,7 +2867,7 @@
   "rom_off": "0x9AC5B4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿３"
  },
  {
@@ -2876,7 +2876,7 @@
   "rom_off": "0x9AC7EC",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿４"
  },
  {
@@ -2885,7 +2885,7 @@
   "rom_off": "0x9ACA24",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿５"
  },
  {
@@ -2894,7 +2894,7 @@
   "rom_off": "0x9ACC5C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ６＿６"
  },
  {
@@ -2903,7 +2903,7 @@
   "rom_off": "0x9ACE94",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=ＲＰ６＿７"
  },
  {
@@ -2912,7 +2912,7 @@
   "rom_off": "0x9AD0CC",
   "slot_cap": 32,
   "jp": "ボロンジ",
-  "en": "",
+  "en": "Borongi",
   "notes": "battle_key=ＲＰ６＿８"
  },
  {
@@ -2921,7 +2921,7 @@
   "rom_off": "0x9AD304",
   "slot_cap": 32,
   "jp": "$A",
-  "en": "",
+  "en": "$A",
   "notes": "battle_key=ＲＰ７＿１"
  },
  {
@@ -2930,7 +2930,7 @@
   "rom_off": "0x9AD53C",
   "slot_cap": 32,
   "jp": "ジュウゾウ",
-  "en": "",
+  "en": "Juzo",
   "notes": "battle_key=ＲＰ７＿２"
  },
  {
@@ -2939,7 +2939,7 @@
   "rom_off": "0x9AD774",
   "slot_cap": 32,
   "jp": "サチコ",
-  "en": "",
+  "en": "Sachiko",
   "notes": "battle_key=ＲＰ７＿３"
  },
  {
@@ -2948,7 +2948,7 @@
   "rom_off": "0x9AD9AC",
   "slot_cap": 32,
   "jp": "ミツル",
-  "en": "",
+  "en": "Mitsuru",
   "notes": "battle_key=ＲＰ７＿４"
  },
  {
@@ -2957,7 +2957,7 @@
   "rom_off": "0x9ADBE4",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=ＲＰ７＿５"
  },
  {
@@ -2966,7 +2966,7 @@
   "rom_off": "0x9ADE1C",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=ＲＰ７＿６"
  },
  {
@@ -2975,7 +2975,7 @@
   "rom_off": "0x9AE054",
   "slot_cap": 32,
   "jp": "ロウガ",
-  "en": "",
+  "en": "Roga",
   "notes": "battle_key=ＲＰ７＿７"
  },
  {
@@ -2984,7 +2984,7 @@
   "rom_off": "0x9AE28C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＲＰ７＿８"
  },
  {
@@ -2993,7 +2993,7 @@
   "rom_off": "0x9AE4C4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＴＡ１＿１"
  },
  {
@@ -3002,7 +3002,7 @@
   "rom_off": "0x9AE6FC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＴＡ１＿２"
  },
  {
@@ -3011,7 +3011,7 @@
   "rom_off": "0x9AE934",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＴＡ１＿３"
  },
  {
@@ -3020,7 +3020,7 @@
   "rom_off": "0x9AEB6C",
   "slot_cap": 32,
   "jp": "あやしい少女",
-  "en": "",
+  "en": "Suspicious Girl",
   "notes": "battle_key=ＴＡ１＿６"
  },
  {
@@ -3029,7 +3029,7 @@
   "rom_off": "0x9AEDA4",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＴＡ１＿７"
  },
  {
@@ -3038,7 +3038,7 @@
   "rom_off": "0x9AEFDC",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＴＡ１＿８"
  },
  {
@@ -3047,7 +3047,7 @@
   "rom_off": "0x9AF214",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＴＡ１＿４"
  },
  {
@@ -3056,7 +3056,7 @@
   "rom_off": "0x9AF44C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＴＡ１＿５"
  },
  {
@@ -3065,7 +3065,7 @@
   "rom_off": "0x9AF684",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＳＶ１＿１"
  },
  {
@@ -3074,7 +3074,7 @@
   "rom_off": "0x9AF8BC",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＳＶ１＿２"
  },
  {
@@ -3083,7 +3083,7 @@
   "rom_off": "0x9AFAF4",
   "slot_cap": 32,
   "jp": "ハヤオ",
-  "en": "",
+  "en": "Hayao",
   "notes": "battle_key=ＳＶ１＿３"
  },
  {
@@ -3092,7 +3092,7 @@
   "rom_off": "0x9AFD2C",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＳＶ１＿４"
  },
  {
@@ -3101,7 +3101,7 @@
   "rom_off": "0x9AFF64",
   "slot_cap": 32,
   "jp": "ツルギ＆ヤイバ",
-  "en": "",
+  "en": "Tsurugi & Yaiba",
   "notes": "battle_key=ＳＶ１＿５"
  },
  {
@@ -3110,7 +3110,7 @@
   "rom_off": "0x9B019C",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＳＶ１＿６"
  },
  {
@@ -3119,7 +3119,7 @@
   "rom_off": "0x9B03D4",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＳＶ１＿７"
  },
  {
@@ -3128,7 +3128,7 @@
   "rom_off": "0x9B060C",
   "slot_cap": 32,
   "jp": "マモル",
-  "en": "",
+  "en": "Mamoru",
   "notes": "battle_key=ＳＶ１＿８"
  },
  {
@@ -3137,7 +3137,7 @@
   "rom_off": "0x9B0844",
   "slot_cap": 32,
   "jp": "フカシ",
-  "en": "",
+  "en": "Fukashi",
   "notes": "battle_key=ＢＲ１＿１"
  },
  {
@@ -3146,7 +3146,7 @@
   "rom_off": "0x9B0A7C",
   "slot_cap": 32,
   "jp": "ゲンタ",
-  "en": "",
+  "en": "Genta",
   "notes": "battle_key=ＢＲ１＿２"
  },
  {
@@ -3155,7 +3155,7 @@
   "rom_off": "0x9B0CB4",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=ＢＲ１＿３"
  },
  {
@@ -3164,7 +3164,7 @@
   "rom_off": "0x9B0EEC",
   "slot_cap": 32,
   "jp": "カリン",
-  "en": "",
+  "en": "Karin",
   "notes": "battle_key=ＢＲ１＿４"
  },
  {
@@ -3173,7 +3173,7 @@
   "rom_off": "0x9B1124",
   "slot_cap": 32,
   "jp": "ユリエ",
-  "en": "",
+  "en": "Yurie",
   "notes": "battle_key=ＢＲ１＿５"
  },
  {
@@ -3182,7 +3182,7 @@
   "rom_off": "0x9B135C",
   "slot_cap": 32,
   "jp": "ジェイク",
-  "en": "",
+  "en": "Jake",
   "notes": "battle_key=ＢＲ１＿６"
  },
  {
@@ -3191,7 +3191,7 @@
   "rom_off": "0x9B1594",
   "slot_cap": 32,
   "jp": "ジロウ",
-  "en": "",
+  "en": "Jiro",
   "notes": "battle_key=ＢＲ１＿７"
  },
  {
@@ -3200,7 +3200,7 @@
   "rom_off": "0x9B17CC",
   "slot_cap": 32,
   "jp": "タクマ",
-  "en": "",
+  "en": "Takuma",
   "notes": "battle_key=ＢＲ１＿８"
  },
  {
@@ -3209,7 +3209,7 @@
   "rom_off": "0x9B1A04",
   "slot_cap": 32,
   "jp": "ケンゴ",
-  "en": "",
+  "en": "Kengo",
   "notes": "battle_key=ＢＲ１＿９"
  },
  {
@@ -3218,7 +3218,7 @@
   "rom_off": "0x9B1C3C",
   "slot_cap": 32,
   "jp": "ツルギ・ヤイバ",
-  "en": "",
+  "en": "Tsurugi & Yaiba",
   "notes": "battle_key=ＢＲ１＿１０"
  },
  {
@@ -3227,7 +3227,7 @@
   "rom_off": "0x9B1E74",
   "slot_cap": 32,
   "jp": "ミナモ",
-  "en": "",
+  "en": "Minamo",
   "notes": "battle_key=ＳＬ１＿１"
  },
  {
@@ -3236,7 +3236,7 @@
   "rom_off": "0x9B20AC",
   "slot_cap": 32,
   "jp": "コテング",
-  "en": "",
+  "en": "Kotengu",
   "notes": "battle_key=ＳＬ１＿２"
  },
  {
@@ -3245,7 +3245,7 @@
   "rom_off": "0x9B22E4",
   "slot_cap": 32,
   "jp": "ゴウセツ",
-  "en": "",
+  "en": "Gosetsu",
   "notes": "battle_key=ＳＬ１＿３"
  },
  {
@@ -3254,7 +3254,7 @@
   "rom_off": "0x9B251C",
   "slot_cap": 32,
   "jp": "ボロンジ",
-  "en": "",
+  "en": "Borongi",
   "notes": "battle_key=ＳＬ１＿４"
  },
  {
@@ -3263,7 +3263,7 @@
   "rom_off": "0x9B2754",
   "slot_cap": 32,
   "jp": "ホムラ",
-  "en": "",
+  "en": "Homura",
   "notes": "battle_key=ＳＬ１＿５"
  },
  {
@@ -3272,7 +3272,7 @@
   "rom_off": "0x9B298C",
   "slot_cap": 32,
   "jp": "リヒト",
-  "en": "",
+  "en": "Licht",
   "notes": "battle_key=ＳＬ１＿６"
  },
  {
@@ -3281,7 +3281,7 @@
   "rom_off": "0x9B2BC4",
   "slot_cap": 32,
   "jp": "スバル",
-  "en": "",
+  "en": "Subaru",
   "notes": "battle_key=ＳＬ１＿７"
  },
  {
@@ -3290,7 +3290,7 @@
   "rom_off": "0x9B2DFC",
   "slot_cap": 32,
   "jp": "ロウガ",
-  "en": "",
+  "en": "Roga",
   "notes": "battle_key=ＳＬ１＿８"
  },
  {
@@ -3299,7 +3299,7 @@
   "rom_off": "0x9B3034",
   "slot_cap": 32,
   "jp": "シノノメ",
-  "en": "",
+  "en": "Shinonome",
   "notes": "battle_key=ＳＬ１＿９"
  },
  {
@@ -3308,7 +3308,7 @@
   "rom_off": "0x9B326C",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=ＳＬ１＿１０"
  },
  {
@@ -3317,7 +3317,7 @@
   "rom_off": "0x9B34A4",
   "slot_cap": 32,
   "jp": "フタバ",
-  "en": "",
+  "en": "Futaba",
   "notes": "battle_key=ＧＤ１＿１"
  },
  {
@@ -3326,7 +3326,7 @@
   "rom_off": "0x9B36DC",
   "slot_cap": 32,
   "jp": "ロボ博士",
-  "en": "",
+  "en": "Robo Doctor",
   "notes": "battle_key=ＧＤ１＿２"
  },
  {
@@ -3335,7 +3335,7 @@
   "rom_off": "0x9B3914",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＧＤ１＿３"
  },
  {
@@ -3344,7 +3344,7 @@
   "rom_off": "0x9B3B4C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=ＧＤ１＿４"
  },
  {
@@ -3353,7 +3353,7 @@
   "rom_off": "0x9B3D84",
   "slot_cap": 32,
   "jp": "マモル",
-  "en": "",
+  "en": "Mamoru",
   "notes": "battle_key=ＧＤ１＿５"
  },
  {
@@ -3362,7 +3362,7 @@
   "rom_off": "0x9B3FBC",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＧＤ１＿６"
  },
  {
@@ -3371,7 +3371,7 @@
   "rom_off": "0x9B41F4",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=ＧＤ１＿７"
  },
  {
@@ -3380,7 +3380,7 @@
   "rom_off": "0x9B442C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＧＤ１＿８"
  },
  {
@@ -3389,7 +3389,7 @@
   "rom_off": "0x9B4664",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＧＤ１＿９"
  },
  {
@@ -3398,7 +3398,7 @@
   "rom_off": "0x9B489C",
   "slot_cap": 32,
   "jp": "$B",
-  "en": "",
+  "en": "$B",
   "notes": "battle_key=ＧＤ１＿１０"
  },
  {
@@ -3407,7 +3407,7 @@
   "rom_off": "0x9B4AD4",
   "slot_cap": 32,
   "jp": "ピータロウ",
-  "en": "",
+  "en": "Pitaro",
   "notes": "battle_key=ＨＹ１＿１"
  },
  {
@@ -3416,7 +3416,7 @@
   "rom_off": "0x9B4D0C",
   "slot_cap": 32,
   "jp": "少女",
-  "en": "",
+  "en": "Girl",
   "notes": "battle_key=かくしステージ１"
  },
  {
@@ -3425,7 +3425,7 @@
   "rom_off": "0x9B4F44",
   "slot_cap": 32,
   "jp": "少年",
-  "en": "",
+  "en": "Boy",
   "notes": "battle_key=かくしステージ２"
  },
  {
@@ -3434,7 +3434,7 @@
   "rom_off": "0x9B517C",
   "slot_cap": 32,
   "jp": "やみ戦士",
-  "en": "",
+  "en": "Dark Commander",
   "notes": "battle_key=かくしステージ３"
  },
  {
@@ -3443,7 +3443,7 @@
   "rom_off": "0x9B53B4",
   "slot_cap": 32,
   "jp": "スタッフ",
-  "en": "",
+  "en": "Staff",
   "notes": "battle_key=試し撃ち"
  },
  {
@@ -3452,7 +3452,7 @@
   "rom_off": "0x9B55EC",
   "slot_cap": 32,
   "jp": "シンイチ",
-  "en": "",
+  "en": "Shinichi",
   "notes": "battle_key=シナリオデモ１"
  },
  {
@@ -3461,7 +3461,7 @@
   "rom_off": "0x9B5824",
   "slot_cap": 32,
   "jp": "ナナセ",
-  "en": "",
+  "en": "Nanase",
   "notes": "battle_key=シナリオデモ２"
  }
 ]

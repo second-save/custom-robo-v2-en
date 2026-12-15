@@ -14,7 +14,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゲンタのバトルフォート",
-  "en": ""
+  "en": "Genta's Battle Fort"
  },
  {
   "id": "ov11_8027A8DC",
@@ -31,7 +31,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゲンタのバトルフォート",
-  "en": ""
+  "en": "Genta's Battle Fort"
  },
  {
   "id": "ov11_8027A900",
@@ -48,7 +48,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジェイクのバトルフォート",
-  "en": ""
+  "en": "Jake's Battle Fort"
  },
  {
   "id": "ov11_8027A920",
@@ -65,7 +65,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジェイクのバトルフォート",
-  "en": ""
+  "en": "Jake's Battle Fort"
  },
  {
   "id": "ov11_8027A948",
@@ -82,7 +82,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ツルギとヤイバのバトルフォート",
-  "en": ""
+  "en": "Tsurugi & Yaiba's Fort"
  },
  {
   "id": "ov11_8027A96C",
@@ -99,7 +99,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ツルギとヤイバのバトルフォート",
-  "en": ""
+  "en": "Tsurugi & Yaiba's Fort"
  },
  {
   "id": "ov11_8027A998",
@@ -116,7 +116,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ユリエのバトルフォート",
-  "en": ""
+  "en": "Yurie's Battle Fort"
  },
  {
   "id": "ov11_8027A9B4",
@@ -133,7 +133,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ユリエのバトルフォート",
-  "en": ""
+  "en": "Yurie's Battle Fort"
  },
  {
   "id": "ov11_8027A9D8",
@@ -150,7 +150,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジロウのバトルフォート",
-  "en": ""
+  "en": "Jiro's Battle Fort"
  },
  {
   "id": "ov11_8027A9F4",
@@ -167,7 +167,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジロウのバトルフォート",
-  "en": ""
+  "en": "Jiro's Battle Fort"
  },
  {
   "id": "ov11_8027AA18",
@@ -184,7 +184,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "スバルのバトルフォート",
-  "en": ""
+  "en": "Subaru's Battle Fort"
  },
  {
   "id": "ov11_8027AA34",
@@ -201,7 +201,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "スバルのバトルフォート",
-  "en": ""
+  "en": "Subaru's Battle Fort"
  },
  {
   "id": "ov11_8027AA58",
@@ -218,7 +218,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ケンゴのバトルフォート",
-  "en": ""
+  "en": "Kengo's Battle Fort"
  },
  {
   "id": "ov11_8027AA74",
@@ -235,7 +235,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ケンゴのバトルフォート",
-  "en": ""
+  "en": "Kengo's Battle Fort"
  },
  {
   "id": "ov11_8027AA98",
@@ -252,7 +252,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ予選",
-  "en": ""
+  "en": "Great Robo Cup Qualifiers"
  },
  {
   "id": "ov11_8027AAB8",
@@ -269,7 +269,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ予選",
-  "en": ""
+  "en": "Great Robo Cup Qualifiers"
  },
  {
   "id": "ov11_8027AAE0",
@@ -286,7 +286,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ本選",
-  "en": ""
+  "en": "Great Robo Cup Finals"
  },
  {
   "id": "ov11_8027AB00",
@@ -303,7 +303,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ本選",
-  "en": ""
+  "en": "Great Robo Cup Finals"
  },
  {
   "id": "ov11_8027AB28",
@@ -320,7 +320,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シンイチのコテージ",
-  "en": ""
+  "en": "Shinichi's Cottage"
  },
  {
   "id": "ov11_8027AB40",
@@ -337,7 +337,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シンイチのコテージ",
-  "en": ""
+  "en": "Shinichi's Cottage"
  },
  {
   "id": "ov11_8027AB60",
@@ -354,7 +354,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タイヘイのコテージ",
-  "en": ""
+  "en": "Taihei's Cottage"
  },
  {
   "id": "ov11_8027AB78",
@@ -371,7 +371,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タイヘイのコテージ",
-  "en": ""
+  "en": "Taihei's Cottage"
  },
  {
   "id": "ov11_8027AB98",
@@ -388,7 +388,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "決戦！　バトルスクウェア",
-  "en": ""
+  "en": "Battle Square Showdown"
  },
  {
   "id": "ov11_8027ABB8",
@@ -405,7 +405,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "決戦！　バトルスクウェア",
-  "en": ""
+  "en": "Battle Square Showdown"
  },
  {
   "id": "ov11_8027ABE0",
@@ -422,7 +422,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カリンのコテージ",
-  "en": ""
+  "en": "Karin's Cottage"
  },
  {
   "id": "ov11_8027ABF8",
@@ -439,7 +439,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カリンのコテージ",
-  "en": ""
+  "en": "Karin's Cottage"
  },
  {
   "id": "ov11_8027AC18",
@@ -456,7 +456,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "研究所をねらうカゲ",
-  "en": ""
+  "en": "Shadow Over the Lab"
  },
  {
   "id": "ov11_8027AC30",
@@ -473,7 +473,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "研究所をねらうカゲ",
-  "en": ""
+  "en": "Shadow Over the Lab"
  },
  {
   "id": "ov11_8027AC50",
@@ -490,7 +490,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボキチのコテージ",
-  "en": ""
+  "en": "Robokichi's Cottage"
  },
  {
   "id": "ov11_8027AC68",
@@ -507,7 +507,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボキチのコテージ",
-  "en": ""
+  "en": "Robokichi's Cottage"
  },
  {
   "id": "ov11_8027AC88",
@@ -524,7 +524,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マリンパーク・フェスティバル",
-  "en": ""
+  "en": "Marine Park Festival"
  },
  {
   "id": "ov11_8027ACAC",
@@ -541,7 +541,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マリンパーク・フェスティバル",
-  "en": ""
+  "en": "Marine Park Festival"
  },
  {
   "id": "ov11_8027ACD8",
@@ -558,7 +558,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "はいビルにひそむ悪",
-  "en": ""
+  "en": "Ruined Building Evil"
  },
  {
   "id": "ov11_8027ACF0",
@@ -575,7 +575,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "はいビルにひそむ悪",
-  "en": ""
+  "en": "Ruined Building Evil"
  },
  {
   "id": "ov11_8027AD10",
@@ -592,7 +592,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "トラジの修行場",
-  "en": ""
+  "en": "Toraji's Training Ground"
  },
  {
   "id": "ov11_8027AD24",
@@ -609,7 +609,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "トラジの修行場",
-  "en": ""
+  "en": "Toraji's Training Ground"
  },
  {
   "id": "ov11_8027AD40",
@@ -626,7 +626,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ナナセの修行場",
-  "en": ""
+  "en": "Nanase's Training Ground"
  },
  {
   "id": "ov11_8027AD54",
@@ -643,7 +643,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ナナセの修行場",
-  "en": ""
+  "en": "Nanase's Training Ground"
  },
  {
   "id": "ov11_8027AD70",
@@ -660,7 +660,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドレッドのやかた",
-  "en": ""
+  "en": "Dread Mansion"
  },
  {
   "id": "ov11_8027AD88",
@@ -677,7 +677,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドレッドのやかた",
-  "en": ""
+  "en": "Dread Mansion"
  },
  {
   "id": "ov11_8027ADA8",
@@ -694,7 +694,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴライアスのやかた",
-  "en": ""
+  "en": "Goliath Mansion"
  },
  {
   "id": "ov11_8027ADC0",
@@ -711,7 +711,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴライアスのやかた",
-  "en": ""
+  "en": "Goliath Mansion"
  },
  {
   "id": "ov11_8027ADE0",
@@ -728,7 +728,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "おサルのやかた",
-  "en": ""
+  "en": "Mansion of Monkeys"
  },
  {
   "id": "ov11_8027ADF4",
@@ -745,7 +745,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "おサルのやかた",
-  "en": ""
+  "en": "Mansion of Monkeys"
  },
  {
   "id": "ov11_8027AE10",
@@ -762,7 +762,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドッペルゲンガー",
-  "en": ""
+  "en": "Doppelganger"
  },
  {
   "id": "ov11_8027AE28",
@@ -779,7 +779,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドッペルゲンガー",
-  "en": ""
+  "en": "Doppelganger"
  },
  {
   "id": "ov11_8027AE48",
@@ -796,7 +796,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "リヒトのちょうせん",
-  "en": ""
+  "en": "Licht's Challenge"
  },
  {
   "id": "ov11_8027AE60",
@@ -813,7 +813,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "リヒトのちょうせん",
-  "en": ""
+  "en": "Licht's Challenge"
  },
  {
   "id": "ov11_8027AE80",
@@ -830,7 +830,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カトレアの園遊会",
-  "en": ""
+  "en": "Cattleya's Garden Party"
  },
  {
   "id": "ov11_8027AE98",
@@ -847,7 +847,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カトレアの園遊会",
-  "en": ""
+  "en": "Cattleya's Garden Party"
  },
  {
   "id": "ov11_8027AEB8",
@@ -864,7 +864,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート１",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 1"
  },
  {
   "id": "ov11_8027AED4",
@@ -881,7 +881,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート１",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 1"
  },
  {
   "id": "ov11_8027AEF8",
@@ -898,7 +898,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フカシハウス",
-  "en": ""
+  "en": "Fukashi House"
  },
  {
   "id": "ov11_8027AF0C",
@@ -915,7 +915,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フカシハウス",
-  "en": ""
+  "en": "Fukashi House"
  },
  {
   "id": "ov11_8027AF28",
@@ -932,7 +932,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タクマ塾ふたたび",
-  "en": ""
+  "en": "Takuma Academy Returns"
  },
  {
   "id": "ov11_8027AF40",
@@ -949,7 +949,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タクマ塾ふたたび",
-  "en": ""
+  "en": "Takuma Academy Returns"
  },
  {
   "id": "ov11_8027AF60",
@@ -966,7 +966,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ボロンジの老人力",
-  "en": ""
+  "en": "Borongi's Elder Might"
  },
  {
   "id": "ov11_8027AF78",
@@ -983,7 +983,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ボロンジの老人力",
-  "en": ""
+  "en": "Borongi's Elder Might"
  },
  {
   "id": "ov11_8027AF98",
@@ -1000,7 +1000,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート２",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 2"
  },
  {
   "id": "ov11_8027AFB4",
@@ -1017,7 +1017,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート２",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 2"
  },
  {
   "id": "ov11_8027AFD8",
@@ -1034,7 +1034,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フタバの時計塔",
-  "en": ""
+  "en": "Futaba's Clock Tower"
  },
  {
   "id": "ov11_8027AFEC",
@@ -1051,7 +1051,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フタバの時計塔",
-  "en": ""
+  "en": "Futaba's Clock Tower"
  },
  {
   "id": "ov11_8027B008",
@@ -1068,7 +1068,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マモルの修行どうくつ",
-  "en": ""
+  "en": "Mamoru's Training Cave"
  },
  {
   "id": "ov11_8027B024",
@@ -1085,7 +1085,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マモルの修行どうくつ",
-  "en": ""
+  "en": "Mamoru's Training Cave"
  },
  {
   "id": "ov11_8027B048",
@@ -1102,7 +1102,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov11_8027B060",
@@ -1119,7 +1119,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov11_8027B080",
@@ -1136,7 +1136,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov11_8027B098",
@@ -1153,7 +1153,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov11_8027B0B8",
@@ -1170,7 +1170,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov11_8027B0D0",
@@ -1187,7 +1187,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov11_8027C428",
@@ -1204,7 +1204,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゲンタのバトルフォート",
-  "en": ""
+  "en": "Genta's Battle Fort"
  },
  {
   "id": "ov11_8027C440",
@@ -1238,7 +1238,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジェイクのバトルフォート",
-  "en": ""
+  "en": "Jake's Battle Fort"
  },
  {
   "id": "ov11_8027C4D8",
@@ -1272,7 +1272,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ツルギとヤイバのバトルフォート",
-  "en": ""
+  "en": "Tsurugi & Yaiba's Fort"
  },
  {
   "id": "ov11_8027C574",
@@ -1306,7 +1306,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ユリエのバトルフォート",
-  "en": ""
+  "en": "Yurie's Battle Fort"
  },
  {
   "id": "ov11_8027C608",
@@ -1340,7 +1340,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジロウのバトルフォート",
-  "en": ""
+  "en": "Jiro's Battle Fort"
  },
  {
   "id": "ov11_8027C69C",
@@ -1374,7 +1374,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "スバルのバトルフォート",
-  "en": ""
+  "en": "Subaru's Battle Fort"
  },
  {
   "id": "ov11_8027C730",
@@ -1408,7 +1408,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ケンゴのバトルフォート",
-  "en": ""
+  "en": "Kengo's Battle Fort"
  },
  {
   "id": "ov11_8027C7C4",
@@ -1442,7 +1442,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ予選",
-  "en": ""
+  "en": "Great Robo Cup Qualifiers"
  },
  {
   "id": "ov11_8027C85C",
@@ -1476,7 +1476,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ本選",
-  "en": ""
+  "en": "Great Robo Cup Finals"
  },
  {
   "id": "ov11_8027C8F4",
@@ -1510,7 +1510,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シンイチのコテージ",
-  "en": ""
+  "en": "Shinichi's Cottage"
  },
  {
   "id": "ov11_8027C984",
@@ -1544,7 +1544,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タイヘイのコテージ",
-  "en": ""
+  "en": "Taihei's Cottage"
  },
  {
   "id": "ov11_8027CA20",
@@ -1578,7 +1578,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "決戦！　バトルスクウェア",
-  "en": ""
+  "en": "Battle Square Showdown"
  },
  {
   "id": "ov11_8027CAC4",
@@ -1612,7 +1612,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カリンのコテージ",
-  "en": ""
+  "en": "Karin's Cottage"
  },
  {
   "id": "ov11_8027CB54",
@@ -1646,7 +1646,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "研究所をねらうカゲ",
-  "en": ""
+  "en": "Shadow Over the Lab"
  },
  {
   "id": "ov11_8027CBF0",
@@ -1680,7 +1680,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボキチのコテージ",
-  "en": ""
+  "en": "Robokichi's Cottage"
  },
  {
   "id": "ov11_8027CC80",
@@ -1714,7 +1714,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マリンパーク・フェスティバル",
-  "en": ""
+  "en": "Marine Park Festival"
  },
  {
   "id": "ov11_8027CD28",
@@ -1748,7 +1748,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "はいビルにひそむ悪",
-  "en": ""
+  "en": "Ruined Building Evil"
  },
  {
   "id": "ov11_8027CDB8",
@@ -1782,7 +1782,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "トラジの修行場",
-  "en": ""
+  "en": "Toraji's Training Ground"
  },
  {
   "id": "ov11_8027CE50",
@@ -1816,7 +1816,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ナナセの修行場",
-  "en": ""
+  "en": "Nanase's Training Ground"
  },
  {
   "id": "ov11_8027CEE8",
@@ -1850,7 +1850,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドレッドのやかた",
-  "en": ""
+  "en": "Dread Mansion"
  },
  {
   "id": "ov11_8027CF84",
@@ -1884,7 +1884,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴライアスのやかた",
-  "en": ""
+  "en": "Goliath Mansion"
  },
  {
   "id": "ov11_8027D014",
@@ -1918,7 +1918,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "おサルのやかた",
-  "en": ""
+  "en": "Mansion of Monkeys"
  },
  {
   "id": "ov11_8027D0A0",
@@ -1952,7 +1952,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドッペルゲンガー",
-  "en": ""
+  "en": "Doppelganger"
  },
  {
   "id": "ov11_8027D13C",
@@ -1986,7 +1986,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "リヒトのちょうせん",
-  "en": ""
+  "en": "Licht's Challenge"
  },
  {
   "id": "ov11_8027D1D8",
@@ -2020,7 +2020,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カトレアの園遊会",
-  "en": ""
+  "en": "Cattleya's Garden Party"
  },
  {
   "id": "ov11_8027D270",
@@ -2054,7 +2054,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート１",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 1"
  },
  {
   "id": "ov11_8027D30C",
@@ -2088,7 +2088,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フカシハウス",
-  "en": ""
+  "en": "Fukashi House"
  },
  {
   "id": "ov11_8027D3A0",
@@ -2122,7 +2122,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タクマ塾ふたたび",
-  "en": ""
+  "en": "Takuma Academy Returns"
  },
  {
   "id": "ov11_8027D438",
@@ -2156,7 +2156,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ボロンジの老人力",
-  "en": ""
+  "en": "Borongi's Elder Might"
  },
  {
   "id": "ov11_8027D4D0",
@@ -2190,7 +2190,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート２",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 2"
  },
  {
   "id": "ov11_8027D56C",
@@ -2224,7 +2224,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フタバの時計塔",
-  "en": ""
+  "en": "Futaba's Clock Tower"
  },
  {
   "id": "ov11_8027D600",
@@ -2258,7 +2258,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マモルの修行どうくつ",
-  "en": ""
+  "en": "Mamoru's Training Cave"
  },
  {
   "id": "ov11_8027D69C",
@@ -2292,7 +2292,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov11_8027D72C",
@@ -2326,7 +2326,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov11_8027D7CC",
@@ -2360,7 +2360,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov11_8027D86C",
@@ -2399,7 +2399,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov11_8027D9A4",
@@ -2421,7 +2421,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov11_8027D9B8",
@@ -2443,6 +2443,6 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  }
 ]

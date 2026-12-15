@@ -41,7 +41,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80178B50",
@@ -63,7 +63,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80178B64",
@@ -85,7 +85,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_80178B9C",
@@ -107,7 +107,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80178BB0",
@@ -129,7 +129,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80178BC4",
@@ -151,7 +151,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_80178C08",
@@ -239,7 +239,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_80178EA4",
@@ -261,7 +261,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80178EB8",
@@ -283,7 +283,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80178ECC",
@@ -305,7 +305,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_80178EE0",
@@ -327,7 +327,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80178EF4",
@@ -349,7 +349,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80179388",
@@ -366,7 +366,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゲンタのバトルフォート",
-  "en": ""
+  "en": "Genta's Battle Fort"
  },
  {
   "id": "ov04_801793A0",
@@ -383,7 +383,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シンイチのコテージ",
-  "en": ""
+  "en": "Shinichi's Cottage"
  },
  {
   "id": "ov04_801793B4",
@@ -400,7 +400,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タイヘイのコテージ",
-  "en": ""
+  "en": "Taihei's Cottage"
  },
  {
   "id": "ov04_801793C8",
@@ -417,7 +417,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "決戦！　バトルスクウェア",
-  "en": ""
+  "en": "Battle Square Showdown"
  },
  {
   "id": "ov04_801793E4",
@@ -434,7 +434,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カリンのコテージ",
-  "en": ""
+  "en": "Karin's Cottage"
  },
  {
   "id": "ov04_801793F8",
@@ -451,7 +451,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "リヒトのちょうせん",
-  "en": ""
+  "en": "Licht's Challenge"
  },
  {
   "id": "ov04_8017940C",
@@ -468,7 +468,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジェイクのバトルフォート",
-  "en": ""
+  "en": "Jake's Battle Fort"
  },
  {
   "id": "ov04_80179428",
@@ -485,7 +485,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "研究所をねらうカゲ",
-  "en": ""
+  "en": "Shadow Over the Lab"
  },
  {
   "id": "ov04_8017943C",
@@ -502,7 +502,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フカシハウス",
-  "en": ""
+  "en": "Fukashi House"
  },
  {
   "id": "ov04_8017944C",
@@ -519,7 +519,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ツルギとヤイバのバトルフォート",
-  "en": ""
+  "en": "Tsurugi & Yaiba's Fort"
  },
  {
   "id": "ov04_8017946C",
@@ -536,7 +536,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "トラジの修行場",
-  "en": ""
+  "en": "Toraji's Training Ground"
  },
  {
   "id": "ov04_8017947C",
@@ -553,7 +553,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ナナセの修行場",
-  "en": ""
+  "en": "Nanase's Training Ground"
  },
  {
   "id": "ov04_8017948C",
@@ -570,7 +570,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "おサルのやかた",
-  "en": ""
+  "en": "Mansion of Monkeys"
  },
  {
   "id": "ov04_8017949C",
@@ -587,7 +587,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "タクマ塾ふたたび",
-  "en": ""
+  "en": "Takuma Academy Returns"
  },
  {
   "id": "ov04_801794B0",
@@ -604,7 +604,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ジロウのバトルフォート",
-  "en": ""
+  "en": "Jiro's Battle Fort"
  },
  {
   "id": "ov04_801794C8",
@@ -621,7 +621,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボキチのコテージ",
-  "en": ""
+  "en": "Robokichi's Cottage"
  },
  {
   "id": "ov04_801794DC",
@@ -638,7 +638,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マリンパーク・フェスティバル",
-  "en": ""
+  "en": "Marine Park Festival"
  },
  {
   "id": "ov04_801794FC",
@@ -655,7 +655,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ユリエのバトルフォート",
-  "en": ""
+  "en": "Yurie's Battle Fort"
  },
  {
   "id": "ov04_80179514",
@@ -672,7 +672,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "カトレアの園遊会",
-  "en": ""
+  "en": "Cattleya's Garden Party"
  },
  {
   "id": "ov04_80179528",
@@ -689,7 +689,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート１",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 1"
  },
  {
   "id": "ov04_80179540",
@@ -706,7 +706,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ予選",
-  "en": ""
+  "en": "Great Robo Cup Qualifiers"
  },
  {
   "id": "ov04_8017955C",
@@ -723,7 +723,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ロボ博士の課題パート２",
-  "en": ""
+  "en": "Robo Doctor's Trial Pt. 2"
  },
  {
   "id": "ov04_80179574",
@@ -740,7 +740,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ケンゴのバトルフォート",
-  "en": ""
+  "en": "Kengo's Battle Fort"
  },
  {
   "id": "ov04_8017958C",
@@ -757,7 +757,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドッペルゲンガー",
-  "en": ""
+  "en": "Doppelganger"
  },
  {
   "id": "ov04_801795A0",
@@ -774,7 +774,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "グレート・ロボカップ本選",
-  "en": ""
+  "en": "Great Robo Cup Finals"
  },
  {
   "id": "ov04_801795BC",
@@ -791,7 +791,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "フタバの時計塔",
-  "en": ""
+  "en": "Futaba's Clock Tower"
  },
  {
   "id": "ov04_801795CC",
@@ -808,7 +808,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "マモルの修行どうくつ",
-  "en": ""
+  "en": "Mamoru's Training Cave"
  },
  {
   "id": "ov04_801795E4",
@@ -825,7 +825,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "はいビルにひそむ悪",
-  "en": ""
+  "en": "Ruined Building Evil"
  },
  {
   "id": "ov04_801795F8",
@@ -842,7 +842,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "スバルのバトルフォート",
-  "en": ""
+  "en": "Subaru's Battle Fort"
  },
  {
   "id": "ov04_80179610",
@@ -859,7 +859,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ドレッドのやかた",
-  "en": ""
+  "en": "Dread Mansion"
  },
  {
   "id": "ov04_80179624",
@@ -876,7 +876,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ボロンジの老人力",
-  "en": ""
+  "en": "Borongi's Elder Might"
  },
  {
   "id": "ov04_80179638",
@@ -893,7 +893,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴライアスのやかた",
-  "en": ""
+  "en": "Goliath Mansion"
  },
  {
   "id": "ov04_8017964C",
@@ -910,7 +910,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80179660",
@@ -927,7 +927,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80179674",
@@ -944,7 +944,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_8017FB40",
@@ -3481,7 +3481,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_80180694",
@@ -3503,7 +3503,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_801806A8",
@@ -3525,7 +3525,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_801806BC",
@@ -3945,7 +3945,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_801807E8",
@@ -3967,7 +3967,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_801807FC",
@@ -3989,7 +3989,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_80180810",
@@ -4055,7 +4055,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov04_8018087C",
@@ -4077,7 +4077,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov04_80180890",
@@ -4099,7 +4099,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov04_801808A4",

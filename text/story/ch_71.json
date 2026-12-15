@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch71_01BA5",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RFLAG/trans.act$W"
  },
  {
   "id": "ch71_01CF6",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$Rｈｏｓｔ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$Rhost.act$W"
  },
  {
   "id": "ch71_01DD6",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_2.act$W"
  },
  {
   "id": "ch71_0202A",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch71_020A2",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_4.act$W"
  },
  {
   "id": "ch71_0211E",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch71_02163",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch71_021E1",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ２８　「はいビルにひそむ悪」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
-  "en": ""
+  "en": "#tu28 \"Ruined Building\"#t$RZAKO/zako_7.act$W"
  },
  {
   "id": "ch71_0225F",

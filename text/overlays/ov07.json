@@ -19,7 +19,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "本当にやめますか",
-  "en": ""
+  "en": "Quit Battle?"
  },
  {
   "id": "ov07_801CF5B4",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "プレーヤーの勝ち",
-  "en": ""
+  "en": "Player Wins!"
  },
  {
   "id": "ov07_801CF5C8",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "プレーヤーの負け",
-  "en": ""
+  "en": "Player Loses..."
  },
  {
   "id": "ov07_801CF5DC",
@@ -70,7 +70,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルにもどる",
-  "en": ""
+  "en": "Return to Battle"
  },
  {
   "id": "ov07_801CF5EC",
@@ -87,7 +87,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "操作説明を見る",
-  "en": ""
+  "en": "View Controls"
  },
  {
   "id": "ov07_801CF5FC",
@@ -104,7 +104,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルを抜ける",
-  "en": ""
+  "en": "Leave Battle"
  },
  {
   "id": "ov07_801CF60C",
@@ -126,7 +126,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "リタイアする",
-  "en": ""
+  "en": "Retire"
  },
  {
   "id": "ov07_801CF61C",
@@ -148,7 +148,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "PAUSE",
-  "en": ""
+  "en": "PAUSE"
  },
  {
   "id": "ov07_801CF660",
@@ -165,7 +165,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルにもどる",
-  "en": ""
+  "en": "Return to Battle"
  },
  {
   "id": "ov07_801CF670",
@@ -182,7 +182,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタマイズにもどる",
-  "en": ""
+  "en": "Return to Customize"
  },
  {
   "id": "ov07_801CF688",
@@ -199,7 +199,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ステージ選択にもどる",
-  "en": ""
+  "en": "Return to Stage Select"
  },
  {
   "id": "ov07_801CF6A0",
@@ -216,7 +216,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "フリーバトルをやめる",
-  "en": ""
+  "en": "Quit Free Battle"
  },
  {
   "id": "ov07_801CF6B8",
@@ -233,7 +233,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "操作説明を見る",
-  "en": ""
+  "en": "View Controls"
  },
  {
   "id": "ov07_801CF6C8",
@@ -255,6 +255,6 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "PAUSE",
-  "en": ""
+  "en": "PAUSE"
  }
 ]

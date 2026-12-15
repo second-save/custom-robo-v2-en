@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch62_026B6",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$Rｈｏｓｔｅｓｓ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$Rhostess.act$W"
  },
  {
   "id": "ch62_027FF",
@@ -1067,7 +1067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RZAKO/zako_2.act$W"
  },
  {
   "id": "ch62_02BA0",
@@ -1093,7 +1093,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RZAKO/zako_4.act$W"
  },
  {
   "id": "ch62_02CB2",
@@ -1119,7 +1119,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch62_02DFA",
@@ -1145,7 +1145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch62_02F74",
@@ -1171,7 +1171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RZAKO/zako_7.act$W"
  },
  {
   "id": "ch62_03040",
@@ -1197,7 +1197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/yurie.act$W"
  },
  {
   "id": "ch62_031FA",
@@ -1210,7 +1210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｈｕｔａｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/hutaba.act$W"
  },
  {
   "id": "ch62_03239",
@@ -1223,7 +1223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｔｕｒｕｇｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/turugi.act$W"
  },
  {
   "id": "ch62_03278",
@@ -1236,7 +1236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｋｅｎｇｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/kengo.act$W"
  },
  {
   "id": "ch62_032B5",
@@ -1249,7 +1249,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｙａｉｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/yaiba.act$W"
  },
  {
   "id": "ch62_032F2",
@@ -1262,6 +1262,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｈａｙａｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu19 \"Cattleya Party\"#t$RED/hayao.act$W"
  }
 ]

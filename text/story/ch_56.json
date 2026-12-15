@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch56_021C6",
@@ -1067,7 +1067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$Rｈｏｓｔ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$Rhost.act$W"
  },
  {
   "id": "ch56_02307",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$Rｈｕｋａｓｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$Rhukasi.act$W"
  },
  {
   "id": "ch56_02518",
@@ -1119,7 +1119,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_1.act$W"
  },
  {
   "id": "ch56_02559",
@@ -1145,7 +1145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_2.act$W"
  },
  {
   "id": "ch56_0273B",
@@ -1171,7 +1171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch56_027FD",
@@ -1197,7 +1197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_4.act$W"
  },
  {
   "id": "ch56_02891",
@@ -1223,7 +1223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch56_02921",
@@ -1249,7 +1249,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch56_029B5",
@@ -1275,7 +1275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$RZAKO/zako_7.act$W"
  },
  {
   "id": "ch56_02B19",
@@ -1301,6 +1301,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１３　「おサルのやかた」#t$RＥＸＴＲＡ／ｈｕｋａｓｉ＿ｆａｃｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu13 \"Monkey Mansion\"#t$REXTRA/hukasi_face.act$W"
  }
 ]

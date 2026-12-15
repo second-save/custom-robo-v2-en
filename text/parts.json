@@ -6,7 +6,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レイⅡ",
-  "en": "",
+  "en": "Ray Mk II",
   "sync_sites": [
    {
     "rom_off": "0x3FAE70",
@@ -189,7 +189,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "シェイド",
-  "en": "",
+  "en": "Shade",
   "sync_sites": [
    {
     "rom_off": "0x3FAF7C",
@@ -332,7 +332,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レイ",
-  "en": "",
+  "en": "Ray",
   "sync_sites": [
    {
     "rom_off": "0x3FB088",
@@ -440,7 +440,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ソル",
-  "en": "",
+  "en": "Sol",
   "sync_sites": [
    {
     "rom_off": "0x3FB194",
@@ -598,7 +598,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ディム",
-  "en": "",
+  "en": "Dim",
   "sync_sites": [
    {
     "rom_off": "0x3FB2A0",
@@ -716,7 +716,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "プラネッタ",
-  "en": "",
+  "en": "Planetta",
   "sync_sites": [
    {
     "rom_off": "0x3FB3AC",
@@ -909,7 +909,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "コメット",
-  "en": "",
+  "en": "Comet",
   "sync_sites": [
    {
     "rom_off": "0x3FB4B8",
@@ -1067,7 +1067,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フレア",
-  "en": "",
+  "en": "Flare",
   "sync_sites": [
    {
     "rom_off": "0x3FB5C4",
@@ -1240,7 +1240,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ステラ",
-  "en": "",
+  "en": "Stella",
   "sync_sites": [
    {
     "rom_off": "0x3FB6D0",
@@ -1403,7 +1403,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "コロナ",
-  "en": "",
+  "en": "Corona",
   "sync_sites": [
    {
     "rom_off": "0x3FB7DC",
@@ -1581,7 +1581,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウィルソン",
-  "en": "",
+  "en": "Wilson",
   "sync_sites": [
    {
     "rom_off": "0x3FB8E8",
@@ -1734,7 +1734,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジード",
-  "en": "",
+  "en": "Zeed",
   "sync_sites": [
    {
     "rom_off": "0x3FB9F4",
@@ -1887,7 +1887,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "カーライル",
-  "en": "",
+  "en": "Carlyle",
   "sync_sites": [
    {
     "rom_off": "0x3FBB00",
@@ -2030,7 +2030,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "シュミット",
-  "en": "",
+  "en": "Schmidt",
   "sync_sites": [
    {
     "rom_off": "0x3FBC0C",
@@ -2193,7 +2193,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ゾラ",
-  "en": "",
+  "en": "Zora",
   "sync_sites": [
    {
     "rom_off": "0x3FBD18",
@@ -2311,7 +2311,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ポーラベアー",
-  "en": "",
+  "en": "Polar Bear",
   "sync_sites": [
    {
     "rom_off": "0x3FBE24",
@@ -2464,7 +2464,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "タイガーロア",
-  "en": "",
+  "en": "Tiger Roar",
   "sync_sites": [
    {
     "rom_off": "0x3FBF30",
@@ -2607,7 +2607,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "メタルベアー",
-  "en": "",
+  "en": "Metal Bear",
   "sync_sites": [
    {
     "rom_off": "0x3FC03C",
@@ -2775,7 +2775,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ブルホーン",
-  "en": "",
+  "en": "Bullhorn",
   "sync_sites": [
    {
     "rom_off": "0x3FC148",
@@ -2913,7 +2913,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "クレイジーバブーン",
-  "en": "",
+  "en": "Crazy Baboon",
   "sync_sites": [
    {
     "rom_off": "0x3FC254",
@@ -3061,7 +3061,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "カイザーヘッド",
-  "en": "",
+  "en": "Kaiser Head",
   "sync_sites": [
    {
     "rom_off": "0x3FC360",
@@ -3224,7 +3224,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スティンガーヘッド",
-  "en": "",
+  "en": "Stinger Head",
   "sync_sites": [
    {
     "rom_off": "0x3FC46C",
@@ -3372,7 +3372,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "オラクルヘッド",
-  "en": "",
+  "en": "Oracle Head",
   "sync_sites": [
    {
     "rom_off": "0x3FC578",
@@ -3555,7 +3555,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "キーンヘッド",
-  "en": "",
+  "en": "Keen Head",
   "sync_sites": [
    {
     "rom_off": "0x3FC684",
@@ -3703,7 +3703,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジョーカーヘッド",
-  "en": "",
+  "en": "Joker Head",
   "sync_sites": [
    {
     "rom_off": "0x3FC790",
@@ -3846,7 +3846,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アニー",
-  "en": "",
+  "en": "Annie",
   "sync_sites": [
    {
     "rom_off": "0x3FC89C",
@@ -4009,7 +4009,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "パメラ",
-  "en": "",
+  "en": "Pamela",
   "sync_sites": [
    {
     "rom_off": "0x3FC9A8",
@@ -4147,7 +4147,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジェーン",
-  "en": "",
+  "en": "Jane",
   "sync_sites": [
    {
     "rom_off": "0x3FCAB4",
@@ -4300,7 +4300,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "エイミー",
-  "en": "",
+  "en": "Amy",
   "sync_sites": [
    {
     "rom_off": "0x3FCBC0",
@@ -4473,7 +4473,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "バネッサ",
-  "en": "",
+  "en": "Vanessa",
   "sync_sites": [
    {
     "rom_off": "0x3FCCCC",
@@ -4621,7 +4621,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "パロット",
-  "en": "",
+  "en": "Parrot",
   "sync_sites": [
    {
     "rom_off": "0x3FCDD8",
@@ -4779,7 +4779,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ルーク",
-  "en": "",
+  "en": "Luke",
   "sync_sites": [
    {
     "rom_off": "0x3FCEE4",
@@ -4932,7 +4932,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ロビン",
-  "en": "",
+  "en": "Robin",
   "sync_sites": [
    {
     "rom_off": "0x3FCFF0",
@@ -5105,7 +5105,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ディッキー",
-  "en": "",
+  "en": "Dicky",
   "sync_sites": [
    {
     "rom_off": "0x3FD0FC",
@@ -5253,7 +5253,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドレイク",
-  "en": "",
+  "en": "Drake",
   "sync_sites": [
    {
     "rom_off": "0x3FD208",
@@ -5411,7 +5411,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "パーミル",
-  "en": "",
+  "en": "Permil",
   "sync_sites": [
    {
     "rom_off": "0x3FD314",
@@ -5564,7 +5564,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ルクス",
-  "en": "",
+  "en": "Lux",
   "sync_sites": [
    {
     "rom_off": "0x3FD420",
@@ -5722,7 +5722,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ベル",
-  "en": "",
+  "en": "Belle",
   "sync_sites": [
    {
     "rom_off": "0x3FD52C",
@@ -5875,7 +5875,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ピコ",
-  "en": "",
+  "en": "Pico",
   "sync_sites": [
    {
     "rom_off": "0x3FD638",
@@ -6018,7 +6018,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ビット",
-  "en": "",
+  "en": "Bit",
   "sync_sites": [
    {
     "rom_off": "0x3FD744",
@@ -6186,7 +6186,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "武龍斎",
-  "en": "",
+  "en": "Buryusai",
   "sync_sites": [
    {
     "rom_off": "0x3FD850",
@@ -6334,7 +6334,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "虚無僧",
-  "en": "",
+  "en": "Komuso",
   "sync_sites": [
    {
     "rom_off": "0x3FD95C",
@@ -6477,7 +6477,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "独眼爺",
-  "en": "",
+  "en": "Dokuganjii",
   "sync_sites": [
    {
     "rom_off": "0x3FDA68",
@@ -6630,7 +6630,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "頭源斎",
-  "en": "",
+  "en": "Togensai",
   "sync_sites": [
    {
     "rom_off": "0x3FDB74",
@@ -6763,7 +6763,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "銀髪翁",
-  "en": "",
+  "en": "Ginpatsuo",
   "sync_sites": [
    {
     "rom_off": "0x3FDC80",
@@ -6911,7 +6911,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ハロゲン",
-  "en": "",
+  "en": "Halogen",
   "sync_sites": [
    {
     "rom_off": "0x3FDD8C",
@@ -7074,7 +7074,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ヘプタン",
-  "en": "",
+  "en": "Heptane",
   "sync_sites": [
    {
     "rom_off": "0x3FDE98",
@@ -7252,7 +7252,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドデカン",
-  "en": "",
+  "en": "Dodecane",
   "sync_sites": [
    {
     "rom_off": "0x3FDFA4",
@@ -7420,7 +7420,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "プロパン",
-  "en": "",
+  "en": "Propane",
   "sync_sites": [
    {
     "rom_off": "0x3FE0B0",
@@ -7568,7 +7568,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ブチル",
-  "en": "",
+  "en": "Butyl",
   "sync_sites": [
    {
     "rom_off": "0x3FE1BC",
@@ -7736,7 +7736,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ランス",
-  "en": "",
+  "en": "Lance",
   "sync_sites": [
    {
     "rom_off": "0x3FE2C8",
@@ -7874,7 +7874,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アクス",
-  "en": "",
+  "en": "Axe",
   "sync_sites": [
    {
     "rom_off": "0x3FE3D4",
@@ -7982,7 +7982,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャベリン",
-  "en": "",
+  "en": "Javelin",
   "sync_sites": [
    {
     "rom_off": "0x3FE4E0",
@@ -8125,7 +8125,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スピア",
-  "en": "",
+  "en": "Spear",
   "sync_sites": [
    {
     "rom_off": "0x3FE5EC",
@@ -8273,7 +8273,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "カトラス",
-  "en": "",
+  "en": "Cutlass",
   "sync_sites": [
    {
     "rom_off": "0x3FE6F8",
@@ -8401,7 +8401,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ホークマン",
-  "en": "",
+  "en": "Hawkman",
   "sync_sites": [
    {
     "rom_off": "0x3FE804",
@@ -8544,7 +8544,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ゴリオン",
-  "en": "",
+  "en": "Gorion",
   "sync_sites": [
    {
     "rom_off": "0x3FE910",
@@ -8672,7 +8672,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドルフィー",
-  "en": "",
+  "en": "Dolphy",
   "sync_sites": [
    {
     "rom_off": "0x3FEA1C",
@@ -8790,7 +8790,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウルフェン",
-  "en": "",
+  "en": "Wolfen",
   "sync_sites": [
    {
     "rom_off": "0x3FEB28",
@@ -8933,7 +8933,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "トリケラオー",
-  "en": "",
+  "en": "Tricera-O",
   "sync_sites": [
    {
     "rom_off": "0x3FEC34",
@@ -9066,7 +9066,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "#Yヒヨコロボ",
-  "en": "",
+  "en": "#YChick Robo",
   "sync_sites": [
    {
     "rom_off": "0x3FED40",
@@ -9169,7 +9169,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iベイオネット",
-  "en": "",
+  "en": "#IBayonet",
   "sync_sites": [
    {
     "rom_off": "0x3FEE4C",
@@ -9277,7 +9277,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iメイジェル",
-  "en": "",
+  "en": "#IMajell",
   "sync_sites": [
    {
     "rom_off": "0x3FEF58",
@@ -9380,7 +9380,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#IレイⅡダーク",
-  "en": "",
+  "en": "#IRay Mk II Dark",
   "sync_sites": [
    {
     "rom_off": "0x3FF064",
@@ -9508,7 +9508,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iジェイムスン",
-  "en": "",
+  "en": "#IJameson",
   "sync_sites": [
    {
     "rom_off": "0x3FF170",
@@ -9616,7 +9616,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "デク",
-  "en": "",
+  "en": "Decoy",
   "sync_sites": [
    {
     "rom_off": "0x3FF27C",
@@ -9673,7 +9673,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ベーシックガン",
-  "en": "",
+  "en": "Basic Gun",
   "sync_sites": [
    {
     "rom_off": "0x414E10",
@@ -9801,7 +9801,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "３ウェイガン",
-  "en": "",
+  "en": "3-Way Gun",
   "sync_sites": [
    {
     "rom_off": "0x414F4E",
@@ -10004,7 +10004,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ガトリングガン",
-  "en": "",
+  "en": "Gatling Gun",
   "sync_sites": [
    {
     "rom_off": "0x41508C",
@@ -10267,7 +10267,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "バーティカルガン",
-  "en": "",
+  "en": "Vertical Gun",
   "sync_sites": [
    {
     "rom_off": "0x4151CA",
@@ -10490,7 +10490,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スナイパーガン",
-  "en": "",
+  "en": "Sniper Gun",
   "sync_sites": [
    {
     "rom_off": "0x415308",
@@ -10653,7 +10653,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンガン",
-  "en": "",
+  "en": "Stun Gun",
   "sync_sites": [
    {
     "rom_off": "0x415446",
@@ -10791,7 +10791,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ホーネットガン",
-  "en": "",
+  "en": "Hornet Gun",
   "sync_sites": [
    {
     "rom_off": "0x415584",
@@ -11009,7 +11009,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フレイムガン",
-  "en": "",
+  "en": "Flame Gun",
   "sync_sites": [
    {
     "rom_off": "0x4156C2",
@@ -11242,7 +11242,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドラゴンガン",
-  "en": "",
+  "en": "Dragon Gun",
   "sync_sites": [
    {
     "rom_off": "0x415800",
@@ -11465,7 +11465,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スプラッシュガン",
-  "en": "",
+  "en": "Splash Gun",
   "sync_sites": [
    {
     "rom_off": "0x41593E",
@@ -11638,7 +11638,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レフトアークガン",
-  "en": "",
+  "en": "Left Arc Gun",
   "sync_sites": [
    {
     "rom_off": "0x415A7C",
@@ -11741,7 +11741,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ライトアークガン",
-  "en": "",
+  "en": "Right Arc Gun",
   "sync_sites": [
    {
     "rom_off": "0x415BBA",
@@ -11894,7 +11894,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ショットガン",
-  "en": "",
+  "en": "Shotgun",
   "sync_sites": [
    {
     "rom_off": "0x415CF8",
@@ -12087,7 +12087,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レイフォールガン",
-  "en": "",
+  "en": "Rayfall Gun",
   "sync_sites": [
    {
     "rom_off": "0x415E36",
@@ -12255,7 +12255,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "バブルガン",
-  "en": "",
+  "en": "Bubble Gun",
   "sync_sites": [
    {
     "rom_off": "0x415F74",
@@ -12433,7 +12433,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "イーグルガン",
-  "en": "",
+  "en": "Eagle Gun",
   "sync_sites": [
    {
     "rom_off": "0x4160B2",
@@ -12546,7 +12546,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "Ｖレーザーガン",
-  "en": "",
+  "en": "V-Laser Gun",
   "sync_sites": [
    {
     "rom_off": "0x4161F0",
@@ -12714,7 +12714,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "マグナムガン",
-  "en": "",
+  "en": "Magnum Gun",
   "sync_sites": [
    {
     "rom_off": "0x41632E",
@@ -12812,7 +12812,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ニードルガン",
-  "en": "",
+  "en": "Needle Gun",
   "sync_sites": [
    {
     "rom_off": "0x41646C",
@@ -12990,7 +12990,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スターレイヤーガン",
-  "en": "",
+  "en": "Starlayer Gun",
   "sync_sites": [
    {
     "rom_off": "0x4165AA",
@@ -13093,7 +13093,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "グライダーガン",
-  "en": "",
+  "en": "Glider Gun",
   "sync_sites": [
    {
     "rom_off": "0x4166E8",
@@ -13221,7 +13221,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "マルチプルガン",
-  "en": "",
+  "en": "Multiple Gun",
   "sync_sites": [
    {
     "rom_off": "0x416826",
@@ -13394,7 +13394,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "トラップガン",
-  "en": "",
+  "en": "Trap Gun",
   "sync_sites": [
    {
     "rom_off": "0x416964",
@@ -13532,7 +13532,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドリルガン",
-  "en": "",
+  "en": "Drill Gun",
   "sync_sites": [
    {
     "rom_off": "0x416AA2",
@@ -13715,7 +13715,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャイアントガン",
-  "en": "",
+  "en": "Giant Gun",
   "sync_sites": [
    {
     "rom_off": "0x416BE0",
@@ -13858,7 +13858,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "キャッチガン",
-  "en": "",
+  "en": "Catch Gun",
   "sync_sites": [
    {
     "rom_off": "0x416D1E",
@@ -13956,7 +13956,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ナックルガン",
-  "en": "",
+  "en": "Knuckle Gun",
   "sync_sites": [
    {
     "rom_off": "0x416E5C",
@@ -14114,7 +14114,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アクセルガン",
-  "en": "",
+  "en": "Accel Gun",
   "sync_sites": [
    {
     "rom_off": "0x416F9A",
@@ -14282,7 +14282,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ブレードガン",
-  "en": "",
+  "en": "Blade Gun",
   "sync_sites": [
    {
     "rom_off": "0x4170D8",
@@ -14365,7 +14365,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スターダストガン",
-  "en": "",
+  "en": "Stardust Gun",
   "sync_sites": [
    {
     "rom_off": "0x417216",
@@ -14543,7 +14543,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ファングガン",
-  "en": "",
+  "en": "Fang Gun",
   "sync_sites": [
    {
     "rom_off": "0x417354",
@@ -14656,7 +14656,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "グラビティガン",
-  "en": "",
+  "en": "Gravity Gun",
   "sync_sites": [
    {
     "rom_off": "0x417492",
@@ -14754,7 +14754,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フェニックスガン",
-  "en": "",
+  "en": "Phoenix Gun",
   "sync_sites": [
    {
     "rom_off": "0x4175D0",
@@ -14857,7 +14857,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "#Yヒヨコガン",
-  "en": "",
+  "en": "#YChick Gun",
   "sync_sites": [
    {
     "rom_off": "0x41770E",
@@ -14930,7 +14930,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iゴウセツガン",
-  "en": "",
+  "en": "#IGosetsu Gun",
   "sync_sites": [
    {
     "rom_off": "0x41784C",
@@ -15018,7 +15018,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iミナモガン",
-  "en": "",
+  "en": "#IMinamo Gun",
   "sync_sites": [
    {
     "rom_off": "0x41798A",
@@ -15111,7 +15111,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iホムラガン",
-  "en": "",
+  "en": "#IHomura Gun",
   "sync_sites": [
    {
     "rom_off": "0x417AC8",
@@ -15214,7 +15214,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iスバルガン",
-  "en": "",
+  "en": "#ISubaru Gun",
   "sync_sites": [
    {
     "rom_off": "0x417C06",
@@ -15307,7 +15307,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iシノノメガン",
-  "en": "",
+  "en": "#IShinonome Gun",
   "sync_sites": [
    {
     "rom_off": "0x417D44",
@@ -15395,7 +15395,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iコテングガン",
-  "en": "",
+  "en": "#IKotengu Gun",
   "sync_sites": [
    {
     "rom_off": "0x417E82",
@@ -15478,7 +15478,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iボロンジガン",
-  "en": "",
+  "en": "#IBorongi Gun",
   "sync_sites": [
    {
     "rom_off": "0x417FC0",
@@ -15561,7 +15561,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロウガガン",
-  "en": "",
+  "en": "#IRoga Gun",
   "sync_sites": [
    {
     "rom_off": "0x4180FE",
@@ -15669,7 +15669,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iツインズガン",
-  "en": "",
+  "en": "#ITwins Gun",
   "sync_sites": [
    {
     "rom_off": "0x41823C",
@@ -15747,7 +15747,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iナナセガン",
-  "en": "",
+  "en": "#INanase Gun",
   "sync_sites": [
    {
     "rom_off": "0x41837A",
@@ -15825,7 +15825,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iナイトメアガン",
-  "en": "",
+  "en": "#INightmare Gun",
   "sync_sites": [
    {
     "rom_off": "0x4184B8",
@@ -15903,7 +15903,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロクドウガン",
-  "en": "",
+  "en": "#IRokudo Gun",
   "sync_sites": [
    {
     "rom_off": "0x4185F6",
@@ -16041,7 +16041,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iデクガン",
-  "en": "",
+  "en": "#IDecoy Gun",
   "sync_sites": [
    {
     "rom_off": "0x418734",
@@ -16083,7 +16083,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンダードボム",
-  "en": "",
+  "en": "Standard Bomb",
   "sync_sites": [
    {
     "rom_off": "0x418880",
@@ -16191,7 +16191,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンダードボム#F",
-  "en": "",
+  "en": "Standard Bomb#F",
   "sync_sites": [
    {
     "rom_off": "0x41898C",
@@ -16354,7 +16354,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンダードボム#S",
-  "en": "",
+  "en": "Standard Bomb#S",
   "sync_sites": [
    {
     "rom_off": "0x418A98",
@@ -16527,7 +16527,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウェーブボム",
-  "en": "",
+  "en": "Wave Bomb",
   "sync_sites": [
    {
     "rom_off": "0x418BA4",
@@ -16710,7 +16710,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ストレートボム#G",
-  "en": "",
+  "en": "Straight Bomb#G",
   "sync_sites": [
    {
     "rom_off": "0x418CB0",
@@ -16898,7 +16898,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ストレートボム#S",
-  "en": "",
+  "en": "Straight Bomb#S",
   "sync_sites": [
    {
     "rom_off": "0x418DBC",
@@ -17036,7 +17036,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ストレートボム#U",
-  "en": "",
+  "en": "Straight Bomb#U",
   "sync_sites": [
    {
     "rom_off": "0x418EC8",
@@ -17189,7 +17189,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ライトシュートボム#H",
-  "en": "",
+  "en": "Right Shoot#H",
   "sync_sites": [
    {
     "rom_off": "0x418FD4",
@@ -17352,7 +17352,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レフトシュートボム#H",
-  "en": "",
+  "en": "Left Shoot#H",
   "sync_sites": [
    {
     "rom_off": "0x4190E0",
@@ -17510,7 +17510,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ライトウェーブボム",
-  "en": "",
+  "en": "Right Wave Bomb",
   "sync_sites": [
    {
     "rom_off": "0x4191EC",
@@ -17583,7 +17583,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "レフトウェーブボム",
-  "en": "",
+  "en": "Left Wave Bomb",
   "sync_sites": [
    {
     "rom_off": "0x4192F8",
@@ -17701,7 +17701,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アイドリングボム#D",
-  "en": "",
+  "en": "Idling Bomb#D",
   "sync_sites": [
    {
     "rom_off": "0x419404",
@@ -17854,7 +17854,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アイドリングボム#P",
-  "en": "",
+  "en": "Idling Bomb#P",
   "sync_sites": [
    {
     "rom_off": "0x419510",
@@ -17977,7 +17977,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フリーズボム",
-  "en": "",
+  "en": "Freeze Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41961C",
@@ -18150,7 +18150,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "トマホークボム#B",
-  "en": "",
+  "en": "Tomahawk#B",
   "sync_sites": [
    {
     "rom_off": "0x419728",
@@ -18353,7 +18353,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "トマホークボム#G",
-  "en": "",
+  "en": "Tomahawk#G",
   "sync_sites": [
    {
     "rom_off": "0x419834",
@@ -18516,7 +18516,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジェミニボム#B",
-  "en": "",
+  "en": "Gemini Bomb#B",
   "sync_sites": [
    {
     "rom_off": "0x419940",
@@ -18624,7 +18624,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジェミニボム#P",
-  "en": "",
+  "en": "Gemini Bomb#P",
   "sync_sites": [
    {
     "rom_off": "0x419A4C",
@@ -18822,7 +18822,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サブマリンボム#D",
-  "en": "",
+  "en": "Submarine Bomb#D",
   "sync_sites": [
    {
     "rom_off": "0x419B58",
@@ -18945,7 +18945,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サブマリンボム#P",
-  "en": "",
+  "en": "Submarine Bomb#P",
   "sync_sites": [
    {
     "rom_off": "0x419C64",
@@ -19063,7 +19063,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "クレセントボム#P",
-  "en": "",
+  "en": "Crescent Bomb#P",
   "sync_sites": [
    {
     "rom_off": "0x419D70",
@@ -19246,7 +19246,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "クレセントボム#C",
-  "en": "",
+  "en": "Crescent Bomb#C",
   "sync_sites": [
    {
     "rom_off": "0x419E7C",
@@ -19389,7 +19389,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ディレイボム",
-  "en": "",
+  "en": "Delay Bomb",
   "sync_sites": [
    {
     "rom_off": "0x419F88",
@@ -19482,7 +19482,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ディレイボム#C",
-  "en": "",
+  "en": "Delay Bomb#C",
   "sync_sites": [
    {
     "rom_off": "0x41A094",
@@ -19630,7 +19630,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アクロバットボム",
-  "en": "",
+  "en": "Acrobat Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A1A0",
@@ -19728,7 +19728,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "デルタボム",
-  "en": "",
+  "en": "Delta Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A2AC",
@@ -19881,7 +19881,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウォールボム",
-  "en": "",
+  "en": "Wall Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A3B8",
@@ -19984,7 +19984,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スマッシュボム",
-  "en": "",
+  "en": "Smash Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A4C4",
@@ -20092,7 +20092,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ダブルマインボム",
-  "en": "",
+  "en": "Double Mine Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A5D0",
@@ -20250,7 +20250,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジオトラップボム",
-  "en": "",
+  "en": "Geo Trap Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A6DC",
@@ -20438,7 +20438,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャイアントボム",
-  "en": "",
+  "en": "Giant Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A7E8",
@@ -20556,7 +20556,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "#Yヒヨコボム",
-  "en": "",
+  "en": "#YChick Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41A8F4",
@@ -20629,7 +20629,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iゴウセツボム",
-  "en": "",
+  "en": "#IGosetsu Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41AA00",
@@ -20722,7 +20722,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iミナモボム",
-  "en": "",
+  "en": "#IMinamo Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41AB0C",
@@ -20795,7 +20795,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iホムラボム",
-  "en": "",
+  "en": "#IHomura Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41AC18",
@@ -20888,7 +20888,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iスバルボム",
-  "en": "",
+  "en": "#ISubaru Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41AD24",
@@ -20966,7 +20966,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iシノノメボム",
-  "en": "",
+  "en": "#IShinonome",
   "sync_sites": [
    {
     "rom_off": "0x41AE30",
@@ -21049,7 +21049,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iコテングボム",
-  "en": "",
+  "en": "#IKotengu Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41AF3C",
@@ -21137,7 +21137,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iボロンジボム",
-  "en": "",
+  "en": "#IBorongi Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B048",
@@ -21230,7 +21230,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロウガボム",
-  "en": "",
+  "en": "#IRoga Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B154",
@@ -21323,7 +21323,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iツインズボム",
-  "en": "",
+  "en": "#ITwins Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B260",
@@ -21406,7 +21406,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iナナセボム",
-  "en": "",
+  "en": "#INanase Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B36C",
@@ -21489,7 +21489,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iジェノサイドボム",
-  "en": "",
+  "en": "#IGenocide Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B478",
@@ -21562,7 +21562,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロクドウボム",
-  "en": "",
+  "en": "#IRokudo Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B584",
@@ -21640,7 +21640,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iデクボム",
-  "en": "",
+  "en": "#IDecoy Bomb",
   "sync_sites": [
    {
     "rom_off": "0x41B690",
@@ -21682,7 +21682,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンダードポッド",
-  "en": "",
+  "en": "Standard Pod",
   "sync_sites": [
    {
     "rom_off": "0x41B7A0",
@@ -21810,7 +21810,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "シーカーポッド#F",
-  "en": "",
+  "en": "Seeker Pod#F",
   "sync_sites": [
    {
     "rom_off": "0x41B8B8",
@@ -21963,7 +21963,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "シーカーポッド#G",
-  "en": "",
+  "en": "Seeker Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41B9D0",
@@ -22106,7 +22106,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スピードポッド#D",
-  "en": "",
+  "en": "Speed Pod#D",
   "sync_sites": [
    {
     "rom_off": "0x41BAE8",
@@ -22279,7 +22279,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スピードポッド#P",
-  "en": "",
+  "en": "Speed Pod#P",
   "sync_sites": [
    {
     "rom_off": "0x41BC00",
@@ -22387,7 +22387,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "コックローチポッド#G",
-  "en": "",
+  "en": "Cockroach Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41BD18",
@@ -22490,7 +22490,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "コックローチポッド#H",
-  "en": "",
+  "en": "Cockroach Pod#H",
   "sync_sites": [
    {
     "rom_off": "0x41BE30",
@@ -22643,7 +22643,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドルフィンポッド",
-  "en": "",
+  "en": "Dolphin Pod",
   "sync_sites": [
    {
     "rom_off": "0x41BF48",
@@ -22806,7 +22806,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ドルフィンポッド#G",
-  "en": "",
+  "en": "Dolphin Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41C060",
@@ -22899,7 +22899,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スパイダーポッド",
-  "en": "",
+  "en": "Spider Pod",
   "sync_sites": [
    {
     "rom_off": "0x41C178",
@@ -23042,7 +23042,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スパイダーポッド#G",
-  "en": "",
+  "en": "Spider Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41C290",
@@ -23125,7 +23125,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スカイフリーズポッド",
-  "en": "",
+  "en": "Sky Freeze Pod",
   "sync_sites": [
    {
     "rom_off": "0x41C3A8",
@@ -23273,7 +23273,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "グランドフリーズポッド",
-  "en": "",
+  "en": "Ground Freeze",
   "sync_sites": [
    {
     "rom_off": "0x41C4C0",
@@ -23386,7 +23386,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フェイントポッド#F",
-  "en": "",
+  "en": "Feint Pod#F",
   "sync_sites": [
    {
     "rom_off": "0x41C5D8",
@@ -23609,7 +23609,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フェイントポッド#G",
-  "en": "",
+  "en": "Feint Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41C6F0",
@@ -23727,7 +23727,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フロートポッド#F",
-  "en": "",
+  "en": "Float Pod#F",
   "sync_sites": [
    {
     "rom_off": "0x41C808",
@@ -23915,7 +23915,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャンピングポッド#B",
-  "en": "",
+  "en": "Jumping Pod#B",
   "sync_sites": [
    {
     "rom_off": "0x41C920",
@@ -24148,7 +24148,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャンピングポッド#G",
-  "en": "",
+  "en": "Jumping Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41CA38",
@@ -24291,7 +24291,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ダイビングポッド",
-  "en": "",
+  "en": "Diving Pod",
   "sync_sites": [
    {
     "rom_off": "0x41CB50",
@@ -24519,7 +24519,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウェーブポッド",
-  "en": "",
+  "en": "Wave Pod",
   "sync_sites": [
    {
     "rom_off": "0x41CC68",
@@ -24697,7 +24697,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サテライトポッド",
-  "en": "",
+  "en": "Satellite Pod",
   "sync_sites": [
    {
     "rom_off": "0x41CD80",
@@ -24820,7 +24820,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サテライトポッド#H",
-  "en": "",
+  "en": "Satellite Pod#H",
   "sync_sites": [
    {
     "rom_off": "0x41CE98",
@@ -24903,7 +24903,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ヤジューポッド#F",
-  "en": "",
+  "en": "Beast Pod#F",
   "sync_sites": [
    {
     "rom_off": "0x41CFB0",
@@ -25066,7 +25066,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "トリプルポッド#H",
-  "en": "",
+  "en": "Triple Pod#H",
   "sync_sites": [
    {
     "rom_off": "0x41D0C8",
@@ -25194,7 +25194,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ウォールポッド",
-  "en": "",
+  "en": "Wall Pod",
   "sync_sites": [
    {
     "rom_off": "0x41D1E0",
@@ -25267,7 +25267,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "リフレクションポッド",
-  "en": "",
+  "en": "Reflection Pod",
   "sync_sites": [
    {
     "rom_off": "0x41D2F8",
@@ -25405,7 +25405,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "リアシュートポッド#C",
-  "en": "",
+  "en": "Rear Shoot#C",
   "sync_sites": [
    {
     "rom_off": "0x41D410",
@@ -25518,7 +25518,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "リアシュートポッド#U",
-  "en": "",
+  "en": "Rear Shoot#U",
   "sync_sites": [
    {
     "rom_off": "0x41D528",
@@ -25601,7 +25601,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サイドウェイポッド#F",
-  "en": "",
+  "en": "Sideway Pod#F",
   "sync_sites": [
    {
     "rom_off": "0x41D640",
@@ -25764,7 +25764,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "サイドウェイポッド#G",
-  "en": "",
+  "en": "Sideway Pod#G",
   "sync_sites": [
    {
     "rom_off": "0x41D758",
@@ -25887,7 +25887,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "アンブレラポッド",
-  "en": "",
+  "en": "Umbrella Pod",
   "sync_sites": [
    {
     "rom_off": "0x41D870",
@@ -26045,7 +26045,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スローイングポッド#D",
-  "en": "",
+  "en": "Throwing Pod#D",
   "sync_sites": [
    {
     "rom_off": "0x41D988",
@@ -26208,7 +26208,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スローイングポッド#P",
-  "en": "",
+  "en": "Throwing Pod#P",
   "sync_sites": [
    {
     "rom_off": "0x41DAA0",
@@ -26281,7 +26281,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ダブルウェーブポッド",
-  "en": "",
+  "en": "Double Wave Pod",
   "sync_sites": [
    {
     "rom_off": "0x41DBB8",
@@ -26369,7 +26369,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ジャイアントポッド",
-  "en": "",
+  "en": "Giant Pod",
   "sync_sites": [
    {
     "rom_off": "0x41DCD0",
@@ -26452,7 +26452,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "#Yヒヨコポッド",
-  "en": "",
+  "en": "#YChick Pod",
   "sync_sites": [
    {
     "rom_off": "0x41DDE8",
@@ -26525,7 +26525,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iゴウセツポッド",
-  "en": "",
+  "en": "#IGosetsu Pod",
   "sync_sites": [
    {
     "rom_off": "0x41DF00",
@@ -26608,7 +26608,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iミナモポッド",
-  "en": "",
+  "en": "#IMinamo Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E018",
@@ -26696,7 +26696,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iホムラポッド",
-  "en": "",
+  "en": "#IHomura Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E130",
@@ -26784,7 +26784,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iスバルポッド",
-  "en": "",
+  "en": "#ISubaru Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E248",
@@ -26867,7 +26867,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iシノノメポッド",
-  "en": "",
+  "en": "#IShinonome Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E360",
@@ -26960,7 +26960,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iコテングポッド",
-  "en": "",
+  "en": "#IKotengu Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E478",
@@ -27053,7 +27053,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iボロンジポッド",
-  "en": "",
+  "en": "#IBorongi Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E590",
@@ -27141,7 +27141,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロウガポッド",
-  "en": "",
+  "en": "#IRoga Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E6A8",
@@ -27219,7 +27219,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iツインズポッド",
-  "en": "",
+  "en": "#ITwins Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E7C0",
@@ -27332,7 +27332,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iナナセポッド",
-  "en": "",
+  "en": "#INanase Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E8D8",
@@ -27410,7 +27410,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iケルベロスポッド",
-  "en": "",
+  "en": "#ICerberus Pod",
   "sync_sites": [
    {
     "rom_off": "0x41E9F0",
@@ -27493,7 +27493,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロクドウポッド",
-  "en": "",
+  "en": "#IRokudo Pod",
   "sync_sites": [
    {
     "rom_off": "0x41EB08",
@@ -27581,7 +27581,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iデクポッド",
-  "en": "",
+  "en": "#IDecoy Pod",
   "sync_sites": [
    {
     "rom_off": "0x41EC20",
@@ -27623,7 +27623,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタンダードレッグ",
-  "en": "",
+  "en": "Standard Legs",
   "sync_sites": [
    {
     "rom_off": "0x41ED40",
@@ -27956,7 +27956,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ハイジャンプレッグ",
-  "en": "",
+  "en": "High Jump Legs",
   "sync_sites": [
    {
     "rom_off": "0x41EDAE",
@@ -28254,7 +28254,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "グランダーレッグ",
-  "en": "",
+  "en": "Grounder Legs",
   "sync_sites": [
    {
     "rom_off": "0x41EE1C",
@@ -28512,7 +28512,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フォーミュラーレッグ",
-  "en": "",
+  "en": "Formula Legs",
   "sync_sites": [
    {
     "rom_off": "0x41EE8A",
@@ -28695,7 +28695,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "スタビライザーレッグ",
-  "en": "",
+  "en": "Stabilizer Legs",
   "sync_sites": [
    {
     "rom_off": "0x41EEF8",
@@ -29203,7 +29203,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ショートバーニアレッグ",
-  "en": "",
+  "en": "Short Vernier",
   "sync_sites": [
    {
     "rom_off": "0x41EF66",
@@ -29531,7 +29531,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ロングバーニアレッグ",
-  "en": "",
+  "en": "Long Vernier",
   "sync_sites": [
    {
     "rom_off": "0x41EFD4",
@@ -29779,7 +29779,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "クイックジャンプレッグ",
-  "en": "",
+  "en": "Quick Jump Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F042",
@@ -30117,7 +30117,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "フェザーレッグ",
-  "en": "",
+  "en": "Feather Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F0B0",
@@ -30350,7 +30350,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "ワイドジャンプレッグ",
-  "en": "",
+  "en": "Wide Jump Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F11E",
@@ -30563,7 +30563,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "#Yヒヨコレッグ",
-  "en": "",
+  "en": "#YChick Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F18C",
@@ -30646,7 +30646,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iゴウセツレッグ",
-  "en": "",
+  "en": "#IGosetsu Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F1FA",
@@ -30769,7 +30769,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iスバルレッグ",
-  "en": "",
+  "en": "#ISubaru Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F268",
@@ -30902,7 +30902,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iホムラレッグ",
-  "en": "",
+  "en": "#IHomura Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F2D6",
@@ -31035,7 +31035,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iミナモレッグ",
-  "en": "",
+  "en": "#IMinamo Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F344",
@@ -31158,7 +31158,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iシノノメレッグ",
-  "en": "",
+  "en": "#IShinonome Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F3B2",
@@ -31281,7 +31281,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iコテングレッグ",
-  "en": "",
+  "en": "#IKotengu Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F420",
@@ -31404,7 +31404,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iボロンジレッグ",
-  "en": "",
+  "en": "#IBorongi Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F48E",
@@ -31527,7 +31527,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロウガレッグ",
-  "en": "",
+  "en": "#IRoga Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F4FC",
@@ -31680,7 +31680,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iツインズレッグ",
-  "en": "",
+  "en": "#ITwins Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F56A",
@@ -31798,7 +31798,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iナナセレッグ",
-  "en": "",
+  "en": "#INanase Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F5D8",
@@ -31926,7 +31926,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iファントムレッグ",
-  "en": "",
+  "en": "#IPhantom Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F646",
@@ -32009,7 +32009,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iロクドウレッグ",
-  "en": "",
+  "en": "#IRokudo Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F6B4",
@@ -32097,7 +32097,7 @@
   "sync_group": "parts",
   "illegal_prefix": true,
   "jp": "#Iデクレッグ",
-  "en": "",
+  "en": "#IDecoy Legs",
   "sync_sites": [
    {
     "rom_off": "0x41F722",

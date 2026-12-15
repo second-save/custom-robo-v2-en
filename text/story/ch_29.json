@@ -2417,7 +2417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$RＦＬＡＧ／ｌｏｃｋ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$RFLAG/lock.act$W"
  },
  {
   "id": "ch29_032B1",
@@ -2430,7 +2430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Rgenta.act$W"
  },
  {
   "id": "ch29_032E2",
@@ -2443,7 +2443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch29_03315",
@@ -2456,7 +2456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｔａｋｕｍａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Rtakuma.act$W"
  },
  {
   "id": "ch29_03348",
@@ -2482,7 +2482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Ryurie.act$W"
  },
  {
   "id": "ch29_033A8",
@@ -2521,7 +2521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｙａｉｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Ryaiba.act$W"
  },
  {
   "id": "ch29_034D3",
@@ -2534,7 +2534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｈｏｍｕｒａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Rhomura.act$W"
  },
  {
   "id": "ch29_03506",
@@ -2573,7 +2573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$Rｂｏｒｏｎｊｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$Rboronji.act$W"
  },
  {
   "id": "ch29_035EB",
@@ -2599,7 +2599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｉｓｌｅ２＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$R../common/PartsGen/arena_isle2_L.act$W"
  },
  {
   "id": "ch29_03705",
@@ -2625,7 +2625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｉｓｌｅ２＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$R../common/PartsGen/arena_isle2_R.act$W"
  },
  {
   "id": "ch29_037B3",
@@ -2638,7 +2638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｅｘｉｔ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$R../common/PartsGen/arena_exit_L.act$W"
  },
  {
   "id": "ch29_03818",
@@ -2651,6 +2651,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ２４　「基地闘技場」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ａｒｅｎａ＿ｅｘｉｔ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv24 \"Base Arena\"#t$R../common/PartsGen/arena_exit_R.act$W"
  }
 ]

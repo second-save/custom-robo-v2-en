@@ -2572,7 +2572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Rgenta.act$W"
  },
  {
   "id": "ch24_02DA7",
@@ -2585,7 +2585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch24_02DDE",
@@ -2598,7 +2598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｊｉｒｏｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Rjirou.act$W"
  },
  {
   "id": "ch24_02E13",
@@ -2637,7 +2637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Ryurie.act$W"
  },
  {
   "id": "ch24_02F10",
@@ -2650,7 +2650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｔａｋｕｍａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Rtakuma.act$W"
  },
  {
   "id": "ch24_02F47",
@@ -2676,7 +2676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｔｏｒａｊｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Rtoraji.act$W"
  },
  {
   "id": "ch24_02FA1",
@@ -2689,7 +2689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$Rｙａｉｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$Ryaiba.act$W"
  },
  {
   "id": "ch24_02FD6",
@@ -2702,7 +2702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$RＺＡＫＯ／ａｂｏｙ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$RZAKO/aboy.act$W"
  },
  {
   "id": "ch24_03013",
@@ -2715,7 +2715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$RＹＡＲＤ／ｂｏｙ＿０１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$RYARD/boy_01.act$W"
  },
  {
   "id": "ch24_03054",
@@ -2728,7 +2728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$RＹＡＲＤ／ｂｏｙ＿０２．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$RYARD/boy_02.act$W"
  },
  {
   "id": "ch24_03095",
@@ -2741,7 +2741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$RＹＡＲＤ／ｇｉｒｌ＿０１．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$RYARD/girl_01.act$W"
  },
  {
   "id": "ch24_030D8",
@@ -2754,7 +2754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｙａｒｄ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$R../common/PartsGen/yard_L.act$W"
  },
  {
   "id": "ch24_03135",
@@ -2780,6 +2780,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ１８　「ユリエをおって」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｙａｒｄ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv18 \"After Yurie\"#t$R../common/PartsGen/yard_R.act$W"
  }
 ]

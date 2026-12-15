@@ -2120,7 +2120,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$Rgenta.act$W"
  },
  {
   "id": "ch10_03347",
@@ -2133,7 +2133,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch10_03380",
@@ -2146,7 +2146,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$Rdoctor.act$W"
  },
  {
   "id": "ch10_033B9",
@@ -2224,7 +2224,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$Rｊｉｒｏｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$Rjirou.act$W"
  },
  {
   "id": "ch10_03CD3",
@@ -2263,7 +2263,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$RＨＯＬＯＧＲＡＭ／ｍａｍｏｒｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$RHOLOGRAM/mamoru.act$W"
  },
  {
   "id": "ch10_03DD0",
@@ -2302,7 +2302,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｄｏｃｔｏｒ＿Ｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$R../common/PartsGen/doctor_L.act$W"
  },
  {
   "id": "ch10_03FC3",
@@ -2328,6 +2328,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０８　「すごうでの風来坊」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｄｏｃｔｏｒ＿Ｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv08 \"Wandering Ace\"#t$R../common/PartsGen/doctor_R.act$W"
  }
 ]

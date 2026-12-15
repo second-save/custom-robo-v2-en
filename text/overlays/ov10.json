@@ -19,7 +19,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov10_801B70B4",
@@ -41,7 +41,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov10_801B70C8",
@@ -63,7 +63,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov10_801B70DC",
@@ -85,7 +85,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "げんざいのスコア",
-  "en": ""
+  "en": "Current Score"
  },
  {
   "id": "ov10_801B70F0",
@@ -107,7 +107,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B70F8",
@@ -129,7 +129,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ハイスコア",
-  "en": ""
+  "en": "High Score"
  },
  {
   "id": "ov10_801B7104",
@@ -151,7 +151,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B7114",
@@ -173,7 +173,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#k",
-  "en": ""
+  "en": "#k"
  },
  {
   "id": "ov10_801B711C",
@@ -195,7 +195,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#g",
-  "en": ""
+  "en": "#g"
  },
  {
   "id": "ov10_801B7124",
@@ -217,7 +217,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#d",
-  "en": ""
+  "en": "#d"
  },
  {
   "id": "ov10_801B712C",
@@ -239,7 +239,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "[ ノルマスコア ]",
-  "en": ""
+  "en": "[ Target Score ]"
  },
  {
   "id": "ov10_801B7140",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "金のトロフィー",
-  "en": ""
+  "en": "Gold Trophy"
  },
  {
   "id": "ov10_801B7150",
@@ -283,7 +283,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B7158",
@@ -305,7 +305,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銀のトロフィー",
-  "en": ""
+  "en": "Silver Trophy"
  },
  {
   "id": "ov10_801B7168",
@@ -327,7 +327,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B7170",
@@ -349,7 +349,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銅のトロフィー",
-  "en": ""
+  "en": "Bronze Trophy"
  },
  {
   "id": "ov10_801B7180",
@@ -371,7 +371,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B7188",
@@ -393,7 +393,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "げんざいのスコア",
-  "en": ""
+  "en": "Current Score"
  },
  {
   "id": "ov10_801B719C",
@@ -415,7 +415,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B71A4",
@@ -437,7 +437,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ハイスコア",
-  "en": ""
+  "en": "High Score"
  },
  {
   "id": "ov10_801B71B0",
@@ -459,7 +459,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov10_801B71F8",
@@ -476,7 +476,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ov10_801B7200",
@@ -493,7 +493,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ov10_801B7208",
@@ -515,7 +515,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "  今のカスタマイズです",
-  "en": ""
+  "en": "  Current loadout"
  },
  {
   "id": "ov10_801B7220",
@@ -537,7 +537,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "   これで戦いますか",
-  "en": ""
+  "en": "  Fight with this?"
  },
  {
   "id": "ov10_801B7234",
@@ -559,7 +559,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "INFORMATION",
-  "en": ""
+  "en": "INFORMATION"
  },
  {
   "id": "ov10_801B7274",
@@ -581,7 +581,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "STAGE",
-  "en": ""
+  "en": "STAGE"
  },
  {
   "id": "ov10_801B72B0",
@@ -603,7 +603,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ゴールド・タワー",
-  "en": ""
+  "en": "Gold Tower"
  },
  {
   "id": "ov10_801B72C4",
@@ -625,7 +625,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "シルバー・タワー",
-  "en": ""
+  "en": "Silver Tower"
  },
  {
   "id": "ov10_801B72D8",
@@ -647,7 +647,7 @@
   "sync_group": "ov11_arenas",
   "dev_only": false,
   "jp": "ブロンズ・タワー",
-  "en": ""
+  "en": "Bronze Tower"
  },
  {
   "id": "ov10_801B730C",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタマイズ",
-  "en": ""
+  "en": "Customize"
  },
  {
   "id": "ov10_801B731C",
@@ -681,7 +681,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "対戦相手情報",
-  "en": ""
+  "en": "Rival Info"
  },
  {
   "id": "ov10_801B732C",
@@ -698,7 +698,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ホロセウム情報",
-  "en": ""
+  "en": "Holosseum Info"
  },
  {
   "id": "ov10_801B733C",
@@ -715,7 +715,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻略アドバイス",
-  "en": ""
+  "en": "Battle Advice"
  },
  {
   "id": "ov10_801B734C",
@@ -732,7 +732,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#sバトル開始",
-  "en": ""
+  "en": "#s Start Battle"
  },
  {
   "id": "ov10_801B735C",
@@ -749,7 +749,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#bやめる",
-  "en": ""
+  "en": "#b Back"
  },
  {
   "id": "ov10_801B7368",
@@ -766,7 +766,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "スコア情報",
-  "en": ""
+  "en": "Score Info"
  },
  {
   "id": "ov10_801B73B0",
@@ -783,7 +783,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B73B8",
@@ -800,7 +800,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B73BC",
@@ -817,7 +817,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B73C4",
@@ -834,7 +834,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B73C8",
@@ -851,7 +851,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B73CC",
@@ -868,7 +868,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B73D4",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B73DC",
@@ -902,7 +902,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "左手",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "ov10_801B73E4",
@@ -919,7 +919,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッド",
-  "en": ""
+  "en": "Pod"
  },
  {
   "id": "ov10_801B73EC",
@@ -936,7 +936,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "レッグ",
-  "en": ""
+  "en": "Legs"
  },
  {
   "id": "ov10_801B7440",
@@ -958,7 +958,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B745C",
@@ -975,7 +975,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#aでパーツ選択",
-  "en": ""
+  "en": "#a Pick Part"
  },
  {
   "id": "ov10_801B746C",
@@ -992,7 +992,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "           #bで閉じる",
-  "en": ""
+  "en": "         #b Close"
  },
  {
   "id": "ov10_801B7484",
@@ -1009,7 +1009,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "           #bでやめる",
-  "en": ""
+  "en": "          #b Quit"
  },
  {
   "id": "ov10_801B749C",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#iで拡大モード",
-  "en": ""
+  "en": "#i Zoom Mode"
  },
  {
   "id": "ov10_801B74AC",
@@ -1043,7 +1043,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでパーツ説明",
-  "en": ""
+  "en": "#c Part Info"
  },
  {
   "id": "ov10_801B74BC",
@@ -1060,7 +1060,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#sで試し撃ち",
-  "en": ""
+  "en": "#s Test Range"
  },
  {
   "id": "ov10_801B74D0",
@@ -1082,7 +1082,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "黄色",
-  "en": ""
+  "en": "Yellow"
  },
  {
   "id": "ov10_801B74D8",
@@ -1104,7 +1104,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "パーツは未使用",
-  "en": ""
+  "en": "Unused Parts"
  },
  {
   "id": "ov10_801B74EC",
@@ -1126,7 +1126,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "CUSTOMIZE",
-  "en": ""
+  "en": "CUSTOMIZE"
  },
  {
   "id": "ov10_801B750C",
@@ -1148,7 +1148,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7514",
@@ -1170,7 +1170,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B751C",
@@ -1192,7 +1192,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7524",
@@ -1209,7 +1209,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B752C",
@@ -1226,7 +1226,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B7530",
@@ -1243,7 +1243,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7538",
@@ -1260,7 +1260,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B753C",
@@ -1277,7 +1277,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B7550",
@@ -1294,7 +1294,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B7558",
@@ -1311,7 +1311,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B755C",
@@ -1328,7 +1328,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7564",
@@ -1345,7 +1345,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B7568",
@@ -1362,7 +1362,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B756C",
@@ -1379,7 +1379,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LIFE",
-  "en": ""
+  "en": "LIFE"
  },
  {
   "id": "ov10_801B7574",
@@ -1396,7 +1396,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B757C",
@@ -1413,7 +1413,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B7584",
@@ -1430,7 +1430,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "左手",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "ov10_801B758C",
@@ -1447,7 +1447,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッド",
-  "en": ""
+  "en": "Pod"
  },
  {
   "id": "ov10_801B7594",
@@ -1464,7 +1464,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "レッグ",
-  "en": ""
+  "en": "Legs"
  },
  {
   "id": "ov10_801B75BC",
@@ -1486,7 +1486,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ステージ選択にもどりますか",
-  "en": ""
+  "en": "Return to Stage Select?"
  },
  {
   "id": "ov10_801B75D8",
@@ -1508,7 +1508,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B75F0",
@@ -1530,7 +1530,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ランダム ＆ シークレット",
-  "en": ""
+  "en": "Random & Secret"
  },
  {
   "id": "ov10_801B760C",
@@ -1552,7 +1552,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "シークレットモード",
-  "en": ""
+  "en": "Secret Mode"
  },
  {
   "id": "ov10_801B7620",
@@ -1574,7 +1574,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ランダムセレクトモード",
-  "en": ""
+  "en": "Random Select Mode"
  },
  {
   "id": "ov10_801B7638",
@@ -1596,7 +1596,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでパーツ説明 #sで決定",
-  "en": ""
+  "en": "#c Part Info  #s Ready"
  },
  {
   "id": "ov10_801B7650",
@@ -1618,7 +1618,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#bでやりなおし",
-  "en": ""
+  "en": "#b Undo"
  },
  {
   "id": "ov10_801B7684",
@@ -1640,7 +1640,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カウント",
-  "en": ""
+  "en": "Count"
  },
  {
   "id": "ov10_801B7690",
@@ -1662,7 +1662,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7698",
@@ -1684,7 +1684,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B76BC",
@@ -1706,7 +1706,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#1",
-  "en": ""
+  "en": "#1"
  },
  {
   "id": "ov10_801B76C4",
@@ -1728,7 +1728,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#sでパーツ説明",
-  "en": ""
+  "en": "#s Part Info"
  },
  {
   "id": "ov10_801B76D4",
@@ -1750,7 +1750,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "CUSTOMIZE",
-  "en": ""
+  "en": "CUSTOMIZE"
  },
  {
   "id": "ov10_801B76F4",
@@ -1767,7 +1767,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B76FC",
@@ -1784,7 +1784,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B7700",
@@ -1801,7 +1801,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7708",
@@ -1818,7 +1818,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B770C",
@@ -1835,7 +1835,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B7720",
@@ -1852,7 +1852,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B7728",
@@ -1869,7 +1869,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B772C",
@@ -1886,7 +1886,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7734",
@@ -1903,7 +1903,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B7738",
@@ -1920,7 +1920,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B774C",
@@ -1937,7 +1937,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B7754",
@@ -1954,7 +1954,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "左手",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "ov10_801B775C",
@@ -1971,7 +1971,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッド",
-  "en": ""
+  "en": "Pod"
  },
  {
   "id": "ov10_801B7764",
@@ -1988,7 +1988,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "レッグ",
-  "en": ""
+  "en": "Legs"
  },
  {
   "id": "ov10_801B777C",
@@ -2010,7 +2010,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "DIFFICULTY",
-  "en": ""
+  "en": "DIFFICULTY"
  },
  {
   "id": "ov10_801B7798",
@@ -2032,7 +2032,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "TACTICS",
-  "en": ""
+  "en": "TACTICS"
  },
  {
   "id": "ov10_801B77B0",
@@ -2054,7 +2054,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ステージ選択にもどりますか",
-  "en": ""
+  "en": "Return to Stage Select?"
  },
  {
   "id": "ov10_801B77CC",
@@ -2076,7 +2076,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B77E8",
@@ -2098,7 +2098,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カウント",
-  "en": ""
+  "en": "Count"
  },
  {
   "id": "ov10_801B77F4",
@@ -2120,7 +2120,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B77FC",
@@ -2137,7 +2137,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻撃オフ",
-  "en": ""
+  "en": "No Attack"
  },
  {
   "id": "ov10_801B7808",
@@ -2154,7 +2154,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "弱い",
-  "en": ""
+  "en": "Weak"
  },
  {
   "id": "ov10_801B7810",
@@ -2171,7 +2171,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801B7818",
@@ -2188,7 +2188,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "強い",
-  "en": ""
+  "en": "Strong"
  },
  {
   "id": "ov10_801B7820",
@@ -2205,7 +2205,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻撃をさける",
-  "en": ""
+  "en": "Evasive"
  },
  {
   "id": "ov10_801B7830",
@@ -2222,7 +2222,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "移動オフ(2P操作)",
-  "en": ""
+  "en": "Idle (2P Ctrl)"
  },
  {
   "id": "ov10_801B7844",
@@ -2239,7 +2239,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "近距離",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "ov10_801B784C",
@@ -2256,7 +2256,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "中距離",
-  "en": ""
+  "en": "Mid"
  },
  {
   "id": "ov10_801B7854",
@@ -2273,7 +2273,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "遠距離",
-  "en": ""
+  "en": "Long"
  },
  {
   "id": "ov10_801B785C",
@@ -2295,7 +2295,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでパーツ説明 #sで決定",
-  "en": ""
+  "en": "#c Part Info  #s Ready"
  },
  {
   "id": "ov10_801B7874",
@@ -2317,7 +2317,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#z+#aでランダムセレクト",
-  "en": ""
+  "en": "#z+#a Random Select"
  },
  {
   "id": "ov10_801B788C",
@@ -2339,7 +2339,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "CUSTOMIZE",
-  "en": ""
+  "en": "CUSTOMIZE"
  },
  {
   "id": "ov10_801B78AC",
@@ -2356,7 +2356,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B78B4",
@@ -2373,7 +2373,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B78B8",
@@ -2390,7 +2390,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B78C0",
@@ -2407,7 +2407,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B78C4",
@@ -2424,7 +2424,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B78D0",
@@ -2441,7 +2441,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B78D8",
@@ -2458,7 +2458,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B78DC",
@@ -2475,7 +2475,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B78E4",
@@ -2492,7 +2492,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B78E8",
@@ -2509,7 +2509,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B78EC",
@@ -2526,7 +2526,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LIFE",
-  "en": ""
+  "en": "LIFE"
  },
  {
   "id": "ov10_801B78F4",
@@ -2543,7 +2543,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B78FC",
@@ -2560,7 +2560,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "右手",
-  "en": ""
+  "en": "Right"
  },
  {
   "id": "ov10_801B7904",
@@ -2577,7 +2577,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "左手",
-  "en": ""
+  "en": "Left"
  },
  {
   "id": "ov10_801B790C",
@@ -2594,7 +2594,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッド",
-  "en": ""
+  "en": "Pod"
  },
  {
   "id": "ov10_801B7914",
@@ -2611,7 +2611,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "レッグ",
-  "en": ""
+  "en": "Legs"
  },
  {
   "id": "ov10_801B793C",
@@ -2633,7 +2633,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ステージ選択にもどりますか",
-  "en": ""
+  "en": "Return to Stage Select?"
  },
  {
   "id": "ov10_801B798C",
@@ -2655,7 +2655,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カウント",
-  "en": ""
+  "en": "Count"
  },
  {
   "id": "ov10_801B7998",
@@ -2677,7 +2677,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B79A0",
@@ -2699,7 +2699,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B79A8",
@@ -2716,7 +2716,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでパーツ説明 #sで決定 #z+#aでランダムセレクト #iでシークレットモード ",
-  "en": ""
+  "en": "#c Part Info  #s Ready  #z+#a Random Select  #i Secret Mode "
  },
  {
   "id": "ov10_801B79F0",
@@ -2738,7 +2738,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7A14",
@@ -2760,7 +2760,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "CUSTOMIZE",
-  "en": ""
+  "en": "CUSTOMIZE"
  },
  {
   "id": "ov10_801B7A34",
@@ -2777,7 +2777,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B7A3C",
@@ -2794,7 +2794,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B7A40",
@@ -2811,7 +2811,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7A48",
@@ -2828,7 +2828,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B7A4C",
@@ -2845,7 +2845,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B7A84",
@@ -2867,7 +2867,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7A8C",
@@ -2889,7 +2889,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "勝つともらえるパーツ",
-  "en": ""
+  "en": "Reward Parts"
  },
  {
   "id": "ov10_801B7AA4",
@@ -2911,7 +2911,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法パーツ",
-  "en": ""
+  "en": "Illegal Parts"
  },
  {
   "id": "ov10_801B7AB0",
@@ -2933,7 +2933,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでパーツ説明",
-  "en": ""
+  "en": "#c Part Info"
  },
  {
   "id": "ov10_801B7AC0",
@@ -2955,7 +2955,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ENEMY",
-  "en": ""
+  "en": "ENEMY"
  },
  {
   "id": "ov10_801B7ADC",
@@ -2972,7 +2972,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B7AE4",
@@ -2989,7 +2989,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B7AE8",
@@ -3006,7 +3006,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B7AF0",
@@ -3023,7 +3023,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B7AF4",
@@ -3040,7 +3040,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B7B70",
@@ -3130,7 +3130,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7D7C",
@@ -3152,7 +3152,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "         なにが出るかな？",
-  "en": ""
+  "en": "   What could it be?"
  },
  {
   "id": "ov10_801B7D98",
@@ -3174,7 +3174,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルをやめますか",
-  "en": ""
+  "en": "Quit this battle?"
  },
  {
   "id": "ov10_801B7DC0",
@@ -3196,7 +3196,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7DC8",
@@ -3218,7 +3218,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B7E04",
@@ -3240,7 +3240,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでモード説明",
-  "en": ""
+  "en": "#c Mode Info"
  },
  {
   "id": "ov10_801B7E14",
@@ -3262,7 +3262,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "STAGE",
-  "en": ""
+  "en": "STAGE"
  },
  {
   "id": "ov10_801B7E40",
@@ -3279,7 +3279,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "謎",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B8240",
@@ -3301,7 +3301,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "「%s」のデータを入手！",
-  "en": ""
+  "en": "Got data for \"%s\"!"
  },
  {
   "id": "ov10_801B8258",
@@ -3323,7 +3323,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "「パーツ・ジェネレータ」で実体と交換できます！",
-  "en": ""
+  "en": "Materialize it at the Parts Generator!"
  },
  {
   "id": "ov10_801B8290",
@@ -3340,7 +3340,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ROBO",
-  "en": ""
+  "en": "ROBO"
  },
  {
   "id": "ov10_801B8298",
@@ -3357,7 +3357,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "GUN",
-  "en": ""
+  "en": "GUN"
  },
  {
   "id": "ov10_801B829C",
@@ -3374,7 +3374,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "BOMB",
-  "en": ""
+  "en": "BOMB"
  },
  {
   "id": "ov10_801B82A4",
@@ -3391,7 +3391,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "POD",
-  "en": ""
+  "en": "POD"
  },
  {
   "id": "ov10_801B82A8",
@@ -3408,7 +3408,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "LEG",
-  "en": ""
+  "en": "LEG"
  },
  {
   "id": "ov10_801B82DC",
@@ -3430,7 +3430,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "「%s」を実体化しました",
-  "en": ""
+  "en": "Materialized \"%s\"!"
  },
  {
   "id": "ov10_801B8304",
@@ -3452,7 +3452,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "「%s」を実体化しました",
-  "en": ""
+  "en": "Materialized \"%s\"!"
  },
  {
   "id": "ov10_801B83A4",
@@ -3474,7 +3474,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "その他",
-  "en": ""
+  "en": "Other"
  },
  {
   "id": "ov10_801B83C0",
@@ -3496,7 +3496,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801B8420",
@@ -3518,7 +3518,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#tでカメラ操作",
-  "en": ""
+  "en": "#t Camera"
  },
  {
   "id": "ov10_801B8430",
@@ -3540,7 +3540,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cでポーズ",
-  "en": ""
+  "en": "#c Pause"
  },
  {
   "id": "ov10_801B843C",
@@ -3562,7 +3562,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#z＋#tでズーム",
-  "en": ""
+  "en": "#z+#t Zoom"
  },
  {
   "id": "ov10_801B844C",
@@ -3584,7 +3584,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#bでもどる",
-  "en": ""
+  "en": "#b Back"
  },
  {
   "id": "ov10_801B8490",
@@ -3601,7 +3601,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "FILE1",
-  "en": ""
+  "en": "FILE1"
  },
  {
   "id": "ov10_801B8498",
@@ -3618,7 +3618,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "FILE2",
-  "en": ""
+  "en": "FILE2"
  },
  {
   "id": "ov10_801B84A0",
@@ -3635,7 +3635,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "FILE3",
-  "en": ""
+  "en": "FILE3"
  },
  {
   "id": "ov10_801B84CC",
@@ -3657,7 +3657,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "本当にコピーしてよいですか",
-  "en": ""
+  "en": "Copy this file?"
  },
  {
   "id": "ov10_801B84E8",
@@ -3679,7 +3679,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "            コピー中です。{br}電源スイッチ、リセットボタンにふれないでください",
-  "en": ""
+  "en": "          Copying file...{br}Do not turn off power or press Reset."
  },
  {
   "id": "ov10_801B854C",
@@ -3701,7 +3701,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": " コピーしました ",
-  "en": ""
+  "en": " File copied! "
  },
  {
   "id": "ov10_801B8574",
@@ -3723,7 +3723,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "   どこにコピーしますか",
-  "en": ""
+  "en": "  Copy to which slot?"
  },
  {
   "id": "ov10_801B858C",
@@ -3745,7 +3745,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "COPY",
-  "en": ""
+  "en": "COPY"
  },
  {
   "id": "ov10_801B85B8",
@@ -3767,7 +3767,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "本当に消してよいですか",
-  "en": ""
+  "en": "Erase this file?"
  },
  {
   "id": "ov10_801B85D0",
@@ -3789,7 +3789,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "        ファイルを消しています。{br}電源スイッチ、リセットボタンにふれないでください",
-  "en": ""
+  "en": "          Erasing file...{br}Do not turn off power or press Reset."
  },
  {
   "id": "ov10_801B8638",
@@ -3811,7 +3811,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "   消しました   ",
-  "en": ""
+  "en": " File erased! "
  },
  {
   "id": "ov10_801B8660",
@@ -3828,7 +3828,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゲーム開始",
-  "en": ""
+  "en": "Start Game"
  },
  {
   "id": "ov10_801B866C",
@@ -3845,7 +3845,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前変更",
-  "en": ""
+  "en": "Rename"
  },
  {
   "id": "ov10_801B8678",
@@ -3862,7 +3862,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ファイルをコピー",
-  "en": ""
+  "en": "Copy File"
  },
  {
   "id": "ov10_801B868C",
@@ -3879,7 +3879,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ファイルを消す",
-  "en": ""
+  "en": "Erase File"
  },
  {
   "id": "ov10_801B869C",
@@ -3901,7 +3901,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "COMMAND",
-  "en": ""
+  "en": "COMMAND"
  },
  {
   "id": "ov10_801B86B4",
@@ -3923,7 +3923,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": " ファイルを選択してください ",
-  "en": ""
+  "en": "   Please select a save file  "
  },
  {
   "id": "ov10_801B86D4",
@@ -3945,7 +3945,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "FILE",
-  "en": ""
+  "en": "FILE"
  },
  {
   "id": "ov10_801B86F0",
@@ -4086,7 +4086,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前：",
-  "en": ""
+  "en": "Name:"
  },
  {
   "id": "ov10_801B89B4",
@@ -4108,7 +4108,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前：",
-  "en": ""
+  "en": "Name:"
  },
  {
   "id": "ov10_801B89BC",
@@ -4130,7 +4130,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "《",
-  "en": ""
+  "en": "<"
  },
  {
   "id": "ov10_801B8A10",
@@ -4152,7 +4152,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前変更をやめますか",
-  "en": ""
+  "en": "Cancel renaming?"
  },
  {
   "id": "ov10_801B8A28",
@@ -4174,7 +4174,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "シナリオモードを抜けますか",
-  "en": ""
+  "en": "Exit Story Mode?"
  },
  {
   "id": "ov10_801B8A48",
@@ -4196,7 +4196,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "この名前に変更しますか",
-  "en": ""
+  "en": "Use this new name?"
  },
  {
   "id": "ov10_801B8A60",
@@ -4218,7 +4218,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "この名前でゲームを始めますか",
-  "en": ""
+  "en": "Start game with this name?"
  },
  {
   "id": "ov10_801B8A80",
@@ -4240,7 +4240,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前を入力してください",
-  "en": ""
+  "en": "Enter your name"
  },
  {
   "id": "ov10_801B8AB0",
@@ -4262,7 +4262,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "            セーブ中です。{br}電源スイッチ、リセットボタンにふれないでください",
-  "en": ""
+  "en": "           Saving game...{br}Do not turn off power or press Reset."
  },
  {
   "id": "ov10_801B8B00",
@@ -4284,7 +4284,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "《#z",
-  "en": ""
+  "en": "<#z"
  },
  {
   "id": "ov10_801B8B08",
@@ -4306,7 +4306,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#i》",
-  "en": ""
+  "en": "#i>"
  },
  {
   "id": "ov10_801B8B10",
@@ -4328,7 +4328,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#a文字入力 #b一文字消す #s決定",
-  "en": ""
+  "en": "#a Enter   #b Delete   #s OK"
  },
  {
   "id": "ov10_801B8B30",
@@ -4345,7 +4345,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": " カタカナ ",
-  "en": ""
+  "en": " Katakana "
  },
  {
   "id": "ov10_801B8B3C",
@@ -4362,7 +4362,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": " ひらがな ",
-  "en": ""
+  "en": " Hiragana "
  },
  {
   "id": "ov10_801B8B48",
@@ -4379,7 +4379,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": " 英数字 ",
-  "en": ""
+  "en": " Letters "
  },
  {
   "id": "ov10_801B8BC0",
@@ -4401,7 +4401,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "すべてのデータが消えますがよいですか",
-  "en": ""
+  "en": "Erase ALL saved data?"
  },
  {
   "id": "ov10_801B8BF8",
@@ -4423,7 +4423,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "本当に消してもよいですか",
-  "en": ""
+  "en": "Are you really sure?"
  },
  {
   "id": "ov10_801B8C14",
@@ -4445,7 +4445,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "         データを消しています。{br}電源スイッチ、リセットボタンにふれないでください",
-  "en": ""
+  "en": "         Erasing data...{br}Do not turn off power or press Reset."
  },
  {
   "id": "ov10_801B8C7C",
@@ -4467,7 +4467,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "すべてのデータを消しました",
-  "en": ""
+  "en": "All data has been erased."
  },
  {
   "id": "ov10_801B8C98",
@@ -4489,7 +4489,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "        データをセーブしています。{br}電源スイッチ、リセットボタンにふれないでください",
-  "en": ""
+  "en": "          Saving data...{br}Do not turn off power or press Reset."
  },
  {
   "id": "ov10_801B8D04",
@@ -4511,7 +4511,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "サウンド",
-  "en": ""
+  "en": "Sound"
  },
  {
   "id": "ov10_801B8D10",
@@ -4533,7 +4533,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法パーツ使用",
-  "en": ""
+  "en": "Illegal Parts"
  },
  {
   "id": "ov10_801B8D20",
@@ -4555,7 +4555,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ロボが隠れた壁",
-  "en": ""
+  "en": "Stealth Walls"
  },
  {
   "id": "ov10_801B8D30",
@@ -4577,7 +4577,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カメラアングル",
-  "en": ""
+  "en": "Camera Angle"
  },
  {
   "id": "ov10_801B8D40",
@@ -4599,7 +4599,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "すべてのデータを消す",
-  "en": ""
+  "en": "Erase All Data"
  },
  {
   "id": "ov10_801B8D58",
@@ -4621,7 +4621,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#bで終了",
-  "en": ""
+  "en": "#b Exit"
  },
  {
   "id": "ov10_801B8D64",
@@ -4643,7 +4643,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ステレオ",
-  "en": ""
+  "en": "Stereo"
  },
  {
   "id": "ov10_801B8D70",
@@ -4665,7 +4665,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "モノラル",
-  "en": ""
+  "en": "Mono"
  },
  {
   "id": "ov10_801B8D7C",
@@ -4687,7 +4687,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "あり",
-  "en": ""
+  "en": "Allow"
  },
  {
   "id": "ov10_801B8D84",
@@ -4709,7 +4709,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "なし",
-  "en": ""
+  "en": "Ban"
  },
  {
   "id": "ov10_801B8D8C",
@@ -4731,7 +4731,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "すける",
-  "en": ""
+  "en": "Clear"
  },
  {
   "id": "ov10_801B8D94",
@@ -4753,7 +4753,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "すけない",
-  "en": ""
+  "en": "Solid"
  },
  {
   "id": "ov10_801B8DA0",
@@ -4775,7 +4775,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "低い",
-  "en": ""
+  "en": "Low"
  },
  {
   "id": "ov10_801B8DA8",
@@ -4797,7 +4797,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801B8DB0",
@@ -4819,7 +4819,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "OPTION",
-  "en": ""
+  "en": "OPTION"
  },
  {
   "id": "ov10_801B8DF0",
@@ -4841,7 +4841,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#a",
-  "en": ""
+  "en": "#a"
  },
  {
   "id": "ov10_801B8DF4",
@@ -4863,7 +4863,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%s型",
-  "en": ""
+  "en": "%s Type"
  },
  {
   "id": "ov10_801B8DFC",
@@ -4885,7 +4885,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ENEMY",
-  "en": ""
+  "en": "ENEMY"
  },
  {
   "id": "ov10_801C4DF4",
@@ -4907,7 +4907,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801C4DFC",
@@ -4929,7 +4929,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "ov10_801C4E04",
@@ -4946,7 +4946,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "シャイニングファイター",
-  "en": ""
+  "en": "Shining Fighter"
  },
  {
   "id": "ov10_801C4E1C",
@@ -4963,7 +4963,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "エアリアルビューティ",
-  "en": ""
+  "en": "Aerial Beauty"
  },
  {
   "id": "ov10_801C4E34",
@@ -4980,7 +4980,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ワイルドソルジャー",
-  "en": ""
+  "en": "Wild Soldier"
  },
  {
   "id": "ov10_801C4E48",
@@ -4997,7 +4997,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "メタルグラップラー",
-  "en": ""
+  "en": "Metal Grappler"
  },
  {
   "id": "ov10_801C4E5C",
@@ -5014,7 +5014,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "トリックフライヤー",
-  "en": ""
+  "en": "Trick Flyer"
  },
  {
   "id": "ov10_801C4E70",
@@ -5031,7 +5031,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "セクシースタンナー",
-  "en": ""
+  "en": "Sexy Stunner"
  },
  {
   "id": "ov10_801C4E84",
@@ -5048,7 +5048,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "リトルレイダー",
-  "en": ""
+  "en": "Little Raider"
  },
  {
   "id": "ov10_801C4E94",
@@ -5065,7 +5065,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "リトルスプリンター",
-  "en": ""
+  "en": "Little Sprinter"
  },
  {
   "id": "ov10_801C4EA8",
@@ -5082,7 +5082,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ファニーオールドマン",
-  "en": ""
+  "en": "Funny Old Man"
  },
  {
   "id": "ov10_801C4EC0",
@@ -5099,7 +5099,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ファッティバイス",
-  "en": ""
+  "en": "Fatty Vice"
  },
  {
   "id": "ov10_801C4ED4",
@@ -5116,7 +5116,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ストライクバニッシャー",
-  "en": ""
+  "en": "Strike Vanisher"
  },
  {
   "id": "ov10_801C4EEC",
@@ -5133,7 +5133,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バーニングビースト",
-  "en": ""
+  "en": "Burning Beast"
  },
  {
   "id": "ov10_801C4F00",
@@ -5150,7 +5150,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法合体",
-  "en": ""
+  "en": "Illegal Combine"
  },
  {
   "id": "ov10_801C4F0C",
@@ -5167,7 +5167,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法巨大自律機動",
-  "en": ""
+  "en": "Illegal Giant Auto"
  },
  {
   "id": "ov10_801C4F20",
@@ -5184,7 +5184,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法",
-  "en": ""
+  "en": "Illegal"
  },
  {
   "id": "ov10_801C4F28",
@@ -5201,7 +5201,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法",
-  "en": ""
+  "en": "Illegal"
  },
  {
   "id": "ov10_801C4F30",
@@ -5218,7 +5218,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ヒヨコリーダー",
-  "en": ""
+  "en": "Chick Leader"
  },
  {
   "id": "ov10_801C4FB0",
@@ -5240,7 +5240,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "防御力",
-  "en": ""
+  "en": "Defense"
  },
  {
   "id": "ov10_801C4FB8",
@@ -5262,7 +5262,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "がまん",
-  "en": ""
+  "en": "Endure"
  },
  {
   "id": "ov10_801C4FC0",
@@ -5284,7 +5284,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "素早さ",
-  "en": ""
+  "en": "Speed"
  },
  {
   "id": "ov10_801C4FC8",
@@ -5306,7 +5306,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "空中能力",
-  "en": ""
+  "en": "Air Skill"
  },
  {
   "id": "ov10_801C4FD4",
@@ -5328,7 +5328,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "アタック：",
-  "en": ""
+  "en": "Attack:"
  },
  {
   "id": "ov10_801C4FE0",
@@ -5350,7 +5350,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "０",
-  "en": ""
+  "en": "0"
  },
  {
   "id": "ov10_801C4FE4",
@@ -5372,7 +5372,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "К",
-  "en": ""
+  "en": "{gauge_10}"
  },
  {
   "id": "ov10_801C4FE8",
@@ -5394,7 +5394,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "В",
-  "en": ""
+  "en": "{gauge_s}"
  },
  {
   "id": "ov10_801C4FEC",
@@ -5416,7 +5416,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻撃力",
-  "en": ""
+  "en": "Power"
  },
  {
   "id": "ov10_801C4FF4",
@@ -5438,7 +5438,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "弾速",
-  "en": ""
+  "en": "Shot Speed"
  },
  {
   "id": "ov10_801C4FFC",
@@ -5460,7 +5460,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ホーミング",
-  "en": ""
+  "en": "Homing"
  },
  {
   "id": "ov10_801C5008",
@@ -5482,7 +5482,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "連射",
-  "en": ""
+  "en": "Rapid"
  },
  {
   "id": "ov10_801C5010",
@@ -5504,7 +5504,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ダウン力",
-  "en": ""
+  "en": "Knockdown"
  },
  {
   "id": "ov10_801C501C",
@@ -5526,7 +5526,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "有効射程：",
-  "en": ""
+  "en": "Range:"
  },
  {
   "id": "ov10_801C5028",
@@ -5548,7 +5548,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "Й",
-  "en": ""
+  "en": "{gauge_l}"
  },
  {
   "id": "ov10_801C502C",
@@ -5565,7 +5565,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "低い",
-  "en": ""
+  "en": "Low"
  },
  {
   "id": "ov10_801C5034",
@@ -5582,7 +5582,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801C503C",
@@ -5599,7 +5599,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "高い",
-  "en": ""
+  "en": "High"
  },
  {
   "id": "ov10_801C5044",
@@ -5616,7 +5616,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "ov10_801C504C",
@@ -5633,7 +5633,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "１個",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "ov10_801C5054",
@@ -5650,7 +5650,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "２個",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "ov10_801C505C",
@@ -5667,7 +5667,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "３個",
-  "en": ""
+  "en": "3"
  },
  {
   "id": "ov10_801C5064",
@@ -5684,7 +5684,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "４個",
-  "en": ""
+  "en": "4"
  },
  {
   "id": "ov10_801C506C",
@@ -5701,7 +5701,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "遅い",
-  "en": ""
+  "en": "Slow"
  },
  {
   "id": "ov10_801C5074",
@@ -5718,7 +5718,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801C507C",
@@ -5735,7 +5735,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "速い",
-  "en": ""
+  "en": "Fast"
  },
  {
   "id": "ov10_801C5084",
@@ -5757,7 +5757,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻撃力",
-  "en": ""
+  "en": "Power"
  },
  {
   "id": "ov10_801C508C",
@@ -5779,7 +5779,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "弾数",
-  "en": ""
+  "en": "Shots"
  },
  {
   "id": "ov10_801C5094",
@@ -5801,7 +5801,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "スピード",
-  "en": ""
+  "en": "Speed"
  },
  {
   "id": "ov10_801C50A0",
@@ -5823,7 +5823,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C50A4",
@@ -5845,7 +5845,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C50A8",
@@ -5867,7 +5867,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C50AC",
@@ -5884,7 +5884,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "１個",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "ov10_801C50B4",
@@ -5901,7 +5901,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "２個",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "ov10_801C50BC",
@@ -5918,7 +5918,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "３個",
-  "en": ""
+  "en": "3"
  },
  {
   "id": "ov10_801C50C4",
@@ -5935,7 +5935,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "遅い",
-  "en": ""
+  "en": "Slow"
  },
  {
   "id": "ov10_801C50CC",
@@ -5952,7 +5952,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801C50D4",
@@ -5969,7 +5969,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "速い",
-  "en": ""
+  "en": "Fast"
  },
  {
   "id": "ov10_801C50DC",
@@ -5986,7 +5986,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "ov10_801C50E4",
@@ -6003,7 +6003,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "よわい",
-  "en": ""
+  "en": "Weak"
  },
  {
   "id": "ov10_801C50EC",
@@ -6020,7 +6020,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "普通",
-  "en": ""
+  "en": "Normal"
  },
  {
   "id": "ov10_801C50F4",
@@ -6037,7 +6037,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "つよい",
-  "en": ""
+  "en": "Strong"
  },
  {
   "id": "ov10_801C50FC",
@@ -6059,7 +6059,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "弾数",
-  "en": ""
+  "en": "Shots"
  },
  {
   "id": "ov10_801C5104",
@@ -6081,7 +6081,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "スピード",
-  "en": ""
+  "en": "Speed"
  },
  {
   "id": "ov10_801C5110",
@@ -6103,7 +6103,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ホーミング力",
-  "en": ""
+  "en": "Homing"
  },
  {
   "id": "ov10_801C5120",
@@ -6125,7 +6125,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C5124",
@@ -6147,7 +6147,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C5128",
@@ -6169,7 +6169,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ov10_801C514C",
@@ -6191,6 +6191,6 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "オススメタイプ",
-  "en": ""
+  "en": "Recommended"
  }
 ]

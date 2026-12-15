@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch47_02D3A",
@@ -1223,7 +1223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$Ryurie.act$W"
  },
  {
   "id": "ch47_02E87",
@@ -1236,7 +1236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｂｌａｃｋ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$Rblack.act$W"
  },
  {
   "id": "ch47_02EC6",
@@ -1275,7 +1275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｈａｙａｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$Rhayao.act$W"
  },
  {
   "id": "ch47_02FD3",
@@ -1314,7 +1314,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｍａｍｏｒｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$Rmamoru.act$W"
  },
  {
   "id": "ch47_0329E",
@@ -1340,7 +1340,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch47_0339C",
@@ -1366,7 +1366,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch47_03440",
@@ -1392,7 +1392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch47_03578",
@@ -1418,7 +1418,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$REXTRA/boy_1.act$W"
  },
  {
   "id": "ch47_03752",
@@ -1431,7 +1431,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$REXTRA/boy_2.act$W"
  },
  {
   "id": "ch47_0379D",
@@ -1444,6 +1444,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu04 \"Battle Square\"#t$REXTRA/boy_3.act$W"
  }
 ]

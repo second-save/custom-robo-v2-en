@@ -2026,7 +2026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$Rｇｅｎｔａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$Rgenta.act$W"
  },
  {
   "id": "ch09_02728",
@@ -2039,7 +2039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$Rtaihei.act$W"
  },
  {
   "id": "ch09_0275B",
@@ -2052,7 +2052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$Rｈｕｔａｂａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$Rhutaba.act$W"
  },
  {
   "id": "ch09_0278E",
@@ -2065,7 +2065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$Rｍａｍａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$Rmama.act$W"
  },
  {
   "id": "ch09_027BD",
@@ -2078,7 +2078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$Rｙｕｒｉｅ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$Ryurie.act$W"
  },
  {
   "id": "ch09_027EE",
@@ -2117,7 +2117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$RＥＸＴＲＡ／ｔｂｏｙ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$REXTRA/tboy.act$W"
  },
  {
   "id": "ch09_02911",
@@ -2130,7 +2130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$RＥＸＴＲＡ／ｔｇｉｒｌ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$REXTRA/tgirl.act$W"
  },
  {
   "id": "ch09_0294E",
@@ -2143,7 +2143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｓｕｎｄａｙ＿Ｎ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$R../common/AWARD/sunday_N.act$W"
  },
  {
   "id": "ch09_029A5",
@@ -2156,6 +2156,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｖ０７　「なぞの少女」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｓｕｎｄａｙ．ａｃｔ$W",
-  "en": ""
+  "en": "#tv07 \"Mystery Girl\"#t$R../common/AWARD/sunday.act$W"
  }
 ]

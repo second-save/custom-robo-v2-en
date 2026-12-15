@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch73_02066",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RFLAG/trans.act$W"
  },
  {
   "id": "ch73_021B5",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$Rｈｏｓｔ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$Rhost.act$W"
  },
  {
   "id": "ch73_02293",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_1.act$W"
  },
  {
   "id": "ch73_0250F",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_2.act$W"
  },
  {
   "id": "ch73_025A3",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch73_0276D",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_4.act$W"
  },
  {
   "id": "ch73_028C7",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch73_02A53",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch73_02C69",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
-  "en": ""
+  "en": "#tu30 \"Dread Mansion\"#t$RZAKO/zako_7.act$W"
  },
  {
   "id": "ch73_02DEB",

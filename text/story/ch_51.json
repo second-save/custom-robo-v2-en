@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch51_01DA3",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RFLAG/trans.act$W"
  },
  {
   "id": "ch51_01EF4",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$Rdoctor.act$W"
  },
  {
   "id": "ch51_01FD8",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｌａｍｂｄａ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$Rlambda.act$W"
  },
  {
   "id": "ch51_02013",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｍｉｎａｍｏ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$Rminamo.act$W"
  },
  {
   "id": "ch51_0204E",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｇｏｓｅｔｓｕ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$Rgosetsu.act$W"
  },
  {
   "id": "ch51_020EE",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RZAKO/zako_1.act$W"
  },
  {
   "id": "ch51_02204",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch51_022E4",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RZAKO/zako_4.act$W"
  },
  {
   "id": "ch51_0236A",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch51_023AF",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$REXTRA/staff_2.act$W"
  },
  {
   "id": "ch51_02441",
@@ -1067,6 +1067,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu08 \"Shadow Over Lab\"#t$REXTRA/staff_3.act$W"
  }
 ]

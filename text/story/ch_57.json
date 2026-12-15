@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RDIRECTOR.act$W"
  },
  {
   "id": "ch57_0242B",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$Rｈｏｓｔ．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$Rhost.act$W"
  },
  {
   "id": "ch57_0256E",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RZAKO/zako_1.act$W"
  },
  {
   "id": "ch57_02875",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RZAKO/zako_3.act$W"
  },
  {
   "id": "ch57_02A55",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RZAKO/zako_5.act$W"
  },
  {
   "id": "ch57_02B65",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RZAKO/zako_6.act$W"
  },
  {
   "id": "ch57_02BE7",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$RZAKO/zako_7.act$W"
  },
  {
   "id": "ch57_030BD",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｂｏｙ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$REXTRA/boy_1.act$W"
  },
  {
   "id": "ch57_039AD",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｂｏｙ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$REXTRA/boy_2.act$W"
  },
  {
   "id": "ch57_039F0",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｇｉｒｌ＿１．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$REXTRA/girl_1.act$W"
  },
  {
   "id": "ch57_03A35",
@@ -1015,6 +1015,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｇｉｒｌ＿２．ａｃｔ$W",
-  "en": ""
+  "en": "#tu14 \"Takuma Academy 2\"#t$REXTRA/girl_2.act$W"
  }
 ]
