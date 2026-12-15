@@ -972,7 +972,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ああもう、$R　おなかとせなかがくっつきそうだよ、$R　ははは」$W",
-  "en": "$F00Taihei: \"Ahh, I'm so hungry my$Rstomach's touching my back!$RHahaha!\"$W"
+  "en": "$F00Taihei: \"Ahh, I'm so hungry$RI could eat a horse!$RHahaha!\"$W"
  },
  {
   "id": "ch08_00FB7",

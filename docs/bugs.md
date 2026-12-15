@@ -18,7 +18,7 @@ First playtest round, 2026-12-15: 13 agents on build `3176527033cd`. Twelve shar
 | 9 | Marine Park arena | Banner in Japanese | Texture 212, missed because the survey showed it at the wrong size. All 290 field textures were viewed again: no other Japanese | yes |
 | 10 | Overall Results | "Battle 1Score"; in the towers "Battle 10" ran into both words | Number moved 8 px right, wider gap | yes |
 | 11 | Mode Info | Two lines cut off | Rewrapped | yes |
-| 12 | Last screen of the first ending | Caption ran over the Robo | Shortened | no (the last ending's caption was seen) |
+| 12 | Last screen of the first ending | Caption ran over the Robo | Shortened | yes |
 | 13 | ch 1, 2, 19, 23, 29, 39, reward box | Wording reported by testers, one typo | Rewritten | - |
 | 14 | Sushi stage | Menu boards, tea cup and sign in Japanese | Battle stage textures (208 blocks from `0x1A6230`) were never surveyed. All viewed now: these three were the only readable text | yes (boards) |
 | 15 | ch 9, 24, 44, 60, 62, 66, 67, 76 | Wording reported by testers | Rewritten | - |
@@ -26,8 +26,10 @@ First playtest round, 2026-12-15: 13 agents on build `3176527033cd`. Twelve shar
 | 17 | Part Info, 17 parts of the "Anti-Air" and "Movement" types | Same cause: a blank field would show a stray letter | Same fix; `test_07_empty_strings_stay_empty` checks every overlay | yes |
 | 18 | Second campaign, Jump window | Trophies drawn over "High Score"; question and tower score cut off | Windows widened, values moved right | yes |
 | 19 | Part Info, ten Robos | "Attack: Movement Type" ran into the right-hand column | "Mobility Type" | yes |
-| 20 | ch 30, before Roga's battle | His line was labelled "Takuma" | The original uses one string for both battles. The name is dropped: the portrait shows who speaks | no |
-| 21 | ch 17, 19, 23, 26, 27, 28, 29, 51, 52, 56 | Wording reported in round 2 | Rewritten | - |
+| 20 | ch 30, before Roga's battle | His line was labelled "Takuma" | The original uses one string for both battles. The name is dropped: the portrait shows who speaks | yes |
+| 22 | Part Info, "Evasion Type" and "Anti-Air Type" | Touched the right-hand column ("Typepower") | Value moved 2 px left | yes |
+| 23 | Strategy Tips list | "Getting Up Fast When Downed" touched the scroll bar | "Getting Up Fast" | yes |
+| 21 | ch 1, 2, 5, 7, 8, 17, 19, 23, 26, 27, 28, 29, 51, 52, 56 | Wording reported in round 2 | Rewritten | - |
 
 ## Open
 
@@ -51,6 +53,7 @@ None known.
 - **Gap after a part's letter tag** ("Seeker PodF "): the icon is as wide in the Japanese game.
 - **"LEG" tab over "... Legs"**: the tab is a fixed category label, like GUN and POD.
 - **RESULT rows a few pixels apart, gap after decimal points** ("86. 5%"): cosmetic, fixed-width digits of the original.
+- **Rival Info, "Submarine Bomb" letter tag over the list's frame**: cosmetic, the tag is readable.
 - **Selection frame touching the row's capitals**: cosmetic, the row stays readable.
 - **Sushi stage, 16x16 tile 94 (signs and O/X) and the red seal on the fish print**: decoration, no readable word.
 - **`$B00`'s reversed-kana name**: the hero's double, as in the original.

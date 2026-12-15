@@ -674,7 +674,7 @@ def apply_engine_patches(
         (10, 0x801B3428, 0x76, 0x82, "ov10_info_text_x"),
         (10, 0x801B3440, 0x78, 0x84, "ov10_info_legs_right_x"),
         (10, 0x801B3488, 0x74, 0x80, "ov10_info_legs_only_width"),
-        (10, 0x801B28FC, 0x2C, 0x30, "ov10_info_robo_attack_x"),    # after "Attack:"
+        (10, 0x801B28FC, 0x2C, 0x2E, "ov10_info_robo_attack_x"),    # after "Attack:"
         (10, 0x801B303C, 0x42, 0x3C, "ov10_info_gun_bars_width"),
         (10, 0x801B3094, 0x30, 0x48, "ov10_info_gun_bars_x"),       # after "Knockdown"
         (10, 0x801B2B64, 0x36, 0x2E, "ov10_info_gun_range_x"),      # "Close to Mid"
