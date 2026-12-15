@@ -5,12 +5,17 @@ repo, no git, no subagents. Write only inside your session folders. Text shown i
 
 ## Tools (run from the repo root)
 ```
-python -X utf8 tools/debug/play.py SESSION --chapter N --rom work/playtest/test_build.z64   # once per chapter (about 20 s)
+python -X utf8 tools/debug/play.py SESSION --chapter N --rom work/playtest/test_build2.z64   # once per chapter (about 20 s)
 python -X utf8 tools/debug/play.py SESSION talk               # read dialogue: presses A page by page, prints a sheet
 python -X utf8 tools/debug/play.py SESSION a "up*40" --wait 60 # press, hold up 40 frames, then wait
 python -X utf8 tools/debug/play.py SESSION fight              # only once health bars are on screen: wins most battles in 1-2 calls
 python -X utf8 tools/debug/play.py SESSION --back 2           # undo
+python -X utf8 tools/debug/rounds.py SESSION 3                # fastest: reads all dialogue, answers Yes, plays up to 3 whole battles
 ```
+`rounds.py` prints one sheet per part: Read each. It stops at a question it must not answer ("explain again?": answer `down a`),
+or when you have to walk somewhere. At most 2 emulators at once, or the machine overloads and all testers time out.
+Round 1 is in `work/playtest/p01`-`p13`: `report.md` and each `chNN/log.tsv` show the way through a chapter. `docs/bugs.md` lists
+what is already known, fixed or ruled: report such an item only if a "fixed" one is still there.
 Each call prints a PNG path last: Read it before the next press. Use one folder per chapter: `work/playtest/<your name>/chNN`.
 - A confirms/talks, B cancels, Start opens the pause menu (field and battle), the stick moves (`up down left right`,
   combine `up+left`). The view is diagonal, so walking often needs two directions at once.
@@ -28,7 +33,9 @@ Each call prints a PNG path last: Read it before the next press. Use one folder 
 3. On the way, talk to the bystanders once, and read signs. In at least one chapter: open the field pause menu and each of
    its pages, the four READY menu pages, part info, and lose a battle twice (retry and enemy-strength boxes).
 4. Chapters jumped to directly start with few parts; that is our shortcut, not a bug.
-Budget: about 25 calls per chapter, 150 in all. Cover every chapter you were given; go for breadth over completeness.
+5. "Strategy Tips" after a chapter jump hangs on an empty list: known, do not open it.
+Budget: about 25 calls per chapter, 200 in all. Cover every chapter you were given; go for breadth over completeness.
+A chapter is "finished" only if you saw its last line of `ch_NN.json`'s main path, or the next chapter's opening.
 
 ## Report only what you saw
 - Text: Japanese left on screen (the player is named ア in these tests: not a bug), garbage, text cut off, overlapping or
