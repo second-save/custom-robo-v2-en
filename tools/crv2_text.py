@@ -75,6 +75,28 @@ class CRV2FontMetrics:
         punct_map = dict(zip(p_chars, p_codes))
         return cls(codes, widths, punct_map)
 
+    @classmethod
+    def tuned_from_rom(cls, rom_path: Path | str = DEFAULT_ROM) -> "CRV2FontMetrics":
+        """Return metrics matching the Phase 5 VWF tuned English font & punctuation remaps."""
+        m = cls.from_rom(rom_path)
+        m.punct_map.update({
+            0x27: 0xA1C7,
+            0x2C: 0xA1A4,
+            0x2D: 0xA1BE,
+            0x60: 0xA1C6,
+            0x7E: 0xA1C1,
+        })
+        m.code_to_width.update({
+            0xA1A1: 4, 0xA1AA: 3, 0xA1A5: 3, 0xA1A7: 3,
+            0xA3C9: 3, 0xA3E9: 3, 0xA3EC: 3, 0xA1C3: 3,
+            0xA1C7: 3, 0xA1A4: 3, 0xA1C6: 3, 0xA1CA: 4,
+            0xA1CB: 4, 0xA1A8: 4, 0xA1CE: 4, 0xA1CF: 4,
+            0xA1B0: 4, 0xA1D0: 4, 0xA1D1: 4, 0xA3E6: 4,
+            0xA3EA: 4, 0xA3F4: 4, 0xA1BE: 5, 0xA3B1: 5,
+            0xA1D2: 5, 0xA1D3: 5, 0xA3F2: 5,
+        })
+        return m
+
     def ascii_to_euc_code(self, b: int) -> int | None:
         if (0x30 <= b <= 0x39) or (0x41 <= b <= 0x5A) or (0x61 <= b <= 0x7A):
             return b + 0xA380
@@ -83,13 +105,13 @@ class CRV2FontMetrics:
     def char_width(self, ch: str) -> int:
         if ch == " " and self.space_width_override is not None:
             return self.space_width_override
-        if ch in self.char_to_code:
-            return self.code_to_width[self.char_to_code[ch]]
         o = ord(ch)
         if 0x20 <= o <= 0x7E:
             code = self.ascii_to_euc_code(o)
             if code is not None and code in self.code_to_width:
                 return self.code_to_width[code]
+        if ch in self.char_to_code:
+            return self.code_to_width[self.char_to_code[ch]]
         return 12
 
     def measure_line_px(self, line: str) -> int:
@@ -138,6 +160,7 @@ class CRV2FontMetrics:
 
 _CACHED_TABLES: dict[Path, Table] = {}
 _CACHED_METRICS: CRV2FontMetrics | None = None
+_CACHED_TUNED_METRICS: CRV2FontMetrics | None = None
 
 
 def load_table(path: Path | str = JP_TBL_PATH) -> Table:
@@ -152,6 +175,13 @@ def get_metrics(rom_path: Path | str = DEFAULT_ROM) -> CRV2FontMetrics:
     if _CACHED_METRICS is None:
         _CACHED_METRICS = CRV2FontMetrics.from_rom(rom_path)
     return _CACHED_METRICS
+
+
+def get_tuned_metrics(rom_path: Path | str = DEFAULT_ROM) -> CRV2FontMetrics:
+    global _CACHED_TUNED_METRICS
+    if _CACHED_TUNED_METRICS is None:
+        _CACHED_TUNED_METRICS = CRV2FontMetrics.tuned_from_rom(rom_path)
+    return _CACHED_TUNED_METRICS
 
 
 def decode_crv2(

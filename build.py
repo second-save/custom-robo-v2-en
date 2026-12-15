@@ -3,6 +3,7 @@
 Usage:
   /opt/homebrew/bin/python3.14 -X utf8 build.py --identity --out work/id.z64
   /opt/homebrew/bin/python3.14 -X utf8 build.py --recompress-test --out build/crv2_recomp.z64
+  /opt/homebrew/bin/python3.14 -X utf8 build.py --marker --out build/crv2_marker.z64
   /opt/homebrew/bin/python3.14 -X utf8 build.py --lang en --out build/crv2_en.z64
 """
 from __future__ import annotations
@@ -18,6 +19,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import check_rom
 import crv2_rom
+import insert
 import n64crc
 
 
@@ -26,6 +28,7 @@ def build_rom(
     out_path: Path,
     identity: bool = False,
     recompress_test: bool = False,
+    marker: bool = False,
     lang: str = "en",
     writes_log: Path | None = None,
 ) -> tuple[bytes, str]:
@@ -58,13 +61,10 @@ def build_rom(
             writer.ensure_size((len(writer.buf) + 0x3FFFFF) & ~0x3FFFFF)
         crc1, crc2 = n64crc.compute_crc_6102(writer.buf)
         writer.put(0x10, struct.pack(">II", crc1, crc2), "n64crc_6102")
+    elif marker:
+        insert.apply_all(writer, overlays, marker=True)
     else:
-        # Translation / patch build (populated in Phases 5-7; right now identical + valid CRC)
-        writer.put(0x3C, b"EDJ\x20", "homebrew_hdr_eeprom16k")
-        if len(writer.buf) > crv2_rom.BASE_ROM_SIZE:
-            writer.ensure_size((len(writer.buf) + 0x3FFFFF) & ~0x3FFFFF)
-        crc1, crc2 = n64crc.compute_crc_6102(writer.buf)
-        writer.put(0x10, struct.pack(">II", crc1, crc2), f"n64crc_6102_{lang}")
+        insert.apply_all(writer, overlays, marker=False)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_bytes(writer.buf)
@@ -80,6 +80,7 @@ def main() -> int:
     ap.add_argument("--out", default=str(ROOT / "build" / "crv2_en.z64"), help="Output .z64 path")
     ap.add_argument("--identity", action="store_true", help="Unpack and repack with zero edits (must match rom.sha1)")
     ap.add_argument("--recompress-test", action="store_true", help="Recompress all mutable LZSS archives + fix CRC")
+    ap.add_argument("--marker", action="store_true", help="Build Phase 5 engine spike + marker/torture ROM")
     ap.add_argument("--writes", default=str(ROOT / "build" / "writes.txt"), help="Write log path for romdiff.py")
     args = ap.parse_args()
 
@@ -92,6 +93,7 @@ def main() -> int:
         out_path=out_path,
         identity=args.identity,
         recompress_test=args.recompress_test,
+        marker=args.marker,
         lang=args.lang,
         writes_log=writes_path,
     )

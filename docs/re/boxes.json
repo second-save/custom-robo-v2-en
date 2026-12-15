@@ -1,0 +1,144 @@
+{
+ "_meta": {
+  "resolution": "320x240",
+  "font_avg_px_orig": 7.30,
+  "font_avg_px_tuned": 6.33,
+  "richtext_line_pitch_px": 12,
+  "story_dialogue_line_pitch_px": 16,
+  "notes": "Measured via Capstone disassembly of ov0/ov1/ov4/ov6/ov10/ov11 window setup calls, original JP widths via CRV2FontMetrics, and tuned marker warp screenshots."
+ },
+ "boxes": {
+  "story_dialogue_portrait": {
+   "max_px": 196,
+   "max_lines": 3,
+   "max_bytes": null,
+   "provenance": "ov4:0x80142160 sets w=0xFC (252px) minus portrait 0x34 (52px) = 200px minus 4px safety margin; verified visually in story_dialogue.png."
+  },
+  "story_dialogue_noportrait": {
+   "max_px": 200,
+   "max_lines": 3,
+   "max_bytes": null,
+   "provenance": "ov4:0x8014217C sets w=0xCC (204px) minus 4px safety margin; 3 lines at 16px pitch via FUN_80141e10."
+  },
+  "story_choice": {
+   "max_px": 180,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov4:FUN_8014182c measures choice options via 0x8002f6bc and resizes choice box dynamically via 0x8002f1f0."
+  },
+  "story_area_label": {
+   "max_px": 160,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov4:FUN_80148950 measures area/arena banner; synced with ov11_arenas (JP max 148px)."
+  },
+  "credits_title": {
+   "max_px": 280,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov4:0x80153B2C centers slide role title in 320px width via H_STR_WIDTH_PLAIN / FUN_801534d0 (JP max 202px; verified in credits_slide1.png)."
+  },
+  "credits_member": {
+   "max_px": 280,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov4:0x80153AE0 centers up to 3 member lines per slide (y=0xB4/0xC0/0xCC) in 320px width (JP max 153px; verified in credits_slide0/1/15)."
+  },
+  "part_name": {
+   "max_px": 112,
+   "max_lines": 1,
+   "max_bytes": 31,
+   "provenance": "ov10:0x801A0ABC dropdown w=0x7A (122px) minus cursor/scrollbar; fixed ROM sync_sites min slot_cap=32 (31B+NUL); JP max 108px; verified in dev_customize.png."
+  },
+  "part_desc": {
+   "max_px": 124,
+   "max_lines": 6,
+   "max_bytes": null,
+   "provenance": "ov10:0x801A0A70/0x801A0A90 136px/132px sidebar and ov10:0x801A99AC 192x156px modal (JP max 120px x 6 lines)."
+  },
+  "part_field": {
+   "max_px": 120,
+   "max_lines": 4,
+   "max_bytes": null,
+   "provenance": "ov10 Customize sidebar fields (flight, range_or_compat1, compat2, type_or_compat3, compat4); JP max 116px x 4 lines."
+  },
+  "stage_name": {
+   "max_px": 120,
+   "max_lines": 1,
+   "max_bytes": 31,
+   "provenance": "Fixed ROM sync_sites min slot_cap=32 (31B+NUL); JP max 110px; verified in vs_stage_select.png."
+  },
+  "stage_desc": {
+   "max_px": 236,
+   "max_lines": 2,
+   "max_bytes": null,
+   "provenance": "ov10:0x801AA3A4 sets 0xF0x0x18 (240x24px = 2 lines at 12px pitch); JP max 229px x 2 lines; verified in vs_stage_select.png where L3 clips at bottom border."
+  },
+  "battle_opponent": {
+   "max_px": 120,
+   "max_lines": 1,
+   "max_bytes": 31,
+   "provenance": "BATTLE_CONFIGS_ROM fixed 32-byte opponent name field (31B+NUL); JP max 75px."
+  },
+  "ov1_topic_title": {
+   "max_px": 184,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov1_topics synced Glossary/Topic title strings; JP max 178px."
+  },
+  "ov1_topic_body": {
+   "max_px": 236,
+   "max_lines": 9,
+   "max_bytes": null,
+   "provenance": "ov1:0x8012ED18 passes 0xF0x0x6C (240x108px = 9 lines at 12px pitch) to FUN_80040f9c; JP max 9 lines."
+  },
+  "ov1_modal_short": {
+   "max_px": 236,
+   "max_lines": 3,
+   "max_bytes": null,
+   "provenance": "ov1:0x8012A8C8 and ov4:0x801552CC pass 0xF0x0x24 (240x36px = 3 lines at 12px pitch) to FUN_80040f9c."
+  },
+  "ov10_prompt_hint": {
+   "max_px": 228,
+   "max_lines": 2,
+   "max_bytes": null,
+   "provenance": "ov4:0x8015302C and ov10:0x801AE504..0x801B0CAC pass 0xE8x0x18 (232x24px = 2 lines at 12px pitch) to FUN_80040f9c."
+  },
+  "ov11_arena_name": {
+   "max_px": 160,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov11_arenas synced Story Mode arena names (dual_key); JP max 148px."
+  },
+  "ov11_arena_desc": {
+   "max_px": 228,
+   "max_lines": 3,
+   "max_bytes": null,
+   "provenance": "ov11 arena and tournament informational strings inside Story Mode screens."
+  },
+  "options_label": {
+   "max_px": 112,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "Options menu setting labels on left column; verified visually in options.png."
+  },
+  "options_toggle": {
+   "max_px": 52,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "Options menu yellow toggle pills (~60-65px outer width); verified visually in options.png."
+  },
+  "file_tab_header": {
+   "max_px": 48,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "File Select top-left tab header; verified visually in file_select.png."
+  },
+  "menu_ui_short": {
+   "max_px": 108,
+   "max_lines": 1,
+   "max_bytes": null,
+   "provenance": "ov1:0x8012D7D0 (0x6C = 108px) and ov1:0x8012DC48 (0x70 = 112px) menu box width setup."
+  }
+ }
+}
