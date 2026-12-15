@@ -23,8 +23,8 @@
     {
       "phase": 3,
       "name": "Identity build",
-      "check": "<identity test command>",
-      "passes": false
+      "check": "/opt/homebrew/bin/python3.14 -X utf8 -m unittest tests/test_identity_build.py",
+      "passes": true
     },
     {
       "phase": 4,

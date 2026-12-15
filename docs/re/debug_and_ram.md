@@ -59,4 +59,4 @@ Build label displayed at top: **`SEP 9 2000 211517`**.
 - **End Credits (`ov4`, `FUN_80153330` / `FUN_801537e4` / `FUN_80153900`)**:
   - Slide index `DAT_8025d990` (`0..15`), frame timer `DAT_8025d994` (`0..465` ticks per 3-line page). Pointer table at `0x80178880`, strings at `0x80180180..0x8018055C`.
   - Also accessible directly via Scenario Chapters `[31..36]` (*A New Journey* endings) and `[79]` (*The Grand Battle* ending).
-- **EEPROM Type**: 4-Kbit (`512` bytes, standard CIC-6102 save chip) handled via `FUN_8004bf38` / `FUN_8004c118` (`--sav` / `--sav-out` in `tools/n64_emu.py`).
+- **EEPROM Type**: 16-Kbit (`2,048` bytes, `SaveType = Eeprom 16KB`; modified builds set the N64 Advanced Homebrew Header `0x3C..0x3F = b"EDJ\x20"` so emulators and flashcarts auto-select 16-Kbit EEPROM) handled via `FUN_8004bf38` / `FUN_8004c118` (`--sav` / `--sav-out` in `tools/n64_emu.py`).
