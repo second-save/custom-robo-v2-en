@@ -127,7 +127,7 @@ def main() -> int:
         return 2
 
     if args.sheet:
-        pngs = sorted(out_dir.glob("f*.png"))
+        pngs = sorted(out_dir.glob("f[0-9]*.png"))
         if pngs:
             scmd = [
                 sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"),

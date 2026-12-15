@@ -7,7 +7,7 @@ Skill: translate-retro-game (`/opt/homebrew/bin/python3.14 -X utf8 tools/skill.p
 - Check:  `/opt/homebrew/bin/python3.14 -X utf8 tools/check.py` (tests + ROM SHA-1; pre-commit hook runs this via `git config core.hooksPath tools/hooks`).
 - Smoke:  `/opt/homebrew/bin/python3.14 -X utf8 tools/n64_emu.py rom/crv2.z64 --out work/qa/smoke --route tools/routes/boot.txt --smoke --sheet`
 - Build:  `/opt/homebrew/bin/python3.14 -X utf8 build.py` (added in Phase 3+) -> `build/crv2_en.z64`
-- Warp:   `/opt/homebrew/bin/python3.14 -X utf8 tools/n64_emu.py build/crv2_en.z64 --out work/qa/warp --frames 900 --sheet` (Phase 2+)
+- Warp:   `/opt/homebrew/bin/python3.14 -X utf8 tools/debug/warp.py run <scene> --rom build/crv2_en.z64 --out work/qa/warp --sheet`
 
 ## Paths
 - Base ROM: `rom/crv2.z64` (`rom.sha1`, SHA-1 `f9515c2482af8df791339536f60260509c424f6a`, 16 MiB, `NCZJ`, CIC-6102).
