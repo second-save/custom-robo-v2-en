@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch44_00129",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch44_001A1",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch44_001C7",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch44_003B8",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
  },
  {
   "id": "ch44_00618",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"The rule in this fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W$D"
  },
  {
   "id": "ch44_00785",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「それじゃ、　さっそく行くぞ！」$W",
-  "en": ""
+  "en": "$F01Genta: \"All right, let's get this$Rshow on the road!\"$W"
  },
  {
   "id": "ch44_007D8",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オレのじゅんばんはまだだぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hey, it ain't my turn yet!\"$W"
  },
  {
   "id": "ch44_00825",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Step up to the deck when$Ryou're ready!\"$W"
  },
  {
   "id": "ch44_0085E",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「この、　そうそうたるメンバーの$R　ラストバトルがオレさまとは、$R　何とまあ。$W$P$F00「いやはや、　じつに気分がいいねえ。$W$R　ま、　$A00そだてのおやの$R　とっけんってやつかな、　うしゃしゃ！$W$P$F01「さあ、　行くぜ。　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F05Genta: \"Get a load of this$Rstar-studded lineup!$W$P\"And yours truly gets the last$Rbattle? How about that!$W$P$F00\"Man oh man, does$Rthat feel good!$W$P\"Guess it's one of the perks of$Rbein' the guy who raised ya,$R$A00! Nyahaha!$W$P$F01\"Okay, here I come. Ready?\"$W$D"
  },
  {
   "id": "ch44_00972",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「今こそ$R　バトルの何たるかをおしえてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Genta: \"It's high time I taught ya$Rwhat battlin's all about!\"$W"
  },
  {
   "id": "ch44_009B9",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、$R　オレをうらむなよ。$R　これがバトルのきびしさってもんだ！$W$P$F00「（ホントに勝っちゃうとは$R　思わなかったぜ・・・）」$W",
-  "en": ""
+  "en": "$F05Genta: \"No hard feelings,$R$A00. That's just how$Rrough battlin' can be!$W$P$F00\"(Holy cow, I didn't think I'd$Ractually win...)\"$W"
  },
  {
   "id": "ch44_00A55",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「やっぱり強いな、　$A00！$R　おめでとうさん！$W$P「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"Heck, you really are$Rstrong, $A00! Congrats!$W$P\"Now that you've cleared this$Rplace, ya can go to 'Shinichi's$RCottage'!$W$P\"When ya get outside, take a$Rlook at the building next door.$W$P\"It oughta have a sign on it that$Rsays 'Shinichi's Cottage.'$W$P\"That's how ya know the$Rbuilding's open for ya to$Rchallenge.$W$P\"And there's one more important$Rthing I gotta tell ya.$W$P\"You can come back$Rhere, to 'Genta's Battle$RFort,' anytime ya like.$W$P\"So ya can try the same battles$Rya just did, over and over!$W$P\"Whenever you're itchin' for$Rsome practice, just drop on in!$RNyahaha!$W$P\"...Want me to go over that one$Rmore time?\"$W$D"
  },
  {
   "id": "ch44_00D12",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"Now that you've cleared$Rthis place, ya can go to$R'Shinichi's Cottage'!$W$P\"When ya get outside, take a$Rlook at the building next door.$W$P\"It oughta have a sign on it that$Rsays 'Shinichi's Cottage.'$W$P\"That's how ya know the$Rbuilding's open for ya to$Rchallenge.$W$P\"And there's one more important$Rthing I gotta tell ya.$W$P\"You can come back$Rhere, to 'Genta's Battle$RFort,' anytime ya like.$W$P\"So ya can try the same battles$Rya just did, over and over!$W$P\"Whenever you're itchin' for$Rsome practice, just drop on in!$RNyahaha!$W$P\"...Want me to go over that one$Rmore time?\"$W$D"
  },
  {
   "id": "ch44_00F89",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うし！　じゃ、　先へすすめ！$R　がんばれよ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Awright! Then get a$Rmove on! Knock 'em dead!\"$W"
  },
  {
   "id": "ch44_00FCF",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「おっと、　じゅんばん前の$R　コマンダーとのおしゃべりは禁止だぜ！$R　すまんな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Whoa, no chattin' with$RCommanders before it's their$Rturn! Sorry, pal.\"$W"
  },
  {
   "id": "ch44_0102C",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「おいおい、　早くはじめようぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"C'mon, let's get started$Ralready!\"$W"
  },
  {
   "id": "ch44_01069",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"If you're all ready, step$Rup to the deck, pwease!\"$W"
  },
  {
   "id": "ch44_010A8",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「フフフ、$R　おどろきましたでしゅか？$R　おどろきましたでしゅね！$W$P$F00「フーちゃん、　どうどうの$R　コマンダー・デビューでしゅ！$W$P「じつは、$R　ひそかにユリエお姉ちゃんに$R　でし入りしてたのでしゅよ！$W$P「$A00お兄ちゃんを$R　みごとこえてみせましゅ！$W$R$F01　さあ、　じゅんびはいいでしゅか？」$W$D",
-  "en": ""
+  "en": "$F00Futaba: \"Teeheehee! Are you$Rsurprised? You're surprised,$Raren't you!$W$P$F00\"It's Fufu's grand debut as a$RCommander!$W$P\"Guess what? I was secretly Big$RSis Yurie's apprentice!$W$P\"I'm gonna surpass my Big Bro$R$A00, just you watch!$W$R$F01So, are you ready?\"$W$D"
  },
  {
   "id": "ch44_011E3",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu, moving ouuut!\"$W"
  },
  {
   "id": "ch44_0121A",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ひゃーい！$R　みなしゃん、　見ましたでしゅかー！？$W$P「血をわけた妹が兄をこえた$R　ドラマチックなしゅんかんでしゅー！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Yippee! Did you see$Rthat, everybody!?$W$P\"The dramatic moment when a$Rlittle sister surpassed her very$Rown flesh-and-blood brother!\"$W"
  },
  {
   "id": "ch44_012A1",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「ふにー、$R　兄よ、　アナタは強かったでしゅー。$W$P$F00「今、　スコアが$R　表示〔ひょうじ〕されましたでしゅね。$W$P「激闘編では$R　バトルのせいせきが$R　スコアで出るんでしゅよ。$W$P「たてものごとに$R　ハイスコアもきろくされましゅよ。$W$P$F01「くわしいスコア・システムは$R　#sボタンをおしてメニューの$R　“激闘編ルール”　をよむのでしゅ！$W$P$F00「それではフーちゃん、$R　出なおしてきましゅね」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Fnyuu... Brother dear,$Ryou were too strong for me.$W$P$F00\"See the score that$Rjust popped up?$W$P\"In The Grand Battle, you get a$Rscore for how well you battled!$W$P\"Every building keeps track of$Ryour high score, too.$W$P$F01\"To learn all about the Score$RSystem, press the #s Button...$W$P\"And read 'The Grand Battle$RRules' in the menu!$W$P$F00\"Well then, Fufu's off to train$Rsome more!\"$W"
  },
  {
   "id": "ch44_01457",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"If you're ready, get up to$Rthe deck!\"$W"
  },
  {
   "id": "ch44_01490",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「オマエにはいろいろ$R　かりをつくっちまったが、$R　キッチリかえしてやる！　行くぜ！」$W$D",
-  "en": ""
+  "en": "$F01Yaiba: \"I've racked up a lot of$Rdebts to you, and I'm payin' back$Revery last one! Let's go!\"$W$D"
  },
  {
   "id": "ch44_014F5",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「われらコマンダー３兄弟の$R　上に立つことはゆるさん！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"Nobody stands above us$Rthree Commander brothers!\"$W"
  },
  {
   "id": "ch44_0153A",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「よしっ！　この町のトップ３は$R　オレたち３兄弟できまりだぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Yeah! Us three brothers$Rare this town's top three, no$Rcontest!\"$W"
  },
  {
   "id": "ch44_01587",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「チ$S09・・・$S99チクショウ！$W$R$F05　$A00、$R　このままじゃすまさんぜ！」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"D-dang$S09...$S99 Dang it!$W$R$F05This ain't over, $A00!\"$W"
  },
  {
   "id": "ch44_015EE",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"If you're good to go,$Rstep on up to the deck.\"$W"
  },
  {
   "id": "ch44_0162B",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクもまったく元気だよ。$W$P$F01「さあ、　今日もバリバリ、$R　バトルと行こうか？」$W$D",
-  "en": ""
+  "en": "$F00Toraji: \"Hey there, $A00!$RKeeping well?$W$RMe, I'm fit as a fiddle!$W$P$F01\"So, how about we go all out$Rand battle again today?\"$W$D"
  },
  {
   "id": "ch44_016BC",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01トラジ「　風$V20　　林$V20　　火$V20　　山ッ$V20　$W$R　ゴォホオォォォーーーッ！！」$V60　$W",
-  "en": ""
+  "en": "$F01Toraji: \"Wind!$V20 Forest!$V20 Fire!$V20$RMountain!$V20$W$RHRRRAAAAAAAGH!!\"$V60$W"
  },
  {
   "id": "ch44_0171D",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Phewwww!!$W$RMuch obliged, champ!!\"$W"
  },
  {
   "id": "ch44_01756",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
-  "en": ""
+  "en": "$F02Toraji: \"Phewwww!!$W$RMuch obliged, champ!!\"$W"
  },
  {
   "id": "ch44_0179D",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"If you're ready, step up to$Rthe deck,$S06 $S99okay?\"$W"
  },
  {
   "id": "ch44_017E4",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P「さぁてと、　いつまでもアナタに$R　おくれをとってるわけにはいかないよね。$W$P「伝説のチャンピオンの妹が$R　負けっぱなしなんて、$R　カッコつかないもんね。$W$P$F01「さあ、　行くわよ？」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P\"Well now, I can't let you stay$Rone step ahead of me forever.$W$P\"A legendary champion's little$Rsister who only ever loses? That$Rjust won't do!$W$P$F01\"Now, here I come. Ready?\"$W$D"
  },
  {
   "id": "ch44_018DB",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Planetta, lend me your$Rstrength!\"$W"
  },
  {
   "id": "ch44_01914",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「わかった？$R　これがほんとうのワタシよ！$W$R　ああ、　スッキリしたぁ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Now do you see? This is$Rthe real me!$W$RAhh, that felt good!\"$W"
  },
  {
   "id": "ch44_0196B",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「$S09・・・$S99$W$R　クスン$S09・・・$S99女の子に花をもたせられない$R　男の子なんかキラーイ！」$V60　$W",
-  "en": ""
+  "en": "$F02Yurie: \"$S09...$S99$W$RSniff$S09...$S99 I hate boys who won't let$Ra girl have her moment!\"$V60$W"
  },
  {
   "id": "ch44_019E5",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"If you're ready, get up$Rto the deck.\"$W"
  },
  {
   "id": "ch44_01A1E",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「いろいろなことがあったな・・・。$W$R　オマエにもめいわくかけちまって$S09・・・$S99$R　悪かったな。$W$P「アタシさ$S09・・・$S99、$W$R　いちおう自由の身にはなったんだけど、$R　行くとこなくなっちまってさ・・・。$W$P「タクマやトラジは塾にもどってこいって$R　いうんだけど・・・、$W$R　そんなことできないよな。$W$P「だからさ、　とりあえず、$R　あちこち修行して回ろうかと$R　思ってるんだ。$W$P「あの武者修行バカの$R　ジロウみたいなものかな、　はは・・・。$W$P「そういうことで、$R　これも修行のいっかんさ。$W$R$F01　さあ、　用意はいいね？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"A lot's happened, huh...$W$RI caused you trouble, too$S09...$S99 Sorry$Rabout that.$W$P\"I$S09...$S99$W$RI'm a free woman now, sort of.$RBut I've got nowhere to go...$W$P\"Takuma and Toraji keep telling$Rme to come back to the$RAcademy...$W$P\"But I can't do that.$W$P\"So for now, I'm thinking I'll$Rtravel around and train.$W$P\"Guess that makes me like Jiro,$Rthat training nut. Haha...$W$P\"So this is all part of my training.$W$R$F01Now, are you ready?\"$W$D"
  },
  {
   "id": "ch44_01C43",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Annie, it's time to$Rfight!\"$W"
  },
  {
   "id": "ch44_01C6C",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フン、　そのていどかい？$W$R　アンタがアタシのメイジェルを$R　たおしたなんてしんじられないよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph,$Rthat all you've got?$W$P\"I can't believe you ever beat my$RMajell!\"$W"
  },
  {
   "id": "ch44_01CDB",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ナナセ「くっ！$W$R$F00　・・・今回はオマエの勝ちということに$R　しといてやるよ！」$W",
-  "en": ""
+  "en": "$F02Nanase: \"Ngh!$W$R$F00...Fine. I'll let you call this one$Ryour win!\"$W"
  },
  {
   "id": "ch44_01D61",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ０１］「ゲンタのバトルフォート」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u01] \"Genta's Battle Fort\"$RWant to hear it?$D"
  },
  {
   "id": "ch44_01D9A",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch44_01E00",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch44_01E6D",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch44_01E88",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch44_01EEB",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! You$Rmade it!$W$P\"I'm your guide to this fort!$RY'know, the guy who shows ya$Raround! Good to have ya!$W$P\"By the way, a 'fort' is like a$Rstronghold.$W$P\"Not that ya gotta remember that$Ror anything.$W$P\"The rule in this fort is 'No-Limit$RBattle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
  },
  {
   "id": "ch44_0215F",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"The rule in this fort is$R'No-Limit Battle.'$W$P\"That means ya can fight any$Rway ya want.$W$P\"Hey, it's your first one.$RThink of it as a warm-up!$W$P\"Oh, and in The Grand Battle,$Ryour matches have a time limit.$W$P\"If time runs out, whoever's got$Rmore energy left wins. Got it?$W$P$F00\"...Need me to run through that$Ragain?\"$W"
  },
  {
   "id": "ch44_022CA",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「この、　そうそうたるメンバーの$R　ラストバトルがオレさまとは、$R　何とまあ。$W$P$F00「いやはや、　じつに気分がいいねえ。$W$R　ま、　$A00そだてのおやの$R　とっけんってやつかな、　うしゃしゃ！$W$P$F01「さあ、　行くぜ。　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Get a load of this$Rstar-studded lineup!$W$P\"And yours truly gets the last$Rbattle? How about that!$W$P$F00\"Man oh man, does$Rthat feel good!$W$P\"Guess it's one of the perks of$Rbein' the guy who raised ya,$R$A00! Nyahaha!$W$P$F01\"Okay, here I come. Ready?\"$W"
  },
  {
   "id": "ch44_023C7",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「やっぱり強いな、　$A00！$R　おめでとうさん！$W$P「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heck, you really are$Rstrong, $A00! Congrats!$W$P\"Now that you've cleared this$Rplace, ya can go to 'Shinichi's$RCottage'!$W$P\"When ya get outside, take a$Rlook at the building next door.$W$P\"It oughta have a sign on it that$Rsays 'Shinichi's Cottage.'$W$P\"That's how ya know the$Rbuilding's open for ya to$Rchallenge.$W$P\"And there's one more important$Rthing I gotta tell ya.$W$P\"You can come back$Rhere, to 'Genta's Battle$RFort,' anytime ya like.$W$P\"So ya can try the same battles$Rya just did, over and over!$W$P\"Whenever you're itchin' for$Rsome practice, just drop on in!$RNyahaha!$W$P\"...Want me to go over that one$Rmore time?\"$W"
  },
  {
   "id": "ch44_0266E",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Now that you've cleared$Rthis place, ya can go to$R'Shinichi's Cottage'!$W$P\"When ya get outside, take a$Rlook at the building next door.$W$P\"It oughta have a sign on it that$Rsays 'Shinichi's Cottage.'$W$P\"That's how ya know the$Rbuilding's open for ya to$Rchallenge.$W$P\"And there's one more important$Rthing I gotta tell ya.$W$P\"You can come back$Rhere, to 'Genta's Battle$RFort,' anytime ya like.$W$P\"So ya can try the same battles$Rya just did, over and over!$W$P\"Whenever you're itchin' for$Rsome practice, just drop on in!$RNyahaha!$W$P\"...Want me to go over that one$Rmore time?\"$W"
  },
  {
   "id": "ch44_028E3",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「フフフ、$R　おどろきましたでしゅか？$R　おどろきましたでしゅね！$W$P$F00「フーちゃん、　どうどうの$R　コマンダー・デビューでしゅ！$W$P「じつは、$R　ひそかにユリエお姉ちゃんに$R　でし入りしてたのでしゅよ！$W$P「$A00お兄ちゃんを$R　みごとこえてみせましゅ！$W$R$F01　さあ、　じゅんびはいいでしゅか？」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Teeheehee! Are you$Rsurprised? You're surprised,$Raren't you!$W$P$F00\"It's Fufu's grand debut as a$RCommander!$W$P\"Guess what? I was secretly Big$RSis Yurie's apprentice!$W$P\"I'm gonna surpass my Big Bro$R$A00, just you watch!$W$R$F01So, are you ready?\"$W"
  },
  {
   "id": "ch44_02A65",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「オマエにはいろいろ$R　かりをつくっちまったが、$R　キッチリかえしてやる！　行くぜ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"I've racked up a lot of$Rdebts to you, and I'm payin' back$Revery last one! Let's go!\"$W"
  },
  {
   "id": "ch44_02B11",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクもまったく元気だよ。$W$P$F01「さあ、　今日もバリバリ、$R　バトルと行こうか？」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Hey there, $A00!$RKeeping well?$W$RMe, I'm fit as a fiddle!$W$P$F01\"So, how about we go all out$Rand battle again today?\"$W"
  },
  {
   "id": "ch44_02BE9",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P「さぁてと、　いつまでもアナタに$R　おくれをとってるわけにはいかないよね。$W$P「伝説のチャンピオンの妹が$R　負けっぱなしなんて、$R　カッコつかないもんね。$W$P$F01「さあ、　行くわよ？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Hello, $A00. And$Rhow are we today?$W$P\"Well now, I can't let you stay$Rone step ahead of me forever.$W$P\"A legendary champion's little$Rsister who only ever loses? That$Rjust won't do!$W$P$F01\"Now, here I come. Ready?\"$W"
  },
  {
   "id": "ch44_02D27",
@@ -872,6 +872,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「いろいろなことがあったな・・・。$W$R　オマエにもめいわくかけちまって$S09・・・$S99$R　悪かったな。$W$P「アタシさ$S09・・・$S99、$W$R　いちおう自由の身にはなったんだけど、$R　行くとこなくなっちまってさ・・・。$W$P「タクマやトラジは塾にもどってこいって$R　いうんだけど・・・、$W$R　そんなことできないよな。$W$P「だからさ、　とりあえず、$R　あちこち修行して回ろうかと$R　思ってるんだ。$W$P「あの武者修行バカの$R　ジロウみたいなものかな、　はは・・・。$W$P「そういうことで、$R　これも修行のいっかんさ。$W$R$F01　さあ、　用意はいいね？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"A lot's happened, huh...$W$RI caused you trouble, too$S09...$S99 Sorry$Rabout that.$W$P\"I$S09...$S99$W$RI'm a free woman now, sort of.$RBut I've got nowhere to go...$W$P\"Takuma and Toraji keep telling$Rme to come back to the$RAcademy...$W$P\"But I can't do that.$W$P\"So for now, I'm thinking I'll$Rtravel around and train.$W$P\"Guess that makes me like Jiro,$Rthat training nut. Haha...$W$P\"So this is all part of my training.$W$R$F01Now, are you ready?\"$W"
  }
 ]

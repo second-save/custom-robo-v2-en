@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch58_00129",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch58_001A1",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch58_001C7",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch58_003B8",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よく来たな、　$A00。$R　がんばって修行をつづけているようだな。$W$P「じゃ、　さっそく行くぜ。$W$R　ここのルールは$R　“ノンリミット・バトル”　だ！$W$P$F05「対戦あいてのレベルも上がってきてる。$R　あいてがだれであれ、$R　ゆだんするなよ！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Glad you made$Rit, $A00. Still$Rtraining hard, I see.$W$P\"Well, let's get to it.$W$RThe rule here is the No-Limit$RBattle!$W$P$F05\"Your opponents are getting$Rtougher too. Whoever you face,$Rdon't let your guard down!\"$W"
  },
  {
   "id": "ch58_004DB",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オレのじゅんばんはまだだぞ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Hold your horses. It's not$Rmy turn yet.\"$W"
  },
  {
   "id": "ch58_00528",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F05Jiro: \"If you're ready, step up to$Rthe deck.\"$W"
  },
  {
   "id": "ch58_0055F",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「さて、$R　ひさしぶりにオマエの成長ぶり、$R　見せてもらおうか。$W$P$F01「行くぜ、　じゅんびはいいか！？」$W$D",
-  "en": ""
+  "en": "$F00Jiro: \"Well now, it's been a while.$RLet's see how much you've$Rgrown.$W$P$F01\"Here I come! Ready!?\"$W$D"
  },
  {
   "id": "ch58_005ED",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジロウ「今やオマエはわがライバル！$R　本気で行くぜ！」$W",
-  "en": ""
+  "en": "$F01Jiro: \"You're my rival now! So$RI'm not holding anything back!\"$W"
  },
  {
   "id": "ch58_00634",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「きたいしていたほどは$R　のびてないようだな。$W$R　出なおしてこい！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Guess you haven't come$Ralong as far as I'd hoped.$W$RGo train up and try again!\"$W"
  },
  {
   "id": "ch58_00694",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「くっ$S09・・・$S99！$R　何てヤツだ。$R　ここまで実力をのばしていたか！$W$P$F00「$A00、$R　オマエは大したヤツだな。$R　この先もがんばれよ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Ngh$S09...$S99! You're really$Rsomething. I had no idea you'd$Rcome this far!$W$P$F00\"$A00, you're the real$Rdeal. Keep it up out there.\"$W"
  },
  {
   "id": "ch58_00736",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ほら、　しゃべってないで、$R　チャッチャと行こうぜ！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Hey now, enough jawing.$RLet's get a move on!\"$W"
  },
  {
   "id": "ch58_0078B",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Step up to the deck when$Ryou're ready!\"$W"
  },
  {
   "id": "ch58_007C4",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ようッス、　$A00！$R　今、　ジロウさんのいったとおりだぜ。$W$P「オレやタイヘイも$R　少しずつ実力をつけてきてる。$R　あまく見ない方がいいぞ。$W$P$F01「さあ、　行くぜ。$R　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! It's just$Rlike Jiro said!$W$P\"Me and Taihei have been gettin'$Rbetter bit by bit. Ya better not$Rtake us lightly!$W$P$F01\"Here I come! Ya ready?\"$W$D"
  },
  {
   "id": "ch58_00893",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「このゲンタさまが$R　バトルの何たるかをおしえてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Genta: \"The great Genta's gonna$Rteach ya what battlin's all$Rabout!\"$W"
  },
  {
   "id": "ch58_008DA",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おいおい、　$A00、$R　体のちょうしでも悪いのかい？$W$P「それともオレの実力が$R　オマエを上回っちゃったのか？$W$R$F05　$S09・・・$S99まさかな・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hey, hey, $A00!$RYa feelin' sick or somethin'?$W$P\"Or did I just go and get better$Rthan you?$W$R$F05$S09...$S99Nah, no way...\"$W"
  },
  {
   "id": "ch58_0097D",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「まったく、$R　オマエにゃかなわないぜ、$R　$A00。$W$P$F00「最近、　オマエのニセモノが$R　出回ってるって話だけど、$R　本物の敵じゃねえよ。$W$P「オレがほしょうするぜ、　うしゃしゃ！」$W",
-  "en": ""
+  "en": "$F02Genta: \"Sheesh, I just can't beat$Rya, $A00!$W$P$F00\"I hear there's a fake you runnin'$Raround lately, but he ain't got$Rnothin' on the real one!$W$P\"Ya got the great Genta's$Rguarantee on that! Hyuk hyuk!\"$W"
  },
  {
   "id": "ch58_00A50",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Step up to the deck$Rwhen you're ready, okay?\"$W"
  },
  {
   "id": "ch58_00A8D",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やあ、　$A00。$R　さいきんボク、$R　何かみなぎるものを感じてるよ！$W$P「これは、　ごはんをいっぱいたべたときに$R　みなぎってくる力とは$R　またちがうと思うんだ。$W$P「ボクの中にも$R　何かがめざめつつあるということだね。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"Hi, $A00! You$Rknow, lately I feel something$Rwelling up inside me!$W$P\"And I don't think it's the same$Rpower that wells up when I eat$Rlots of rice.$W$P\"I guess that means something's$Rawakening in me too!$W$R$F01Okay, are you ready?\"$W$D"
  },
  {
   "id": "ch58_00B9E",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タイヘイ「生まれかわりつつあるボクに$R　ちゅうもくしてね！」$W",
-  "en": ""
+  "en": "$F01Taihei: \"Keep your eyes on me!$RI'm being reborn!\"$W"
  },
  {
   "id": "ch58_00BE1",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんとオヤツ、　たべてないね？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Um, $A00? Have$Ryou been skipping your snacks?\"$W"
  },
  {
   "id": "ch58_00C28",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ホントに$R　$A00は強いね。$W$R$F05　その強さのひみつは何なんだろう？$W$P$F00「やっぱりママさんの手りょうりを$R　いつもたべてるからかな？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"You really are strong,$R$A00.$W$R$F05I wonder what your secret is?$W$P$F00\"Maybe it's because you always$Rget to eat your mom's home$Rcooking?\"$W"
  },
  {
   "id": "ch58_00CD7",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, get up to$Rthe deck.\"$W"
  },
  {
   "id": "ch58_00D0C",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「タクマ塾の本分はひたすらバトル！$R　さっそくはじめようか！」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"At Takuma Academy, we$Rlive for battle! Let's get started!\"$W$D"
  },
  {
   "id": "ch58_00D57",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ハウーーーッ！」$V60　$W",
-  "en": ""
+  "en": "$F01Boy: \"I look forward to a good$Rmatch!$W$R$S09...$S99Howoooooo!\"$V60$W"
  },
  {
   "id": "ch58_00DA6",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ありがとうございました！$W$R　・・・ウワサの$A00も$R　われわれにおいつかれたようだな！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Thank you for the match!$W$R...Looks like we've finally caught$Rup to the famous $A00!\"$W"
  },
  {
   "id": "ch58_00E0B",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「ありがとうございました！$W$R　・・・さすがに$A00に$R　おいつくのはむずかしいのか！？」$W",
-  "en": ""
+  "en": "$F02Boy: \"Thank you for the match!$W$R...So catching up to $A00$Rwon't be that easy, huh!?\"$W"
  },
  {
   "id": "ch58_00E7E",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「じゅんびがよければ$R　デッキの前に立つのじゃ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"When you are ready,$Rdo step up to the deck!\"$W"
  },
  {
   "id": "ch58_00EBF",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
-  "en": ""
+  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W$D"
  },
  {
   "id": "ch58_00FE0",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"Come, show me thy$RCommander's spirit!\"$W"
  },
  {
   "id": "ch58_01025",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「すじは悪くないが、$R　まだまだバトルがかたいのぅ。$W$P「オヌシいじょうの子どもは$R　世界中にゴロゴロしておるぞ、$R　ヌハハハハ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"You show$Rpromise, but your battling$Ris still rather stiff.$W$P\"The world is simply crawling$Rwith children better than you!$RNwahahaha!\"$W"
  },
  {
   "id": "ch58_010B8",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ふふふ、$R　オヌシの力、　しかと見せてもらったぞ！$W$P「だが、　東海道五十三次$R　〔とうかいどうごじゅうさんつぎ〕より$R　長き道、　それがカスタムロボ道じゃ！$W$P「さらなるしょうじんをせい！$W$R　では、　さらばじゃ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Heh heh heh! I have$Rseen your power with my own$Rtwo eyes!$W$P\"The old Tokaido highway had$Rfifty-three stations. The Way of$RCustom Robo is longer still!$W$P\"Train ever harder!$W$RAnd with that, I bid you adieu!\"$W"
  },
  {
   "id": "ch58_011AA",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"If you're ready, get in$Rfront of the deck!\"$W"
  },
  {
   "id": "ch58_011E3",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「またオマエか、$R　ってかおしてるな？$W$P$F00「オレも修行中の身でな。$R　このあたりはレベルが高いんで$R　よく来るんだよ。$W$P$F05「$S09・・・$S99きいたぞ。$W$R　オマエ、　ゴライアスでユリエと$R　２人だけで行動してたそうだな・・・。$W$P$F01「・・・ボコボコにしてやる！　勝負だ！」$W$D",
-  "en": ""
+  "en": "$F05Hayao: \"'Not you again.' That's$Rwhat your face is saying, isn't it?$W$P$F00\"I'm still in training myself. The$Rlevel's high around here, so I$Rcome by a lot.$W$P$F05\"$S09...$S99I heard about you.$W$RAt Goliath's base, you and Yurie$Rwent around alone together...$W$P$F01\"...I'm gonna pound$Ryou! Fight me!\"$W$D"
  },
  {
   "id": "ch58_0130A",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「行くぜ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Here I come!\"$W"
  },
  {
   "id": "ch58_01323",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「シャイニングファイター型を$R　使わせたら$R　このオレがいちばんさ！」$W",
-  "en": ""
+  "en": "$F00Hayao: \"When it comes to$RShining Fighters, nobody's better$Rthan me!\"$W"
  },
  {
   "id": "ch58_01376",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ハヤオ「オレのソルの力は$R　こんなもんじゃねえ！$W$R$F05　つ、　つぎこそは$S09・・・$S99見てやがれ！」$W",
-  "en": ""
+  "en": "$F02Hayao: \"My Sol's way more$Rpowerful than that!$W$R$F05N-next time$S09...$S99 just you wait!\"$W"
  },
  {
   "id": "ch58_01410",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１５］「ジロウのバトルフォート」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u15] \"Jiro's Battle Fort\"$RWant to hear it?$D"
  },
  {
   "id": "ch58_01449",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch58_014AF",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch58_0151C",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch58_01537",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch58_0159A",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「さて、$R　ひさしぶりにオマエの成長ぶり、$R　見せてもらおうか。$W$P$F01「行くぜ、　じゅんびはいいか！？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Well now, it's been a while.$RLet's see how much you've$Rgrown.$W$P$F01\"Here I come! Ready!?\"$W"
  },
  {
   "id": "ch58_0164C",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ようッス、　$A00！$R　今、　ジロウさんのいったとおりだぜ。$W$P「オレやタイヘイも$R　少しずつ実力をつけてきてる。$R　あまく見ない方がいいぞ。$W$P$F01「さあ、　行くぜ。$R　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! It's just$Rlike Jiro said!$W$P\"Me and Taihei have been gettin'$Rbetter bit by bit. Ya better not$Rtake us lightly!$W$P$F01\"Here I come! Ya ready?\"$W"
  },
  {
   "id": "ch58_01762",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やあ、　$A00。$R　さいきんボク、$R　何かみなぎるものを感じてるよ！$W$P「これは、　ごはんをいっぱいたべたときに$R　みなぎってくる力とは$R　またちがうと思うんだ。$W$P「ボクの中にも$R　何かがめざめつつあるということだね。$W$R$F01　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Hi, $A00! You$Rknow, lately I feel something$Rwelling up inside me!$W$P\"And I don't think it's the same$Rpower that wells up when I eat$Rlots of rice.$W$P\"I guess that means something's$Rawakening in me too!$W$R$F01Okay, are you ready?\"$W"
  },
  {
   "id": "ch58_018BA",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「タクマ塾の本分はひたすらバトル！$R　さっそくはじめようか！」$W",
-  "en": ""
+  "en": "$F00Boy: \"At Takuma Academy, we$Rlive for battle! Let's get started!\"$W"
  },
  {
   "id": "ch58_0194C",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Nwahahaha!$RRobokichi has arrived!$W$P\"I dropped in on this Takuma$RAcademy, and what a$Rfascinating place it is!$W$P\"So many promising young$RCommanders! They are keeping$Rme most entertained.$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W"
  },
  {
   "id": "ch58_01AB4",
@@ -729,6 +729,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「またオマエか、$R　ってかおしてるな？$W$P$F00「オレも修行中の身でな。$R　このあたりはレベルが高いんで$R　よく来るんだよ。$W$P$F05「$S09・・・$S99きいたぞ。$W$R　オマエ、　ゴライアスでユリエと$R　２人だけで行動してたそうだな・・・。$W$P$F01「・・・ボコボコにしてやる！　勝負だ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"'Not you again.' That's$Rwhat your face is saying, isn't it?$W$P$F00\"I'm still in training myself. The$Rlevel's high around here, so I$Rcome by a lot.$W$P$F05\"$S09...$S99I heard about you.$W$RAt Goliath's base, you and Yurie$Rwent around alone together...$W$P$F01\"...I'm gonna pound$Ryou! Fight me!\"$W"
  }
 ]

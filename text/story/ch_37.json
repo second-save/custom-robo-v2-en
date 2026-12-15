@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このマシン、　はじめて見るな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Never seen this machine$Rbefore.\"$W"
  },
  {
   "id": "ch37_0007B",
@@ -23,7 +23,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ゲッ！？$R　な、　何だ！？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yikes!? Wh-what the$Rheck!?\"$W"
  },
  {
   "id": "ch37_000A6",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「・・・ってことは、$R　こ、　このホログラムと$R　じっさいに戦うことができるのかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"...So wait, y-you're$Rsayin' we can really battle this$Rhologram?\"$W"
  },
  {
   "id": "ch37_00109",
@@ -49,7 +49,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「こりゃおもしろそうだ！$W$R　$A00、　行け行け、$R　やってみろ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh man, this looks fun!$W$RGo on, $A00, get in there$Rand try it!\"$W"
  },
  {
   "id": "ch37_0016E",
@@ -62,7 +62,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「う〜ん、$R　スゲェ技術〔ぎじゅつ〕だなぁ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Man, that's some crazy$Rtech...\"$W"
  },
  {
   "id": "ch37_001A7",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おぉっ、　すげえ！$R　ホログラムがしゃべったぞ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Whoa, no way! The$Rhologram talked!\"$W"
  },
  {
   "id": "ch37_00200",
@@ -88,7 +88,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「博士！？$W$R　今・・・、　あいてのロボのデータが・・・$W$P「$A00のキューブに$R　転送〔てんそう〕されたって$R　アナウンスがあったぜ！？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Doc!?$W$RJust now... the other Robo's$Rdata...$W$P\"It said it got sent to$R$A00's Robo Cube!\"$W"
  },
  {
   "id": "ch37_00297",
@@ -101,7 +101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「す、　すげえ！$W$R　じゃ、　$A00は今戦った$R　ロビンが使えるようになるんだな！」$W",
-  "en": ""
+  "en": "$F00Genta: \"N-no way!$W$RSo $A00 can use that$RRobin he just fought!?\"$W"
  },
  {
   "id": "ch37_002F6",
@@ -114,7 +114,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へぇ、　ふとっぱらじゃん！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heh, that's mighty$Rgenerous of ya, Doc!\"$W"
  },
  {
   "id": "ch37_00321",
@@ -127,7 +127,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ホロセウム・デッキ$R　みたいだけど、$R　ちょっとちがう感じだね？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"It looks like a$RHolosseum deck, but it's a little$Rdifferent, isn't it?\"$W"
  },
  {
   "id": "ch37_00374",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「・・・ひ、　人があらわれた！？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"...S-somebody just$Rappeared!?\"$W"
  },
  {
   "id": "ch37_003A5",
@@ -153,7 +153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ホログラム・・・$W$R　“立体映像〔りったいえいぞう〕”　の$R　ことだね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"A hologram...$W$RThat's a kind of 3-D image,$Rright?\"$W"
  },
  {
   "id": "ch37_00400",
@@ -166,7 +166,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「へえ〜、$R　カーッコイイ〜〜！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Wow, that's sooo cool!\"$W"
  },
  {
   "id": "ch37_00431",
@@ -179,7 +179,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00君、$R　またボクがアドバイスしてあげるよ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I'll give you some more$Radvice, $A00!\"$W"
  },
  {
   "id": "ch37_0049C",
@@ -192,7 +192,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、$R　博士の部屋でバトルのさいちゅうだろ？$R　とおくに行くのはよそうよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$A00, we're still$Rbattling in the Professor's room!$W$P\"Let's not wander off.\"$W"
  },
  {
   "id": "ch37_00508",
@@ -219,7 +219,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ロボはいちど$R　うごきをとめると、　はしりはじめは$R　加速〔かそく〕に時間がかかるんだ。$W$P$C07「$C02だから、$R　うごきをとめるということは、$R　とてもあぶないことでもあるんだよ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Once a Robo stops$Rmoving, it takes time to get up to$Rspeed again.$W$P$C07\"$C02That means stopping at all can$Rbe really dangerous!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch37_0061B",
@@ -232,7 +232,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「でも、$R　このシンイチ君って子に$R　悪いような気がするけど・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I kind of feel bad for this$RShinichi, though...\"$W"
  },
  {
   "id": "ch37_0066E",
@@ -245,7 +245,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「リトルレイダー型は、$R　足が速いから人気が高いんだよ。$R　よかったね、　$A00君！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Little Raiders are$Rpopular because they're so fast$Ron foot.$W$P\"Lucky you, $A00!\"$W"
  },
  {
   "id": "ch37_006DA",
@@ -258,7 +258,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「いや、$R　ホロセウム・デッキにはちがいないぞ。$W$R　では$S09・・・$S99、　スイッチオン！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Oh, it's a Holosseum$Rdeck, all right.$W$RAnd now$S09...$S99 switch on!\"$W"
  },
  {
   "id": "ch37_00741",
@@ -271,7 +271,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ムハハ、　おどろいただろ。$W$R　これは$C06ホログラム$C07だ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Muhaha! Surprised$Ryou, eh?$W$RThis is a $C06hologram$C07.\"$W"
  },
  {
   "id": "ch37_0078A",
@@ -298,7 +298,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そのとおり！$W$P「このデッキには、$R　たくさんのコマンダーのデータが$R　きろくされておるのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Precisely!$W$P\"This deck has data on a great$Rmany Commanders stored$Rinside.\"$W"
  },
  {
   "id": "ch37_00800",
@@ -311,7 +311,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ムハハ、　そういうことだ！$W$R　どうだ！　すごいだろ、　すごいだろ！？」$W",
-  "en": ""
+  "en": "$F00Professor: \"Muhaha! That's right!$W$RWell? Isn't it marvelous? Isn't it$Rjust!?\"$W"
  },
  {
   "id": "ch37_00855",
@@ -324,7 +324,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「いろいろなタイプの$R　コマンダーのきろくがあるぞ。$W$P「どうだ、　$A00君、$R　戦ってみたいだろう？$W$R　強豪〔きょうごう〕ぞろいだぞ。$W$P「とはいえ、　さすがに$R　ほんものとおなじ強さでは$R　まだ$A00君もツライだろう。$W$P「だから安心〔あんしん〕せい。$W$R　今の$A00君の力に合わせた$R　強さにしてやろう」$W",
-  "en": ""
+  "en": "$F00Professor: \"I have records of all$Rsorts of Commanders.$W$P\"Well, $A00? Itching to$Rfight them, eh?$W$RThey're a mighty bunch!$W$P\"Of course, at full strength they'd$Rbe a bit much for you yet,$R$A00.$W$P\"But never you fear!$W$RI'll tune them to match$R$A00's current skill.\"$W"
  },
  {
   "id": "ch37_00992",
@@ -337,7 +337,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「よし、　$A00君、$R　デッキの前に立ちたまえ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Very well,$R$A00, step up to the$Rdeck!\"$W"
  },
  {
   "id": "ch37_009CD",
@@ -350,7 +350,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「さあ、　デッキの前に立ちたまえ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Come now, step up$Rto the deck!\"$W"
  },
  {
   "id": "ch37_009FC",
@@ -363,7 +363,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ムハハ、　ワシからのプレゼントだ。$R　よかったらうけとってくれ。$W$P「そのかわり、　わたすのはロボだけだ。$R　ほかのパーツは転送オフにしてあるぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Muhaha! A present$Rfrom me. Do accept it, my boy.$W$P\"Mind you, the Robo is all you$Rget. I've switched off transfer for$Rthe other parts.\"$W"
  },
  {
   "id": "ch37_00A9B",
@@ -376,7 +376,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そうだ。$R　パーツ・ジェネレータで実体化すれば$R　ＯＫだぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"That's right. Just$Rmaterialize it at a Parts$RGenerator, and you're all set.\"$W"
  },
  {
   "id": "ch37_00AE4",
@@ -389,7 +389,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「だいじょうぶだ。$W$R　もちぬしのコマンダーには、$R　ワシがりょうかいをとってある」$W",
-  "en": ""
+  "en": "$F00Professor: \"Not to worry.$W$RI got permission from the$RCommander who owns it.\"$W"
  },
  {
   "id": "ch37_00B4C",
@@ -402,7 +402,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「$S09・・・$S99やあ、$R　ボクの名前はシンイチ。$R　よろしくね」$W",
-  "en": ""
+  "en": "$F00Boy: \"$S09...$S99Hi there. My name's$RShinichi. Nice to meet you!\"$W"
  },
  {
   "id": "ch37_00BAC",
@@ -415,7 +415,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「ボクが使うロボは、$R　リトルレイダー型の$R　“ロビン”。$W$P「地上での移動がすごく速くて、$R　あいての攻撃をかわしやすいんだ。$W$P「そのかわり、$R　防御力〔ぼうぎょりょく〕が低くて、$R　すぐにダウンしちゃうけどね。$W$P「・・・もう１回説明する？」$W$D",
-  "en": ""
+  "en": "$F00Shinichi: \"The Robo I use is$RRobin, a Little Raider model.$W$P\"It moves super fast on the$Rground, so it's easy to dodge$Rattacks.$W$P\"In exchange, its defense is low,$Rso it gets knocked down pretty$Rquickly.$W$P\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch37_00CB5",
@@ -428,7 +428,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「じゃ、　戦う？」$W$D",
-  "en": ""
+  "en": "$F00Shinichi: \"So, ready to battle?\"$W$D"
  },
  {
   "id": "ch37_00CDD",
@@ -441,7 +441,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シンイチ「行くよ！」$W",
-  "en": ""
+  "en": "$F01Shinichi: \"Here I come!\"$W"
  },
  {
   "id": "ch37_00D19",
@@ -454,7 +454,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「ボクの勝ちだね。$W$R　もっとかんがえて戦わなきゃ$R　勝てないよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Looks like I win.$W$RYou have to think more while$Ryou fight if you want to win.\"$W"
  },
  {
   "id": "ch37_00D71",
@@ -467,6 +467,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「いい試合〔しあい〕だったよ。$R　またこんど戦おうね！」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"That was a great$Rmatch. Let's battle again$Rsometime!\"$W"
  }
 ]

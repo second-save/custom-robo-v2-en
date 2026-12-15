@@ -199,7 +199,7 @@
    "ptr_site": "0x0CA6BC",
    "slot_cap": 76,
    "jp": "     ロボバトルのきほんとなるステージ{br}     ここでみっちりウデをみがこう！",
-   "en": ""
+   "en": "    The basic stage for Robo Battles.{br}    Hone your skills here!"
   }
  },
  {
@@ -477,7 +477,7 @@
    "ptr_site": "0x0CA6D0",
    "slot_cap": 88,
    "jp": "    かべのはいちや形がふきそくなステージ{br}    かべのさけ目からあいてをねらいうちだ！",
-   "en": ""
+   "en": "    Irregular walls in irregular places.{br}    Snipe foes through the gaps!"
   }
  },
  {
@@ -645,7 +645,7 @@
    "ptr_site": "0x0CA6E4",
    "slot_cap": 60,
    "jp": "    コーナーのかべのむきが{br}    とくちょうてきなステージだ",
-   "en": ""
+   "en": "    A stage known for the way its{br}    corner walls are angled."
   }
  },
  {
@@ -803,7 +803,7 @@
    "ptr_site": "0x0CA6F8",
    "slot_cap": 56,
    "jp": "    新とうじょう！　{br}    高いかべとさんかくのかべ！",
-   "en": ""
+   "en": "    A brand-new stage!{br}    Tall walls and triangular walls!"
   }
  },
  {
@@ -946,7 +946,7 @@
    "ptr_site": "0x0CA70C",
    "slot_cap": 68,
    "jp": "    カプセルデッキＡのコーナーに{br}    マグマがくわわったステージだ",
-   "en": ""
+   "en": "    Capsule Deck A, with magma{br}    added to its corners."
   }
  },
  {
@@ -1084,7 +1084,7 @@
    "ptr_site": "0x0CA720",
    "slot_cap": 68,
    "jp": "    カプセルデッキＢのコーナーに{br}    マグマがくわわったステージだ",
-   "en": ""
+   "en": "    Capsule Deck B, with magma{br}    added to its corners."
   }
  },
  {
@@ -1227,7 +1227,7 @@
    "ptr_site": "0x0CA734",
    "slot_cap": 68,
    "jp": "     ゆかいちめんがすべて氷！{br}     カスタマイズをよくかんがえよう",
-   "en": ""
+   "en": "    The whole floor is solid ice!{br}    Choose your parts with care."
   }
  },
  {
@@ -1355,7 +1355,7 @@
    "ptr_site": "0x0CA748",
    "slot_cap": 92,
    "jp": "    まん中のマグマにむかってひきよせられる！{br}    ありじごくのようなおそろしいステージだ",
-   "en": ""
+   "en": "    The magma in the middle pulls{br}    you in! A deadly antlion's pit."
   }
  },
  {
@@ -1508,7 +1508,7 @@
    "ptr_site": "0x0CA75C",
    "slot_cap": 80,
    "jp": "  ６つの木ばこをこわしてしまうと{br}  ３つのかべがのこるだけのシンプルなステージ",
-   "en": ""
+   "en": "    Break the 6 wooden crates and{br}    only 3 simple walls are left."
   }
  },
  {
@@ -1646,7 +1646,7 @@
    "ptr_site": "0x0CA770",
    "slot_cap": 84,
    "jp": "    ゴライアスがごくひかいはつしたロボを{br}    きどうさせるために用意されたステージ",
-   "en": ""
+   "en": "    Built by Goliath to activate the{br}    Robo it developed in secret."
   }
  },
  {
@@ -1754,7 +1754,7 @@
    "ptr_site": "0x0CA784",
    "slot_cap": 28,
    "jp": "     現実空間でのバトル！",
-   "en": ""
+   "en": "    A battle in the real world!"
   }
  },
  {
@@ -1852,7 +1852,7 @@
    "ptr_site": "0x0CA798",
    "slot_cap": 28,
    "jp": "     現実空間でのバトル！",
-   "en": ""
+   "en": "    A battle in the real world!"
   }
  },
  {
@@ -1950,7 +1950,7 @@
    "ptr_site": "0x0CA7AC",
    "slot_cap": 28,
    "jp": "    試し撃ち用のステージ",
-   "en": ""
+   "en": "    A stage for the Test Range."
   }
  },
  {
@@ -2048,7 +2048,7 @@
    "ptr_site": "0x0CA7C0",
    "slot_cap": 68,
    "jp": "    もっともせまいステージ{br}    ホットなサドンデスバトルが楽しめる",
-   "en": ""
+   "en": "    The smallest stage of all.{br}    Enjoy a heated sudden death!"
   }
  },
  {
@@ -2146,7 +2146,7 @@
    "ptr_site": "0x0CA7D4",
    "slot_cap": 64,
    "jp": "    もっとも巨大なステージ{br}    中央で戦うか？　外ににげるか？",
-   "en": ""
+   "en": "    The biggest stage of all. Fight in{br}    the middle, or flee to the edges?"
   }
  },
  {
@@ -2229,7 +2229,7 @@
    "ptr_site": "0x0CA7E8",
    "slot_cap": 48,
    "jp": "    かべがまったくそんざいしないステージ{br}    ",
-   "en": ""
+   "en": "    A stage with no walls at all."
   }
  },
  {
@@ -2267,7 +2267,7 @@
    "ptr_site": "0x0CA7FC",
    "slot_cap": 76,
    "jp": "     ロボバトルのきほんとなるステージ{br}     ここでみっちりウデをみがこう！",
-   "en": ""
+   "en": "    The basic stage for Robo Battles.{br}    Hone your skills here!"
   }
  },
  {
@@ -2430,7 +2430,7 @@
    "ptr_site": "0x0CA810",
    "slot_cap": 68,
    "jp": "      まん中の橋をうまくりようして{br}      ステージを立体的に使おう",
-   "en": ""
+   "en": "    Make good use of the bridge in{br}    the middle and fight on 2 levels."
   }
  },
  {
@@ -2558,7 +2558,7 @@
    "ptr_site": "0x0CA824",
    "slot_cap": 76,
    "jp": "     土管の使い方がポイントだ{br}     弾をとおしたり、中をはしりぬけたり！",
-   "en": ""
+   "en": "    The pipes are the key. Shoot{br}    through them or run through them!"
   }
  },
  {
@@ -2681,7 +2681,7 @@
    "ptr_site": "0x0CA838",
    "slot_cap": 72,
    "jp": "  カメが見まもる水没いせき{br}  遊覧ガメののりごこちを楽しんではいかが？",
-   "en": ""
+   "en": "    Turtles watch over sunken ruins.{br}    Why not enjoy a turtle ride?"
   }
  },
  {
@@ -2814,7 +2814,7 @@
    "ptr_site": "0x0CA84C",
    "slot_cap": 72,
    "jp": "     中央のこおっている地面は{br}     ツルツルすべるので足もとにちゅうい",
-   "en": ""
+   "en": "    The frozen ground in the middle{br}    is slippery, so watch your step."
   }
  },
  {
@@ -2942,7 +2942,7 @@
    "ptr_site": "0x0CA860",
    "slot_cap": 68,
    "jp": "      しんぴにみちた海底のステージ{br}      魚をうまく使って戦おう",
-   "en": ""
+   "en": "    A seabed stage full of mystery.{br}    Use the fish to your advantage."
   }
  },
  {
@@ -3050,7 +3050,7 @@
    "ptr_site": "0x0CA874",
    "slot_cap": 68,
    "jp": "    けわしい山のしゃめんでの戦い{br}    地形にまどわされたら負けだ！",
-   "en": ""
+   "en": "    A battle on a steep mountainside.{br}    Let the terrain fool you and lose!"
   }
  },
  {
@@ -3168,7 +3168,7 @@
    "ptr_site": "0x0CA888",
    "slot_cap": 76,
    "jp": "      雪のふりつもる極寒のステージ{br}      足をとられて移動がおそくなるぞ",
-   "en": ""
+   "en": "    A freezing stage of falling snow.{br}    It drags at your feet and slows you."
   }
  },
  {
@@ -3301,7 +3301,7 @@
    "ptr_site": "0x0CA89C",
    "slot_cap": 76,
    "jp": "    まわりはマグマのたぎる海！{br}    戦いにばかり気をとられていると・・・",
-   "en": ""
+   "en": "    Surrounded by a sea of magma!{br}    Focus too much on the fight and..."
   }
  },
  {
@@ -3424,7 +3424,7 @@
    "ptr_site": "0x0CA8B0",
    "slot_cap": 80,
    "jp": "    機械化された小惑星上のステージ{br}    地表がぶんれつしてまた元にもどるぞ！",
-   "en": ""
+   "en": "    A mechanized asteroid. Its surface{br}    splits apart and joins up again!"
   }
  },
  {
@@ -3567,7 +3567,7 @@
    "ptr_site": "0x0CA8C4",
    "slot_cap": 84,
    "jp": "     元チャンピオンのマモルという男が{br}     とくいとしたという、小さめのステージ",
-   "en": ""
+   "en": "    A smallish stage, said to be a forte{br}    of Mamoru, a former Champion."
   }
  },
  {
@@ -3705,7 +3705,7 @@
    "ptr_site": "0x0CA8D8",
    "slot_cap": 64,
    "jp": "      左右にあるベルトコンベアの{br}      使い方が勝敗をわける",
-   "en": ""
+   "en": "    How you use the conveyor belts on{br}    the left and right decides the match."
   }
  },
  {
@@ -3853,7 +3853,7 @@
    "ptr_site": "0x0CA8EC",
    "slot_cap": 72,
    "jp": "      キューブが移動するステージ{br}      中央のスロープもうまく使おう",
-   "en": ""
+   "en": "    A stage with moving cubes.{br}    Use the slope in the middle, too."
   }
  },
  {
@@ -4031,7 +4031,7 @@
    "ptr_site": "0x0CA900",
    "slot_cap": 80,
    "jp": "     Ｌ字ブロックが多用されたステージ{br}     かべをうまく使って敵を出しぬけ！",
-   "en": ""
+   "en": "    A stage full of L-shaped blocks.{br}    Use the walls to outwit your foe!"
   }
  },
  {
@@ -4179,7 +4179,7 @@
    "ptr_site": "0x0CA914",
    "slot_cap": 80,
    "jp": "     はかが林立するきょうふのステージ{br}     レンガべいのすき間から弾をうて！",
-   "en": ""
+   "en": "    A stage of terror, lined with graves.{br}    Fire through gaps in the brick walls!"
   }
  },
  {
@@ -4357,7 +4357,7 @@
    "ptr_site": "0x0CA928",
    "slot_cap": 72,
    "jp": "      まん中の丘にちゅういだ！{br}      のるとしずんでマグマがかおを出す",
-   "en": ""
+   "en": "    Watch out for the hill in the middle!{br}    Stand on it and it sinks into magma."
   }
  },
  {
@@ -4475,7 +4475,7 @@
    "ptr_site": "0x0CA93C",
    "slot_cap": 64,
    "jp": "      しんぴてきな王家の石室{br}      石柱の立つ丘がポイントだ",
-   "en": ""
+   "en": "    A mysterious royal stone chamber.{br}    The hill with the pillars is the key."
   }
  },
  {
@@ -4593,7 +4593,7 @@
    "ptr_site": "0x0CA950",
    "slot_cap": 72,
    "jp": "  シンプルな城塞のステージ{br}  長い城塞を味方につけることができるか？",
-   "en": ""
+   "en": "    A simple fortress stage. Can you{br}    get its long walls on your side?"
   }
  },
  {
@@ -4701,7 +4701,7 @@
    "ptr_site": "0x0CA964",
    "slot_cap": 72,
    "jp": "      ゆれる飛行艇での戦い{br}      すべりおちるコンテナに気をつけろ！",
-   "en": ""
+   "en": "    A battle aboard a swaying airship.{br}    Look out for sliding containers!"
   }
  },
  {
@@ -4794,7 +4794,7 @@
    "ptr_site": "0x0CA978",
    "slot_cap": 64,
    "jp": "    空母上の大決戦！{br}    超音速戦闘機が目の前をとび立っていく",
-   "en": ""
+   "en": "    A showdown on an aircraft carrier!{br}    Supersonic jets take off before you."
   }
  },
  {
@@ -4892,7 +4892,7 @@
    "ptr_site": "0x0CA98C",
    "slot_cap": 80,
    "jp": "     ハラの虫もなる回転寿司ステージ{br}     ゆのみのお茶にふれるとアッチッチ！",
-   "en": ""
+   "en": "    This stage makes stomachs growl.{br}    Touch the hot tea and you're burned!"
   }
  },
  {
@@ -4985,7 +4985,7 @@
    "ptr_site": "0x0CA9A0",
    "slot_cap": 76,
    "jp": "    大きな大きなケーキのステージ{br}    ロウソクの火にふれるとダメージだぞ！",
-   "en": ""
+   "en": "    A great big cake of a stage.{br}    Touch the candle flames and it hurts!"
   }
  },
  {
@@ -5118,7 +5118,7 @@
    "ptr_site": "0x0CA9B4",
    "slot_cap": 76,
    "jp": "     移動する列車をうまくりようすれば{br}     せめにもまもりにも使えるぞ！",
-   "en": ""
+   "en": "    Use the moving train well and it{br}    helps both offense and defense!"
   }
  },
  {
@@ -5256,7 +5256,7 @@
    "ptr_site": "0x0CA9C8",
    "slot_cap": 72,
    "jp": "      巨大なキューブが出たり入ったり{br}      地形が目まぐるしくかわるぞ",
-   "en": ""
+   "en": "    Giant cubes pop in and out, so the{br}    terrain changes at a dizzying pace."
   }
  },
  {
@@ -5394,7 +5394,7 @@
    "ptr_site": "0x0CA9DC",
    "slot_cap": 88,
    "jp": "  円形フィールドを移動しながら戦うステージ{br}  ゆうりなポジションがへんかしつづけるぞ",
-   "en": ""
+   "en": "    Fight on the move on a round field.{br}    The best position keeps changing!"
   }
  },
  {
@@ -5532,7 +5532,7 @@
    "ptr_site": "0x0CA9F0",
    "slot_cap": 80,
    "jp": "  やみ組織ドレッドが訓練に使うというステージ{br}  コーナーのマグマは死のにおい",
-   "en": ""
+   "en": "    Said to be a Dread training stage.{br}    Its magma corners smell of death."
   }
  },
  {
@@ -5715,7 +5715,7 @@
    "ptr_site": "0x0CAA04",
    "slot_cap": 76,
    "jp": "  ベルトコンベアの行きつく先はマグマの海{br}  あわてずさわがずあいてをおとせ",
-   "en": ""
+   "en": "    The belts lead to a sea of magma.{br}    Keep calm and knock your foe in."
   }
  },
  {
@@ -5848,7 +5848,7 @@
    "ptr_site": "0x0CAA18",
    "slot_cap": 80,
    "jp": "    グルグル回るかべで大パニック！{br}    ポッドがどっちにころがるかわからない！",
-   "en": ""
+   "en": "    Panic among the spinning walls!{br}    Who knows where Pods will roll?"
   }
  },
  {
@@ -5886,7 +5886,7 @@
    "ptr_site": "0x0CAA2C",
    "slot_cap": 28,
    "jp": "     現実空間でのバトル！",
-   "en": ""
+   "en": "    A battle in the real world!"
   }
  },
  {
@@ -5924,7 +5924,7 @@
    "ptr_site": "0x0CAA40",
    "slot_cap": 28,
    "jp": "     現実空間でのバトル！",
-   "en": ""
+   "en": "    A battle in the real world!"
   }
  },
  {
@@ -5962,7 +5962,7 @@
    "ptr_site": "0x0CAA54",
    "slot_cap": 28,
    "jp": "     現実空間でのバトル！",
-   "en": ""
+   "en": "    A battle in the real world!"
   }
  },
  {
@@ -6082,7 +6082,7 @@
    "ptr_site": "0x0CAA68",
    "slot_cap": 64,
    "jp": "    球形のステージ{br}    バンクをせいするものが勝利をつかむ！",
-   "en": ""
+   "en": "    A spherical stage.{br}    Master the banks to seize victory!"
   }
  },
  {
@@ -6190,7 +6190,7 @@
    "ptr_site": "0x0CAA7C",
    "slot_cap": 80,
    "jp": "    しっこくの宇宙空間にひそむ敵のすがたを{br}    キミはとらえることができるか？",
-   "en": ""
+   "en": "    An enemy lurks in pitch-black space.{br}    Can you track it down?"
   }
  },
  {
@@ -6233,7 +6233,7 @@
    "ptr_site": "0x0CAA90",
    "slot_cap": 68,
    "jp": "     ベーシックステージＶ２を{br}     ひくい視点からうつしたステージ",
-   "en": ""
+   "en": "    Basic Stage V2,{br}    seen from a low angle."
   }
  },
  {
@@ -6276,7 +6276,7 @@
    "ptr_site": "0x0CAAA4",
    "slot_cap": 60,
    "jp": "     クレバスコートを{br}     ひくい視点からうつしたステージ",
-   "en": ""
+   "en": "    Crevasse Court,{br}    seen from a low angle."
   }
  },
  {
@@ -6319,7 +6319,7 @@
    "ptr_site": "0x0CAAB8",
    "slot_cap": 68,
    "jp": "     ギガンティックステージを{br}     ひくい視点からうつしたステージ",
-   "en": ""
+   "en": "    Gigantic Stage,{br}    seen from a low angle."
   }
  }
 ]

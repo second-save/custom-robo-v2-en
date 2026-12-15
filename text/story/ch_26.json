@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「と、　とても勝てねえ・・・！」$W",
-  "en": ""
+  "en": "$F02Genta: \"I-I can't beat this guy...!\"$W"
  },
  {
   "id": "ch26_00807",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おおっ、　$A00か！$R　ヤ、　ヤツを見てくれ！$R　タクマ塾のコマンダーだ！$W$P$F05「さいみんにかけられて、$R　ここにつれてこられた$R　メンバーの１人のようだぜ！$W$P「何をいっても話がつうじなくて、$R　ただ　『戦え』　って、$R　せまってくるばかりなんだよ！$W$P「しかも・・・、　かなり強い！$R　$A00、　たのむ！$W$R　コイツをたおしてくれ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Whoa, $A00!$RL-look at this guy! He's a$RTakuma Academy Commander!$W$P$F05\"Must be one of the$Rstudents they hypnotized$Rand dragged here!$W$P\"He won't listen to a word I say!$RJust keeps comin' at me, sayin'$R'Fight!'$W$P\"And get this... He's real tough!$RPlease, $A00!$W$RYa gotta beat him!\"$W"
  },
  {
   "id": "ch26_00981",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「つらいかもしれないが、$R　たおすしかねえんだ。$R　たのむ、　$A00！」$W",
-  "en": ""
+  "en": "$F05Genta: \"I know it's rough, but$Rbeatin' him's the only way.$RPlease, $A00!\"$W"
  },
  {
   "id": "ch26_009DD",
@@ -986,7 +986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、$R　オレも何とか力になりたい！$W$P「今さらかもしれんが、$R　オレの知ってるかぎりのテクニックを$R　オマエにおしえるぜ！$W$P「少しでもいい。$R　やくに立つことをいのる！」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00, I wanna do$Rsomethin' to help too!$W$P\"Might be kinda late for this, but$RI'm gonna teach ya every trick I$Rknow!$W$P\"Even if it's just a little, I sure$Rhope it comes in handy!\"$W"
  },
  {
   "id": "ch26_00AA1",
@@ -1013,7 +1013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02地上と空中とで性能がかわる$R　ガンやボムもあるってのは$R　前にきいてるよな。$W$P$C07「$C02空中用の攻撃を出したいとき、$R　#iをチョコンとおす小ジャンプと$R　くみ合わせて使うといいぞ。$W$P$C07「$C02これを使えば、$R　いっしゅんで地上と空中の攻撃を$R　使いわけることができるからな！$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Ya know how some$RGuns and Bombs work differently$Ron the ground and in the air?$W$P$C07\"$C02When ya want the air version,$Rtap #i for a tiny hop and fire$Rright then.$W$P$C07\"$C02That way ya can swap$Rbetween ground and air$Rattacks in a flash!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch26_00C24",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　がんばってくれ！$R　オマエだけがたよりなんだ！！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hang in there,$R$A00! You're the only one$Rwe can count on!\"$W"
  },
  {
   "id": "ch26_00C6F",
@@ -1039,7 +1039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、　ぶじだったか？$W$R　おとしあなでみんなバラバラのばしょに$R　おとされちまったようだな。$W$P「ほかのれんちゅうはともかく、$R　タイヘイのことがしんぱいだぜ・・・。$W$P「あと、　ユリエもずいぶん$R　体力がおちてたようだし・・・。$W$P「とにかく早く先へすすもうぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00! You okay?$W$RLooks like that pitfall dumped us$Rall in different spots.$W$P\"The others'll manage, but I'm$Rworried about Taihei...$W$P\"And Yurie was already runnin'$Rpretty low on strength...$W$P\"Anyway, let's hurry up and get$Rmovin'!\"$W"
  },
  {
   "id": "ch26_00DCF",
@@ -1066,7 +1066,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02空中ダッシュの$R　うまい使い方をおしえてやるぜ。$W$P$C07「$C02地上で#iトリガーを$R　す早くれんぞくでおすと、$R　ていくうダッシュができるんだ。$W$P$C07「$C02これを使えば、$R　かべからかべへ弾をよけながら$R　移動できるぞ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Lemme teach ya a slick$Rway to use your air dash.$W$P$C07\"$C02On the ground, press the #i$Rtrigger twice real quick and you'll$Rdash low.$W$P$C07\"$C02Use that to zip from wall to wall$Rwhile dodgin' shots!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch26_00F07",
@@ -1079,7 +1079,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　がんばってくれ！$R　オマエだけがたよりなんだ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hang in there,$R$A00! You're the only one$Rwe can count on!\"$W"
  },
  {
   "id": "ch26_00F95",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02あいてのロボが、$R　弾〔たま〕がすぐにむかってこない$R　ガンを使ってるときは、$W$P$C07「$C02思いきってあいてに近づいて$R　オーバーロードを$R　ねらってみるのもいいぞ。$W$P$C07「$C02たとえば、　ホーネットガン、$R　バブルガン、　レイフォールガンなどを$R　あいてにするときはねらいやすいぜ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Say your foe's Gun fires$Rshots that don't come straight at$Rya right away.$W$P$C07\"$C02Then go for it! Get in close and$Rtry for an Overload.$W$P$C07\"$C02It works great on stuff like the$RHornet Gun, Bubble Gun, or$RRayfall Gun.$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch26_0115C",
@@ -1133,7 +1133,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02ガトリングガンみたいな、$R　たくさん速い弾がはっしゃされる武器は、$R　ズバリ、　こうやってよけるのさ！$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように$R　回りこんでかわす！$W$P$C07「$C02れんしゃ系の弾は$R　ホーミング力が弱いから、$R　こうすると、　おってこられないんだ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Up against somethin'$Rrapid-fire like a Gatling Gun?$RHere's how ya dodge!$W$P$C07\"$C02Run a great big circle around$Ryour foe!$W$P$C07\"$C02Rapid-fire shots have weak$Rhoming, so they can't keep up$Rwith ya.$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch26_012EE",
@@ -1146,7 +1146,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「うん？　このマシンは・・・？$W$P$F00「おい、　$A00！$R　さっきバリアが張られてて$R　すすめない道があったろ？$W$P「これ、　きっとあのバリアを$R　きるスイッチじゃないか？$W$R　“バリアＯＦＦ”　ってかいてあるぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Huh? What's this$Rmachine...?$W$P$F00\"Hey, $A00! Remember$Rthat path we couldn't take 'cause$Rof the barrier?$W$P\"I betcha this switch shuts it off!$W$RIt says 'BARRIER$ROFF' right on it!\"$W"
  },
  {
   "id": "ch26_013CF",
@@ -1159,7 +1159,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ものはためしだ！$R　きりかえてみるか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Only one way to find$Rout! Let's flip it!\"$W"
  },
  {
   "id": "ch26_01413",
@@ -1172,7 +1172,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「・・・わかんないけど、$R　さっきのところへ行ってみようぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"...Beats me. Let's go$Rback and check that spot.\"$W"
  },
  {
   "id": "ch26_01465",
@@ -1185,7 +1185,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ほら、$R　やっぱりバリアがなくなってる！$R　どうやら下へつづく階段みたいだな」$W",
-  "en": ""
+  "en": "$F00Genta: \"See? The barrier's gone!$RLooks like there's stairs goin'$Rdown.\"$W"
  },
  {
   "id": "ch26_014DA",
@@ -1198,7 +1198,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ひーっひっひ！$W$R　ワナにかかったな、$R　このボンクラ・コマンダーが！$W$P「オマエらはぜんいん、$R　ちりぢりバラバラさ、$R　ひぃーっひっひっひ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hee-hee-hee!$W$RYou fell for it, you dimwit of a$RCommander!$W$P\"Your whole gang's scattered to$Rthe winds! Hee-hee-hee-hee!\"$W"
  },
  {
   "id": "ch26_01590",
@@ -1211,7 +1211,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「弱っちょろいぞ〜、$R　ひーっひっひっひ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"What a$Rweakling! Hee-hee-hee-hee!\"$W"
  },
  {
   "id": "ch26_015C7",
@@ -1224,7 +1224,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ぐ、　ぐえっ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Gh-gweh...\"$W"
  },
  {
   "id": "ch26_015F3",
@@ -1237,7 +1237,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch26_01619",
@@ -1250,7 +1250,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「おらおら、　やすませないぜ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"C'mon, c'mon!$RNo rest for you!\"$W"
  },
  {
   "id": "ch26_01651",
@@ -1263,7 +1263,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「そのていどの力で$R　ゴライアスにのりこむとは$R　わらわせるわ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You stormed$RGoliath with skills like that? What$Ra laugh!\"$W"
  },
  {
   "id": "ch26_0169E",
@@ -1276,7 +1276,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「うがぁっ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ugaah...\"$W"
  },
  {
   "id": "ch26_016C6",
@@ -1289,7 +1289,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「つぎはアタシのばんよ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"My turn next!\"$W"
  },
  {
   "id": "ch26_016F8",
@@ -1302,7 +1302,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「キャハハハッ！$R　もうつぶれちゃったのぉ！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ahahaha!$RSquashed already, are we!?\"$W"
  },
  {
   "id": "ch26_01733",
@@ -1315,7 +1315,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「はうぅ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Haauu...\"$W"
  },
  {
   "id": "ch26_0175B",
@@ -1328,7 +1328,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・ワタシと戦いなさい」$W",
-  "en": ""
+  "en": "Girl: \"...Fight me.\"$W"
  },
  {
   "id": "ch26_01793",
@@ -1341,7 +1341,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「デッキの前に立ちなさい」$W",
-  "en": ""
+  "en": "Girl: \"Stand at the deck.\"$W"
  },
  {
   "id": "ch26_017B4",
@@ -1354,7 +1354,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・戦わずに先へすすむことは$R　ゆるさないわ」$W",
-  "en": ""
+  "en": "Girl: \"...You will not go on without$Rfighting me.\"$W"
  },
  {
   "id": "ch26_017ED",
@@ -1367,7 +1367,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・ワタシと戦いなさい」$W$D",
-  "en": ""
+  "en": "Girl: \"...Fight me.\"$W$D"
  },
  {
   "id": "ch26_0181E",
@@ -1380,7 +1380,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・にげることはゆるさないわ」$W",
-  "en": ""
+  "en": "Girl: \"...You will not run away.\"$W"
  },
  {
   "id": "ch26_01847",
@@ -1393,7 +1393,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・ワタシの勝ちね」$W",
-  "en": ""
+  "en": "Girl: \"...I win.\"$W"
  },
  {
   "id": "ch26_01866",
@@ -1406,7 +1406,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・う、　ううん$S09・・・$S99$W$R　ワ、　ワタシは$S09・・・$S99$R　い、　いったい$S09・・・$S99？」$W",
-  "en": ""
+  "en": "Girl: \"...Nn, nngh$S09...$S99$W$RWh-what$S09...$S99 What was I$S09...$S99?\"$W"
  },
  {
   "id": "ch26_018D5",
@@ -1419,7 +1419,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ワ、　ワタシは・・・$R　もうだいじょうぶ・・・。$R　自力で何とかするわ・・・」$W",
-  "en": ""
+  "en": "Girl: \"I-I'm... all right now... I'll$Rmanage on my own...\"$W"
  },
  {
   "id": "ch26_01939",
@@ -1432,7 +1432,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・デッキの前に立て」$W",
-  "en": ""
+  "en": "Boy: \"...Stand at the deck.\"$W"
  },
  {
   "id": "ch26_0195A",
@@ -1445,7 +1445,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・ダメだよ。$R　オレと戦わないでどこに行く？」$W",
-  "en": ""
+  "en": "Boy: \"...Oh, no. Where are you$Rgoing without fighting me?\"$W"
  },
  {
   "id": "ch26_01995",
@@ -1458,7 +1458,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・オレと戦え」$W$D",
-  "en": ""
+  "en": "Boy: \"...Fight me.\"$W$D"
  },
  {
   "id": "ch26_019B2",
@@ -1471,7 +1471,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・にげるな。　ゆるさん・・・」$W",
-  "en": ""
+  "en": "Boy: \"...Don't run.$RI won't allow it...\"$W"
  },
  {
   "id": "ch26_019DD",
@@ -1484,7 +1484,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・オレの勝ちだ」$W",
-  "en": ""
+  "en": "Boy: \"...I win.\"$W"
  },
  {
   "id": "ch26_019FA",
@@ -1497,7 +1497,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ううん$S09・・・$S99こ、　ここは$S09・・・$S99？$W$R　そ、　そうか・・・、$R　オレは・・・さいみんに・・・。$W$P「ハッ・・・！$W$R　ナナセさんは・・・？$W$R　ナナセさんはどこだ！？$W$P「かすかにおぼえてるんだ・・・。$W$R　ナナセさんだけが$R　べつのところへつれて行かれたのを・・・。$W$P「たのむ・・・$R　ナナセさんを・・・たすけてくれ・・・」$W",
-  "en": ""
+  "en": "Boy: \"Nngh$S09...$S99 Wh-where am I$S09...$S99?$W$RO-oh, right... I was... hypnotized...$W$P\"Ah...!$W$RNanase...?$W$RWhere's Nanase!?$W$P\"I remember it, just barely...$W$RThey took Nanase away... her$Ralone, somewhere else...$W$P\"Please... You've got to... save$RNanase...\"$W"
  },
  {
   "id": "ch26_01B59",
@@ -1510,7 +1510,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレなら・・・$R　自力で何とかできる・・・。$R　先へ行って・・・くれ・・・」$W",
-  "en": ""
+  "en": "Boy: \"I can... manage on my$Rown... Please... go on ahead...\"$W"
  },
  {
   "id": "ch26_01BAE",
@@ -1523,7 +1523,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「デッキの前に立ちなさい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Stand at the$Rdeck!\"$W"
  },
  {
   "id": "ch26_01BD5",
@@ -1536,7 +1536,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「アタシをたおさなければ$R　先へはすすめないわよ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You're not$Rtaking another step until you've$Rbeaten me!\"$W"
  },
  {
   "id": "ch26_01C14",
@@ -1549,7 +1549,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ホホホ、　町のコマンダーが$R　まぎれこんできたようね。$W$P「おのぞみとあらば、$R　メッタメタにしてあげるわよ！$W$R　さあ、　やるの！？」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"Ohoho, looks$Rlike a little town Commander has$Rwandered in.$W$P\"If that's what you want, I'll beat$Ryou to a pulp!$W$RWell? Shall we!?\"$W$D"
  },
  {
   "id": "ch26_01CAB",
@@ -1562,7 +1562,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ア〜ラ、　にげるの、　ホホホ？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ohh? Running$Raway, are we? Ohoho!\"$W"
  },
  {
   "id": "ch26_01CD8",
@@ -1575,7 +1575,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「メッタメタにしてあげるーっ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"I'll beat you to$Ra pulp!\"$W"
  },
  {
   "id": "ch26_01D03",
@@ -1588,7 +1588,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ホホホ、　なさけないわね！$R　さりなさい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ohoho, how$Rpathetic! Now get lost!\"$W"
  },
  {
   "id": "ch26_01D3C",
@@ -1601,7 +1601,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ぐっ、　そ、　そんな・・・！？$W$P「$S09・・・$S99しかし、$R　そのていどのウデじゃ・・・$R　ゴライアス三人衆には勝てないよ・・・。$W$P「あのかたがたは$S09・・・$S99$R　とくべつさ$S09・・・$S99$R　フフフ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ugh! N-no$Rway...!?$W$P\"$S09...$S99But you'll never beat... the$RGoliath Top Three... with skills like$Rthose...$W$P\"They're$S09...$S99 special$S09...$S99$RHeh-heh-heh...\"$W"
  },
  {
   "id": "ch26_01E1B",
@@ -1614,7 +1614,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「デッキの前に立て〜！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Stand at the$Rdeeeck!\"$W"
  },
  {
   "id": "ch26_01E3E",
@@ -1627,7 +1627,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ボクと戦わなくちゃ$R　先へはすすめないよ〜！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You can't go$Ron till you fiiight me!\"$W"
  },
  {
   "id": "ch26_01E79",
@@ -1640,7 +1640,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オマエも$R　ボクたちのなかまになるのだ〜！$R　さあ、　行くぞ〜！」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"You're gonna$Rbe one of us toooo! Here I$Rcooome!\"$W$D"
  },
  {
   "id": "ch26_01ECA",
@@ -1653,7 +1653,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「にげるばしょなどあるものか〜！」$W",
-  "en": ""
+  "en": "Dark Commander: \"There's$Rnowhere to ruuun!\"$W"
  },
  {
   "id": "ch26_01EF7",
@@ -1666,7 +1666,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「お友だちになろうよ〜！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Let's be$Rfrieeends!\"$W"
  },
  {
   "id": "ch26_01F1C",
@@ -1679,7 +1679,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「うへへ〜、$R　お友だちがふえたよ〜」$W",
-  "en": ""
+  "en": "Dark Commander: \"Uheheee, I$Rmade another frieeend!\"$W"
  },
  {
   "id": "ch26_01F4D",
@@ -1692,7 +1692,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「グフッ・・・$W$R　ゴ、　ゴライアスを敵に回すとは$S09・・・$S99$R　バカなヤツらめ・・・。$W$P「ケ、　ケンゴに$S09・・・$S99$R　ツルギだったか$S09・・・$S99$W$P「あの兄弟のように$S09・・・$S99$R　悪に身をそめれば$S09・・・$S99$R　よかったものを・・・ぐふふ」$W",
-  "en": ""
+  "en": "Dark Commander: \"Gufuh...$W$RY-you'd make an enemy of$RGoliath$S09...$S99? You fools...$W$P\"K-Kengo$S09...$S99 and Tsurugi, was it$S09...$S99?$W$P\"If only you'd$S09...$S99 given in to evil$S09...$S99$Rlike those two brothers...$RGufufu...\"$W"
  },
  {
   "id": "ch26_02099",
@@ -1705,7 +1705,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch26_020E2",
@@ -1718,7 +1718,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch26_02133",
@@ -1731,7 +1731,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch26_0216E",
@@ -1744,7 +1744,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch26_02220",
@@ -1757,7 +1757,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ２１］「基地Ｂ１」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v21] \"Base B1\"$RListen?$D"
  },
  {
   "id": "ch26_0224B",
@@ -1783,7 +1783,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02地上と空中とで性能がかわる$R　ガンやボムもあるってのは$R　前にきいてるよな。$W$P$C07「$C02空中用の攻撃を出したいとき、$R　#iをチョコンとおす小ジャンプと$R　くみ合わせて使うといいぞ。$W$P$C07「$C02これを使えば、$R　いっしゅんで地上と空中の攻撃を$R　使いわけることができるからな！$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Ya know how some$RGuns and Bombs work differently$Ron the ground and in the air?$W$P$C07\"$C02When ya want the air version,$Rtap #i for a tiny hop and fire$Rright then.$W$P$C07\"$C02That way ya can swap$Rbetween ground and air$Rattacks in a flash!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch26_023CB",
@@ -1796,7 +1796,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02空中ダッシュの$R　うまい使い方をおしえてやるぜ。$W$P$C07「$C02地上で#iトリガーを$R　す早くれんぞくでおすと、$R　ていくうダッシュができるんだ。$W$P$C07「$C02これを使えば、$R　かべからかべへ弾をよけながら$R　移動できるぞ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Lemme teach ya a slick$Rway to use your air dash.$W$P$C07\"$C02On the ground, press the #i$Rtrigger twice real quick and you'll$Rdash low.$W$P$C07\"$C02Use that to zip from wall to wall$Rwhile dodgin' shots!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch26_024E2",
@@ -1809,7 +1809,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02あいてのロボが、$R　弾〔たま〕がすぐにむかってこない$R　ガンを使ってるときは、$W$P$C07「$C02思いきってあいてに近づいて$R　オーバーロードを$R　ねらってみるのもいいぞ。$W$P$C07「$C02たとえば、　ホーネットガン、$R　バブルガン、　レイフォールガンなどを$R　あいてにするときはねらいやすいぜ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Say your foe's Gun fires$Rshots that don't come straight at$Rya right away.$W$P$C07\"$C02Then go for it! Get in close and$Rtry for an Overload.$W$P$C07\"$C02It works great on stuff like the$RHornet Gun, Bubble Gun, or$RRayfall Gun.$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch26_0263B",
@@ -1822,7 +1822,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02ガトリングガンみたいな、$R　たくさん速い弾がはっしゃされる武器は、$R　ズバリ、　こうやってよけるのさ！$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように$R　回りこんでかわす！$W$P$C07「$C02れんしゃ系の弾は$R　ホーミング力が弱いから、$R　こうすると、　おってこられないんだ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Up against somethin'$Rrapid-fire like a Gatling Gun?$RHere's how ya dodge!$W$P$C07\"$C02Run a great big circle around$Ryour foe!$W$P$C07\"$C02Rapid-fire shots have weak$Rhoming, so they can't keep up$Rwith ya.$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch26_0278C",
@@ -1900,7 +1900,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・オレと戦え」$W",
-  "en": ""
+  "en": "Boy: \"...Fight me.\"$W"
  },
  {
   "id": "ch26_028C8",
@@ -1926,7 +1926,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ホホホ、　町のコマンダーが$R　まぎれこんできたようね。$W$P「おのぞみとあらば、$R　メッタメタにしてあげるわよ！$W$R　さあ、　やるの！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ohoho, looks$Rlike a little town Commander has$Rwandered in.$W$P\"If that's what you want, I'll beat$Ryou to a pulp!$W$RWell? Shall we!?\"$W"
  },
  {
   "id": "ch26_02998",
@@ -1952,7 +1952,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オマエも$R　ボクたちのなかまになるのだ〜！$R　さあ、　行くぞ〜！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You're gonna$Rbe one of us toooo! Here I$Rcooome!\"$W"
  },
  {
   "id": "ch26_02A22",
@@ -1978,7 +1978,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch26_02AD0",

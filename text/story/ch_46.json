@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch46_0011C",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch46_00194",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch46_001C1",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch46_003B6",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やあ、　$A00。$R　ボクがこのコテージのガイドなんだ、$R　よろしくね。$W$P「ここのルールも$R　“パーツとりあげバトル”　だよ。$W$R　もう説明はいらないよね？$W$P「ところで、　たてものごとに$R　ハイスコアがきろくされるということは$R　わかったよね？$W$P「ここでは、$R　“ノルマスコア”　について$R　おしえてあげるね。$W$P「ノルマスコアというのは$R　たてものごとに３つずつ用意された$R　もくひょうのスコアさ。$W$P「これは、　トロフィーをかくとくするために$R　ひつようなスコアなんだよ。$W$P「トロフィーは金・銀・銅の３しゅるい。$R　だから、　ノルマスコアも３つあるんだ。$W$P「たとえば、$R　この　“タイヘイのコテージ”　だったら・・・$W$P「銅のトロフィーのノルマ・・・６００００点$W$R　銀のトロフィーのノルマ・・・８５０００点$W$R　金のトロフィーのノルマ・・・１０００００点$W$P「このノルマスコアをこえると$R　それぞれのトロフィーがもらえるんだ！$W$P「トロフィーをあつめると$R　何かいいことがあるらしいんだけど、$R　それが何かはボクも知らないんだ・・・。$W$P「まあ、　とりあえず$R　トロフィーのことは気にせずに$R　先へすすんでもいいんじゃないかな？$W$P「ロボやパーツを$R　あつめることの方が先だよね。$W$P「ノルマスコアを見たいときは$R　バトル前のメニューの$R　“スコア情報”　か・・・$W$P「自由行動のときの$R　#sボタン・メニューで　“ジャンプ”　を$R　ひらいてごらん。$W$P「あ、　“ジャンプ”　は$R　たてものの外でないと$R　見られないからね$W$P「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"Hi, $A00! I'm the$Rguide for this cottage. Nice to$Rsee you!$W$P\"The rule here is 'Parts Forfeit$RBattle,' too.$W$P\"I don't need to explain that one$Ragain, right?$W$P\"By the way, you know that$Revery building records your high$Rscore, don't you?$W$P\"Well, here I'm going to teach$Ryou about 'Target Scores.'$W$P\"Target Scores are goals to aim$Rfor. There are three of them for$Reach building.$W$P\"They're the scores you need to$Rwin trophies.$W$P\"There are gold, silver and$Rbronze trophies, so there are$Rthree Target Scores, too.$W$P\"For example, here at 'Taihei's$RCottage'...$W$P\"Bronze target: 60,000 points$W$RSilver target: 85,000 points$W$RGold target: 100,000 points$W$P\"Beat a Target Score, and you$Rget the trophy that goes with it!$W$P\"I hear something good happens$Rif you collect trophies, but even I$Rdon't know what...$W$P\"For now, though, I think it's fine$Rto move ahead without worrying$Rabout trophies.$W$P\"Collecting Robos and parts$Rshould come first, right?$W$P\"When you want to see the$RTarget Scores, check 'Score$RInfo' in the pre-battle menu...$W$P\"Or open 'Jump' in the #s Button$Rmenu while you're walking$Raround.$W$P\"Oh, but you can only see 'Jump'$Rwhen you're outside the$Rbuildings.$W$P\"...Should I go over that one$Rmore time?\"$W$D"
  },
  {
   "id": "ch46_0093B",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、　さっそく行くね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Okay, then let's get$Rstarted!\"$W"
  },
  {
   "id": "ch46_0098C",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ボクのじゅんばんはまだだよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"It's not my turn yet.\"$W"
  },
  {
   "id": "ch46_009DB",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Step up to the deck$Rwhen you're ready, okay?\"$W"
  },
  {
   "id": "ch46_00A18",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タイヘイ「ボクは$A00の前に$R　立ちふさがるかべになるよ！$R　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F01Taihei: \"I'll be the wall that$Rstands in your way, $A00!$W$P\"So, are you ready?\"$W$D"
  },
  {
   "id": "ch46_00A8C",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タイヘイ「ものいわぬかべが、$R　ときとしていちばんおそろしいことを$R　おしえてあげるよ！」$W",
-  "en": ""
+  "en": "$F01Taihei: \"Sometimes a silent wall$Ris the scariest thing of all. Let me$Rshow you!\"$W"
  },
  {
   "id": "ch46_00AF7",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんと朝ごはん、　たべてないね？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$A00, did you$Rmaybe skip breakfast today?\"$W"
  },
  {
   "id": "ch46_00B4D",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00、　おめでとう！$R　やっぱりボクじゃとても勝てないや。$W$P「$S09・・・$S99あ、　そうだ。$R　すぐにとなりの$R　バトル・スクウェアに行ってみるといいよ。$W$P「　“ユリエちゃんとのデートけん$R　そうだつ勝ちぬきバトル”　というのを$R　やってるらしいよ。$W$P「じゃ、　またね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Congratulations,$R$A00! I'm really no match$Rfor you, huh?$W$P\"$S09...$S99Oh, that's right! You should go$Rto Battle Square next door right$Raway.$W$P\"I hear they're holding a 'Win a$RDate with Yurie Knockout Battle'!$W$P\"Well, see you later!\"$W"
  },
  {
   "id": "ch46_00C7B",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「あ、　じゅんばん前の$R　コマンダーとのおしゃべりは禁止だよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Um, you're not allowed$Rto talk to Commanders before$Rit's their turn.\"$W"
  },
  {
   "id": "ch46_00CC8",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ねえ、　早くはじめようよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Hey, let's hurry up and$Rstart!\"$W"
  },
  {
   "id": "ch46_00D05",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, go ahead$Rand step up to the deck.\"$W"
  },
  {
   "id": "ch46_00D40",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"I've been on a roll lately. I$Rthink we can have a good battle.$W$RSo, are you ready?\"$W$D"
  },
  {
   "id": "ch46_00DAF",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「勝負だ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Let's do this!\"$W"
  },
  {
   "id": "ch46_00DC6",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「よーし、　今日はちょうしがいいぞぉ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Yesss! I'm on a roll$Rtoday!\"$W"
  },
  {
   "id": "ch46_00DF9",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「うーむ、$R　ちょうしはよかったんだけど・・・」$W",
-  "en": ""
+  "en": "$F02Boy: \"Hmmm, and I was on such$Ra roll, too...\"$W"
  },
  {
   "id": "ch46_00E3B",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ！！」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, get on up$Rto that deck!!\"$W"
  },
  {
   "id": "ch46_00E7A",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"Battling's all about fighting$Rspirit! I just keep on charging!$RRaaah, let's fight!!\"$W$D"
  },
  {
   "id": "ch46_00ECF",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「ラッシュ！　ラッシュ！！　ラッシュ！！！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Rush! Rush!! Rush!!!\"$W"
  },
  {
   "id": "ch46_00F06",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「うおおっ！$R　このままつきすすむぜ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Uooooh! I'm gonna keep$Rright on charging!\"$W"
  },
  {
   "id": "ch46_00F39",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「うおおっ！？$W$R　き、　気合い負けかぁ・・・！？」$W",
-  "en": ""
+  "en": "$F02Boy: \"Uooooh!?$W$RM-my spirit wasn't strong$Renough...!?\"$W"
  },
  {
   "id": "ch46_00F84",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Kengo: \"If you're ready, step up$Rto the deck.\"$W"
  },
  {
   "id": "ch46_00FC1",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「やあ、　$A00君。$W$R$F02　$S09・・・$S99ゴライアスのことでは$R　みんなにめいわくをかけてしまったな。$W$P「ボクら兄弟は、　もう二度と$R　おなじあやまちはくりかえさない。$R　やくそくするよ。$W$P$F00「・・・キミにはこのことを$R　つたえておきたかったんだ。$W$P「これからは、　弟たちといっしょに$R　おもての世界でコツコツと$R　上をめざすつもりだ。$W$P「キミとちょくせつ戦うのは$R　これがはじめてだったな。$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Kengo: \"Hello, $A00.$W$P$F02\"$S09...$S99We caused everyone a lot of$Rtrouble with that Goliath$Rbusiness.$W$P\"My brothers and I will never$Rmake the same mistake again.$RYou have my word.$W$P$F00\"...I wanted to be$Rsure I told you that.$W$P\"From now on, my brothers and I$Rwill aim for the top, one honest$Rstep at a time, in the light of day.$W$P\"This is the first time you and I$Rhave fought face to face, isn't it?$W$R$F01Now, are you ready?\"$W$D"
  },
  {
   "id": "ch46_01188",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ケンゴ「ホロセウムの貴公子〔きこうし〕$R　ジャベリンのきれあじを見よ！」$W",
-  "en": ""
+  "en": "$F01Kengo: \"Witness the edge of$RJavelin, Prince of the$RHolosseum!\"$W"
  },
  {
   "id": "ch46_011D7",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「ジャベリンを使いこなすとは$R　こういうことだ。$R　わかったかな？」$W",
-  "en": ""
+  "en": "$F00Kengo: \"That is what it means to$Rmaster Javelin. Do you see$Rnow?\"$W"
  },
  {
   "id": "ch46_01228",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「なかなかのウデだな。$W$R　次回はもう少しパワーを$R　全開に近づけるとしよう」$W",
-  "en": ""
+  "en": "$F00Kengo: \"You're quite skilled.$W$RNext time, I'll bring my power a$Rbit closer to full.\"$W"
  },
  {
   "id": "ch46_0128A",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"If you're all ready, step$Rup to the deck, pwease!\"$W"
  },
  {
   "id": "ch46_012C9",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「イエーイ！$W$R　フーちゃん、　何度でも$R　ちょうせんするでしゅよ！$W$P$F01「こんどこそ$A00お兄ちゃんを$R　こえてみせましゅ！$W$R　さあ、　じゅんびはいいでしゅか？」$W$D",
-  "en": ""
+  "en": "$F00Futaba: \"Yaaay!$W$RFufu's gonna challenge you as$Rmany times as it takes!$W$P$F01\"And this time I will surpass my$RBig Bro $A00!$W$RSo, are you ready?\"$W$D"
  },
  {
   "id": "ch46_0137E",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu, moving ouuut!\"$W"
  },
  {
   "id": "ch46_013B5",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「お兄ちゃん、$R　ちょっと先に生まれたくらいで$R　大きなかおしちゃダメでしゅね」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Big Bro, don't go acting$Rall high and mighty just 'cause$Ryou were born a teensy bit first!\"$W"
  },
  {
   "id": "ch46_01412",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　お兄ちゃんがつくえにかくしてるもの、$R　ママにバラしちゃうでしゅ！$W$P$F00「ムフフー。$W$R　今ドキッとしましたでしゅね、$R　しましたでしゅね！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu's gonna tell Mom$Rwhat you've got hidden in your$Rdesk, Big Bro!$W$P$F00\"Mweheheh!$W$RYour heart skipped a beat just$Rnow, didn't it? Oh yes, it did!\"$W"
  },
  {
   "id": "ch46_014EE",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ０３］「タイヘイのコテージ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u03] \"Taihei's Cottage\"$RWant to hear it?$D"
  },
  {
   "id": "ch46_01523",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch46_01585",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch46_015F2",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch46_0160D",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch46_01670",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やあ、　$A00。$R　ボクがこのコテージのガイドなんだ、$R　よろしくね。$W$P「ここのルールも$R　“パーツとりあげバトル”　だよ。$W$R　もう説明はいらないよね？$W$P「ところで、　たてものごとに$R　ハイスコアがきろくされるということは$R　わかったよね？$W$P「ここでは、$R　“ノルマスコア”　について$R　おしえてあげるね。$W$P「ノルマスコアというのは$R　たてものごとに３つずつ用意された$R　もくひょうのスコアさ。$W$P「これは、　トロフィーをかくとくするために$R　ひつようなスコアなんだよ。$W$P「トロフィーは金・銀・銅の３しゅるい。$R　だから、　ノルマスコアも３つあるんだ。$W$P「たとえば、$R　この　“タイヘイのコテージ”　だったら・・・$W$P「銅のトロフィーのノルマ・・・６００００点$W$R　銀のトロフィーのノルマ・・・８５０００点$W$R　金のトロフィーのノルマ・・・１０００００点$W$P「このノルマスコアをこえると$R　それぞれのトロフィーがもらえるんだ！$W$P「トロフィーをあつめると$R　何かいいことがあるらしいんだけど、$R　それが何かはボクも知らないんだ・・・。$W$P「まあ、　とりあえず$R　トロフィーのことは気にせずに$R　先へすすんでもいいんじゃないかな？$W$P「ロボやパーツを$R　あつめることの方が先だよね。$W$P「ノルマスコアを見たいときは$R　バトル前のメニューの$R　“スコア情報”　か・・・$W$P「自由行動のときの$R　#sボタン・メニューで　“ジャンプ”　を$R　ひらいてごらん。$W$P「あ、　“ジャンプ”　は$R　たてものの外でないと$R　見られないからね$W$P「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Hi, $A00! I'm the$Rguide for this cottage. Nice to$Rsee you!$W$P\"The rule here is 'Parts Forfeit$RBattle,' too.$W$P\"I don't need to explain that one$Ragain, right?$W$P\"By the way, you know that$Revery building records your high$Rscore, don't you?$W$P\"Well, here I'm going to teach$Ryou about 'Target Scores.'$W$P\"Target Scores are goals to aim$Rfor. There are three of them for$Reach building.$W$P\"They're the scores you need to$Rwin trophies.$W$P\"There are gold, silver and$Rbronze trophies, so there are$Rthree Target Scores, too.$W$P\"For example, here at 'Taihei's$RCottage'...$W$P\"Bronze target: 60,000 points$W$RSilver target: 85,000 points$W$RGold target: 100,000 points$W$P\"Beat a Target Score, and you$Rget the trophy that goes with it!$W$P\"I hear something good happens$Rif you collect trophies, but even I$Rdon't know what...$W$P\"For now, though, I think it's fine$Rto move ahead without worrying$Rabout trophies.$W$P\"Collecting Robos and parts$Rshould come first, right?$W$P\"When you want to see the$RTarget Scores, check 'Score$RInfo' in the pre-battle menu...$W$P\"Or open 'Jump' in the #s Button$Rmenu while you're walking$Raround.$W$P\"Oh, but you can only see 'Jump'$Rwhen you're outside the$Rbuildings.$W$P\"...Should I go over that one$Rmore time?\"$W"
  },
  {
   "id": "ch46_01C14",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タイヘイ「ボクは$A00の前に$R　立ちふさがるかべになるよ！$R　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F01Taihei: \"I'll be the wall that$Rstands in your way, $A00!$W$P\"So, are you ready?\"$W"
  },
  {
   "id": "ch46_01C71",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F01Boy: \"I've been on a roll lately. I$Rthink we can have a good battle.$W$RSo, are you ready?\"$W"
  },
  {
   "id": "ch46_01D23",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Battling's all about fighting$Rspirit! I just keep on charging!$RRaaah, let's fight!!\"$W"
  },
  {
   "id": "ch46_01DBB",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「やあ、　$A00君。$W$R$F02　$S09・・・$S99ゴライアスのことでは$R　みんなにめいわくをかけてしまったな。$W$P「ボクら兄弟は、　もう二度と$R　おなじあやまちはくりかえさない。$R　やくそくするよ。$W$P$F00「・・・キミにはこのことを$R　つたえておきたかったんだ。$W$P「これからは、　弟たちといっしょに$R　おもての世界でコツコツと$R　上をめざすつもりだ。$W$P「キミとちょくせつ戦うのは$R　これがはじめてだったな。$W$R$F01　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Hello, $A00.$W$P$F02\"$S09...$S99We caused everyone a lot of$Rtrouble with that Goliath$Rbusiness.$W$P\"My brothers and I will never$Rmake the same mistake again.$RYou have my word.$W$P$F00\"...I wanted to be$Rsure I told you that.$W$P\"From now on, my brothers and I$Rwill aim for the top, one honest$Rstep at a time, in the light of day.$W$P\"This is the first time you and I$Rhave fought face to face, isn't it?$W$R$F01Now, are you ready?\"$W"
  },
  {
   "id": "ch46_01FC5",
@@ -690,6 +690,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「イエーイ！$W$R　フーちゃん、　何度でも$R　ちょうせんするでしゅよ！$W$P$F01「こんどこそ$A00お兄ちゃんを$R　こえてみせましゅ！$W$R　さあ、　じゅんびはいいでしゅか？」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Yaaay!$W$RFufu's gonna challenge you as$Rmany times as it takes!$W$P$F01\"And this time I will surpass my$RBig Bro $A00!$W$RSo, are you ready?\"$W"
  }
 ]

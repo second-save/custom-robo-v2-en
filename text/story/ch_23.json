@@ -909,7 +909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「おい！　$A00、　おきろ！」$W",
-  "en": ""
+  "en": "???: \"Hey! $A00, wake up!\"$W"
  },
  {
   "id": "ch23_00810",
@@ -922,7 +922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「何だか外がさわがしいんだ。$R　行ってみよう！」$W",
-  "en": ""
+  "en": "$F05Genta: \"There's some$Rkinda ruckus outside.$RLet's go check it out!\"$W"
  },
  {
   "id": "ch23_0084D",
@@ -935,7 +935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「な、　何だ、　何だ、$R　あのさわぎは！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wh-what the heck's all$Rthat racket!?\"$W"
  },
  {
   "id": "ch23_0088F",
@@ -948,7 +948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「こ、　こりゃ、$R　たいへんなことになっちまったぞ！$W$R　$A00、　オレたちも行くぞ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Oh man, this is b-bad!$RReally bad!$W$P\"C'mon, $A00!$RWe're goin' too!\"$W"
  },
  {
   "id": "ch23_00964",
@@ -961,7 +961,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ナナセさんやトラジさんまで$R　さいみんに・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"They even hypnotized$RNanase and Toraji...\"$W"
  },
  {
   "id": "ch23_009A3",
@@ -974,7 +974,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「うっ？$W$R　オマエら、　前にも見たことあるぞ！$W$P「そうだ！$R　タイヘイがさいみんじょうたいに$R　なったときの・・・！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Huh?$W$RHey, I've seen you guys before!$W$P\"That's it! You were there when$RTaihei got hypnotized...!\"$W"
  },
  {
   "id": "ch23_00A2A",
@@ -987,7 +987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「こ、　このロボは・・・！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wh-what's with this$RRobo...!?\"$W"
  },
  {
   "id": "ch23_00A55",
@@ -1000,7 +1000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、　まかせたぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00, it's all$Ryours!\"$W"
  },
  {
   "id": "ch23_00AAD",
@@ -1013,7 +1013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「$A00！$R　コイツをたおさないと$R　前にすすめないぜ！」$W",
-  "en": ""
+  "en": "$F02Genta: \"$A00! We can't$Rgo any further till ya beat this$Rthing!\"$W"
  },
  {
   "id": "ch23_00AF2",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「やったな、　$A00！$W$R　タクマさんたちは先へ行っちまったぜ！$R　オレたちも行こう！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Ya did it, $A00!$W$P\"Takuma and the others went on$Rahead! Let's catch up!\"$W"
  },
  {
   "id": "ch23_00B64",
@@ -1039,7 +1039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「トラジさん、　トラジさん！？$R　オレたちがわからねえのか！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Toraji? Toraji!? Don't ya$Rknow who we are!?\"$W"
  },
  {
   "id": "ch23_00BB1",
@@ -1052,7 +1052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ダメだ。$R　あやつり人形になっちまってる・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"It's no use. They've$Rturned him into a puppet...\"$W"
  },
  {
   "id": "ch23_00C12",
@@ -1065,7 +1065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「やはりトラジさんに勝つのは$R　ムリなのか・・・！？」$W",
-  "en": ""
+  "en": "$F02Genta: \"I guess there's just no$Rbeatin' Toraji...!\"$W"
  },
  {
   "id": "ch23_00C55",
@@ -1078,7 +1078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「トラジさん！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Toraji!\"$W"
  },
  {
   "id": "ch23_00C72",
@@ -1091,7 +1091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「トラジさん！？$R　ず、　ずいぶんくるしそうだぜ！？$W$P「かなりキツイさいみんを$R　かけられていたみたいだな・・・！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Toraji!? H-he looks like$Rhe's in real bad shape!$W$P\"They musta put him under some$Rseriously strong hypnosis...!\"$W"
  },
  {
   "id": "ch23_00CF5",
@@ -1104,7 +1104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「わ、　わかったぜ、　トラジさん！$W$R　$S09・・・$S99行くぞ、　$A00！」$W",
-  "en": ""
+  "en": "$F05Genta: \"G-got it, Toraji!$W$R$S09...$S99Let's go, $A00!\"$W"
  },
  {
   "id": "ch23_00D90",
@@ -1117,7 +1117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「チ、　チクショウ・・・！」$W",
-  "en": ""
+  "en": "$F02Genta: \"D-dang it...!\"$W"
  },
  {
   "id": "ch23_00DDB",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あぁ、　ヤツらと行っちまったよ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yeah, he left with those$Rcreeps...\"$W"
  },
  {
   "id": "ch23_00E10",
@@ -1143,7 +1143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「それで、$R　事故でいのちをおとしたと$R　いうことにしたわけか・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"So that's why ya told$Reverybody he died in an$Raccident...\"$W"
  },
  {
   "id": "ch23_00E76",
@@ -1156,7 +1156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "タイヘイ「ムニャムニャ、$R　博士、　そのヒヨコみたいなロボ、$R　何ですか？　$S09・・・$S99グーグー」$W",
-  "en": ""
+  "en": "Taihei: \"Mmm... Professor, what's$Rthat Robo that looks like a baby$Rchick? $S09...$S99Zzz...\"$W"
  },
  {
   "id": "ch23_00EDD",
@@ -1169,7 +1169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ま、　まさか・・・、　これは！？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"I-it can't be... Is this!?\"$W"
  },
  {
   "id": "ch23_00F0E",
@@ -1182,7 +1182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ハッ！？$W$R　タクマ！　ナナセとトラジは！？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Huh!?$W$RTakuma! Where are Nanase and$RToraji!?\"$W"
  },
  {
   "id": "ch23_00F4B",
@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「　“ゴライアス”　$S09・・・$S99？$W$R　きいたことのある名前だぞ。$W$P「そのむかし、$R　ロボティクス犯罪〔はんざい〕において、$W$P「ドレッドとせいりょくを$R　二分〔にぶん〕するといわれた$R　組織じゃないか！？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"'Goliath'$S09...$S99?$W$RI've heard that name before.$W$P\"Way back, in the world of$Rrobotics crime...$W$P\"They were the syndicate that$Rrivaled Dread for power, weren't$Rthey!?\"$W"
  },
  {
   "id": "ch23_0102C",
@@ -1208,7 +1208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ここにいないメンバーは$R　すでにヤツらのアジトの中というわけか」$W",
-  "en": ""
+  "en": "$F05Jiro: \"So everybody who isn't$Rhere is already inside their$Rhideout.\"$W"
  },
  {
   "id": "ch23_0107B",
@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「何をバカなことを！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Don't talk nonsense!\"$W"
  },
  {
   "id": "ch23_0109E",
@@ -1234,7 +1234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「・・・！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"...!\"$W"
  },
  {
   "id": "ch23_010B7",
@@ -1247,7 +1247,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ゴライアスのヤツら、$R　こんな技術ももっていたのか！？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Goliath had technology$Rlike this too!?\"$W"
  },
  {
   "id": "ch23_010FE",
@@ -1260,7 +1260,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「うむ！$R　戦える者はぜんいんダイブだ！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Right! Everybody who can$Rfight, Dive!\"$W"
  },
  {
   "id": "ch23_01163",
@@ -1273,7 +1273,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジロウ「早くコイツらをたおして$R　先へすすむぞ！」$W",
-  "en": ""
+  "en": "$F01Jiro: \"Let's take these things$Rdown fast and push on!\"$W"
  },
  {
   "id": "ch23_011A3",
@@ -1286,7 +1286,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジロウ「$A00、$R　おいついたか・・・？$R　早く先へ行け！」$W",
-  "en": ""
+  "en": "$F01Jiro: \"Caught up, did you,$R$A00...? Don't wait for me,$Rgo on ahead!\"$W"
  },
  {
   "id": "ch23_011E4",
@@ -1299,7 +1299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「タクマ、　気をしっかりもて！$W$R　トラジがもどったことだけでも$R　ふこうちゅうのさいわいだ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Pull yourself together,$RTakuma!$W$P\"At least we got Toraji back.$RThat's one bit of luck in all this.\"$W"
  },
  {
   "id": "ch23_0124F",
@@ -1312,7 +1312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「タクマ、$R　さっき口ばしったことばだが・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Takuma, about what you$Rlet slip back there...\"$W"
  },
  {
   "id": "ch23_0128C",
@@ -1325,7 +1325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「よりきびしい修行の場として、$R　ゴライアスを見つけ出したというわけか」$W",
-  "en": ""
+  "en": "$F05Jiro: \"So he was looking for$Rharsher training, and he found$RGoliath.\"$W"
  },
  {
   "id": "ch23_012E1",
@@ -1338,7 +1338,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「・・・いったん塾にもどろう」$W",
-  "en": ""
+  "en": "$F05Jiro: \"...Let's head back to the$Racademy for now.\"$W"
  },
  {
   "id": "ch23_0130C",
@@ -1351,7 +1351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「みんなようすがへんだわ。$W$R　・・・ちょっと、　アナタ、$R　だいじょうぶなの？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"They're all acting$Rstrange.$W$P\"...Hey, you there. Are you all$Rright?\"$W"
  },
  {
   "id": "ch23_0137A",
@@ -1364,7 +1364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「キャッ！？$W$R　・・・す、　すごい力！？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Eek!?$W$R...S-such strength!\"$W"
  },
  {
   "id": "ch23_013B3",
@@ -1377,7 +1377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「早くおいかけましょう！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Quick, let's go after$Rthem!\"$W"
  },
  {
   "id": "ch23_013DA",
@@ -1390,7 +1390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ワタシも知ってるわ、　その名前。$W$P「・・・でも、　数年前から$R　ぱったりとかつどうのウワサを$R　きかなくなってた」$W",
-  "en": ""
+  "en": "$F05Yurie: \"I know that name too.$W$P\"...But a few years ago, all the$Rrumors about them suddenly$Rstopped.\"$W"
  },
  {
   "id": "ch23_0145D",
@@ -1403,7 +1403,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ゆうぼうなコマンダーをさらって$R　$C06やみ戦士$C07にするつもりね・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"You mean to kidnap$Rpromising Commanders and turn$Rthem into $C06Dark Commanders$C07...\"$W"
  },
  {
   "id": "ch23_014B4",
@@ -1429,7 +1429,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「そうか、　わかったわ。$W$P「タイマーしきチップで、　さいみんこうかが$R　同時にあらわれるように$R　しておいたのね」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Of course! I see now.$W$P\"The chips were on a timer, so$Rthe hypnosis would hit everyone$Rat once!\"$W"
  },
  {
   "id": "ch23_01550",
@@ -1442,7 +1442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「な$S09、　$S99なれなれしくよばないでよ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"D$S09-$S99Don't talk to me as if$Rwe're friends!\"$W"
  },
  {
   "id": "ch23_01589",
@@ -1455,7 +1455,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「自律機動型だわ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"They're$Rautonomous Robos!\"$W"
  },
  {
   "id": "ch23_015AA",
@@ -1468,7 +1468,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「$A00、　アナタも早く！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"$A00,$Rhurry, you too!\"$W"
  },
  {
   "id": "ch23_015D1",
@@ -1481,7 +1481,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「ワタシはね、$R　自律機動ロボを使うヤツが$R　大っキライなのよ！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"If there's one thing I can't$Rstand, it's creeps who use$Rautonomous Robos!\"$W"
  },
  {
   "id": "ch23_01620",
@@ -1494,7 +1494,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「タクマさんたちは・・・$W$R　悪の組織とはむかんけいだったのね・・・。$W$R$F02　うたぐって$S09・・・$S99$Wゴメンなさい・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"So Takuma's people...$W$RThey had nothing to do with that$Revil syndicate...$W$P$F02\"I'm$S09...$S99$W I'm sorry I doubted you...\"$W"
  },
  {
   "id": "ch23_016AB",
@@ -1507,7 +1507,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「訓練中に$R　事故にあったというのは・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Then that story about a$Rtraining accident was...\"$W"
  },
  {
   "id": "ch23_016E4",
@@ -1520,7 +1520,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...\"$W"
  },
  {
   "id": "ch23_016FB",
@@ -1533,7 +1533,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オマエら、$R　いったいどうしたというんだ！？$W$R　オレがわからないのか！？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"What has gotten into$Ryou all!?$W$RDo you not know me!?\"$W"
  },
  {
   "id": "ch23_01756",
@@ -1546,7 +1546,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ま、　まて、　オマエら！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"W-wait, all of you!\"$W"
  },
  {
   "id": "ch23_0177F",
@@ -1559,7 +1559,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...!\"$W"
  },
  {
   "id": "ch23_01798",
@@ -1572,7 +1572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ナナセ！　トラジ！$R　みんなしっかりしろ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Nanase! Toraji! Snap$Rout of it, all of you!\"$W"
  },
  {
   "id": "ch23_017D3",
@@ -1585,7 +1585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「キサマら、$R　どうやってうちのメンバーを・・・？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Curse you. How did$Ryou get to my people...?\"$W"
  },
  {
   "id": "ch23_01814",
@@ -1598,7 +1598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オマエは・・・、$R　さいきん入門したばかりの・・・$W$P「・・・くっ！$W$R　ゴライアスからおくりこまれた$R　人間だったのか！？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"You... You joined us$Ronly recently...$W$P\"...Grr!$W$RSo you were sent here by$RGoliath!?\"$W"
  },
  {
   "id": "ch23_018A1",
@@ -1611,7 +1611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ツルギ、　やめろ！$S09　　　　$S99$W$R　ケ$S09・・・$S99$Wケンゴとおなじ道をあゆむ気か！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Stop, Tsurugi!$S09 $S99$W$P\"Would you walk the same path$Ras K$S09...$S99$W Kengo!?\"$W"
  },
  {
   "id": "ch23_0190A",
@@ -1624,7 +1624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ま、　まて！$W$R　ナナセ、　トラジ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"W-wait!$W$RNanase! Toraji!\"$W"
  },
  {
   "id": "ch23_0193F",
@@ -1637,7 +1637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「たたきつぶすぞ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Crush them!\"$W"
  },
  {
   "id": "ch23_01960",
@@ -1650,7 +1650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ナナセ、　トラジ・・・！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Nanase, Toraji...!\"$W"
  },
  {
   "id": "ch23_01989",
@@ -1663,7 +1663,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「くっ！$R　ヤツら、　何体も自律機動ロボを$R　おいていきやがった！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Tch! They left a whole$Rpack of autonomous Robos$Rbehind!\"$W"
  },
  {
   "id": "ch23_019DA",
@@ -1676,7 +1676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オレの$S09・・・$S99$W$R　すべてはオレのせきにんだ・・・！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"My$S09...$S99$W$RThis is all my fault...!\"$W"
  },
  {
   "id": "ch23_01A25",
@@ -1689,7 +1689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「$S09・・・$S99$W$R　ツルギまで$R　あんなことになってしまった今・・・、$W$P「かくしていてもムダのようだな・・・。$W$P「・・・ケンゴは死んでなんかいない。$W$R　ゴライアスの戦士になってしまったのだ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"$S09...$S99$W$RNow that even Tsurugi has gone$Rthat way...$W$P\"There is no use hiding it any$Rlonger...$W$P\"...Kengo is not dead.$W$RHe became a warrior of$RGoliath.\"$W"
  },
  {
   "id": "ch23_01AF8",
@@ -1702,7 +1702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「数カ月前、$R　ヤツはこのタクマ塾に入門した。$W$P「もともとかなりのレベルだったところに、$R　さらにメキメキとウデを上げ・・・$W$P「すぐにオレくらいしか、$R　ごかくに戦えるあいてが$R　いなくなってしまったのだ。$W$P「・・・そして、　ヤツは、$R　ここではふじゅうぶんだといい出して・・・」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Several months ago,$Rhe entered Takuma Academy.$W$P\"He was already highly skilled,$Rand he grew stronger by leaps$Rand bounds...$W$P\"Soon, I was the only one left$Rwho could fight him as an equal.$W$P\"...And then he began to say that$Rthis place was not enough...\"$W"
  },
  {
   "id": "ch23_01C23",
@@ -1715,7 +1715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ツルギやヤイバ、$R　それにオヤジさんに$R　何ていえばよかったんだ！？$W$P「　『ケンゴは悪の組織に身をおとした』$R　なんていえるわけがないだろう」$W",
-  "en": ""
+  "en": "$F00Takuma: \"What was I to tell$RTsurugi, Yaiba and their old$Rman!?$W$P\"'Kengo has fallen in with an evil$Rsyndicate'?$W$RHow could I say such a thing?\"$W"
  },
  {
   "id": "ch23_01CC2",
@@ -1728,7 +1728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「だが$S09・・・$S99$W$R　ツルギはうすうす感づいていたのかも$R　しれないな・・・。$W$P「兄弟だからな。$W$R　ヤツもおなじようなことを$R　かんがえていたような気がするんだ。$W$P「今回のようなチャンスを$R　ねらっていたのかもしれない・・・」$W",
-  "en": ""
+  "en": "$F00Takuma: \"But$S09...$S99$W$RTsurugi may have had some$Rinkling of it...$W$P\"They are brothers.$W$RI sense he had been thinking$Ralong the same lines.$W$P\"Perhaps he was waiting for a$Rchance like this one...\"$W"
  },
  {
   "id": "ch23_01DBB",
@@ -1741,7 +1741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ナナセ「・・・」$W",
-  "en": ""
+  "en": "Nanase: \"...\"$W"
  },
  {
   "id": "ch23_01DD5",
@@ -1754,7 +1754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "トラジ「・・・」$W",
-  "en": ""
+  "en": "Toraji: \"...\"$W"
  },
  {
   "id": "ch23_01E01",
@@ -1767,7 +1767,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "戦う",
-  "en": ""
+  "en": "Fight"
  },
  {
   "id": "ch23_01E06",
@@ -1780,7 +1780,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "戦わない",
-  "en": ""
+  "en": "Don't fight"
  },
  {
   "id": "ch23_01E0F",
@@ -1793,7 +1793,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "トラジ「$S09・・・$S99」$W$D",
-  "en": ""
+  "en": "Toraji: \"$S09...$S99\"$W$D"
  },
  {
   "id": "ch23_01E42",
@@ -1806,7 +1806,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「う$S09・・・$S99うぅん$S09・・・$S99$W$R　ゲ、　ゲンタ君に、$R　$A00君か・・・」$W",
-  "en": ""
+  "en": "$F05Toraji: \"Ugh$S09...$S99 Unngh$S09...$S99$W$RG-Genta... and $A00...\"$W"
  },
  {
   "id": "ch23_01EA1",
@@ -1819,7 +1819,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「ボ、　ボクのことはいいから、$R　は、　早く・・・先へすすめ」$W",
-  "en": ""
+  "en": "$F05Toraji: \"D-don't worry about me.$RH-hurry... Go on ahead.\"$W"
  },
  {
   "id": "ch23_01EFA",
@@ -1832,7 +1832,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「は、　早く、　先へすすめ・・・」$W",
-  "en": ""
+  "en": "$F05Toraji: \"H-hurry, go on ahead...\"$W"
  },
  {
   "id": "ch23_01F29",
@@ -1845,7 +1845,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「・・・さいみんチップ！？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"...A Hypno Chip!?\"$W"
  },
  {
   "id": "ch23_01F52",
@@ -1858,7 +1858,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「・・・！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"...!\"$W"
  },
  {
   "id": "ch23_01F6B",
@@ -1871,7 +1871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$S09・・・$S99オレのもくひょうは、$R　アニキをもこえる$R　最強のコマンダーになることだ。$W$P「タクマ塾に入門したのもそのためだ・・・。$W$P「・・・だが、　悪の組織なら・・・$W$R　さらに上をめざすことが$R　できるかもしれない！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"$S09...$S99My goal is to be the$Rstrongest Commander, stronger$Rthan even my brother.$W$P\"That's the only reason I entered$RTakuma Academy...$W$P\"...But in an evil syndicate...$W$RI might climb higher still!\"$W"
  },
  {
   "id": "ch23_0205C",
@@ -1884,7 +1884,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「・・・悪でもかまわない。$W$R　最強のコマンダーになれるのなら！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"...I don't care if it's evil.$W$RNot if it makes me the strongest$RCommander!\"$W"
  },
  {
   "id": "ch23_020AB",
@@ -1897,7 +1897,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　ツルギは違法パーツをうけとった！$W",
-  "en": ""
+  "en": "Tsurugi received the Illegal Parts!$W"
  },
  {
   "id": "ch23_020D0",
@@ -1910,7 +1910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「オマエとこんなかたちで$R　また戦うことになるとはな・・・。$W$P「違法パーツを使うのはオレもはじめてだ。$R　ワクワクするぜ、　ふふふ。$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Tsurugi: \"So this is how we end$Rup fighting again...$W$P\"It's my first time using$RIllegal Parts too. I can$Rhardly wait. Heh heh.$W$P$F01\"Well? Are you ready?\"$W$D"
  },
  {
   "id": "ch23_0218B",
@@ -1923,7 +1923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ「じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F01Tsurugi: \"Are you ready?\"$W$D"
  },
  {
   "id": "ch23_021B0",
@@ -1936,7 +1936,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「にげることはゆるさん！$W$P「違法パーツをもったオレの$R　力をためすじっけんだいに$R　なってもらうぞ！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"You're not running$Raway!$W$P\"You'll be my guinea pig. I'm$Rgoing to test my power with$Rthese Illegal Parts!\"$W"
  },
  {
   "id": "ch23_02225",
@@ -1949,7 +1949,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ「オレは、　オレは・・・$R　だれよりも強くなるっ！」$W",
-  "en": ""
+  "en": "$F01Tsurugi: \"I... I will be stronger$Rthan anyone!\"$W"
  },
  {
   "id": "ch23_02266",
@@ -1962,7 +1962,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ロウガさん、　見てくれましたか！？$W$P「こんなザコ！$R　赤子の手をひねるようなものですよ！$W$R　ははは・・・、　ははははっ！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Did you see that,$RRoga!?$W$P\"This small fry was nothing! Like$Rtaking candy from a baby!$W$RHaha... Hahahaha!\"$W"
  },
  {
   "id": "ch23_022F3",
@@ -1975,7 +1975,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ツルギ「ぐっ$S09・・・$S99！$W　そ、　そんな・・・」$W",
-  "en": ""
+  "en": "$F02Tsurugi: \"Ngh$S09...$S99!$W I-impossible...\"$W"
  },
  {
   "id": "ch23_0232E",
@@ -1988,7 +1988,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「は、　はい！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Y-yes, sir!\"$W"
  },
  {
   "id": "ch23_0234B",
@@ -2001,7 +2001,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「だが、　なぜ一度に$R　こんなたいりょうに・・・！？」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"But how'd they get so$Rmany all at once...!?\"$W"
  },
  {
   "id": "ch23_0238E",
@@ -2014,7 +2014,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ツ、　ツルギ！？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Ts-Tsurugi!?\"$W"
  },
  {
   "id": "ch23_023AF",
@@ -2027,7 +2027,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ツルギ！？$W$R　な、　何をいってるんだ！？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Tsurugi!?$W$RWh-what the hell are ya sayin'!?\"$W"
  },
  {
   "id": "ch23_023EA",
@@ -2040,7 +2040,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「・・・！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"...!\"$W"
  },
  {
   "id": "ch23_02403",
@@ -2053,7 +2053,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ツルギ！　ツルギ！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Tsurugi! Tsurugi!\"$W"
  },
  {
   "id": "ch23_02426",
@@ -2066,7 +2066,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ツルギ、　何てことを・・・！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Tsurugi, what have ya$Rdone...!?\"$W"
  },
  {
   "id": "ch23_02453",
@@ -2079,7 +2079,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「こ、　この$R　あやつり人形どもがっ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"Y-you lousy puppets!\"$W"
  },
  {
   "id": "ch23_02488",
@@ -2092,7 +2092,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ツ、　ツルギは・・・」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Ts-Tsurugi's...\"$W"
  },
  {
   "id": "ch23_024AD",
@@ -2105,7 +2105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「あ、　あのバカやろう！$V50　$W$R　な、　何てことを・・・！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Th-that damn idiot!$V50$W$RH-how could he...!?\"$W"
  },
  {
   "id": "ch23_024F8",
@@ -2118,7 +2118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「そうだ・・・。$W$R　『ケンゴとおなじ道』　って$R　どういうことだ！？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Hold on...$W$RWhat'd you mean by 'the same$Rpath as Kengo'!?\"$W"
  },
  {
   "id": "ch23_0254D",
@@ -2131,7 +2131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「・・・」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"...\"$W"
  },
  {
   "id": "ch23_02564",
@@ -2144,7 +2144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00男「ふふふ、　しかたがないな。$W$R　自己紹介させていただくとするか。$W$P「われわれは$C06ひみつけっしゃゴライアス$C07の$R　メンバーだ。$W$P「オレは三人衆〔さんにんしゅう〕の一人、$R　ロウガ！」$W",
-  "en": ""
+  "en": "$F00Man: \"Heheheh. Very well.$W$RAllow me to introduce myself.$W$P\"We are members of the $C06secret$Rsociety Goliath$C07.$W$P\"And I am one of its Top Three,$RRoga!\"$W"
  },
  {
   "id": "ch23_0262B",
@@ -2170,7 +2170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ふふふ、$R　今こそ、　きはじゅくした。$W$P「これよりゴライアスの時代が$R　はじまるのだ！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Heheheh. At last, the$Rtime is ripe.$W$P\"From this day on begins the age$Rof Goliath!\"$W"
  },
  {
   "id": "ch23_026AD",
@@ -2183,7 +2183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「さいみんをうけなかった者で、$W$R　すすんでゴライアスに入隊したい$R　という者がいれば・・・$W$P「うけ入れてやってもいいぞ、$R　ふふふ」$W",
-  "en": ""
+  "en": "$F00Roga: \"If any of you who$Rescaped the hypnosis...$W$P\"...wish to join Goliath of your$Rown free will...$W$P\"I just might let you in. Heheheh.\"$W"
  },
  {
   "id": "ch23_02742",
@@ -2196,7 +2196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「はっはっは、　これはおもしろい！$W$R　いいだろう、　ついてこい！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Hahaha! Now this is$Ramusing!$W$RVery well! Follow me!\"$W"
  },
  {
   "id": "ch23_02793",
@@ -2209,7 +2209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ふん、　しつこいヤツだな。$W$R　・・・ならば、　ちょうどよい。$W$P「ツルギよ、　オマエの決意〔けつい〕を$R　ためさせてもらおう。$W$R　この$C06違法パーツ$C07をうけとれ！$W$P「違法パーツを使ったバトルは、$R　あいてのコマンダー本人への$R　精神ダメージも大きいのだ。$W$P「このパーツでヤツをたおしてみろ！$W$R　それができたら、　オマエの入隊を$R　みとめてやろうではないか！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Hmph. You don't give up,$Rdo you?$W$R...In that case, this is perfect.$W$P\"Tsurugi, let's put that resolve of$Ryours to the test.$W$RTake these $C06Illegal Parts$C07!$W$P\"In a battle with Illegal Parts, the$Renemy Commander's mind takes$Rheavy damage too.$W$P\"Use these parts and crush that$Rwhelp!$W$P\"Do it, and I'll let you into$RGoliath!\"$W"
  },
  {
   "id": "ch23_02914",
@@ -2235,7 +2235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ふむ、　しかし、　ツルギ、$R　オマエの決意はよくわかった。$W$P「いいだろう。$R　オレたちといっしょにこい！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Hmm. Even so, Tsurugi,$Ryou've proven your resolve.$W$P\"Very well. Come with us!\"$W"
  },
  {
   "id": "ch23_0299A",
@@ -2248,7 +2248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「もはやおいかけてくる体力も$R　なかろう。$R　ほうっておけ！」$W",
-  "en": ""
+  "en": "$F00Roga: \"They don't have the$Rstrength left to chase us. Leave$Rthem!\"$W"
  },
  {
   "id": "ch23_029E5",
@@ -2261,7 +2261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00老人「ぬぅ、$R　しょうきをたもっている者が、$R　思ったより多いな」$W",
-  "en": ""
+  "en": "$F00Old Man: \"Hmm. More of them$Rhave kept their wits than I$Rexpected.\"$W"
  },
  {
   "id": "ch23_02A2E",
@@ -2274,7 +2274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00老人「おなじく、　ボロンジ！」$W",
-  "en": ""
+  "en": "$F00Old Man: \"And I am another,$RBorongi!\"$W"
  },
  {
   "id": "ch23_02A53",
@@ -2287,7 +2287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「では、　さらばじゃ！」$W",
-  "en": ""
+  "en": "$F00Borongi: \"And now, farewell!\"$W"
  },
  {
   "id": "ch23_02AB9",
@@ -2300,7 +2300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「思ったより$R　おっ手のれんちゅうがしつこいようじゃな。$W$P「しょうしょうおしいが、$R　この男を使わせてもらうか。$W$R　さあ行け！」$W",
-  "en": ""
+  "en": "$F00Borongi: \"My, my. Our pursuers$Rare more stubborn than I$Rthought.$W$P\"It is a bit of a waste, but let us$Rmake use of this man.$W$RGo, now!\"$W"
  },
  {
   "id": "ch23_02B4C",
@@ -2313,7 +2313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「ふふ、　まかせたぞ！」$W",
-  "en": ""
+  "en": "$F00Borongi: \"Hoho, I$Rleave it to you!\"$W"
  },
  {
   "id": "ch23_02B73",
@@ -2326,7 +2326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「このコマンダーはどうする？」$W",
-  "en": ""
+  "en": "$F00Borongi: \"What shall we do with$Rthis Commander?\"$W"
  },
  {
   "id": "ch23_02BA0",
@@ -2339,7 +2339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「やべっ、　おいつかれちゃったぞぉ！」$W",
-  "en": ""
+  "en": "$F02Boy: \"Uh-oh! They$Rcaught up to us!\"$W"
  },
  {
   "id": "ch23_02BD1",
@@ -2352,7 +2352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「オイラはコテングだ！　よろしくな」$W",
-  "en": ""
+  "en": "$F00Boy: \"And I'm Kotengu! Nice to$Rmeetcha!\"$W"
  },
  {
   "id": "ch23_02C00",
@@ -2365,7 +2365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「たくさんつれてきたから、$R　いちいちおぼえてないよ、　ひゃはは！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"I brought tons of 'em!$RHow am I s'posed to remember$Reach one? Hyahaha!\"$W"
  },
  {
   "id": "ch23_02C53",
@@ -2378,7 +2378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「強いコマンダーを$R　いっぱいそだててくれて$R　ありがとうね！$W$P「コイツらはみんな$R　ゴライアスにもってかえっちゃうかんね、$R　ひゃっひゃっひゃ！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Thanks for$Rraisin' so many strong$RCommanders for us!$W$P\"We're takin' every last one of$R'em home to Goliath!$RHya-hya-hya!\"$W"
  },
  {
   "id": "ch23_02CF8",
@@ -2391,7 +2391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「よくわかってるじゃん、$R　そこのねえちゃん」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Hey, you catch on$Rquick, sister!\"$W"
  },
  {
   "id": "ch23_02D35",
@@ -2404,7 +2404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「あ〜あ、$R　違法パーツを使いこなせてないねぇ、$R　ひゃっひゃっひゃ」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Awww! You can't$Reven use Illegal Parts right!$RHya-hya-hya!\"$W"
  },
  {
   "id": "ch23_02D97",
@@ -2417,7 +2417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「リーダー、　た、　たいへんです！$W$R　塾のほとんどの者が、$R　い・・・いなくなってます！」$W",
-  "en": ""
+  "en": "Boy: \"Leader, w-we've got$Rtrouble!$W$P\"Almost everyone at the$Racademy is... g-gone!\"$W"
  },
  {
   "id": "ch23_02DFA",
@@ -2430,7 +2430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「な、　なかまがみんな$R　行ってしまった・・・！」$W",
-  "en": ""
+  "en": "Boy: \"A-all our friends are$Rgone...!\"$W"
  },
  {
   "id": "ch23_02E33",
@@ -2443,7 +2443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「何としても・・・たすけ出すぞ！」$W",
-  "en": ""
+  "en": "Boy: \"We have to save them... no$Rmatter what!\"$W"
  },
  {
   "id": "ch23_02E5C",
@@ -2456,7 +2456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「コマンダーなしでも$R　ロボはここまで強くなれるものなのか！」$W",
-  "en": ""
+  "en": "Boy: \"Can Robos really get this$Rstrong without a Commander!?\"$W"
  },
  {
   "id": "ch23_02EAE",
@@ -2469,7 +2469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「お友だちを・・・$R　お友だちを・・・たすけなきゃ！」$W",
-  "en": ""
+  "en": "Girl: \"My friends...$W$RI have to save my friends!\"$W"
  },
  {
   "id": "ch23_0301D",
@@ -2482,7 +2482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「へっへっへ」$W",
-  "en": ""
+  "en": "Boy: \"Heh heh heh.\"$W"
  },
  {
   "id": "ch23_03032",
@@ -2495,7 +2495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふはは、　そのとおりさ。$W$R　メンテナンスがかりとしてもぐりこみ・・・$W$P「オマエらのロボに$R　さいみんチップをしかけることが、$R　オレのしごとだったのさ。$W$P「何日もかけて、　ほぼぜんいんのロボに$R　チップをしかけることができたぜ。$W$P「まぁ、　タクマをはじめとして、$R　人にメンテナンスを$R　まかせないヤツもいて、$W$P「ソイツらはあきらめるしかなかったがな」$W",
-  "en": ""
+  "en": "Boy: \"Bwahaha, that's right!$W$RI snuck in as a maintenance$Rman...$W$P\"My job was to plant Hypno$RChips in all your Robos!$W$P\"It took days, but I got a chip into$Rjust about everybody's Robo.$W$P\"Of course, Takuma and a few$Rothers never let anybody else do$Rtheir maintenance.$W$P\"I had to give up on them.\"$W"
  },
  {
   "id": "ch23_031BB",
@@ -2508,7 +2508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「自律機動型ロボと戦いますか？」$W$D",
-  "en": ""
+  "en": "\"Fight the automated Robo?\"$W$D"
  },
  {
   "id": "ch23_031F5",
@@ -2521,7 +2521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「いっしょに門番をしていた$R　あいぼうがフラフラと$R　どこかへ行ってしまった！$W$P「何かさわがしいことになってるようだ！$R　$A00、　たのむ！$R　オマエも見に行ってくれ！」$W",
-  "en": ""
+  "en": "Boy: \"My partner was guarding$Rthe gate with me, but he just$Rstaggered off somewhere!$W$P\"Something big is going on!$RPlease, $A00! Go and see$Rwhat it is!\"$W"
  },
  {
   "id": "ch23_03304",
@@ -2534,7 +2534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch23_0334D",
@@ -2547,7 +2547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch23_0339E",
@@ -2560,7 +2560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch23_033D9",
@@ -2573,7 +2573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch23_0349A",
@@ -2586,7 +2586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１７ｂ］「狂気のうたげＢ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v17b] \"Banquet of$RMadness B\"$RWant to hear it?$D"
  },
  {
   "id": "ch23_034CD",
@@ -2690,7 +2690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "トラジ「$S09・・・$S99」$W",
-  "en": ""
+  "en": "Toraji: \"$S09...$S99\"$W"
  },
  {
   "id": "ch23_03671",
@@ -2716,7 +2716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「オマエとこんなかたちで$R　また戦うことになるとはな・・・。$W$P「違法パーツを使うのはオレもはじめてだ。$R　ワクワクするぜ、　ふふふ。$W$R$F01　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"So this is how we end$Rup fighting again...$W$P\"It's my first time using$RIllegal Parts too. I can$Rhardly wait. Heh heh.$W$P$F01\"Well? Are you ready?\"$W"
  },
  {
   "id": "ch23_03763",
@@ -2729,7 +2729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ「じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F01Tsurugi: \"Are you ready?\"$W"
  },
  {
   "id": "ch23_03786",
@@ -2872,7 +2872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「自律機動型ロボと戦いますか？」$W",
-  "en": ""
+  "en": "\"Will you battle the$Rautonomous Robo?\"$W"
  },
  {
   "id": "ch23_03A2B",
@@ -2911,7 +2911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch23_03B0E",

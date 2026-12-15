@@ -148,7 +148,7 @@
     "ptr_site": "0x118818",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}強さのバランスがよい{col:N}{br} のでどんな相手とでも{br} うまく戦うことが{br} できる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Well-balanced{br}stats{col:N} hold up{br}against any{br}opponent"
    },
    {
     "field": "flight",
@@ -158,7 +158,7 @@
     "ptr_site": "0x11881C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -168,7 +168,7 @@
     "ptr_site": "0x118820",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -178,7 +178,7 @@
     "ptr_site": "0x118824",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -291,7 +291,7 @@
     "ptr_site": "0x11883C",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}強さのバランスがよい{col:N}{br} のでどんな相手とでも{br} うまく戦うことが{br} できる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Well-balanced{br}stats{col:N} hold up{br}against any{br}opponent"
    },
    {
     "field": "flight",
@@ -301,7 +301,7 @@
     "ptr_site": "0x118840",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -311,7 +311,7 @@
     "ptr_site": "0x118844",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -321,7 +321,7 @@
     "ptr_site": "0x118848",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -399,7 +399,7 @@
     "ptr_site": "0x118860",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}強さのバランスがよい{col:N}{br} のでどんな相手とでも{br} うまく戦うことが{br} できる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Well-balanced{br}stats{col:N} hold up{br}against any{br}opponent"
    },
    {
     "field": "flight",
@@ -409,7 +409,7 @@
     "ptr_site": "0x118864",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -419,7 +419,7 @@
     "ptr_site": "0x118868",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -429,7 +429,7 @@
     "ptr_site": "0x11886C",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -557,7 +557,7 @@
     "ptr_site": "0x118884",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}強さのバランスがよい{col:N}{br} のでどんな相手とでも{br} うまく戦うことが{br} できる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Well-balanced{br}stats{col:N} hold up{br}against any{br}opponent"
    },
    {
     "field": "flight",
@@ -567,7 +567,7 @@
     "ptr_site": "0x118888",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -577,7 +577,7 @@
     "ptr_site": "0x11888C",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -587,7 +587,7 @@
     "ptr_site": "0x118890",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -675,7 +675,7 @@
     "ptr_site": "0x1188A8",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}強さのバランスがよい{col:N}{br} のでどんな相手とでも{br} うまく戦うことが{br} できる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Well-balanced{br}stats{col:N} hold up{br}against any{br}opponent"
    },
    {
     "field": "flight",
@@ -685,7 +685,7 @@
     "ptr_site": "0x1188AC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -695,7 +695,7 @@
     "ptr_site": "0x1188B0",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -705,7 +705,7 @@
     "ptr_site": "0x1188B4",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -868,7 +868,7 @@
     "ptr_site": "0x1188CC",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}ジャンプ中の{br} 小回りがきく{col:N}{br}・{col:L}武器の攻撃力が低い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air,{br}with {col:M}tight turns{br}mid-jump{col:N}{br}- {col:L}Low weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -878,7 +878,7 @@
     "ptr_site": "0x1188D0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -888,7 +888,7 @@
     "ptr_site": "0x1188D4",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -898,7 +898,7 @@
     "ptr_site": "0x1188D8",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -1026,7 +1026,7 @@
     "ptr_site": "0x1188F0",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}ジャンプ中の{br} 小回りがきく{col:N}{br}・{col:L}武器の攻撃力が低い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air,{br}with {col:M}tight turns{br}mid-jump{col:N}{br}- {col:L}Low weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -1036,7 +1036,7 @@
     "ptr_site": "0x1188F4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1046,7 +1046,7 @@
     "ptr_site": "0x1188F8",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -1056,7 +1056,7 @@
     "ptr_site": "0x1188FC",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -1199,7 +1199,7 @@
     "ptr_site": "0x118914",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}ジャンプ中の{br} 小回りがきく{col:N}{br}・{col:L}武器の攻撃力が低い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air,{br}with {col:M}tight turns{br}mid-jump{col:N}{br}- {col:L}Low weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -1209,7 +1209,7 @@
     "ptr_site": "0x118918",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1219,7 +1219,7 @@
     "ptr_site": "0x11891C",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -1229,7 +1229,7 @@
     "ptr_site": "0x118920",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -1362,7 +1362,7 @@
     "ptr_site": "0x118938",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}ジャンプ中の{br} 小回りがきく{col:N}{br}・{col:L}武器の攻撃力が低い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air,{br}with {col:M}tight turns{br}mid-jump{col:N}{br}- {col:L}Low weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -1372,7 +1372,7 @@
     "ptr_site": "0x11893C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1382,7 +1382,7 @@
     "ptr_site": "0x118940",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -1392,7 +1392,7 @@
     "ptr_site": "0x118944",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -1540,7 +1540,7 @@
     "ptr_site": "0x11895C",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}ジャンプ中の{br} 小回りがきく{col:N}{br}・{col:L}武器の攻撃力が低い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air,{br}with {col:M}tight turns{br}mid-jump{col:N}{br}- {col:L}Low weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -1550,7 +1550,7 @@
     "ptr_site": "0x118960",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1560,7 +1560,7 @@
     "ptr_site": "0x118964",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -1570,7 +1570,7 @@
     "ptr_site": "0x118968",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -1693,7 +1693,7 @@
     "ptr_site": "0x118980",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}下にむかって空中{br} ダッシュ{col:N}するので{br} 空中からすばやく相手{br} の目の前に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Air dashes angle{br}down{col:N}, so it can drop{br}in front of foes fast"
    },
    {
     "field": "flight",
@@ -1703,7 +1703,7 @@
     "ptr_site": "0x118984",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1713,7 +1713,7 @@
     "ptr_site": "0x118988",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -1723,7 +1723,7 @@
     "ptr_site": "0x11898C",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -1846,7 +1846,7 @@
     "ptr_site": "0x1189A4",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}下にむかって空中{br} ダッシュ{col:N}するので{br} 空中からすばやく相手{br} の目の前に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Air dashes angle{br}down{col:N}, so it can drop{br}in front of foes fast"
    },
    {
     "field": "flight",
@@ -1856,7 +1856,7 @@
     "ptr_site": "0x1189A8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -1866,7 +1866,7 @@
     "ptr_site": "0x1189AC",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -1876,7 +1876,7 @@
     "ptr_site": "0x1189B0",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -1989,7 +1989,7 @@
     "ptr_site": "0x1189C8",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}下にむかって空中{br} ダッシュ{col:N}するので{br} 空中からすばやく相手{br} の目の前に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Air dashes angle{br}down{col:N}, so it can drop{br}in front of foes fast"
    },
    {
     "field": "flight",
@@ -1999,7 +1999,7 @@
     "ptr_site": "0x1189CC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2009,7 +2009,7 @@
     "ptr_site": "0x1189D0",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -2019,7 +2019,7 @@
     "ptr_site": "0x1189D4",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -2152,7 +2152,7 @@
     "ptr_site": "0x1189EC",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}下にむかって空中{br} ダッシュ{col:N}するので{br} 空中からすばやく相手{br} の目の前に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Air dashes angle{br}down{col:N}, so it can drop{br}in front of foes fast"
    },
    {
     "field": "flight",
@@ -2162,7 +2162,7 @@
     "ptr_site": "0x1189F0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2172,7 +2172,7 @@
     "ptr_site": "0x1189F4",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -2182,7 +2182,7 @@
     "ptr_site": "0x1189F8",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -2270,7 +2270,7 @@
     "ptr_site": "0x118A10",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}下にむかって空中{br} ダッシュ{col:N}するので{br} 空中からすばやく相手{br} の目の前に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Air dashes angle{br}down{col:N}, so it can drop{br}in front of foes fast"
    },
    {
     "field": "flight",
@@ -2280,7 +2280,7 @@
     "ptr_site": "0x118A14",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2290,7 +2290,7 @@
     "ptr_site": "0x118A18",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -2300,7 +2300,7 @@
     "ptr_site": "0x118A1C",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -2423,7 +2423,7 @@
     "ptr_site": "0x118A34",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力が高くダウン{br} しにくい{col:N}ので、攻撃に{br} 対して反撃をしやすい{br}・{col:M}武器の攻撃力が高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}High defense, hard{br}to knock down{col:N}: great{br}for striking back{br}- {col:M}High weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -2433,7 +2433,7 @@
     "ptr_site": "0x118A38",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2443,7 +2443,7 @@
     "ptr_site": "0x118A3C",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -2453,7 +2453,7 @@
     "ptr_site": "0x118A40",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -2566,7 +2566,7 @@
     "ptr_site": "0x118A58",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力が高くダウン{br} しにくい{col:N}ので、攻撃に{br} 対して反撃をしやすい{br}・{col:M}武器の攻撃力が高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}High defense, hard{br}to knock down{col:N}: great{br}for striking back{br}- {col:M}High weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -2576,7 +2576,7 @@
     "ptr_site": "0x118A5C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2586,7 +2586,7 @@
     "ptr_site": "0x118A60",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -2596,7 +2596,7 @@
     "ptr_site": "0x118A64",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -2734,7 +2734,7 @@
     "ptr_site": "0x118A7C",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力が高くダウン{br} しにくい{col:N}ので、攻撃に{br} 対して反撃をしやすい{br}・{col:M}武器の攻撃力が高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}High defense, hard{br}to knock down{col:N}: great{br}for striking back{br}- {col:M}High weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -2744,7 +2744,7 @@
     "ptr_site": "0x118A80",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2754,7 +2754,7 @@
     "ptr_site": "0x118A84",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -2764,7 +2764,7 @@
     "ptr_site": "0x118A88",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -2872,7 +2872,7 @@
     "ptr_site": "0x118AA0",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力が高くダウン{br} しにくい{col:N}ので、攻撃に{br} 対して反撃をしやすい{br}・{col:M}武器の攻撃力が高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}High defense, hard{br}to knock down{col:N}: great{br}for striking back{br}- {col:M}High weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -2882,7 +2882,7 @@
     "ptr_site": "0x118AA4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -2892,7 +2892,7 @@
     "ptr_site": "0x118AA8",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -2902,7 +2902,7 @@
     "ptr_site": "0x118AAC",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -3020,7 +3020,7 @@
     "ptr_site": "0x118AC4",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力が高くダウン{br} しにくい{col:N}ので、攻撃に{br} 対して反撃をしやすい{br}・{col:M}武器の攻撃力が高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}High defense, hard{br}to knock down{col:N}: great{br}for striking back{br}- {col:M}High weapon{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -3030,7 +3030,7 @@
     "ptr_site": "0x118AC8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3040,7 +3040,7 @@
     "ptr_site": "0x118ACC",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -3050,7 +3050,7 @@
     "ptr_site": "0x118AD0",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -3183,7 +3183,7 @@
     "ptr_site": "0x118AE8",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 速い{col:N}ので、小さく{br} 動きながらすばやく{br} 相手に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- {col:M}Short, fast air{br}dashes{col:N} close in on{br}foes with small,{br}quick moves"
    },
    {
     "field": "flight",
@@ -3193,7 +3193,7 @@
     "ptr_site": "0x118AEC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3203,7 +3203,7 @@
     "ptr_site": "0x118AF0",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -3213,7 +3213,7 @@
     "ptr_site": "0x118AF4",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -3331,7 +3331,7 @@
     "ptr_site": "0x118B0C",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 速い{col:N}ので、小さく{br} 動きながらすばやく{br} 相手に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- {col:M}Short, fast air{br}dashes{col:N} close in on{br}foes with small,{br}quick moves"
    },
    {
     "field": "flight",
@@ -3341,7 +3341,7 @@
     "ptr_site": "0x118B10",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3351,7 +3351,7 @@
     "ptr_site": "0x118B14",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -3361,7 +3361,7 @@
     "ptr_site": "0x118B18",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -3514,7 +3514,7 @@
     "ptr_site": "0x118B30",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 速い{col:N}ので、小さく{br} 動きながらすばやく{br} 相手に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- {col:M}Short, fast air{br}dashes{col:N} close in on{br}foes with small,{br}quick moves"
    },
    {
     "field": "flight",
@@ -3524,7 +3524,7 @@
     "ptr_site": "0x118B34",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3534,7 +3534,7 @@
     "ptr_site": "0x118B38",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -3544,7 +3544,7 @@
     "ptr_site": "0x118B3C",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -3662,7 +3662,7 @@
     "ptr_site": "0x118B54",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 速い{col:N}ので、小さく{br} 動きながらすばやく{br} 相手に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- {col:M}Short, fast air{br}dashes{col:N} close in on{br}foes with small,{br}quick moves"
    },
    {
     "field": "flight",
@@ -3672,7 +3672,7 @@
     "ptr_site": "0x118B58",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3682,7 +3682,7 @@
     "ptr_site": "0x118B5C",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -3692,7 +3692,7 @@
     "ptr_site": "0x118B60",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -3805,7 +3805,7 @@
     "ptr_site": "0x118B78",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 速い{col:N}ので、小さく{br} 動きながらすばやく{br} 相手に近づける",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- {col:M}Short, fast air{br}dashes{col:N} close in on{br}foes with small,{br}quick moves"
    },
    {
     "field": "flight",
@@ -3815,7 +3815,7 @@
     "ptr_site": "0x118B7C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3825,7 +3825,7 @@
     "ptr_site": "0x118B80",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -3835,7 +3835,7 @@
     "ptr_site": "0x118B84",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -3968,7 +3968,7 @@
     "ptr_site": "0x118B9C",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ４回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 下にむかう{col:N}ので小さく{br} 動きながら着地できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air dashes{col:N}{br}- {col:M}Short, downward{br}air dashes{col:N} let it{br}weave as it lands{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "flight",
@@ -3978,7 +3978,7 @@
     "ptr_site": "0x118BA0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -3988,7 +3988,7 @@
     "ptr_site": "0x118BA4",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -3998,7 +3998,7 @@
     "ptr_site": "0x118BA8",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -4106,7 +4106,7 @@
     "ptr_site": "0x118BC0",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ４回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 下にむかう{col:N}ので小さく{br} 動きながら着地できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air dashes{col:N}{br}- {col:M}Short, downward{br}air dashes{col:N} let it{br}weave as it lands{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "flight",
@@ -4116,7 +4116,7 @@
     "ptr_site": "0x118BC4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4126,7 +4126,7 @@
     "ptr_site": "0x118BC8",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -4136,7 +4136,7 @@
     "ptr_site": "0x118BCC",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -4259,7 +4259,7 @@
     "ptr_site": "0x118BE4",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ４回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 下にむかう{col:N}ので小さく{br} 動きながら着地できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air dashes{col:N}{br}- {col:M}Short, downward{br}air dashes{col:N} let it{br}weave as it lands{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "flight",
@@ -4269,7 +4269,7 @@
     "ptr_site": "0x118BE8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4279,7 +4279,7 @@
     "ptr_site": "0x118BEC",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -4289,7 +4289,7 @@
     "ptr_site": "0x118BF0",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -4432,7 +4432,7 @@
     "ptr_site": "0x118C08",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ４回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 下にむかう{col:N}ので小さく{br} 動きながら着地できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air dashes{col:N}{br}- {col:M}Short, downward{br}air dashes{col:N} let it{br}weave as it lands{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "flight",
@@ -4442,7 +4442,7 @@
     "ptr_site": "0x118C0C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4452,7 +4452,7 @@
     "ptr_site": "0x118C10",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -4462,7 +4462,7 @@
     "ptr_site": "0x118C14",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -4580,7 +4580,7 @@
     "ptr_site": "0x118C2C",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ４回{col:N}までできる{br}・{col:M}空中ダッシュは短く{br} 下にむかう{col:N}ので小さく{br} 動きながら着地できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air dashes{col:N}{br}- {col:M}Short, downward{br}air dashes{col:N} let it{br}weave as it lands{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "flight",
@@ -4590,7 +4590,7 @@
     "ptr_site": "0x118C30",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4600,7 +4600,7 @@
     "ptr_site": "0x118C34",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -4610,7 +4610,7 @@
     "ptr_site": "0x118C38",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -4738,7 +4738,7 @@
     "ptr_site": "0x118C50",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・地上での移動は、{br} {col:L}走りはじめがおそい{col:N}が{br} {col:M}どのロボよりも速く{br} 動く{col:N}ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- On the ground, it's{br}{col:L}slow to start{col:N} but{br}{col:M}faster than any{br}other Robo{col:N}"
    },
    {
     "field": "flight",
@@ -4748,7 +4748,7 @@
     "ptr_site": "0x118C54",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4758,7 +4758,7 @@
     "ptr_site": "0x118C58",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -4768,7 +4768,7 @@
     "ptr_site": "0x118C5C",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -4891,7 +4891,7 @@
     "ptr_site": "0x118C74",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・地上での移動は、{br} {col:L}走りはじめがおそい{col:N}が{br} {col:M}どのロボよりも速く{br} 動く{col:N}ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- On the ground, it's{br}{col:L}slow to start{col:N} but{br}{col:M}faster than any{br}other Robo{col:N}"
    },
    {
     "field": "flight",
@@ -4901,7 +4901,7 @@
     "ptr_site": "0x118C78",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -4911,7 +4911,7 @@
     "ptr_site": "0x118C7C",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -4921,7 +4921,7 @@
     "ptr_site": "0x118C80",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -5064,7 +5064,7 @@
     "ptr_site": "0x118C98",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・地上での移動は、{br} {col:L}走りはじめがおそい{col:N}が{br} {col:M}どのロボよりも速く{br} 動く{col:N}ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- On the ground, it's{br}{col:L}slow to start{col:N} but{br}{col:M}faster than any{br}other Robo{col:N}"
    },
    {
     "field": "flight",
@@ -5074,7 +5074,7 @@
     "ptr_site": "0x118C9C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5084,7 +5084,7 @@
     "ptr_site": "0x118CA0",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -5094,7 +5094,7 @@
     "ptr_site": "0x118CA4",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -5212,7 +5212,7 @@
     "ptr_site": "0x118CBC",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・地上での移動は、{br} {col:L}走りはじめがおそい{col:N}が{br} {col:M}どのロボよりも速く{br} 動く{col:N}ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- On the ground, it's{br}{col:L}slow to start{col:N} but{br}{col:M}faster than any{br}other Robo{col:N}"
    },
    {
     "field": "flight",
@@ -5222,7 +5222,7 @@
     "ptr_site": "0x118CC0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5232,7 +5232,7 @@
     "ptr_site": "0x118CC4",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -5242,7 +5242,7 @@
     "ptr_site": "0x118CC8",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -5370,7 +5370,7 @@
     "ptr_site": "0x118CE0",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・地上での移動は、{br} {col:L}走りはじめがおそい{col:N}が{br} {col:M}どのロボよりも速く{br} 動く{col:N}ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- On the ground, it's{br}{col:L}slow to start{col:N} but{br}{col:M}faster than any{br}other Robo{col:N}"
    },
    {
     "field": "flight",
@@ -5380,7 +5380,7 @@
     "ptr_site": "0x118CE4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5390,7 +5390,7 @@
     "ptr_site": "0x118CE8",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -5400,7 +5400,7 @@
     "ptr_site": "0x118CEC",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -5523,7 +5523,7 @@
     "ptr_site": "0x118D04",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が３回{col:N}までできる{br}・{col:M}地上での移動が速く{br} 小回りもきく{col:N}ので{br} 相手の攻撃を{br} かわしやすい",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air jumps{col:N}{br}- {col:M}Fast and nimble on{br}the ground{col:N}, so it{br}dodges attacks{br}easily"
    },
    {
     "field": "flight",
@@ -5533,7 +5533,7 @@
     "ptr_site": "0x118D08",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5543,7 +5543,7 @@
     "ptr_site": "0x118D0C",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -5553,7 +5553,7 @@
     "ptr_site": "0x118D10",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -5681,7 +5681,7 @@
     "ptr_site": "0x118D28",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が３回{col:N}までできる{br}・{col:M}地上での移動が速く{br} 小回りもきく{col:N}ので{br} 相手の攻撃を{br} かわしやすい",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air jumps{col:N}{br}- {col:M}Fast and nimble on{br}the ground{col:N}, so it{br}dodges attacks{br}easily"
    },
    {
     "field": "flight",
@@ -5691,7 +5691,7 @@
     "ptr_site": "0x118D2C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5701,7 +5701,7 @@
     "ptr_site": "0x118D30",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -5711,7 +5711,7 @@
     "ptr_site": "0x118D34",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -5834,7 +5834,7 @@
     "ptr_site": "0x118D4C",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が３回{col:N}までできる{br}・{col:M}地上での移動が速く{br} 小回りもきく{col:N}ので{br} 相手の攻撃を{br} かわしやすい",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air jumps{col:N}{br}- {col:M}Fast and nimble on{br}the ground{col:N}, so it{br}dodges attacks{br}easily"
    },
    {
     "field": "flight",
@@ -5844,7 +5844,7 @@
     "ptr_site": "0x118D50",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5854,7 +5854,7 @@
     "ptr_site": "0x118D54",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -5864,7 +5864,7 @@
     "ptr_site": "0x118D58",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -5977,7 +5977,7 @@
     "ptr_site": "0x118D70",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が３回{col:N}までできる{br}・{col:M}地上での移動が速く{br} 小回りもきく{col:N}ので{br} 相手の攻撃を{br} かわしやすい",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air jumps{col:N}{br}- {col:M}Fast and nimble on{br}the ground{col:N}, so it{br}dodges attacks{br}easily"
    },
    {
     "field": "flight",
@@ -5987,7 +5987,7 @@
     "ptr_site": "0x118D74",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -5997,7 +5997,7 @@
     "ptr_site": "0x118D78",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -6007,7 +6007,7 @@
     "ptr_site": "0x118D7C",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -6145,7 +6145,7 @@
     "ptr_site": "0x118D94",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が３回{col:N}までできる{br}・{col:M}地上での移動が速く{br} 小回りもきく{col:N}ので{br} 相手の攻撃を{br} かわしやすい",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air jumps{col:N}{br}- {col:M}Fast and nimble on{br}the ground{col:N}, so it{br}dodges attacks{br}easily"
    },
    {
     "field": "flight",
@@ -6155,7 +6155,7 @@
     "ptr_site": "0x118D98",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6165,7 +6165,7 @@
     "ptr_site": "0x118D9C",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -6175,7 +6175,7 @@
     "ptr_site": "0x118DA0",
     "slot_cap": 20,
     "jp": "対空タイプ",
-    "en": ""
+    "en": "Anti-Air Type"
    }
   ]
  },
@@ -6186,7 +6186,7 @@
   "sync_group": "parts",
   "illegal_prefix": false,
   "jp": "武龍斎",
-  "en": "Buryusai",
+  "en": "Oolongsai",
   "sync_sites": [
    {
     "rom_off": "0x3FD850",
@@ -6293,7 +6293,7 @@
     "ptr_site": "0x118DB8",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ６回{col:N}までできる{br}・{col:M}空中ダッシュは長く{br} 上にむかう{col:N}ので、{br} 長い間空中にいる{br} ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 6 air dashes{col:N}{br}- {col:M}Long, upward air{br}dashes{col:N} keep it in the{br}air a long time"
    },
    {
     "field": "flight",
@@ -6303,7 +6303,7 @@
     "ptr_site": "0x118DBC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6313,7 +6313,7 @@
     "ptr_site": "0x118DC0",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -6323,7 +6323,7 @@
     "ptr_site": "0x118DC4",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -6436,7 +6436,7 @@
     "ptr_site": "0x118DDC",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ６回{col:N}までできる{br}・{col:M}空中ダッシュは長く{br} 上にむかう{col:N}ので、{br} 長い間空中にいる{br} ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 6 air dashes{col:N}{br}- {col:M}Long, upward air{br}dashes{col:N} keep it in the{br}air a long time"
    },
    {
     "field": "flight",
@@ -6446,7 +6446,7 @@
     "ptr_site": "0x118DE0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6456,7 +6456,7 @@
     "ptr_site": "0x118DE4",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -6466,7 +6466,7 @@
     "ptr_site": "0x118DE8",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -6589,7 +6589,7 @@
     "ptr_site": "0x118E00",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ６回{col:N}までできる{br}・{col:M}空中ダッシュは長く{br} 上にむかう{col:N}ので、{br} 長い間空中にいる{br} ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 6 air dashes{col:N}{br}- {col:M}Long, upward air{br}dashes{col:N} keep it in the{br}air a long time"
    },
    {
     "field": "flight",
@@ -6599,7 +6599,7 @@
     "ptr_site": "0x118E04",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6609,7 +6609,7 @@
     "ptr_site": "0x118E08",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -6619,7 +6619,7 @@
     "ptr_site": "0x118E0C",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -6722,7 +6722,7 @@
     "ptr_site": "0x118E24",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ６回{col:N}までできる{br}・{col:M}空中ダッシュは長く{br} 上にむかう{col:N}ので、{br} 長い間空中にいる{br} ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 6 air dashes{col:N}{br}- {col:M}Long, upward air{br}dashes{col:N} keep it in the{br}air a long time"
    },
    {
     "field": "flight",
@@ -6732,7 +6732,7 @@
     "ptr_site": "0x118E28",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6742,7 +6742,7 @@
     "ptr_site": "0x118E2C",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -6752,7 +6752,7 @@
     "ptr_site": "0x118E30",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -6870,7 +6870,7 @@
     "ptr_site": "0x118E48",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ６回{col:N}までできる{br}・{col:M}空中ダッシュは長く{br} 上にむかう{col:N}ので、{br} 長い間空中にいる{br} ことができる",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 6 air dashes{col:N}{br}- {col:M}Long, upward air{br}dashes{col:N} keep it in the{br}air a long time"
    },
    {
     "field": "flight",
@@ -6880,7 +6880,7 @@
     "ptr_site": "0x118E4C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -6890,7 +6890,7 @@
     "ptr_site": "0x118E50",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -6900,7 +6900,7 @@
     "ptr_site": "0x118E54",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -7033,7 +7033,7 @@
     "ptr_site": "0x118E6C",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで{br} 遠くまで移動{col:N}できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}"
    },
    {
     "field": "flight",
@@ -7043,7 +7043,7 @@
     "ptr_site": "0x118E70",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -7053,7 +7053,7 @@
     "ptr_site": "0x118E74",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -7063,7 +7063,7 @@
     "ptr_site": "0x118E78",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -7211,7 +7211,7 @@
     "ptr_site": "0x118E90",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで{br} 遠くまで移動{col:N}できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}"
    },
    {
     "field": "flight",
@@ -7221,7 +7221,7 @@
     "ptr_site": "0x118E94",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -7231,7 +7231,7 @@
     "ptr_site": "0x118E98",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -7241,7 +7241,7 @@
     "ptr_site": "0x118E9C",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -7379,7 +7379,7 @@
     "ptr_site": "0x118EB4",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで{br} 遠くまで移動{col:N}できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}"
    },
    {
     "field": "flight",
@@ -7389,7 +7389,7 @@
     "ptr_site": "0x118EB8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -7399,7 +7399,7 @@
     "ptr_site": "0x118EBC",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -7409,7 +7409,7 @@
     "ptr_site": "0x118EC0",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -7527,7 +7527,7 @@
     "ptr_site": "0x118ED8",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで{br} 遠くまで移動{col:N}できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}"
    },
    {
     "field": "flight",
@@ -7537,7 +7537,7 @@
     "ptr_site": "0x118EDC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -7547,7 +7547,7 @@
     "ptr_site": "0x118EE0",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -7557,7 +7557,7 @@
     "ptr_site": "0x118EE4",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -7695,7 +7695,7 @@
     "ptr_site": "0x118EFC",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が２回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで{br} 遠くまで移動{col:N}できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}"
    },
    {
     "field": "flight",
@@ -7705,7 +7705,7 @@
     "ptr_site": "0x118F00",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -7715,7 +7715,7 @@
     "ptr_site": "0x118F04",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -7725,7 +7725,7 @@
     "ptr_site": "0x118F08",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -7843,7 +7843,7 @@
     "ptr_site": "0x118F20",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
    {
     "field": "range_or_compat1",
@@ -7853,7 +7853,7 @@
     "ptr_site": "0x118F28",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -7863,7 +7863,7 @@
     "ptr_site": "0x118F2C",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -7951,7 +7951,7 @@
     "ptr_site": "0x118F44",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
    {
     "field": "range_or_compat1",
@@ -7961,7 +7961,7 @@
     "ptr_site": "0x118F4C",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -7971,7 +7971,7 @@
     "ptr_site": "0x118F50",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -8094,7 +8094,7 @@
     "ptr_site": "0x118F68",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
    {
     "field": "range_or_compat1",
@@ -8104,7 +8104,7 @@
     "ptr_site": "0x118F70",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -8114,7 +8114,7 @@
     "ptr_site": "0x118F74",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -8242,7 +8242,7 @@
     "ptr_site": "0x118F8C",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
    {
     "field": "range_or_compat1",
@@ -8252,7 +8252,7 @@
     "ptr_site": "0x118F94",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -8262,7 +8262,7 @@
     "ptr_site": "0x118F98",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -8370,7 +8370,7 @@
     "ptr_site": "0x118FB0",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ３回{col:N}までできる{br}・空中ダッシュは、姿を{br} 消し、相手のガンに{br} 当たらなくなる{col:M}ステルス{br} 機能{col:N}がついている",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 3 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}: it vanishes{br}and enemy Guns{br}can't hit it"
    },
    {
     "field": "range_or_compat1",
@@ -8380,7 +8380,7 @@
     "ptr_site": "0x118FB8",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -8390,7 +8390,7 @@
     "ptr_site": "0x118FBC",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -8513,7 +8513,7 @@
     "ptr_site": "0x118FD4",
     "slot_cap": 152,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -8523,7 +8523,7 @@
     "ptr_site": "0x118FDC",
     "slot_cap": 20,
     "jp": "ジャンパースタイル",
-    "en": ""
+    "en": "Jumper Style"
    },
    {
     "field": "compat2",
@@ -8533,7 +8533,7 @@
     "ptr_site": "0x118FE0",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -8641,7 +8641,7 @@
     "ptr_site": "0x118FF8",
     "slot_cap": 152,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -8651,7 +8651,7 @@
     "ptr_site": "0x119000",
     "slot_cap": 16,
     "jp": "パワースタイル",
-    "en": ""
+    "en": "Power Style"
    },
    {
     "field": "compat2",
@@ -8661,7 +8661,7 @@
     "ptr_site": "0x119004",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -8759,7 +8759,7 @@
     "ptr_site": "0x11901C",
     "slot_cap": 152,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -8769,7 +8769,7 @@
     "ptr_site": "0x119024",
     "slot_cap": 20,
     "jp": "ノーマルスタイル",
-    "en": ""
+    "en": "Normal Style"
    },
    {
     "field": "compat2",
@@ -8779,7 +8779,7 @@
     "ptr_site": "0x119028",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -8902,7 +8902,7 @@
     "ptr_site": "0x119040",
     "slot_cap": 152,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -8912,7 +8912,7 @@
     "ptr_site": "0x119048",
     "slot_cap": 20,
     "jp": "スピードスタイル",
-    "en": ""
+    "en": "Speed Style"
    },
    {
     "field": "compat2",
@@ -8922,7 +8922,7 @@
     "ptr_site": "0x11904C",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -9035,7 +9035,7 @@
     "ptr_site": "0x119064",
     "slot_cap": 152,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}空中ダッシュは長く{br} 下にむかって{col:N}いき{col:M}ステ{br} ルス機能{col:N}もついている{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Long, downward{br}air dash{col:N} with {col:M}Stealth{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -9045,7 +9045,7 @@
     "ptr_site": "0x11906C",
     "slot_cap": 20,
     "jp": "アーマースタイル",
-    "en": ""
+    "en": "Armor Style"
    },
    {
     "field": "compat2",
@@ -9055,7 +9055,7 @@
     "ptr_site": "0x119070",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -9148,7 +9148,7 @@
     "ptr_site": "0x119088",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:L}全ての能力が低い{col:N}{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:L}Low in every stat{col:N}{br}- Sure of your skills?{br}Try fighting with this!"
    },
    {
     "field": "compat2",
@@ -9158,7 +9158,7 @@
     "ptr_site": "0x119094",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -9256,7 +9256,7 @@
     "ptr_site": "0x1190AC",
     "slot_cap": 156,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ５回{col:N}までできる{br}・空中ダッシュは{col:M}ステ{br} ルス機能{col:N}がついている{br}・{col:M}アタックは連続{col:N}して{br} 使え、{col:M}無敵時間も長い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 5 air dashes{col:N}{br}- Air dashes have{br}{col:M}Stealth{col:N}{br}- {col:M}Attacks can chain{col:N}{br}and have {col:M}long{br}invincibility{col:N}"
    },
    {
     "field": "compat2",
@@ -9266,7 +9266,7 @@
     "ptr_site": "0x1190B8",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -9359,7 +9359,7 @@
     "ptr_site": "0x1190D0",
     "slot_cap": 148,
     "jp": "{col:N}・{col:M}空中で多段ジャンプ{br} が４回{col:N}までできる{br}・空中能力が高く、{br} {col:M}１回のジャンプで遠く{br} まで移動{col:N}できる{br}・{col:M}ジャンプは速く高い{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 4 air jumps{col:N}{br}- Skilled in the air:{br}{col:M}travels far in a{br}single jump{col:N}{br}- {col:M}Fast, high jumps{col:N}"
    },
    {
     "field": "compat2",
@@ -9369,7 +9369,7 @@
     "ptr_site": "0x1190DC",
     "slot_cap": 20,
     "jp": "移動タイプ",
-    "en": ""
+    "en": "Movement Type"
    }
   ]
  },
@@ -9487,7 +9487,7 @@
     "ptr_site": "0x1190F4",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} ２回{col:N}までできる{br}・{col:M}地上でも空中でも{br} すばやく動く{col:N}ことが{br} できる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Up to 2 air dashes{col:N}{br}- {col:M}Moves quickly both{br}on the ground and in{br}the air{col:N}"
    },
    {
     "field": "compat2",
@@ -9497,7 +9497,7 @@
     "ptr_site": "0x119100",
     "slot_cap": 20,
     "jp": "攻撃タイプ",
-    "en": ""
+    "en": "Assault Type"
    }
   ]
  },
@@ -9595,7 +9595,7 @@
     "ptr_site": "0x119118",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中でダッシュが{br} １回{col:N}だけできる{br}・{col:M}防御力がものすごく{br} 高く{col:N}、どんな攻撃でも{br} 少ししかダメージを{br} うけない",
-    "en": ""
+    "en": "{col:N}- {col:M}Only 1 air dash{col:N}{br}- {col:M}Incredibly high{br}defense{col:N}: takes only{br}light damage from{br}any attack"
    },
    {
     "field": "compat2",
@@ -9605,7 +9605,7 @@
     "ptr_site": "0x119124",
     "slot_cap": 20,
     "jp": "回避タイプ",
-    "en": ""
+    "en": "Evasion Type"
    }
   ]
  },
@@ -9770,7 +9770,7 @@
     "ptr_site": "0x117174",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}３発の弾がまっすぐ{col:N}{br} にとぶ{br}・{col:M}練習用のガン{col:N}で特に{br} 目立った強さはない{br}・基本がわかったら{br} 他のガンを使おう",
-    "en": ""
+    "en": "{col:N}- {col:M}3 shots fly straight{col:N}{br}- {col:M}A practice Gun{col:N}{br}with no special{br}strengths{br}- Learn the basics,{br}then try other Guns"
    },
    {
     "field": "flight",
@@ -9780,7 +9780,7 @@
     "ptr_site": "0x117178",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -9790,7 +9790,7 @@
     "ptr_site": "0x11717C",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -9973,7 +9973,7 @@
     "ptr_site": "0x117198",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}３発の弾が３列に{br} ならんでまっすぐ{col:N}にとぶ{br}・{col:L}攻撃力は低い{col:N}が、{br} 遠くなるとホーミング{br} 力が高くなるので相手{br} からはなれて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}3 rows of 3 shots{br}fly straight{col:N}{br}- {col:L}Low power{col:N}, but{br}homing rises with{br}distance: use from{br}afar"
    },
    {
     "field": "flight",
@@ -9983,7 +9983,7 @@
     "ptr_site": "0x11719C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -9993,7 +9993,7 @@
     "ptr_site": "0x1171A0",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -10236,7 +10236,7 @@
     "ptr_site": "0x1171E0",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}たくさんの小さな弾{br} がまっすぐ{col:N}にとぶ{br}・{col:L}遠くなると弾が連続で{br} 当たりづらくなる{col:N}ので{br} 相手からあまり離れ{br} ないように使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Lots of small shots{br}fly straight{col:N}{br}- {col:L}Fewer hits connect{br}from afar{col:N}, so stay{br}fairly close"
    },
    {
     "field": "flight",
@@ -10246,7 +10246,7 @@
     "ptr_site": "0x1171E4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -10256,7 +10256,7 @@
     "ptr_site": "0x1171E8",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -10459,7 +10459,7 @@
     "ptr_site": "0x1171BC",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}前とななめ上に２発{br} ずつの弾{col:N}がとぶ{br}・ななめ上の弾は壁を{br} こえていくので、壁に{br} かくれながら相手を{br} ねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}2 shots fly ahead{br}and 2 diagonally up{col:N}{br}- High shots clear{br}walls: aim from{br}cover"
    },
    {
     "field": "flight",
@@ -10469,7 +10469,7 @@
     "ptr_site": "0x1171C0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -10479,7 +10479,7 @@
     "ptr_site": "0x1171C4",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -10622,7 +10622,7 @@
     "ptr_site": "0x117204",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}スピードが速い１発の{br} 弾がまっすぐ{col:N}にとぶ{br}・弾のスピードが速い{br} ため、遠くからでも{br} 相手をねらっていける{br} ので離れて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}1 very fast shot{br}flies straight{col:N}{br}- Its speed lets you{br}hit distant foes: use{br}from afar"
    },
    {
     "field": "flight",
@@ -10632,7 +10632,7 @@
     "ptr_site": "0x117208",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -10642,7 +10642,7 @@
     "ptr_site": "0x11720C",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -10760,7 +10760,7 @@
     "ptr_site": "0x1173D8",
     "slot_cap": 128,
     "jp": "{col:N}・当たった{col:M}相手を少し{br} 止める電撃{col:N}を撃つ{br}・{col:M}連射{col:N}ができるが、{br} {col:L}射程が短い{col:N}ので{br} できるだけ相手に{br} 近よってねらう",
-    "en": ""
+    "en": "{col:N}- Electric shots{br}{col:M}briefly stun foes{col:N}{br}- {col:M}Rapid fire{col:N}, but{br}{col:L}short range{col:N}: get as{br}close as you can"
    },
    {
     "field": "flight",
@@ -10770,7 +10770,7 @@
     "ptr_site": "0x1173DC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -10780,7 +10780,7 @@
     "ptr_site": "0x1173E0",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -10978,7 +10978,7 @@
     "ptr_site": "0x117300",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}ハチの形をした{br} ホーミング力の高い{br} 弾が５発{col:N}とぶ{br}{col:N}・{col:L}遠くまで弾がとび{br} にくい{col:N}ので相手から{br} あまり離れずに使う",
-    "en": ""
+    "en": "{col:N}- {col:M}5 bee-shaped{br}shots with high{br}homing{col:N}{br}{col:N}- {col:L}Shots don't fly far{col:N},{br}so stay fairly close"
    },
    {
     "field": "flight",
@@ -10988,7 +10988,7 @@
     "ptr_site": "0x117304",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -10998,7 +10998,7 @@
     "ptr_site": "0x117308",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -11211,7 +11211,7 @@
     "ptr_site": "0x11724C",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}大きめの炎の弾が{br} まっすぐに連続{col:N}でとぶ{br}・{col:M}遠くで当てた方が{br} 攻撃力が高い{col:N}ので、{br} 相手から少し{br} 離れて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Big fireballs fly{br}straight in a stream{col:N}{br}- {col:M}Stronger from afar{col:N},{br}so keep some{br}distance"
    },
    {
     "field": "flight",
@@ -11221,7 +11221,7 @@
     "ptr_site": "0x117250",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -11231,7 +11231,7 @@
     "ptr_site": "0x117254",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -11434,7 +11434,7 @@
     "ptr_site": "0x117228",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}ドラゴンの形をした{br} 攻撃力とホーミング力{br} の高い弾{col:N}がとぶ{br}・{col:L}連射があまりできない{col:N}{br} ので、相手から少し{br} 離れて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Dragon-shaped{br}shot with high power{br}and homing{col:N}{br}- {col:L}Slow to refire{col:N}, so{br}keep some distance"
    },
    {
     "field": "flight",
@@ -11444,7 +11444,7 @@
     "ptr_site": "0x11722C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -11454,7 +11454,7 @@
     "ptr_site": "0x117230",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -11607,7 +11607,7 @@
     "ptr_site": "0x117324",
     "slot_cap": 148,
     "jp": "{col:N}・{col:M}大きめの弾がまっすぐ{br} に３発{col:N}とぶ{br}・{col:L}攻撃力は低い{col:N}が{col:M}連射{col:N}{br} ができ、当たった{col:M}相手{br} は動きが止まる{col:N}ので、{br} 少し近づきながら使う",
-    "en": ""
+    "en": "{col:N}- {col:M}3 big shots fly{br}straight{col:N}{br}- {col:L}Low power{col:N}, but{br}{col:M}rapid fire{col:N} that {col:M}stuns{br}foes{col:N}: edge in as you{br}fire"
    },
    {
     "field": "flight",
@@ -11617,7 +11617,7 @@
     "ptr_site": "0x117328",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -11627,7 +11627,7 @@
     "ptr_site": "0x11732C",
     "slot_cap": 24,
     "jp": "近〜中距離",
-    "en": ""
+    "en": "Close to Mid"
    }
   ]
  },
@@ -11710,7 +11710,7 @@
     "ptr_site": "0x117390",
     "slot_cap": 136,
     "jp": "{col:N}・地上では{col:M}左からくの字{br} に曲がる弾{col:N}、空中では{br} {col:M}右からくの字に曲がる{br} 弾{col:N}を{col:M}２発{col:N}撃つ{br}・壁にかくれながら{br} 相手をねらう",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}2{col:N} shots{br}{col:M}hook from the left{col:N}{br}- Air: {col:M}from the right{col:N}{br}- Aim from cover"
    },
    {
     "field": "flight",
@@ -11720,7 +11720,7 @@
     "ptr_site": "0x117394",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -11730,7 +11730,7 @@
     "ptr_site": "0x117398",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -11863,7 +11863,7 @@
     "ptr_site": "0x1173B4",
     "slot_cap": 136,
     "jp": "{col:N}・地上では{col:M}右からくの字{br} に曲がる弾{col:N}、空中では{br} {col:M}左からくの字に曲がる{br} 弾{col:N}を{col:M}２発{col:N}撃つ{br}・壁にかくれながら{br} 相手をねらう",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}2{col:N} shots{br}{col:M}hook from the right{col:N}{br}- Air: {col:M}from the left{col:N}{br}- Aim from cover"
    },
    {
     "field": "flight",
@@ -11873,7 +11873,7 @@
     "ptr_site": "0x1173B8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -11883,7 +11883,7 @@
     "ptr_site": "0x1173BC",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -12056,7 +12056,7 @@
     "ptr_site": "0x117294",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}攻撃力とダウン力の{br} 高い大きめの弾{col:N}を撃つ{br}・{col:L}射程が短い{col:N}のでうまく{br} 相手に近づいてから{br} 使う{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Big shot with high{br}power and{br}knockdown{col:N}{br}- {col:L}Short range{col:N}, so get{br}in close first"
    },
    {
     "field": "flight",
@@ -12066,7 +12066,7 @@
     "ptr_site": "0x117298",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12076,7 +12076,7 @@
     "ptr_site": "0x11729C",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -12224,7 +12224,7 @@
     "ptr_site": "0x117270",
     "slot_cap": 140,
     "jp": "{col:N}・地上では{col:M}一度空中で{br} 止まる弾{col:N}、空中ではそ{br} のまま{col:M}相手にむかって{br} いく弾が４発{col:N}とぶ{br}・{col:L}近くでは当てづらい{col:N}{br} ので離れて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}4 shots{br}pause in midair{col:N}{br}- Air: {col:M}4 shots fly{br}right at foes{col:N}{br}- {col:L}Misses up close{col:N}:{br}use from afar"
    },
    {
     "field": "flight",
@@ -12234,7 +12234,7 @@
     "ptr_site": "0x117274",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12244,7 +12244,7 @@
     "ptr_site": "0x117278",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -12402,7 +12402,7 @@
     "ptr_site": "0x11736C",
     "slot_cap": 152,
     "jp": "{col:N}・地上では{col:M}２発{col:N}、空中{br} では{col:M}１発{col:N}の{col:M}ホーミング{br} 力の高いアワ{col:N}を撃つ{br}・{col:M}連射{col:N}ができ、{col:M}遠くまで{br} アワがとぶ{col:N}ので相手{br} から離れて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}High-homing{br}bubbles{col:N}: {col:M}2{col:N} on{br}ground, {col:M}1{col:N} in air{br}- {col:M}Rapid fire{col:N} and {col:M}long{br}reach{col:N}: use from afar"
    },
    {
     "field": "flight",
@@ -12412,7 +12412,7 @@
     "ptr_site": "0x117370",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12422,7 +12422,7 @@
     "ptr_site": "0x117374",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -12515,7 +12515,7 @@
     "ptr_site": "0x117348",
     "slot_cap": 132,
     "jp": "{col:N}・地上では{col:M}まっすぐ速い{br} 弾{col:N}、空中では{col:M}一度空中{br} で止まる弾{col:N}がとぶ{br}・空中撃ちで弾をおいて{br} から地上撃ちで{br} 相手をねらう",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}fast,{br}straight shot{col:N}{br}- Air: {col:M}shot pauses in{br}midair{col:N}{br}- Set air shots, then{br}aim from the ground"
    },
    {
     "field": "flight",
@@ -12525,7 +12525,7 @@
     "ptr_site": "0x11734C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12535,7 +12535,7 @@
     "ptr_site": "0x117350",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -12683,7 +12683,7 @@
     "ptr_site": "0x1172DC",
     "slot_cap": 140,
     "jp": "{col:N}・地上では{col:M}Ｖ字型に２本{col:N}、{br} 空中では{col:M}まっすぐ１本{col:N}{br} の{col:M}レーザー{col:N}を撃つ{br}・地上撃ちで相手の{br} 動きを止めて、{br} 空中撃ちをねらう",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}2 lasers{col:N} {col:M}in{br}a V{col:N}{br}- Air: {col:M}1 straight laser{col:N}{br}- Pin foes with the{br}ground shot, then{br}use the air shot"
    },
    {
     "field": "flight",
@@ -12693,7 +12693,7 @@
     "ptr_site": "0x1172E0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12703,7 +12703,7 @@
     "ptr_site": "0x1172E4",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -12781,7 +12781,7 @@
     "ptr_site": "0x1172B8",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}攻撃力とダウン力の{br} 高い弾{col:N}を撃つ{br}・{col:L}弾の先のほうでは{br} 攻撃力やダウン力が{br} 低い{col:N}のでできるだけ{br} 相手に近よって使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Shot with high{br}power and{br}knockdown{col:N}{br}- {col:L}Both drop off at{br}the tip{col:N}: get as close{br}as you can"
    },
    {
     "field": "flight",
@@ -12791,7 +12791,7 @@
     "ptr_site": "0x1172BC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -12801,7 +12801,7 @@
     "ptr_site": "0x1172C0",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -12969,7 +12969,7 @@
     "ptr_site": "0x1173FC",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}３本のレーザー{col:N}が、{br} {col:M}タテに３列にならんで{br} まっすぐ{col:N}にとぶ{br}・当たった{col:M}相手は上に{br} とぶ{col:N}のでそこにおい{br} 撃ちをねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}3 lasers{col:N} {col:M}fly{br}straight in a vertical{br}stack{col:N}{br}- Hits {col:M}knock foes{br}upward{col:N}: follow up{br}there"
    },
    {
     "field": "range_or_compat1",
@@ -12979,7 +12979,7 @@
     "ptr_site": "0x117404",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -13072,7 +13072,7 @@
     "ptr_site": "0x1174B0",
     "slot_cap": 148,
     "jp": "{col:N}・地上では{col:M}タテ{col:N}に、空中{br} では{col:M}一度止まってから{br} ヨコ{col:N}に、{col:M}５発にわかれる{br} 弾{col:N}がとぶ{br}{col:N}・{col:L}近くでは当たりづらい{col:N}{br} ので離れて使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Splits into 5{col:N}{br}- Ground: {col:M}vertically{col:N}{br}- Air: {col:M}pauses, then{br}splits sideways{col:N}{br}{col:N}- {col:L}Misses up close{col:N}:{br}use from afar"
    },
    {
     "field": "range_or_compat1",
@@ -13082,7 +13082,7 @@
     "ptr_site": "0x1174B8",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -13200,7 +13200,7 @@
     "ptr_site": "0x117468",
     "slot_cap": 148,
     "jp": "{col:N}・地上では{col:M}少しとんで{br} から止まる弾{col:N}、空中{br} では{col:M}左右にホーミング{br} が高い弾が２発{col:N}とぶ{br}{col:N}・{col:L}近くでは当てづらい{col:N}{br} ので離れて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}flies out a{br}bit, then stops{col:N}{br}- Air: {col:M}2 side shots{br}with high homing{col:N}{br}{col:N}- {col:L}Misses up close{col:N}:{br}use from afar"
    },
    {
     "field": "range_or_compat1",
@@ -13210,7 +13210,7 @@
     "ptr_site": "0x117470",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -13373,7 +13373,7 @@
     "ptr_site": "0x117420",
     "slot_cap": 144,
     "jp": "{col:N}・地上では{col:M}タテ{col:N}に、空中{br} では{col:M}ヨコにわかれて{br} 広がる弾{col:N}がとぶ{br}{col:N}・弾が広がったあとは{br} 相手に当たりやすく{br} なるので離れて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}splits tall{col:N}{br}- Air: {col:M}splits wide{col:N}{br}{col:N}- Hits more easily{br}once it spreads: use{br}from afar"
    },
    {
     "field": "range_or_compat1",
@@ -13383,7 +13383,7 @@
     "ptr_site": "0x117428",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -13511,7 +13511,7 @@
     "ptr_site": "0x11748C",
     "slot_cap": 140,
     "jp": "{col:N}・地上では{col:M}少しおくれて{br} 発射される７発の弾{col:N}{br} 空中では{col:M}まっすぐに{br} ５発の弾{col:N}がとぶ{br}{col:N}・スライドショットで{br} ばらまいて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}7 delayed{br}shots{col:N}{br}- Air: {col:M}5 shots fly{br}straight{col:N}{br}{col:N}- Scatter them with{br}Slide Shots"
    },
    {
     "field": "range_or_compat1",
@@ -13521,7 +13521,7 @@
     "ptr_site": "0x117494",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -13694,7 +13694,7 @@
     "ptr_site": "0x1174F8",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}ドリルの形をした弾が{br} まっすぐ連続{col:N}してとぶ{br}{col:N}・当たった{col:M}相手は手前{br} にひっぱられる{col:N}ので{br} そこを他の攻撃で{br} ねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Drill-shaped shots{br}fly straight in a{br}stream{col:N}{br}{col:N}- Hits {col:M}pull foes in{col:N}:{br}strike with another{br}attack"
    },
    {
     "field": "range_or_compat1",
@@ -13704,7 +13704,7 @@
     "ptr_site": "0x117500",
     "slot_cap": 24,
     "jp": "近〜中距離",
-    "en": ""
+    "en": "Close to Mid"
    }
   ]
  },
@@ -13837,7 +13837,7 @@
     "ptr_site": "0x1175F4",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}巨大{col:N}だが{col:L}攻撃力の{br} 低い{col:N}弾を撃つ{br}・{col:L}弾のスピードが遅く{br} ホーミング力も低い{col:N}{br} ので相手に近づいて{br} 使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Huge{col:N} but{br}{col:L}low-power{col:N} shot{br}- {col:L}Slow with low{br}homing{col:N}, so get in{br}close first"
    },
    {
     "field": "range_or_compat1",
@@ -13847,7 +13847,7 @@
     "ptr_site": "0x1175FC",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -13935,7 +13935,7 @@
     "ptr_site": "0x117444",
     "slot_cap": 160,
     "jp": "{col:N}・{col:M}ツメの形をした弾{col:N}が{br} 地上では{col:M}ななめ上{col:N}に、{br} 空中では{col:M}まっすぐ{col:N}とぶ{br}{col:N}・当たった{col:M}相手は手前{br} にひっぱられる{col:N}のでそ{br} こを他の攻撃でねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Claw-shaped shot{col:N}{br}- Ground: {col:M}angles up{col:N}{br}- Air: {col:M}flies straight{col:N}{br}{col:N}- Hits {col:M}pull foes in{col:N}:{br}strike with another{br}attack"
    },
    {
     "field": "range_or_compat1",
@@ -13945,7 +13945,7 @@
     "ptr_site": "0x11744C",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -14093,7 +14093,7 @@
     "ptr_site": "0x117540",
     "slot_cap": 160,
     "jp": "{col:N}・当たった相手を、地上{br} では{col:M}上{col:N}に、空中では{br} {col:M}遠くにとばす弾{col:N}がとぶ{br}{col:N}・{col:M}攻撃力は高い{col:N}が{col:L}射程{br} が短い{col:N}のでうまく相手{br} に近づいてから使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}knocks{br}foes upward{col:N}{br}- Air: {col:M}far away{col:N}{br}{col:N}- {col:M}High power{col:N}, but{br}{col:L}short range{col:N}: get in{br}close first"
    },
    {
     "field": "range_or_compat1",
@@ -14103,7 +14103,7 @@
     "ptr_site": "0x117548",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -14261,7 +14261,7 @@
     "ptr_site": "0x11751C",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}だんだん速くなる{br} 弾が４発{col:N}とぶ{br}{col:N}・{col:L}近くでは弾のスピード{br} がおそく当てづらい{col:N}{br} のでスライドショット{br} で離れながら使う",
-    "en": ""
+    "en": "{col:N}- {col:M}4 shots that speed{br}up as they fly{col:N}{br}{col:N}- {col:L}Slow and misses{br}up close{col:N}: back away{br}with Slide Shots"
    },
    {
     "field": "range_or_compat1",
@@ -14271,7 +14271,7 @@
     "ptr_site": "0x117524",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -14344,7 +14344,7 @@
     "ptr_site": "0x1175D0",
     "slot_cap": 148,
     "jp": "{col:N}・{col:M}剣の形をした弾が{br} まっすぐ{col:N}にとぶ{br}{col:N}・{col:M}連射{col:N}ができるが{col:L}ホーミ{br} ング力が低く当てづら{br} い{col:N}ので他の攻撃で動き{br} を止めたあとねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Sword-shaped{br}shot flies straight{col:N}{br}{col:N}- {col:M}Rapid fire{col:N}, but {col:L}low{br}homing{col:N}: stop foes{br}with another attack{br}first"
    },
    {
     "field": "range_or_compat1",
@@ -14354,7 +14354,7 @@
     "ptr_site": "0x1175D8",
     "slot_cap": 24,
     "jp": "近〜中距離",
-    "en": ""
+    "en": "Close to Mid"
    }
   ]
  },
@@ -14522,7 +14522,7 @@
     "ptr_site": "0x1174D4",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}小さい弾がタテヨコ{br} に広く連続{col:N}でとぶ{br}{col:N}・広がってとぶので{br} 相手の逃げ道を{br} ふさぐように使う{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Small shots spray{br}out wide and tall{col:N}{br}{col:N}- Use the spread to{br}cut off escape{br}routes"
    },
    {
     "field": "range_or_compat1",
@@ -14532,7 +14532,7 @@
     "ptr_site": "0x1174DC",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -14635,7 +14635,7 @@
     "ptr_site": "0x117588",
     "slot_cap": 148,
     "jp": "{col:N}・地上では{col:M}山なり{col:N}に、{br} 空中では{col:M}まっすぐに{br} 連続{col:N}で弾を撃つ{br}{col:N}・{col:M}地上撃ちは攻撃力が{br} 高い{col:N}が{col:L}当てづらい{col:N}ので{br} 距離を考えて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}arcs{col:N}{br}- Air: {col:M}rapid, straight{col:N}{br}{col:N}- {col:M}Arcs have high{br}power{col:N} but {col:L}miss{br}easily{col:N}: mind your{br}distance"
    },
    {
     "field": "range_or_compat1",
@@ -14645,7 +14645,7 @@
     "ptr_site": "0x117590",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -14733,7 +14733,7 @@
     "ptr_site": "0x117564",
     "slot_cap": 152,
     "jp": "{col:N}・地上では{col:M}直線{col:N}、空中{br} では{col:M}ななめ上にとんだ{br} あと、少しの間大きく{br} なって止まる弾{col:N}がとぶ{br}{col:N}・空中ショットで相手{br} のジャンプをねらう",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}straight{col:N}{br}- Air: {col:M}angles up, then{br}swells and hovers a{br}bit{col:N}{br}{col:N}- Catch jumping foes{br}with the air shot"
    },
    {
     "field": "range_or_compat1",
@@ -14743,7 +14743,7 @@
     "ptr_site": "0x11756C",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -14836,7 +14836,7 @@
     "ptr_site": "0x1175AC",
     "slot_cap": 136,
     "jp": "{col:N}・地上では{col:M}山なりに{br} ２本のレーザー{col:N}が、{br} 空中では{col:M}鳥形の{br} 大きな弾が１発{col:N}とぶ{br}{col:N}・近くでは当てづらい{br} ので離れて使う",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}2 arcing{br}lasers{col:N}{br}- Air: {col:M}1 big{br}bird-shaped shot{col:N}{br}{col:N}- Misses up close:{br}use from afar"
    },
    {
     "field": "range_or_compat1",
@@ -14846,7 +14846,7 @@
     "ptr_site": "0x1175B4",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -14909,7 +14909,7 @@
     "ptr_site": "0x117618",
     "slot_cap": 104,
     "jp": "{col:N}・{col:L}全ての能力が低い{col:N}{br} 最弱のガン{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう{br}",
-    "en": ""
+    "en": "{col:N}- {col:L}Low in every stat{col:N}:{br}the weakest Gun{br}- Sure of your skills?{br}Try fighting with this!"
    },
    {
     "field": "range_or_compat1",
@@ -14919,7 +14919,7 @@
     "ptr_site": "0x117620",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -14987,7 +14987,7 @@
     "ptr_site": "0x11763C",
     "slot_cap": 116,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}３ウェイガン{br}{col:N}・{col:M}弾が大きく{col:N}なり、{br} {col:M}攻撃力とホーミング力{br} も強く{col:N}なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}3-Way Gun{br}{col:N}- {col:M}Bigger shots{col:N} with{br}{col:M}higher power and{br}homing{col:N}"
    },
    {
     "field": "flight",
@@ -14997,7 +14997,7 @@
     "ptr_site": "0x117640",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -15007,7 +15007,7 @@
     "ptr_site": "0x117644",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -15080,7 +15080,7 @@
     "ptr_site": "0x117660",
     "slot_cap": 128,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}レイフォールガン{br}{col:N}・{col:M}弾が４発から６発{col:N}に{br} なり、{col:M}攻撃力と{br} ホーミング力も{br} 強く{col:N}なっている",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Rayfall Gun{br}{col:N}- {col:M}6 shots, up from 4{col:N},{br}with {col:M}higher power{br}and homing{col:N}"
    },
    {
     "field": "flight",
@@ -15090,7 +15090,7 @@
     "ptr_site": "0x117664",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -15100,7 +15100,7 @@
     "ptr_site": "0x117668",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -15183,7 +15183,7 @@
     "ptr_site": "0x117684",
     "slot_cap": 140,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ドラゴンガン{br}{col:N}・当たった{col:M}相手を遠く{br} までとばす{col:N}ようになり{br} {col:M}攻撃力とホーミング力{br} も強く{col:N}なっている",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Dragon Gun{br}{col:N}- {col:M}Knocks foes far{br}away{col:N}, with {col:M}higher{br}power and homing{col:N}"
    },
    {
     "field": "flight",
@@ -15193,7 +15193,7 @@
     "ptr_site": "0x117688",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -15203,7 +15203,7 @@
     "ptr_site": "0x11768C",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -15276,7 +15276,7 @@
     "ptr_site": "0x1176A8",
     "slot_cap": 132,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ホーネットガン{br}{col:N}・{col:M}弾が５発から６発{col:N}に{br} なり、{col:M}弾のスピードと{br} ホーミング力も強く{col:N}{br} なっている",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Hornet Gun{br}{col:N}- {col:M}6 shots, up from 5{col:N},{br}with {col:M}higher speed{br}and homing{col:N}"
    },
    {
     "field": "flight",
@@ -15286,7 +15286,7 @@
     "ptr_site": "0x1176AC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -15296,7 +15296,7 @@
     "ptr_site": "0x1176B0",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -15364,7 +15364,7 @@
     "ptr_site": "0x1176CC",
     "slot_cap": 108,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}Ｖレーザーガン{br}{col:N}・{col:M}レーザーが太く{col:N}なり{br} {col:M}攻撃力も強く{col:N}なって{br} いる{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}V-Laser Gun{br}{col:N}- {col:M}Thicker lasers{col:N} with{br}{col:M}higher power{col:N}"
    },
    {
     "field": "flight",
@@ -15374,7 +15374,7 @@
     "ptr_site": "0x1176D0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -15384,7 +15384,7 @@
     "ptr_site": "0x1176D4",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -15457,7 +15457,7 @@
     "ptr_site": "0x1176F0",
     "slot_cap": 148,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}フェニックスガン{br}{col:N}・{col:M}地上撃ちの弾が２本{br} から３本{col:N}になり当たっ{br} た{col:M}相手を後ろにとばす{col:N}{br} ようになっている",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Phoenix Gun{br}{col:N}- {col:M}3 ground shots, up{br}from 2{col:N}, that {col:M}knock{br}foes back{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -15467,7 +15467,7 @@
     "ptr_site": "0x1176F8",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -15540,7 +15540,7 @@
     "ptr_site": "0x117714",
     "slot_cap": 116,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ニードルガン{br}{col:N}・{col:M}弾が３発から４発{col:N}に{br} なり、{col:M}攻撃力も強く{col:N}{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Needle Gun{br}{col:N}- {col:M}4 shots, up from 3{col:N},{br}with {col:M}higher power{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -15550,7 +15550,7 @@
     "ptr_site": "0x11771C",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -15648,7 +15648,7 @@
     "ptr_site": "0x117738",
     "slot_cap": 88,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ナックルガン{br}{col:N}・{col:M}射程距離が長く{col:N}{br} なっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Knuckle Gun{br}{col:N}- {col:M}Longer range{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -15658,7 +15658,7 @@
     "ptr_site": "0x117740",
     "slot_cap": 20,
     "jp": "近距離",
-    "en": ""
+    "en": "Close"
    }
   ]
  },
@@ -15726,7 +15726,7 @@
     "ptr_site": "0x11775C",
     "slot_cap": 108,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}スターレイヤーガン{br}{col:N}・{col:M}弾が太く{col:N}なり、{col:M}攻撃力{br} も強く{col:N}なっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Starlayer Gun{br}{col:N}- {col:M}Thicker shots{col:N} with{br}{col:M}higher power{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -15736,7 +15736,7 @@
     "ptr_site": "0x117764",
     "slot_cap": 20,
     "jp": "遠距離",
-    "en": ""
+    "en": "Long"
    }
   ]
  },
@@ -15804,7 +15804,7 @@
     "ptr_site": "0x117780",
     "slot_cap": 128,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}スターダストガン{br}{col:N}・{col:M}弾がレーザー{col:N}になり{br} {col:M}攻撃力とホーミング力{br} も強く{col:N}なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Stardust Gun{br}{col:N}- {col:M}Fires lasers{col:N} with{br}{col:M}higher power and{br}homing{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -15814,7 +15814,7 @@
     "ptr_site": "0x117788",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -15882,7 +15882,7 @@
     "ptr_site": "0x1177A4",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}輪っかの形をした{br} 弾が２列に並んで{br} まっすぐ{col:N}にとぶ{br}{col:N}・遠くで当てると相手は{br} 止まるのでおい撃ち{br} をねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}2 rows of{br}ring-shaped shots{br}fly straight{col:N}{br}{col:N}- Stuns foes from{br}afar: follow up there"
    },
    {
     "field": "range_or_compat1",
@@ -15892,7 +15892,7 @@
     "ptr_site": "0x1177AC",
     "slot_cap": 20,
     "jp": "中距離",
-    "en": ""
+    "en": "Mid"
    }
   ]
  },
@@ -16020,7 +16020,7 @@
     "ptr_site": "0x1177C8",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}ジェイムスン専用{col:N}に{br} 作られたガン{br}{col:N}・地上では{col:M}広くたくさん{br} の弾{col:N}、空中では{col:M}ホーミ{br} ング力の高いレーザー{col:N}{br} を撃つ",
-    "en": ""
+    "en": "{col:N}- Gun {col:M}made just for{br}Jameson{col:N}{br}{col:N}- Ground: {col:M}wide spray{br}of shots{col:N}{br}- Air: {col:M}lasers with{br}high homing{col:N}"
    },
    {
     "field": "range_or_compat1",
@@ -16030,7 +16030,7 @@
     "ptr_site": "0x1177D0",
     "slot_cap": 24,
     "jp": "中〜遠距離",
-    "en": ""
+    "en": "Mid to Long"
    }
   ]
  },
@@ -16170,7 +16170,7 @@
     "ptr_site": "0x1177EC",
     "slot_cap": 108,
     "jp": "{col:N}・壁の後ろから相手に{br} むけて使う{br}・{col:M}爆風が大きい{col:N}ので{br} 相手に当てやすく、{br} おい撃ちにも使える{br}",
-    "en": ""
+    "en": "{col:N}- Fire from behind{br}walls{br}- {col:M}Big blast{col:N} hits{br}easily and is good{br}for follow-ups"
    },
    {
     "field": "flight",
@@ -16180,7 +16180,7 @@
     "ptr_site": "0x1177F0",
     "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -16333,7 +16333,7 @@
     "ptr_site": "0x117810",
     "slot_cap": 124,
     "jp": "{col:N}・壁の後ろから相手に{br} むけて使う{br}・{col:M}当たった相手はヨコに{br} ふきとぶ{col:N}ので壁の後ろ{br} の相手をおい出すよう{br} にも使える",
-    "en": ""
+    "en": "{col:N}- Fire from behind{br}walls{br}- {col:M}Knocks foes{br}sideways{col:N}, so it can{br}flush them from{br}cover"
    },
    {
     "field": "flight",
@@ -16343,7 +16343,7 @@
     "ptr_site": "0x117814",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -16506,7 +16506,7 @@
     "ptr_site": "0x117834",
     "slot_cap": 112,
     "jp": "{col:N}・壁の後ろから相手に{br} むけて使う{br}・{col:M}当たった相手は動きが{br} 止まる{col:N}ので他の攻撃{br} でおい撃ちをねらう{br}",
-    "en": ""
+    "en": "{col:N}- Fire from behind{br}walls{br}- {col:M}Stuns foes{col:N}: follow{br}up with another{br}attack"
    },
    {
     "field": "flight",
@@ -16516,7 +16516,7 @@
     "ptr_site": "0x117838",
     "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{col:M}少し{br} の間動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}briefly stuns{br}foes{col:N}"
    }
   ]
  },
@@ -16689,7 +16689,7 @@
     "ptr_site": "0x117858",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}壁を通りぬける爆風{col:N}{br} なので壁の後ろの相手{br} をおい出すように使う{br}・壁の後ろから相手を{br} ねらうようにも使える{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Blast passes{br}through walls{col:N} to{br}flush foes from{br}cover{br}- Also good from{br}behind walls"
    },
    {
     "field": "flight",
@@ -16699,7 +16699,7 @@
     "ptr_site": "0x11785C",
     "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -16877,7 +16877,7 @@
     "ptr_site": "0x11787C",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}弾のスピードが速い{col:N}{br} ので直接相手に当てる{br} ように使う{br}・{col:M}当たった相手は上に{br} ふきとぶ{col:N}ので他の攻撃{br} でおい撃ちをねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast{col:N}, so aim{br}straight at foes{br}- {col:M}Knocks foes{br}upward{col:N}: follow up{br}with another attack"
    },
    {
     "field": "flight",
@@ -16887,7 +16887,7 @@
     "ptr_site": "0x117880",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -17015,7 +17015,7 @@
     "ptr_site": "0x1178A0",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}弾のスピードが速い{col:N}{br} ので直接相手に当てる{br} ように使う{br}・{col:M}当たった相手は動き{br} が止まる{col:N}ので他の攻撃{br} でおい撃ちをねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast{col:N}, so aim{br}straight at foes{br}- {col:M}Stuns foes{col:N}: follow{br}up with another{br}attack"
    },
    {
     "field": "flight",
@@ -17025,7 +17025,7 @@
     "ptr_site": "0x1178A4",
     "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{col:M}少し{br} の間動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast {col:M}briefly stuns{br}foes{col:N}"
    }
   ]
  },
@@ -17168,7 +17168,7 @@
     "ptr_site": "0x1178C4",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}弾のスピードが速い{col:N}{br} ので直接相手に当てる{br} ように使う{br}・{col:M}当たった相手は手前{br} にふきとぶ{col:N}のでそこを{br} 近距離攻撃でねらう",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast{col:N}, so aim{br}straight at foes{br}- {col:M}Knocks foes{br}toward you{col:N}: hit them{br}up close"
    },
    {
     "field": "flight",
@@ -17178,7 +17178,7 @@
     "ptr_site": "0x1178C8",
     "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
   ]
  },
@@ -17331,7 +17331,7 @@
     "ptr_site": "0x1178E8",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}ヨコから弾がとぶ{col:N}ので{br} 壁の後ろの相手を{br} ねらうように使う{br}・{col:M}相手の動きを止めや{br} すい{col:N}のでおい撃ちを{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies in from the{br}side{col:N} at foes behind{br}walls{br}- {col:M}Good at stopping{br}foes{col:N} for follow-ups"
    },
    {
     "field": "flight",
@@ -17341,7 +17341,7 @@
     "ptr_site": "0x1178EC",
     "slot_cap": 116,
     "jp": "{col:N}・地上では{col:M}右{col:N}、空中では{br} {col:M}左から弾{col:N}を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}from right{col:N}{br}- Air: {col:M}from left{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -17489,7 +17489,7 @@
     "ptr_site": "0x11790C",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}ヨコから弾がとぶ{col:N}ので{br} 壁の後ろの相手を{br} ねらうように使う{br}・{col:M}相手の動きを止めや{br} すい{col:N}のでおい撃ちを{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies in from the{br}side{col:N} at foes behind{br}walls{br}- {col:M}Good at stopping{br}foes{col:N} for follow-ups"
    },
    {
     "field": "flight",
@@ -17499,7 +17499,7 @@
     "ptr_site": "0x117910",
     "slot_cap": 116,
     "jp": "{col:N}・地上では{col:M}左{col:N}、空中では{br} {col:M}右から弾{col:N}を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}from left{col:N}{br}- Air: {col:M}from right{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -17562,7 +17562,7 @@
     "ptr_site": "0x117930",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}ヨコから弾がとび{col:N}、{col:M}壁{br} を通りぬける爆風{col:N}なの{br} で壁の後ろの相手を{br} おい出すように使う{br}・壁の後ろから相手を{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies in from the{br}side{col:N}; {col:M}blast passes{br}through walls{col:N} to{br}flush foes out{br}- Also good from{br}behind walls"
    },
    {
     "field": "flight",
@@ -17572,7 +17572,7 @@
     "ptr_site": "0x117934",
     "slot_cap": 112,
     "jp": "{col:N}・地上では{col:M}右{col:N}、空中では{br} {col:M}左から弾{col:N}を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}from right{col:N}{br}- Air: {col:M}from left{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -17680,7 +17680,7 @@
     "ptr_site": "0x117954",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}ヨコから弾がとび{col:N}、{col:M}壁{br} を通りぬける爆風{col:N}なの{br} で壁の後ろの相手を{br} おい出すように使う{br}・壁の後ろから相手を{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies in from the{br}side{col:N}; {col:M}blast passes{br}through walls{col:N} to{br}flush foes out{br}- Also good from{br}behind walls"
    },
    {
     "field": "flight",
@@ -17690,7 +17690,7 @@
     "ptr_site": "0x117958",
     "slot_cap": 112,
     "jp": "{col:N}・地上では{col:M}左{col:N}、空中では{br} {col:M}右から弾{col:N}を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}from left{col:N}{br}- Air: {col:M}from right{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -17833,7 +17833,7 @@
     "ptr_site": "0x117978",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}爆風が長くのこる{col:N}ので{br} 道をふさぐように使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long-lasting blast{col:N}{br}blocks the way{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -17843,7 +17843,7 @@
     "ptr_site": "0x11797C",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}山なり{col:N}に撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} with a{br}{col:M}delayed blast{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -17956,7 +17956,7 @@
     "ptr_site": "0x11799C",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}爆風が長くのこる{col:N}ので{br} 道をふさぐように使う{br}・空中を動くカスタマイ{br} ズの相手に合わせて{br} 使っていく{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long-lasting blast{col:N}{br}blocks the way{br}- Good against foes{br}who move through{br}the air"
    },
    {
     "field": "flight",
@@ -17966,7 +17966,7 @@
     "ptr_site": "0x1179A0",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}山なり{col:N}に撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} with a{br}{col:M}delayed blast{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -18129,7 +18129,7 @@
     "ptr_site": "0x1179C0",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}直接相手に当たらな{br} い{col:N}のでカーソルを動か{br} してねらうように使う{br}・{col:L}攻撃力が低い{col:N}ので、{br} おい撃ちが強いカスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Won't hit foes{br}directly{col:N}: move the{br}cursor to aim{br}- {col:L}Low power{col:N}: pair{br}with strong{br}follow-ups"
    },
    {
     "field": "flight",
@@ -18139,7 +18139,7 @@
     "ptr_site": "0x1179C4",
     "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}stuns foes{col:N}"
    }
   ]
  },
@@ -18332,7 +18332,7 @@
     "ptr_site": "0x1179E4",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}山なりに高くとぶ{col:N}{br} ので壁の後ろから{br} 相手にむけて使う{br}・{col:M}相手の頭上で爆発す{br} る{col:N}のでジャンプさせな{br} いようにするのに使う",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high{col:N}: fire from{br}behind walls{br}- {col:M}Blows up{br}overhead{col:N} to keep{br}foes from jumping"
    },
    {
     "field": "flight",
@@ -18342,7 +18342,7 @@
     "ptr_site": "0x1179E8",
     "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -18495,7 +18495,7 @@
     "ptr_site": "0x117A08",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}山なりに高くとぶ{col:N}{br} ので壁の後ろから{br} 相手にむけて使う{br}・{col:M}爆風が上にのびる{col:N}ので{br} 空中の相手をねらう{br} ようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high{col:N}: fire from{br}behind walls{br}- {col:M}Tall blast{col:N} can also{br}hit foes in the air"
    },
    {
     "field": "flight",
@@ -18505,7 +18505,7 @@
     "ptr_site": "0x117A0C",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -18603,7 +18603,7 @@
     "ptr_site": "0x117A2C",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}一度に２つとぶ{col:N}ので{br} 相手の動きを{br} 止めるように使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Fires 2 at once{col:N} to{br}pin foes down{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -18613,7 +18613,7 @@
     "ptr_site": "0x117A30",
     "slot_cap": 108,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -18801,7 +18801,7 @@
     "ptr_site": "0x117A50",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}一度に２つとぶ{col:N}ので{br} 相手の動きを{br} 止めるように使う{br}・空中の相手の動きを{br} 止めるようにも使える{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Fires 2 at once{col:N} to{br}pin foes down{br}- Can also pin foes{br}in the air"
    },
    {
     "field": "flight",
@@ -18811,7 +18811,7 @@
     "ptr_site": "0x117A54",
     "slot_cap": 120,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -18924,7 +18924,7 @@
     "ptr_site": "0x117A74",
     "slot_cap": 116,
     "jp": "{col:N}・{col:L}弾のスピードが遅い{col:N}{br} ので道をふさぐ{br} ように使う{br}・相手の動きそうな{br} 場所に撃っておく{br} ようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:L}Slow{col:N}: use it to{br}block the way{br}- Or fire it where{br}foes are likely to go"
    },
    {
     "field": "flight",
@@ -18934,7 +18934,7 @@
     "ptr_site": "0x117A78",
     "slot_cap": 116,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} ゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight and{br}slow{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -19042,7 +19042,7 @@
     "ptr_site": "0x117A98",
     "slot_cap": 116,
     "jp": "{col:N}・{col:L}弾のスピードが遅い{col:N}{br} ので道をふさぐ{br} ように使う{br}・相手の動きそうな{br} 場所に撃っておく{br} ようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:L}Slow{col:N}: use it to{br}block the way{br}- Or fire it where{br}foes are likely to go"
    },
    {
     "field": "flight",
@@ -19052,7 +19052,7 @@
     "ptr_site": "0x117A9C",
     "slot_cap": 120,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} ゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight and{br}slow{col:N} where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -19225,7 +19225,7 @@
     "ptr_site": "0x117ABC",
     "slot_cap": 132,
     "jp": "{col:N}・{col:L}弾のスピードが遅い{col:N}{br} ので空中において{br} おくように使う{br}・{col:M}空中撃ちは、弾が速く{br} 飛ぶ{col:N}ので直接ねら{br} うようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:L}Slow{col:N}: leave it{br}hanging in midair{br}- {col:M}Faster when fired{br}in the air{col:N}, so it can{br}also hit foes directly"
    },
    {
     "field": "flight",
@@ -19235,7 +19235,7 @@
     "ptr_site": "0x117AC0",
     "slot_cap": 120,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -19368,7 +19368,7 @@
     "ptr_site": "0x117AE0",
     "slot_cap": 136,
     "jp": "{col:N}・{col:L}弾のスピードが遅い{col:N}{br} ので空中において{br} おくように使う{br}・{col:M}相手の動きを止めや{br} すい{col:N}のでおい撃ちを{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:L}Slow{col:N}: leave it{br}hanging in midair{br}- {col:M}Good at stopping{br}foes{col:N} for follow-ups"
    },
    {
     "field": "flight",
@@ -19378,7 +19378,7 @@
     "ptr_site": "0x117AE4",
     "slot_cap": 116,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
   ]
  },
@@ -19461,7 +19461,7 @@
     "ptr_site": "0x117B04",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}爆風が２つならんで{br} 出る{col:N}ので広く道を{br} ふさぐように使う{br}・壁の後ろから相手を{br} ねらうようにも使える{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Twin blasts side by{br}side{col:N} block a wide{br}path{br}- Also good from{br}behind walls"
    },
    {
     "field": "flight",
@@ -19471,7 +19471,7 @@
     "ptr_site": "0x117B08",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -19609,7 +19609,7 @@
     "ptr_site": "0x117B28",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}爆風が２つならんで{br} 出る{col:N}ので広く道を{br} ふさぐように使う{br}・相手の動きを止めや{br} すいのでおい撃ちを{br} ねらうようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Twin blasts side by{br}side{col:N} block a wide{br}path{br}- Good at stopping{br}foes for follow-ups"
    },
    {
     "field": "flight",
@@ -19619,7 +19619,7 @@
     "ptr_site": "0x117B2C",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
   ]
  },
@@ -19707,7 +19707,7 @@
     "ptr_site": "0x117B4C",
     "slot_cap": 100,
     "jp": "{col:N}・{col:M}高くジャンプしたい{br} ときに自分に当てて{br} 使う{br}{col:N}・空中で戦うカスタマ{br} イズと合わせる{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Hit yourself with it{br}when you want to{br}jump high{br}{col:N}- Pair with a setup{br}that fights in the air"
    },
    {
     "field": "flight",
@@ -19717,7 +19717,7 @@
     "ptr_site": "0x117B50",
     "slot_cap": 100,
     "jp": "{col:N}・{col:M}すぐに足元で爆発{col:N}{br} する弾がとぶ{br}・爆風に当たると{br} {col:M}高く上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Blows up right at{br}your feet{col:N}{br}- Blast launches{br}you {col:M}high upward{col:N}"
    }
   ]
  },
@@ -19860,7 +19860,7 @@
     "ptr_site": "0x117B70",
     "slot_cap": 144,
     "jp": "{col:N}・{col:M}相手を囲むように弾が{br} とぶ{col:N}ので相手の動き{br} を止めるように使う{br}・{col:L}あまり遠くまでとば{br} ない{col:N}ので近〜中距離カ{br} スタマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Surrounds foes{col:N} to{br}pin them down{br}- {col:L}Short reach{col:N}: pair{br}with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -19870,7 +19870,7 @@
     "ptr_site": "0x117B74",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}三角の形に３つ{col:N}の{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Triangle of 3{col:N} that{br}{col:M}arcs{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
   ]
  },
@@ -19963,7 +19963,7 @@
     "ptr_site": "0x117B94",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}相手の手前で爆発{br} する{col:N}ので相手の動きを{br} 止めるように使う{br}・近距離カスタマイズ{br} の相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Blows up in front{br}of foes{col:N} to pin them{br}down{br}- Good against{br}close-range foes"
    },
    {
     "field": "flight",
@@ -19973,7 +19973,7 @@
     "ptr_site": "0x117B98",
     "slot_cap": 104,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -20071,7 +20071,7 @@
     "ptr_site": "0x117BB8",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}空中から近づいてくる{br} 相手をねらうように{br} 使う{br}{col:N}・{col:L}地上の相手に当たら{br} ない{col:N}ので地上に強いカ{br} スタマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Aim at foes{br}closing in from the{br}air{br}{col:N}- {col:L}Misses grounded{br}foes{col:N}: pair with a{br}strong ground setup"
    },
    {
     "field": "flight",
@@ -20081,7 +20081,7 @@
     "ptr_site": "0x117BBC",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}真上にとび{col:N}、{col:M}すぐに{br} 爆発{col:N}する弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies straight up{col:N},{br}{col:M}then blows up{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
   ]
  },
@@ -20229,7 +20229,7 @@
     "ptr_site": "0x117BDC",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}一度に左右にとび{col:N}、{br} {col:M}たくさん撃てる{col:N}ので{br} 道をふさぐように使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies left and right{br}at once{col:N}; {col:M}fire plenty{col:N}{br}to block the way{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -20239,7 +20239,7 @@
     "ptr_site": "0x117BE0",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}左右{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Delayed blasts{col:N} to{br}{col:M}left and right{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -20417,7 +20417,7 @@
     "ptr_site": "0x117C00",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}爆風が長くのこる{col:N}ので{br} 道をふさぐように使う{br}・{col:M}攻撃力が高く{col:N}、{col:M}爆風{br} も大きい{col:N}のでおい撃ち{br} にも使える{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long-lasting blast{col:N}{br}blocks the way{br}- {col:M}High power{col:N} and {col:M}big{br}blast{col:N}: also good for{br}follow-ups"
    },
    {
     "field": "flight",
@@ -20427,7 +20427,7 @@
     "ptr_site": "0x117C04",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -20535,7 +20535,7 @@
     "ptr_site": "0x117C24",
     "slot_cap": 136,
     "jp": "{col:N}・{col:M}爆風が大きく長く{br} のこる{col:N}ので相手の動き{br} を止めるように使う{br}・{col:L}攻撃力が低い{col:N}ので{br} おい撃ちが強いカスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Big, long-lasting{br}blast{col:N} pins foes down{br}- {col:L}Low power{col:N}: pair{br}with strong{br}follow-ups"
    },
    {
     "field": "flight",
@@ -20545,7 +20545,7 @@
     "ptr_site": "0x117C28",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}高く山なりにゆっくり{col:N}{br} と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high and{br}slow{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -20608,7 +20608,7 @@
     "ptr_site": "0x117C48",
     "slot_cap": 100,
     "jp": "{col:N}・{col:L}全ての能力が低い{col:N}{br} 最弱のボム{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう{br}",
-    "en": ""
+    "en": "{col:N}- {col:L}Low in every stat{col:N}:{br}the weakest Bomb{br}- Sure of your skills?{br}Try fighting with this!"
    },
    {
     "field": "flight",
@@ -20618,7 +20618,7 @@
     "ptr_site": "0x117C4C",
     "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -20701,7 +20701,7 @@
     "ptr_site": "0x117C6C",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}トマホークボム{br}{col:N}・{col:M}弾のスピードが速く{col:N}{br} なり、{col:M}爆風が#F型{col:N}に{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Tomahawk{br}{col:N}- {col:M}Higher speed{col:N}, with{br}a {col:M}#F-type blast{col:N}"
    },
    {
     "field": "flight",
@@ -20711,7 +20711,7 @@
     "ptr_site": "0x117C70",
     "slot_cap": 116,
     "jp": "{col:N}・撃った方向に{col:M}高く{br} 山なり{col:N}に弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high{col:N} where{br}aimed{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -20774,7 +20774,7 @@
     "ptr_site": "0x117C90",
     "slot_cap": 100,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ストレートボム#S{br}{col:N}・{col:M}弾のスピードと{br} 攻撃力が高く{col:N}{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Straight Bomb#S{br}{col:N}- {col:M}Higher speed and{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -20784,7 +20784,7 @@
     "ptr_site": "0x117C94",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -20867,7 +20867,7 @@
     "ptr_site": "0x117CB4",
     "slot_cap": 84,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}クレセントボム#P{br}{col:N}・{col:M}攻撃力が高く{col:N}{br} なっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Crescent Bomb#P{br}{col:N}- {col:M}Higher power{col:N}"
    },
    {
     "field": "flight",
@@ -20877,7 +20877,7 @@
     "ptr_site": "0x117CB8",
     "slot_cap": 120,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} にゆっくり{col:N}と弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs slowly{col:N}{br}where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -20945,7 +20945,7 @@
     "ptr_site": "0x117CD8",
     "slot_cap": 84,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ジェミニボム#B{br}{col:N}・{col:M}爆風が大きく{col:N}{br} なっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Gemini Bomb#B{br}{col:N}- {col:M}Bigger blast{col:N}"
    },
    {
     "field": "flight",
@@ -20955,7 +20955,7 @@
     "ptr_site": "0x117CDC",
     "slot_cap": 108,
     "jp": "{col:N}・地上では{col:M}左右{col:N}、空中{br} では{col:M}前後{col:N}に弾がとぶ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Ground: {col:M}left & right{col:N}{br}- Air: {col:M}front & back{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -21028,7 +21028,7 @@
     "ptr_site": "0x117CFC",
     "slot_cap": 100,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}スタンダードボム{br}{col:N}・{col:M}爆風が大きく{col:N}なり、{br} {col:M}#H型{col:N}になっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Standard Bomb{br}{col:N}- {col:M}Bigger{col:N} {col:M}#H-type{br}blast{col:N}"
    },
    {
     "field": "flight",
@@ -21038,7 +21038,7 @@
     "ptr_site": "0x117D00",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -21116,7 +21116,7 @@
     "ptr_site": "0x117D20",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ウェーブボム{br}{col:N}・{col:M}爆風のスピードが{br} 速く{col:N}なっていて、{br} {col:M}#C型{col:N}になっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Wave Bomb{br}{col:N}- {col:M}Faster{col:N} {col:M}#C-type{br}blast{col:N}"
    },
    {
     "field": "flight",
@@ -21126,7 +21126,7 @@
     "ptr_site": "0x117D24",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{col:N}{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Wall-piercing{col:N} blast{br}knocks foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -21209,7 +21209,7 @@
     "ptr_site": "0x117D44",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ダブルマインボム{br}{col:N}・{col:M}攻撃力が高く{col:N}なり、{br} {col:M}遠くにとぶ{col:N}ように{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Double Mine Bomb{br}{col:N}- {col:M}Higher power{col:N} and{br}{col:M}longer reach{col:N}"
    },
    {
     "field": "flight",
@@ -21219,7 +21219,7 @@
     "ptr_site": "0x117D48",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}少し遅れて爆発{col:N}する{br} 弾を{col:M}左右{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Delayed blasts{col:N} to{br}{col:M}left and right{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -21302,7 +21302,7 @@
     "ptr_site": "0x117D68",
     "slot_cap": 80,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ディレイボム{br}{col:N}・{col:M}爆風が#U型{col:N}に{br} なっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Delay Bomb{br}{col:N}- {col:M}#U-type blast{col:N}"
    },
    {
     "field": "flight",
@@ -21312,7 +21312,7 @@
     "ptr_site": "0x117D6C",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}２回続けて爆発{col:N}する{br} 弾が{col:M}山なり{col:N}にとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} and {col:M}blasts{br}twice{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
   ]
  },
@@ -21385,7 +21385,7 @@
     "ptr_site": "0x117D8C",
     "slot_cap": 104,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}ライトシュートボム#H{br}{col:N}・{col:M}左右に弾が２発{br} 撃てる{col:N}ように{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Right Shoot#H{br}{col:N}- {col:M}Fires 2 shots, left{br}and right{col:N}"
    },
    {
     "field": "flight",
@@ -21395,7 +21395,7 @@
     "ptr_site": "0x117D90",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}左右に山なり{col:N}にとぶ{br} 弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs left & right{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -21468,7 +21468,7 @@
     "ptr_site": "0x117DB0",
     "slot_cap": 96,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br} {col:I}フリーズボム{br}{col:N}・{col:M}直接相手に当てられ{br} る{col:N}ようになっている{br}{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Freeze Bomb{br}{col:N}- {col:M}Can hit foes{br}directly{col:N}"
    },
    {
     "field": "flight",
@@ -21478,7 +21478,7 @@
     "ptr_site": "0x117DB4",
     "slot_cap": 96,
     "jp": "{col:N}・撃った方向に{br} {col:M}山なり{col:N}に弾がとぶ{br}・爆風に当たると{br} {col:M}動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs{col:N} where aimed{br}- Blast {col:M}stuns foes{col:N}"
    }
   ]
  },
@@ -21541,7 +21541,7 @@
     "ptr_site": "0x117DD4",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}爆風が大きく長く{br} のこる{col:N}ので相手の動き{br} を止めるように使う{br}{col:N}・{col:M}攻撃力がとても高い{col:N}{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Big, long-lasting{br}blast{col:N} pins foes down{br}{col:N}- {col:M}Extremely high{br}power{col:N}"
    },
    {
     "field": "flight",
@@ -21551,7 +21551,7 @@
     "ptr_site": "0x117DD8",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}高く山なりにゆっくり{col:N}{br} と弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs high and{br}slow{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -21619,7 +21619,7 @@
     "ptr_site": "0x117DF8",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}ジェイムスン専用{col:N}に{br} 作られたボム{br}{col:N}・空中撃ちは、{col:M}弾が{br} 遠くにとぶ{col:N}ように{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- Bomb {col:M}made just{br}for Jameson{col:N}{br}{col:N}- {col:M}Flies far{col:N} when fired{br}in the air"
    },
    {
     "field": "flight",
@@ -21629,7 +21629,7 @@
     "ptr_site": "0x117DFC",
     "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{col:M}山なり{br} に４つ{col:N}弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}上にのびる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}4 shots arc{col:N} where{br}aimed{br}- {col:M}Big{col:N} and {col:M}tall{col:N} blast"
    }
   ]
  },
@@ -21789,7 +21789,7 @@
     "ptr_site": "0x117E1C",
     "slot_cap": 128,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手をはさみこむ{br} ように使う{br}・{col:L}あまり遠くまでとば{br} ない{col:N}ので近〜中距離カ{br} スタマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to trap foes{br}- {col:L}Short reach{col:N}: pair{br}with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -21799,7 +21799,7 @@
     "ptr_site": "0x117E20",
     "slot_cap": 100,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -21942,7 +21942,7 @@
     "ptr_site": "0x117E40",
     "slot_cap": 108,
     "jp": "{col:N}・別々の方向に撃ち、{br} 相手をおいこむ{br} ように使う{br}・爆発したらすぐに{br} 次の弾を撃つように{br} して使う",
-    "en": ""
+    "en": "{col:N}- Fire in different{br}directions to corner{br}foes{br}- As soon as they{br}blow up, fire the next{br}ones"
    },
    {
     "field": "flight",
@@ -21952,7 +21952,7 @@
     "ptr_site": "0x117E44",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}長い間相手をおいか{br} ける{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long chase time{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -22085,7 +22085,7 @@
     "ptr_site": "0x117E64",
     "slot_cap": 108,
     "jp": "{col:N}・別々の方向に撃ち、{br} 相手をおいこむ{br} ように使う{br}・爆発したらすぐに{br} 次の弾を撃つように{br} して使う",
-    "en": ""
+    "en": "{col:N}- Fire in different{br}directions to corner{br}foes{br}- As soon as they{br}blow up, fire the next{br}ones"
    },
    {
     "field": "flight",
@@ -22095,7 +22095,7 @@
     "ptr_site": "0x117E68",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}長い間相手をおいか{br} ける{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long chase time{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -22258,7 +22258,7 @@
     "ptr_site": "0x117E88",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}弾のスピードが速い{col:N}{br} ので直接相手に{br} 当てるように使う{br}・{col:M}爆風が長くのこる{col:N}ので{br} 道をふさぐためにも{br} 使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast{col:N}, so aim{br}straight at foes{br}- {col:M}Long-lasting blast{col:N}{br}can also block the{br}way"
    },
    {
     "field": "flight",
@@ -22268,7 +22268,7 @@
     "ptr_site": "0x117E8C",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -22366,7 +22366,7 @@
     "ptr_site": "0x117EAC",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}弾のスピードが速い{col:N}{br} ので直接相手に{br} 当てるように使う{br}・{col:M}爆風が長くのこる{col:N}ので{br} 道をふさぐためにも{br} 使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast{col:N}, so aim{br}straight at foes{br}- {col:M}Long-lasting blast{col:N}{br}can also block the{br}way"
    },
    {
     "field": "flight",
@@ -22376,7 +22376,7 @@
     "ptr_site": "0x117EB0",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -22469,7 +22469,7 @@
     "ptr_site": "0x117ED0",
     "slot_cap": 108,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手をはさみこむ{br} ように使う{br}・近くで相手に直接{br} 当てていくようにも{br} 使える",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to trap foes{br}- Can also hit foes{br}directly up close"
    },
    {
     "field": "flight",
@@ -22479,7 +22479,7 @@
     "ptr_site": "0x117ED4",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -22622,7 +22622,7 @@
     "ptr_site": "0x117EF4",
     "slot_cap": 108,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手をはさみこむ{br} ように使う{br}・近くで相手に直接{br} 当てていくようにも{br} 使える",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to trap foes{br}- Can also hit foes{br}directly up close"
    },
    {
     "field": "flight",
@@ -22632,7 +22632,7 @@
     "ptr_site": "0x117EF8",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -22785,7 +22785,7 @@
     "ptr_site": "0x118014",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}ので{br} 壁の後ろから相手に{br} むけて使う{br}・{col:L}相手をおいかけない{col:N}{br} ので中距離カスタマイ{br} ズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}: fire from behind{br}walls{br}- {col:L}Doesn't chase{br}foes{col:N}: pair with a{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -22795,7 +22795,7 @@
     "ptr_site": "0x118018",
     "slot_cap": 96,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}{br} 弾を撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -22878,7 +22878,7 @@
     "ptr_site": "0x118038",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}ので{br} 壁の後ろから相手に{br} むけて使う{br}・{col:L}相手をおいかけない{col:N}{br} ので中距離カスタマイ{br} ズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}: fire from behind{br}walls{br}- {col:L}Doesn't chase{br}foes{col:N}: pair with a{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -22888,7 +22888,7 @@
     "ptr_site": "0x11803C",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}山なりにとび出す{col:N}{br} 弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps out in an{br}arc{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -23021,7 +23021,7 @@
     "ptr_site": "0x11805C",
     "slot_cap": 112,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -23031,7 +23031,7 @@
     "ptr_site": "0x118060",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -23104,7 +23104,7 @@
     "ptr_site": "0x118080",
     "slot_cap": 112,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -23114,7 +23114,7 @@
     "ptr_site": "0x118084",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -23252,7 +23252,7 @@
     "ptr_site": "0x1180A4",
     "slot_cap": 120,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・空中で止まった相手{br} におい撃ちできるカス{br} タマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Pair with a setup{br}that can hit foes{br}stunned in the air"
    },
    {
     "field": "flight",
@@ -23262,7 +23262,7 @@
     "ptr_site": "0x1180A8",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風が当たると{br} {col:M}動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast {col:M}stuns foes{col:N}"
    }
   ]
  },
@@ -23365,7 +23365,7 @@
     "ptr_site": "0x1180C8",
     "slot_cap": 120,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・地上で止まった相手{br} におい撃ちできるカス{br} タマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Pair with a setup{br}that can hit foes{br}stunned on the{br}ground"
    },
    {
     "field": "flight",
@@ -23375,7 +23375,7 @@
     "ptr_site": "0x1180CC",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}おいかける{col:N}{br}・爆風が当たると{br} {col:M}動きが止まる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}chases{col:N}{br}foes it spots{br}- Blast {col:M}stuns foes{col:N}"
    }
   ]
  },
@@ -23588,7 +23588,7 @@
     "ptr_site": "0x117F18",
     "slot_cap": 116,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手の動きをとめる{br} ように使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to pin foes{br}down{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -23598,7 +23598,7 @@
     "ptr_site": "0x117F1C",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -23706,7 +23706,7 @@
     "ptr_site": "0x117F3C",
     "slot_cap": 116,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手の動きをとめる{br} ように使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to pin foes{br}down{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -23716,7 +23716,7 @@
     "ptr_site": "0x117F40",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -23894,7 +23894,7 @@
     "ptr_site": "0x117F60",
     "slot_cap": 128,
     "jp": "{col:N}・{col:L}相手に近よるまでの{br} 弾のスピードが遅い{col:N}{br} のでなるべく相手の方{br} にむけて使う{br}・動きの遅い相手に{br} 合わせて使っていく",
-    "en": ""
+    "en": "{col:N}- {col:L}Slow until it nears{br}foes{col:N}, so fire it{br}toward them{br}- Good against slow{br}foes"
    },
    {
     "field": "flight",
@@ -23904,7 +23904,7 @@
     "ptr_site": "0x117F64",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}相手にむかってとび頭{br} の上で回る{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies at foes and{br}circles overhead{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -24127,7 +24127,7 @@
     "ptr_site": "0x117F84",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}相手の頭上で爆発す{br} る{col:N}のでジャンプさせな{br} いようにするのに使う{br}・よくジャンプする{br} カスタマイズの相手に{br} 合わせて使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Blows up{br}overhead{col:N} to keep{br}foes from jumping{br}- Good against foes{br}who jump a lot"
    },
    {
     "field": "flight",
@@ -24137,7 +24137,7 @@
     "ptr_site": "0x117F88",
     "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -24270,7 +24270,7 @@
     "ptr_site": "0x117FA8",
     "slot_cap": 132,
     "jp": "{col:N}・{col:M}とび上がってから爆{br} 発{col:N}するので高くジャン{br} プしている相手に使う{br}・空中を動くカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps up, then{br}blows up{col:N}: use on{br}high jumpers{br}- Good against foes{br}who move through{br}the air"
    },
    {
     "field": "flight",
@@ -24280,7 +24280,7 @@
     "ptr_site": "0x117FAC",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -24498,7 +24498,7 @@
     "ptr_site": "0x117FCC",
     "slot_cap": 112,
     "jp": "{col:N}・左右にわけて撃ち、{br} 相手の動きをとめる{br} ように使う{br}・遠距離カスタマイズ{br} の相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Split them left and{br}right to pin foes{br}down{br}- Good against{br}long-range foes"
    },
    {
     "field": "flight",
@@ -24508,7 +24508,7 @@
     "ptr_site": "0x117FD0",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -24676,7 +24676,7 @@
     "ptr_site": "0x117FF0",
     "slot_cap": 148,
     "jp": "{col:N}・{col:M}壁を通りぬける爆風{col:N}{br} なので壁の後ろの相手{br} をおい出すように使う{br}・{col:L}あまり遠くまでとば{br} ない{col:N}ので近〜中距離カ{br} スタマイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Blast passes{br}through walls{col:N} to{br}flush foes out{br}- {col:L}Short reach{col:N}: pair{br}with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -24686,7 +24686,7 @@
     "ptr_site": "0x117FF4",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 速い{col:N}弾がとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight and{br}fast{col:N} where aimed{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -24799,7 +24799,7 @@
     "ptr_site": "0x1180EC",
     "slot_cap": 112,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・空中を動くカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Good against foes{br}who move through{br}the air"
    },
    {
     "field": "flight",
@@ -24809,7 +24809,7 @@
     "ptr_site": "0x1180F0",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -24882,7 +24882,7 @@
     "ptr_site": "0x118110",
     "slot_cap": 112,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・空中を動くカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Good against foes{br}who move through{br}the air"
    },
    {
     "field": "flight",
@@ -24892,7 +24892,7 @@
     "ptr_site": "0x118114",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}空からおう{col:N}{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}flies after{col:N}{br}foes it spots{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -25045,7 +25045,7 @@
     "ptr_site": "0x118134",
     "slot_cap": 120,
     "jp": "{col:N}・近くに何個もおかず{br} 少し離れておくように{br} 使う{br}・よくジャンプする{br} カスタマイズの相手に{br} 合わせて使っていく",
-    "en": ""
+    "en": "{col:N}- Set them apart, not{br}bunched together{br}- Good against foes{br}who jump a lot"
    },
    {
     "field": "flight",
@@ -25055,7 +25055,7 @@
     "ptr_site": "0x118138",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}とび上がる{col:N}{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}leaps up{col:N}{br}at foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -25173,7 +25173,7 @@
     "ptr_site": "0x118158",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}連続で撃て、すぐに{br} 爆発する{col:N}ので近くにい{br} る相手にむかって使う{br}・空中からまわりに{br} ばらまいておくように{br} も使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Rapid fire, instant{br}blasts{col:N}: use on{br}nearby foes{br}- Can also be{br}scattered around{br}you from the air"
    },
    {
     "field": "flight",
@@ -25183,7 +25183,7 @@
     "ptr_site": "0x11815C",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}撃ったあとにすぐに{br} 爆発{col:N}する弾を撃つ{br}・爆風に当たると{col:M}ゆっ{br} くりとヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Blows up right{br}after firing{col:N}{br}- Blast knocks foes{br}{col:M}slowly sideways{col:N}"
    }
   ]
  },
@@ -25246,7 +25246,7 @@
     "ptr_site": "0x11817C",
     "slot_cap": 124,
     "jp": "{col:N}・相手が近づいてくる{br} 方に撃ち、近よられな{br} いように使う{br}・距離を離しやすく{br} なるので遠距離カスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Fire at{br}approaching foes to{br}keep them away{br}- Makes space{br}easily: pair with a{br}long-range setup"
    },
    {
     "field": "flight",
@@ -25256,7 +25256,7 @@
     "ptr_site": "0x118180",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}３発{col:N}の弾が{col:M}ヨコになら{br} んでまっすぐ{col:N}にとぶ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}3{col:N} straight shots,{br}{col:M}side by side{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -25384,7 +25384,7 @@
     "ptr_site": "0x1181A0",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}相手に関係なく、{br} とんでいく{col:N}ので道を{br} ふさいでおくのに使う{br}・地上を走るカスタマイ{br} ズの相手に合わせて{br} 使っていく",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies on, ignoring{br}foes{col:N}: use it to block{br}the way{br}- Good against foes{br}who run on the{br}ground"
    },
    {
     "field": "flight",
@@ -25394,7 +25394,7 @@
     "ptr_site": "0x1181A4",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}長い間とぶ{col:N}弾を{br} {col:M}３方向{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long-flying{col:N} shots{br}in {col:M}3 directions{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -25497,7 +25497,7 @@
     "ptr_site": "0x1181C4",
     "slot_cap": 132,
     "jp": "{col:N}・相手から逃げるよう{br} に動きながら使う{br}・{col:M}相手の動きを止め{br} やすい爆風{col:N}なので、{br} おい撃ちが強いカスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Fire as you run{br}from foes{br}- {col:M}Blast is good at{br}stopping foes{col:N}: pair{br}with strong{br}follow-ups"
    },
    {
     "field": "flight",
@@ -25507,7 +25507,7 @@
     "ptr_site": "0x1181C8",
     "slot_cap": 116,
     "jp": "{col:N}・撃った方向とは{col:M}逆の{br} 方にまっすぐ{col:N}弾がとぶ{br}・爆風に当たると{col:M}ゆっ{br} くりと上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight,{br}opposite your aim{col:N}{br}- Blast knocks foes{br}{col:M}slowly upward{col:N}"
    }
   ]
  },
@@ -25580,7 +25580,7 @@
     "ptr_site": "0x1181E8",
     "slot_cap": 132,
     "jp": "{col:N}・相手から逃げるよう{br} に動きながら使う{br}・{col:M}相手の動きを止め{br} やすい爆風{col:N}なので、{br} おい撃ちが強いカスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- Fire as you run{br}from foes{br}- {col:M}Blast is good at{br}stopping foes{col:N}: pair{br}with strong{br}follow-ups"
    },
    {
     "field": "flight",
@@ -25590,7 +25590,7 @@
     "ptr_site": "0x1181EC",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向とは{col:M}逆の{br} 方にまっすぐ{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight,{br}opposite your aim{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
   ]
  },
@@ -25743,7 +25743,7 @@
     "ptr_site": "0x11820C",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}一度に左右にとぶ{col:N}{br} ので相手をはさみこむ{br} ように使う{br}・近くでは当てられない{br} ので近〜中距離カスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies left and right{br}at once{col:N} to trap foes{br}- Misses up close:{br}pair with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -25753,7 +25753,7 @@
     "ptr_site": "0x118210",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}左右にとんでから直角{br} にまがる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies to the sides,{br}then turns sharply{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -25866,7 +25866,7 @@
     "ptr_site": "0x118230",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}一度に左右にとぶ{col:N}{br} ので相手をはさみこむ{br} ように使う{br}・近くでは当てられない{br} ので近〜中距離カスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies left and right{br}at once{col:N} to trap foes{br}- Misses up close:{br}pair with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -25876,7 +25876,7 @@
     "ptr_site": "0x118234",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}左右にとんでから直角{br} にまがる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies to the sides,{br}then turns sharply{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -26024,7 +26024,7 @@
     "ptr_site": "0x118254",
     "slot_cap": 100,
     "jp": "{col:N}・空中から近づいてくる{br} 相手をねらうように{br} 使う{br}・近距離が弱いカスタ{br} マイズと合わせる{br} ",
-    "en": ""
+    "en": "{col:N}- Aim at foes{br}closing in from the{br}air{br}- Pair with a setup{br}that's weak up close"
    },
    {
     "field": "flight",
@@ -26034,7 +26034,7 @@
     "ptr_site": "0x118258",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}真上にとびすぐに爆発{col:N}{br} する{col:M}３発{col:N}の弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}3{col:N} shots: {col:M}straight{br}up, then blow up{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
   ]
  },
@@ -26187,7 +26187,7 @@
     "ptr_site": "0x118278",
     "slot_cap": 112,
     "jp": "{col:N}・遠くにいる相手を{br} ねらうように使う{br}・近くではあてられ{br} ないので、近〜中距離{br} カスタマイズと合わせる{br} ",
-    "en": ""
+    "en": "{col:N}- Aim at distant foes{br}- Misses up close:{br}pair with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -26197,7 +26197,7 @@
     "ptr_site": "0x11827C",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}山なりに遠く{col:N}まで{br} とぶ弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs a long way{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -26260,7 +26260,7 @@
     "ptr_site": "0x11829C",
     "slot_cap": 112,
     "jp": "{col:N}・遠くにいる相手を{br} ねらうように使う{br}・近くではあてられ{br} ないので、近〜中距離{br} カスタマイズと合わせる{br} ",
-    "en": ""
+    "en": "{col:N}- Aim at distant foes{br}- Misses up close:{br}pair with a close- to{br}mid-range setup"
    },
    {
     "field": "flight",
@@ -26270,7 +26270,7 @@
     "ptr_site": "0x1182A0",
     "slot_cap": 108,
     "jp": "{col:N}・{col:M}山なりに遠く{col:N}まで{br} とぶ弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Arcs a long way{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -26348,7 +26348,7 @@
     "ptr_site": "0x1182C0",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}壁を通りぬける爆風{col:N}{br} なので、壁の後ろに{br} いる相手をおい出す{br} ように使う{br}・直接相手に当てる{br} ようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Blast passes{br}through walls{col:N} to{br}flush foes out{br}- Can also hit foes{br}directly"
    },
    {
     "field": "flight",
@@ -26358,7 +26358,7 @@
     "ptr_site": "0x1182C4",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}２発の速い{col:N}弾が{br} {col:M}左右{col:N}にとぶ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}2 fast{col:N} shots fly{br}{col:M}left and right{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -26431,7 +26431,7 @@
     "ptr_site": "0x1182E4",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}爆風が大きく長く{br} のこる{col:N}ので、相手の動き{br} を止めるように使う{br}・{col:L}攻撃力が低い{col:N}ので、{br} おい撃ちが強いカスタ{br} マイズと合わせる",
-    "en": ""
+    "en": "{col:N}- {col:M}Big, long-lasting{br}blast{col:N} pins foes down{br}- {col:L}Low power{col:N}: pair{br}with strong{br}follow-ups"
    },
    {
     "field": "flight",
@@ -26441,7 +26441,7 @@
     "ptr_site": "0x1182E8",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}撃ったあとすぐに爆発{col:N}{br} する大きな弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- Large; {col:M}blows up{br}right after firing{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -26504,7 +26504,7 @@
     "ptr_site": "0x118308",
     "slot_cap": 100,
     "jp": "{col:N}・{col:L}全ての能力が低い{col:N}{br} 最弱のポッド{br}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう{br}",
-    "en": ""
+    "en": "{col:N}- {col:L}Low in every stat{col:N}:{br}the weakest Pod{br}- Sure of your skills?{br}Try fighting with this!"
    },
    {
     "field": "flight",
@@ -26514,7 +26514,7 @@
     "ptr_site": "0x11830C",
     "slot_cap": 112,
     "jp": "{col:N}・撃った方向に{br} {col:M}まっすぐ{col:N}弾がとぶ{br}・爆風は{col:M}小さく{col:N}、当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- Flies {col:M}straight{col:N}{br}where aimed{br}- {col:M}Small{col:N} blast knocks{br}foes {col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -26587,7 +26587,7 @@
     "ptr_site": "0x11832C",
     "slot_cap": 92,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} ダイビングポッド{br}{col:N}・{col:M}弾のスピードが{br} 速く{col:N}なっている{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Diving Pod{br}{col:N}- {col:M}Higher speed{col:N}"
    },
    {
     "field": "flight",
@@ -26597,7 +26597,7 @@
     "ptr_site": "0x118330",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風に当たると{br} {col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- Blast knocks foes{br}{col:M}sideways{col:N}"
    }
   ]
  },
@@ -26675,7 +26675,7 @@
     "ptr_site": "0x118350",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} フロートポッド#F{br}{col:N}・{col:M}爆風が大きく{col:N}なり{br} {col:M}弾のスピードも速く{col:N}{br} なっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Float Pod#F{br}{col:N}- {col:M}Bigger blast{col:N} and{br}{col:M}higher speed{col:N}"
    },
    {
     "field": "flight",
@@ -26685,7 +26685,7 @@
     "ptr_site": "0x118354",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}相手にむかってとび頭{br} の上で回る{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies at foes and{br}circles overhead{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -26763,7 +26763,7 @@
     "ptr_site": "0x118374",
     "slot_cap": 108,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} ヤジューポッド#F{br}{col:N}・{col:M}弾のスピードと{br} ホーミング力が{br} 高く{col:N}なっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Beast Pod#F{br}{col:N}- {col:M}Higher speed and{br}homing{col:N}"
    },
    {
     "field": "flight",
@@ -26773,7 +26773,7 @@
     "ptr_site": "0x118378",
     "slot_cap": 124,
     "jp": "{col:N}・{col:M}セット型{col:N}で相手を{br} 見つけると{col:M}とび上がる{col:N}{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Set type{col:N}: {col:M}leaps up{col:N}{br}at foes it spots{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -26846,7 +26846,7 @@
     "ptr_site": "0x118398",
     "slot_cap": 96,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} ジャンピングポッド#G{br}{col:N}・{col:M}ホーミング力が{br} 高く{col:N}なっている{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Jumping Pod#G{br}{col:N}- {col:M}Higher homing{col:N}"
    },
    {
     "field": "flight",
@@ -26856,7 +26856,7 @@
     "ptr_site": "0x11839C",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} 当たると{col:M}上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}upward{col:N}"
    }
   ]
  },
@@ -26939,7 +26939,7 @@
     "ptr_site": "0x1183BC",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} フェイントポッド#F{br}{col:N}・{col:M}弾数が３発{col:N}にふえ、{br} {col:M}爆風も大きく{col:N}{br} なっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Feint Pod#F{br}{col:N}- {col:M}Up to 3 shots{col:N} with{br}a {col:M}bigger blast{col:N}"
    },
    {
     "field": "flight",
@@ -26949,7 +26949,7 @@
     "ptr_site": "0x1183C0",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}相手の前で止まる{br} 速い{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、当{br} たると{col:M}ヨコにふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Fast; stops in{br}front of foes{col:N}{br}- {col:M}Tall{col:N} blast knocks{br}foes {col:M}sideways{col:N}"
    }
   ]
  },
@@ -27032,7 +27032,7 @@
     "ptr_site": "0x1183E0",
     "slot_cap": 116,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} ダイビングポッド{br}{col:N}・{col:M}ホーミング力が{br} 高く{col:N}なり、{col:M}爆風が{br} #D型{col:N}になっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Diving Pod{br}{col:N}- {col:M}Higher homing{col:N}, with{br}a {col:M}#D-type blast{col:N}"
    },
    {
     "field": "flight",
@@ -27042,7 +27042,7 @@
     "ptr_site": "0x1183E4",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}空をとび相手の近く{br} で落ちる{col:N}弾を撃つ{br}・爆風は{col:M}大きく{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies, then drops{br}near foes{col:N}{br}- {col:M}Big{col:N} blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -27120,7 +27120,7 @@
     "ptr_site": "0x118404",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} リフレクションポッド{br}{col:N}・{col:M}遠くにむかって{br} 山なりにとぶ{col:N}ように{br} なっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Reflection Pod{br}{col:N}- {col:M}Arcs far into the{br}distance{col:N}"
    },
    {
     "field": "flight",
@@ -27130,7 +27130,7 @@
     "ptr_site": "0x118408",
     "slot_cap": 100,
     "jp": "{col:N}・{col:M}長い間とぶ弾を{br} ３方向{col:N}に撃つ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Long-flying shots{br}in 3 directions{col:N}{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -27198,7 +27198,7 @@
     "ptr_site": "0x118428",
     "slot_cap": 112,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} サイドウェイポッド{br}{col:N}・{col:M}弾数が３発{col:N}にふえ、{br} {col:M}爆風が#U型{col:N}に{br} なっている{br}",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Sideway Pod{br}{col:N}- {col:M}Up to 3 shots{col:N} with{br}a {col:M}#U-type blast{col:N}"
    },
    {
     "field": "flight",
@@ -27208,7 +27208,7 @@
     "ptr_site": "0x11842C",
     "slot_cap": 96,
     "jp": "{col:N}・{col:M}左右と後ろに３発{col:N}の{br} 弾を撃つ{br}・爆風に当たると{br} {col:M}手前にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}3 shots: left, right{br}and behind{col:N}{br}- Blast knocks foes{br}{col:M}toward you{col:N}"
    }
   ]
  },
@@ -27311,7 +27311,7 @@
     "ptr_site": "0x11844C",
     "slot_cap": 92,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} ジャンピングポッド#B{br}{col:N}・{col:M}弾数が３発{col:N}に{br} ふえている{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Jumping Pod#B{br}{col:N}- {col:M}Up to 3 shots{col:N}"
    },
    {
     "field": "flight",
@@ -27321,7 +27321,7 @@
     "ptr_site": "0x118450",
     "slot_cap": 96,
     "jp": "{col:N}・{col:M}相手の近くでとび{br} 上がる{col:N}弾を撃つ{br}・爆風は{col:M}長い間{br} その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Leaps up near{br}foes{col:N}{br}- Blast {col:M}lingers in{br}place{col:N}"
    }
   ]
  },
@@ -27389,7 +27389,7 @@
     "ptr_site": "0x118470",
     "slot_cap": 88,
     "jp": "{col:N}・{col:K}違法改造{col:N}された{br}{col:I} コックローチポッド{br}{col:N}・{col:M}爆風が#P型{col:N}に{br} なっている{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:K}Illegally modded{col:N}{br}{col:I}Cockroach Pod{br}{col:N}- {col:M}#P-type blast{col:N}"
    },
    {
     "field": "flight",
@@ -27399,7 +27399,7 @@
     "ptr_site": "0x118474",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}相手の近くでスピード{br} が速くなる{col:N}弾を撃つ{br}・爆風は{col:M}上にのび{col:N}、{br} {col:M}長い間その場にのこる{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Speeds up near{br}foes{col:N}{br}- {col:M}Tall{col:N} blast {col:M}lingers{br}in place{col:N}"
    }
   ]
  },
@@ -27472,7 +27472,7 @@
     "ptr_site": "0x118494",
     "slot_cap": 120,
     "jp": "{col:N}・{col:M}壁を通りぬける爆風{col:N}{br} なので、壁の後ろに{br} いる相手をおい出す{br} ように使う{br}・直接相手に当てる{br} ようにも使える",
-    "en": ""
+    "en": "{col:N}- {col:M}Blast passes{br}through walls{col:N} to{br}flush foes out{br}- Can also hit foes{br}directly"
    },
    {
     "field": "flight",
@@ -27482,7 +27482,7 @@
     "ptr_site": "0x118498",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}しばらくとんでから{br} ３方向にとぶ{col:N}弾を撃つ{br}・爆風は{col:M}壁を通りぬけ{br} て前に進んでいく{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Flies a while, then{br}splits 3 ways{col:N}{br}- Blast {col:M}moves on{br}through walls{col:N}"
    }
   ]
  },
@@ -27560,7 +27560,7 @@
     "ptr_site": "0x1184B8",
     "slot_cap": 112,
     "jp": "{col:N}・{col:M}ジェイムスン専用{col:N}に{br} 作られたポッド{br}{col:N}・空中撃ちは、{col:M}弾が{br} 速く遠くにとぶ{col:N}ように{br} なっている{br} ",
-    "en": ""
+    "en": "{col:N}- Pod {col:M}made just for{br}Jameson{col:N}{br}{col:N}- {col:M}Flies fast and far{col:N}{br}when fired in the air"
    },
    {
     "field": "flight",
@@ -27570,7 +27570,7 @@
     "ptr_site": "0x1184BC",
     "slot_cap": 108,
     "jp": "{col:N}・撃った方向に{col:M}まっすぐ{br} 大きな{col:N}弾がとぶ{br}・爆風に当たると{br} {col:M}ななめ上にふきとぶ{col:N}",
-    "en": ""
+    "en": "{col:N}- {col:M}Big, straight shot{col:N}{br}where aimed{br}- Blast knocks foes{br}{col:M}diagonally up{col:N}"
    }
   ]
  },
@@ -27925,7 +27925,7 @@
     "ptr_site": "0x1184DC",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}基本のレッグ{col:N}で、能力{br} の変化は特にない{br}・ロボの特徴に合わせ{br} て、別のレッグをどん{br} どん使っていこう{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Basic Legs{col:N} with no{br}special changes{br}- Keep trying other{br}Legs that suit your{br}Robo"
    },
    {
     "field": "flight",
@@ -27935,7 +27935,7 @@
     "ptr_site": "0x1184E0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -27945,7 +27945,7 @@
     "ptr_site": "0x1184E4",
     "slot_cap": 20,
     "jp": "・なし",
-    "en": ""
+    "en": "- None"
    }
   ]
  },
@@ -28193,7 +28193,7 @@
     "ptr_site": "0x118500",
     "slot_cap": 112,
     "jp": "{col:N}・ジャンプの{br} {col:M}スピードが速く{col:N}なり、{br} {col:M}高さも上がる{col:N}ので、{br} ジャンプからの{br} 攻撃がしやすくなる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Faster{col:N}, {col:M}higher{col:N}{br}jumps make it easier{br}to attack from a{br}jump"
    },
    {
     "field": "flight",
@@ -28203,7 +28203,7 @@
     "ptr_site": "0x118504",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -28213,7 +28213,7 @@
     "ptr_site": "0x118508",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat2",
@@ -28223,7 +28223,7 @@
     "ptr_site": "0x11850C",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "type_or_compat3",
@@ -28233,7 +28233,7 @@
     "ptr_site": "0x118510",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    },
    {
     "field": "compat4",
@@ -28243,7 +28243,7 @@
     "ptr_site": "0x118514",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    }
   ]
  },
@@ -28451,7 +28451,7 @@
     "ptr_site": "0x118524",
     "slot_cap": 104,
     "jp": "{col:N}・ジャンプの{col:M}高さが{br} 低く{col:N}なるので、{br} 空中ダッシュや{br} 多段ジャンプ、{br} 着地の{col:M}スキがへる{col:N}{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Lower jumps{col:N}, with{br}{col:M}fewer openings{col:N} on{br}air dashes, air{br}jumps and landings"
    },
    {
     "field": "flight",
@@ -28461,7 +28461,7 @@
     "ptr_site": "0x118528",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -28471,7 +28471,7 @@
     "ptr_site": "0x11852C",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    },
    {
     "field": "compat2",
@@ -28481,7 +28481,7 @@
     "ptr_site": "0x118530",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "type_or_compat3",
@@ -28491,7 +28491,7 @@
     "ptr_site": "0x118534",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    },
    {
     "field": "compat4",
@@ -28501,7 +28501,7 @@
     "ptr_site": "0x118538",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    }
   ]
  },
@@ -28634,7 +28634,7 @@
     "ptr_site": "0x118548",
     "slot_cap": 116,
     "jp": "{col:N}・地上{col:M}移動スピードが{br} とても速く{col:N}なるので{br} 走って相手に一気に{br} 近づいたり、離れたり{br} することができる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Much faster on the{br}ground{col:N}: run in close{br}or pull away in a{br}flash"
    },
    {
     "field": "flight",
@@ -28644,7 +28644,7 @@
     "ptr_site": "0x11854C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -28654,7 +28654,7 @@
     "ptr_site": "0x118550",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    },
    {
     "field": "compat2",
@@ -28664,7 +28664,7 @@
     "ptr_site": "0x118554",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    },
    {
     "field": "type_or_compat3",
@@ -28674,7 +28674,7 @@
     "ptr_site": "0x118558",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    },
    {
     "field": "compat4",
@@ -28684,7 +28684,7 @@
     "ptr_site": "0x11855C",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    }
   ]
  },
@@ -29142,7 +29142,7 @@
     "ptr_site": "0x11856C",
     "slot_cap": 72,
     "jp": "{col:N}・{col:M}走り始めのスピードが{br} 速い{col:N}ので、小回りを{br} しやすい{br} {br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Faster running{br}start{col:N} makes tight{br}turns easier"
    },
    {
     "field": "flight",
@@ -29152,7 +29152,7 @@
     "ptr_site": "0x118570",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -29162,7 +29162,7 @@
     "ptr_site": "0x118574",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    },
    {
     "field": "compat2",
@@ -29172,7 +29172,7 @@
     "ptr_site": "0x118578",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "type_or_compat3",
@@ -29182,7 +29182,7 @@
     "ptr_site": "0x11857C",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    },
    {
     "field": "compat4",
@@ -29192,7 +29192,7 @@
     "ptr_site": "0x118580",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    }
   ]
  },
@@ -29470,7 +29470,7 @@
     "ptr_site": "0x118590",
     "slot_cap": 116,
     "jp": "{col:N}・空中ダッシュ、多段{br} ジャンプの{col:M}距離が{br} 短く{col:N}なり、{col:M}スキもへる{col:N}{br} ので、空中でこまかい{br} 移動ができる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Shorter{col:N} air dashes{br}and air jumps with{br}{col:M}fewer openings{col:N} for{br}fine control in the air"
    },
    {
     "field": "flight",
@@ -29480,7 +29480,7 @@
     "ptr_site": "0x118594",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -29490,7 +29490,7 @@
     "ptr_site": "0x118598",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    },
    {
     "field": "compat2",
@@ -29500,7 +29500,7 @@
     "ptr_site": "0x11859C",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    },
    {
     "field": "type_or_compat3",
@@ -29510,7 +29510,7 @@
     "ptr_site": "0x1185A0",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "compat4",
@@ -29520,7 +29520,7 @@
     "ptr_site": "0x1185A4",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    }
   ]
  },
@@ -29718,7 +29718,7 @@
     "ptr_site": "0x1185B4",
     "slot_cap": 124,
     "jp": "{col:N}・空中ダッシュ、多段{br} ジャンプの{col:M}距離が長く{col:N}{br} なるので、相手に一気{br} に近づいたり、離れた{br} りすることができる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Longer{col:N} air dashes{br}and air jumps: close{br}in or pull away in a{br}flash"
    },
    {
     "field": "flight",
@@ -29728,7 +29728,7 @@
     "ptr_site": "0x1185B8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -29738,7 +29738,7 @@
     "ptr_site": "0x1185BC",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "compat2",
@@ -29748,7 +29748,7 @@
     "ptr_site": "0x1185C0",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "type_or_compat3",
@@ -29758,7 +29758,7 @@
     "ptr_site": "0x1185C4",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat4",
@@ -29768,7 +29768,7 @@
     "ptr_site": "0x1185C8",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    }
   ]
  },
@@ -30056,7 +30056,7 @@
     "ptr_site": "0x1185D8",
     "slot_cap": 124,
     "jp": "{col:N}・ジャンプ後の{col:M}落ちる{br} スピードが速く{col:N}なり、{br} 着地の{col:M}スキもへる{col:N}ので{br} ジャンプ中に相手に{br} ねらわれにくくなる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Faster falls{col:N} and{br}{col:M}fewer openings{col:N} on{br}landing make you a{br}harder target when{br}jumping"
    },
    {
     "field": "flight",
@@ -30066,7 +30066,7 @@
     "ptr_site": "0x1185DC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30076,7 +30076,7 @@
     "ptr_site": "0x1185E0",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    },
    {
     "field": "compat2",
@@ -30086,7 +30086,7 @@
     "ptr_site": "0x1185E4",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    },
    {
     "field": "type_or_compat3",
@@ -30096,7 +30096,7 @@
     "ptr_site": "0x1185E8",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "compat4",
@@ -30106,7 +30106,7 @@
     "ptr_site": "0x1185EC",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    }
   ]
  },
@@ -30289,7 +30289,7 @@
     "ptr_site": "0x1185FC",
     "slot_cap": 124,
     "jp": "{col:N}・ジャンプが{col:M}ゆっくり{col:N}{br} になり、ジャンプ時の{br} {col:M}スキもへる{col:N}ため、{br} 多段ジャンプでの{br} 空中移動が{br} しやすくなる",
-    "en": ""
+    "en": "{col:N}- {col:M}Slower{col:N} jumps with{br}{col:M}fewer openings{col:N}{br}make it easier to{br}move by air jump"
    },
    {
     "field": "flight",
@@ -30299,7 +30299,7 @@
     "ptr_site": "0x118600",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30309,7 +30309,7 @@
     "ptr_site": "0x118604",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "compat2",
@@ -30319,7 +30319,7 @@
     "ptr_site": "0x118608",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    },
    {
     "field": "type_or_compat3",
@@ -30329,7 +30329,7 @@
     "ptr_site": "0x11860C",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    },
    {
     "field": "compat4",
@@ -30339,7 +30339,7 @@
     "ptr_site": "0x118610",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    }
   ]
  },
@@ -30502,7 +30502,7 @@
     "ptr_site": "0x118620",
     "slot_cap": 128,
     "jp": "{col:N}・一回のジャンプでの{br} {col:M}移動距離がのびる{col:N}{br} ので、ジャンプで{br} 攻撃をよけたり、{br} 一気に相手に近づく{br} のに便利なレッグ",
-    "en": ""
+    "en": "{col:N}- {col:M}Longer jumps{col:N}:{br}handy for dodging{br}attacks or closing in{br}on foes in a flash"
    },
    {
     "field": "flight",
@@ -30512,7 +30512,7 @@
     "ptr_site": "0x118624",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30522,7 +30522,7 @@
     "ptr_site": "0x118628",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat2",
@@ -30532,7 +30532,7 @@
     "ptr_site": "0x11862C",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    },
    {
     "field": "type_or_compat3",
@@ -30542,7 +30542,7 @@
     "ptr_site": "0x118630",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    },
    {
     "field": "compat4",
@@ -30552,7 +30552,7 @@
     "ptr_site": "0x118634",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    }
   ]
  },
@@ -30615,7 +30615,7 @@
     "ptr_site": "0x118644",
     "slot_cap": 104,
     "jp": "{col:N}・{col:L}全ての能力が低い{col:N}{br} 最弱のレッグ{br}{col:N}・ウデに自信のある{br} 人は、これを使って{br} 戦ってみよう{br} ",
-    "en": ""
+    "en": "{col:N}- {col:L}Low in every stat{col:N}:{br}the weakest Legs{br}{col:N}- Sure of your skills?{br}Try fighting with this!"
    },
    {
     "field": "flight",
@@ -30625,7 +30625,7 @@
     "ptr_site": "0x118648",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30635,7 +30635,7 @@
     "ptr_site": "0x11864C",
     "slot_cap": 20,
     "jp": "・なし",
-    "en": ""
+    "en": "- None"
    }
   ]
  },
@@ -30708,7 +30708,7 @@
     "ptr_site": "0x118668",
     "slot_cap": 116,
     "jp": "{col:N}・ジャンプの高さや{br} 速さ、空中ダッシュの{br} スピードなど、{br} {col:M}ジャンプの能力が{br} パワーアップ{col:N}{br} されている",
-    "en": ""
+    "en": "{col:N}- {col:M}Powered-up jump{br}abilities{col:N}: jump height,{br}jump speed, air dash{br}speed and more"
    },
    {
     "field": "flight",
@@ -30718,7 +30718,7 @@
     "ptr_site": "0x11866C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30728,7 +30728,7 @@
     "ptr_site": "0x118670",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "compat2",
@@ -30738,7 +30738,7 @@
     "ptr_site": "0x118674",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    },
    {
     "field": "type_or_compat3",
@@ -30748,7 +30748,7 @@
     "ptr_site": "0x118678",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "compat4",
@@ -30758,7 +30758,7 @@
     "ptr_site": "0x11867C",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    }
   ]
  },
@@ -30841,7 +30841,7 @@
     "ptr_site": "0x1186D4",
     "slot_cap": 124,
     "jp": "{col:N}・地上の{col:M}移動スピード{col:N}{br} や、{col:M}走り始めの速さが{br} パワーアップ{col:N}されて{br} いるので、地上での{br} 戦いに便利なレッグ{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Higher ground{br}speed{col:N} and a {col:M}faster{br}running start{col:N}: handy{br}for ground battles"
    },
    {
     "field": "flight",
@@ -30851,7 +30851,7 @@
     "ptr_site": "0x1186D8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30861,7 +30861,7 @@
     "ptr_site": "0x1186DC",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    },
    {
     "field": "compat2",
@@ -30871,7 +30871,7 @@
     "ptr_site": "0x1186E0",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    },
    {
     "field": "type_or_compat3",
@@ -30881,7 +30881,7 @@
     "ptr_site": "0x1186E4",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "compat4",
@@ -30891,7 +30891,7 @@
     "ptr_site": "0x1186E8",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    }
   ]
  },
@@ -30974,7 +30974,7 @@
     "ptr_site": "0x1186B0",
     "slot_cap": 116,
     "jp": "{col:N}・空中ダッシュ、多段{br} ジャンプの{col:M}距離が長く{col:N}{br} なり、地上での{col:M}走り{br} 始めのスピードも速く{col:N}{br} なっている{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Longer{col:N} air dashes{br}and air jumps, plus a{br}{col:M}faster running start{col:N}"
    },
    {
     "field": "flight",
@@ -30984,7 +30984,7 @@
     "ptr_site": "0x1186B4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -30994,7 +30994,7 @@
     "ptr_site": "0x1186B8",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "compat2",
@@ -31004,7 +31004,7 @@
     "ptr_site": "0x1186BC",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "type_or_compat3",
@@ -31014,7 +31014,7 @@
     "ptr_site": "0x1186C0",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat4",
@@ -31024,7 +31024,7 @@
     "ptr_site": "0x1186C4",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    }
   ]
  },
@@ -31097,7 +31097,7 @@
     "ptr_site": "0x11868C",
     "slot_cap": 128,
     "jp": "{col:N}・{col:M}ジャンプの高さ、{br} 速さがパワーアップ{col:N}{br} されていて、{col:M}着地の{br} スキも少ない{col:N}ため、{br} ジャンプ時の危険が{br} 少なくなる",
-    "en": ""
+    "en": "{col:N}- {col:M}Higher, faster{br}jumps{col:N} and {col:M}fewer{br}openings{col:N} on landing{br}make jumping safer"
    },
    {
     "field": "flight",
@@ -31107,7 +31107,7 @@
     "ptr_site": "0x118690",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31117,7 +31117,7 @@
     "ptr_site": "0x118694",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat2",
@@ -31127,7 +31127,7 @@
     "ptr_site": "0x118698",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    },
    {
     "field": "type_or_compat3",
@@ -31137,7 +31137,7 @@
     "ptr_site": "0x11869C",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "compat4",
@@ -31147,7 +31147,7 @@
     "ptr_site": "0x1186A0",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    }
   ]
  },
@@ -31220,7 +31220,7 @@
     "ptr_site": "0x1186F8",
     "slot_cap": 104,
     "jp": "{col:N}・{col:M}空中ダッシュのスキ{col:N}{br} と、{col:M}着地のスキがへる{col:N}{br} ので、空中ダッシュ{br} 移動がしやすくなる{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Fewer openings{col:N} on{br}air dashes and{br}{col:M}landings{col:N} make it{br}easier to move by{br}air dash"
    },
    {
     "field": "flight",
@@ -31230,7 +31230,7 @@
     "ptr_site": "0x1186FC",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31240,7 +31240,7 @@
     "ptr_site": "0x118700",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    },
    {
     "field": "compat2",
@@ -31250,7 +31250,7 @@
     "ptr_site": "0x118704",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    },
    {
     "field": "type_or_compat3",
@@ -31260,7 +31260,7 @@
     "ptr_site": "0x118708",
     "slot_cap": 24,
     "jp": "・トリックフライヤー",
-    "en": ""
+    "en": "- Trick Flyer"
    },
    {
     "field": "compat4",
@@ -31270,7 +31270,7 @@
     "ptr_site": "0x11870C",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    }
   ]
  },
@@ -31343,7 +31343,7 @@
     "ptr_site": "0x11871C",
     "slot_cap": 100,
     "jp": "{col:N}・{col:M}走り始めの速さ{col:N}と{br} {col:M}ジャンプ時のスキが{br} へる{col:N}ので、地上戦にも{br} 空中戦にも使える{br} {br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Faster running{br}start{col:N} and {col:M}fewer{br}openings on jumps{col:N}:{br}good on the ground{br}and in the air"
    },
    {
     "field": "flight",
@@ -31353,7 +31353,7 @@
     "ptr_site": "0x118720",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31363,7 +31363,7 @@
     "ptr_site": "0x118724",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    },
    {
     "field": "compat2",
@@ -31373,7 +31373,7 @@
     "ptr_site": "0x118728",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    },
    {
     "field": "type_or_compat3",
@@ -31383,7 +31383,7 @@
     "ptr_site": "0x11872C",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    },
    {
     "field": "compat4",
@@ -31393,7 +31393,7 @@
     "ptr_site": "0x118730",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    }
   ]
  },
@@ -31466,7 +31466,7 @@
     "ptr_site": "0x118740",
     "slot_cap": 132,
     "jp": "{col:N}・空中ダッシュ、多段{br} ジャンプの{col:M}距離が{br} 短く{col:N}なり、{col:M}他の能力も{br} 全体的に強く{col:N}なって{br} いて、とても使いやすい{br} レッグ",
-    "en": ""
+    "en": "{col:N}- {col:M}Shorter{col:N} air dashes{br}and air jumps, but{br}{col:M}stronger in all other{br}areas{col:N}: very easy to{br}use"
    },
    {
     "field": "flight",
@@ -31476,7 +31476,7 @@
     "ptr_site": "0x118744",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31486,7 +31486,7 @@
     "ptr_site": "0x118748",
     "slot_cap": 24,
     "jp": "・ファニーオールドマン",
-    "en": ""
+    "en": "- Funny Old Man"
    },
    {
     "field": "compat2",
@@ -31496,7 +31496,7 @@
     "ptr_site": "0x11874C",
     "slot_cap": 28,
     "jp": "・シャイニングファイター",
-    "en": ""
+    "en": "- Shining Fighter"
    },
    {
     "field": "type_or_compat3",
@@ -31506,7 +31506,7 @@
     "ptr_site": "0x118750",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "compat4",
@@ -31516,7 +31516,7 @@
     "ptr_site": "0x118754",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    }
   ]
  },
@@ -31619,7 +31619,7 @@
     "ptr_site": "0x118764",
     "slot_cap": 148,
     "jp": "{col:N}・{col:M}ジャンプが低く{col:N}、{br} {col:M}ゆっくり{col:N}としたものに{br} なるので、ジャンプ{br} 全体の{col:M}スキがへる{col:N}{br} また、地上での{col:M}走り始{br} めの速さも速く{col:N}なる",
-    "en": ""
+    "en": "{col:N}- {col:M}Lower{col:N}, {col:M}slower{col:N}{br}jumps with {col:M}fewer{br}openings{col:N}, plus a{br}{col:M}faster running start{col:N}"
    },
    {
     "field": "flight",
@@ -31629,7 +31629,7 @@
     "ptr_site": "0x118768",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31639,7 +31639,7 @@
     "ptr_site": "0x11876C",
     "slot_cap": 24,
     "jp": "・バーニングビースト",
-    "en": ""
+    "en": "- Burning Beast"
    },
    {
     "field": "compat2",
@@ -31649,7 +31649,7 @@
     "ptr_site": "0x118770",
     "slot_cap": 24,
     "jp": "・メタルグラップラー",
-    "en": ""
+    "en": "- Metal Grappler"
    },
    {
     "field": "type_or_compat3",
@@ -31659,7 +31659,7 @@
     "ptr_site": "0x118774",
     "slot_cap": 24,
     "jp": "・ワイルドソルジャー",
-    "en": ""
+    "en": "- Wild Soldier"
    },
    {
     "field": "compat4",
@@ -31669,7 +31669,7 @@
     "ptr_site": "0x118778",
     "slot_cap": 20,
     "jp": "・リトルレイダー",
-    "en": ""
+    "en": "- Little Raider"
    }
   ]
  },
@@ -31737,7 +31737,7 @@
     "ptr_site": "0x118788",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}高く{col:N}、{col:M}速いジャンプ{br} ができる{col:N}レッグ{br} さらに、空中ダッシュ{br} や多段ジャンプの{br} {col:M}距離も長く{col:N}なる{br} ",
-    "en": ""
+    "en": "{col:N}- {col:M}Higher{col:N}, {col:M}faster{br}jumps{col:N}, plus {col:M}longer{col:N}{br}air dashes and air{br}jumps"
    },
    {
     "field": "flight",
@@ -31747,7 +31747,7 @@
     "ptr_site": "0x11878C",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31757,7 +31757,7 @@
     "ptr_site": "0x118790",
     "slot_cap": 28,
     "jp": "・ストライクバニッシャー",
-    "en": ""
+    "en": "- Strike Vanisher"
    },
    {
     "field": "compat2",
@@ -31767,7 +31767,7 @@
     "ptr_site": "0x118794",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "type_or_compat3",
@@ -31777,7 +31777,7 @@
     "ptr_site": "0x118798",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    },
    {
     "field": "compat4",
@@ -31787,7 +31787,7 @@
     "ptr_site": "0x11879C",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    }
   ]
  },
@@ -31865,7 +31865,7 @@
     "ptr_site": "0x1187AC",
     "slot_cap": 140,
     "jp": "{col:N}・{col:M}ジャンプがゆっくり{col:N}{br} になり、{col:M}移動できる{br} 距離も長く{col:N}なる{br} ジャンプの{col:M}スキも少な{br} い{col:N}ので、多段ジャンプ{br} ロボにあっている",
-    "en": ""
+    "en": "{col:N}- {col:M}Slower{col:N}, {col:M}longer{col:N}{br}jumps with {col:M}fewer{br}openings{col:N}: ideal for{br}air-jump Robos"
    },
    {
     "field": "flight",
@@ -31875,7 +31875,7 @@
     "ptr_site": "0x1187B0",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31885,7 +31885,7 @@
     "ptr_site": "0x1187B4",
     "slot_cap": 24,
     "jp": "・セクシースタンナー",
-    "en": ""
+    "en": "- Sexy Stunner"
    },
    {
     "field": "compat2",
@@ -31895,7 +31895,7 @@
     "ptr_site": "0x1187B8",
     "slot_cap": 20,
     "jp": "・ファッティバイス",
-    "en": ""
+    "en": "- Fatty Vice"
    },
    {
     "field": "type_or_compat3",
@@ -31905,7 +31905,7 @@
     "ptr_site": "0x1187BC",
     "slot_cap": 28,
     "jp": "・エアリアルビューティー",
-    "en": ""
+    "en": "- Aerial Beauty"
    },
    {
     "field": "compat4",
@@ -31915,7 +31915,7 @@
     "ptr_site": "0x1187C0",
     "slot_cap": 24,
     "jp": "・リトルスプリンター",
-    "en": ""
+    "en": "- Little Sprinter"
    }
   ]
  },
@@ -31978,7 +31978,7 @@
     "ptr_site": "0x1187D0",
     "slot_cap": 116,
     "jp": "{col:N}・{col:M}地上性能{col:N}と{col:M}空中性能{br} 両方が強化されて{br} いる{col:N}ので、地上でも{br} 空中でも戦いやすい{br} とても便利なレッグ{br}",
-    "en": ""
+    "en": "{col:N}- {col:M}Ground{col:N} and {col:M}air{br}abilities are both{br}boosted{col:N}: handy Legs{br}for any battle"
    },
    {
     "field": "flight",
@@ -31988,7 +31988,7 @@
     "ptr_site": "0x1187D4",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -31998,7 +31998,7 @@
     "ptr_site": "0x1187D8",
     "slot_cap": 28,
     "jp": "・全てのタイプ",
-    "en": ""
+    "en": "- All types"
    }
   ]
  },
@@ -32066,7 +32066,7 @@
     "ptr_site": "0x1187F4",
     "slot_cap": 96,
     "jp": "{col:N}・{col:M}ジェイムスン専用{col:N}に{br} 作られたレッグ{br}・{col:M}常に空中に浮いて{br} いる{col:N}ことができる{br} {br} ",
-    "en": ""
+    "en": "{col:N}- Legs {col:M}made just for{br}Jameson{col:N}{br}- {col:M}Can float in midair{br}at all times{col:N}"
    },
    {
     "field": "flight",
@@ -32076,7 +32076,7 @@
     "ptr_site": "0x1187F8",
     "slot_cap": 16,
     "jp": "のーこめんと",
-    "en": ""
+    "en": "No comment"
    },
    {
     "field": "range_or_compat1",
@@ -32086,7 +32086,7 @@
     "ptr_site": "0x1187FC",
     "slot_cap": 24,
     "jp": "・？？？",
-    "en": ""
+    "en": "- ???"
    }
   ]
  },

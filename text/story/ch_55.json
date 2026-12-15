@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch55_00121",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch55_00199",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch55_001C6",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch55_003BD",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「やあ、　また会ったな。$R　そろそろ来るころだと思ってたよ。$W$P「アタシね、$R　しばらくあちこち回ってたんだけど、$R　今はここで修行してるんだよ。$W$P「タクマ塾の近くってことで$R　ちょっと気がひけたんだけど、$R　山の中でおちつきたくてね。$W$P「そうしたらサ、　何だか知らないけど、$R　いろんなヤツらが$R　出入りするようになっちゃってね。$W$P「まあ、　修行でバトルのあいてが$R　ほしいところだったから、$R　たすかってるんだけどサ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　今回はぜんいん、$R　遠きょり戦用のカスタマイズで$R　とういつしてもらった。$W$P「みんな、　きょりを大きくとって$R　せめてくるから、$R　そのつもりで心して戦いな。$W$P「・・・ききのがしたなら$R　もう１回説明するぞ？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"Hey, we meet$Ragain. I figured you'd$Rshow up about now.$W$P\"I was wandering all over for a$Rwhile, but now I'm training here.$W$P\"Being this close to Takuma$RAcademy felt kinda awkward.$W$P\"But I wanted to settle down in$Rthe mountains.$W$P\"Then, who knows why, all sorts$Rof folks started coming and$Rgoing.$W$P\"Well, I needed sparring partners$Ranyway, so I'm not complaining.$W$P\"...So. The rule at this Cottage is$Rthe Parts Forfeit Battle.$W$P\"And this time, I've had$Reveryone stick to long-range$Rcustomization.$W$P\"They'll all attack from way out,$Rso brace yourself.$W$P\"...If you missed any of that, I$Rcan say it again.\"$W$D"
  },
  {
   "id": "ch55_006AC",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「よし！　さっそくはじめるよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Good!$RLet's get right to it!\"$W"
  },
  {
   "id": "ch55_006FF",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アタシのじゅんばんはまだよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"It's not my turn yet.\"$W"
  },
  {
   "id": "ch55_00756",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"If you're ready, get up$Rto the deck.\"$W"
  },
  {
   "id": "ch55_0078F",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フン、　みんなものずきだよねぇ。$R　アタシのところなんかに来て$R　何がおもしろいんだか。$W$P「じゃ、　さっそく行こうか。$W$R$F01　さいごはアタシと２連戦してもらうよ！$R　さあ、　用意はいいね？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph. You're all a$Rbunch of oddballs. What's so fun$Rabout coming to see me?$W$P\"Well, let's get to it.$W$R$F01To finish, you'll fight me twice in$Ra row! All set?\"$W$D"
  },
  {
   "id": "ch55_0087D",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Annie, it's time to$Rfight!\"$W"
  },
  {
   "id": "ch55_008B4",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フン、　そのていどかい？$W$R　アンタがアタシのメイジェルを$R　たおしたなんてしんじられないよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph,$Rthat all you've got?$W$P\"I can't believe you ever beat my$RMajell!\"$W"
  },
  {
   "id": "ch55_00928",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フフ、　ひさしぶりに$R　$A00のあついバトルに$R　ふれることができたよ。$W$P「・・・さて、　今アタシが使った$R　グライダーガンの使い方を$R　おしえといてやるよ。$W$P「ちょっとクセのあるガンだからな。$R　きいといてそんはないよ。$W$P「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"Heh. It's been a while$Rsince I felt the heat of battle with$R$A00.$W$P\"...So. That Glider Gun I just$Rused? I'll teach you how to$Rhandle it.$W$P\"It's a quirky Gun, so it won't$Rhurt you to listen.$W$P\"The Glider Gun's strong when$Ryou fire it in the air from long$Rrange.$W$P\"So you've always gotta keep$Ryour distance when you fight.$W$P\"And if they do get close to$Ryou$S09...$S99 that's when you use the$Rground shot.$W$P\"The air shot flies in a weird$Rway, so take a good look at$Rit at the Test Range.$W$P\"...Want me to explain it again?\"$W$D"
  },
  {
   "id": "ch55_00B93",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"The Glider Gun's$Rstrong when you fire it in the air$Rfrom long range.$W$P\"So you've always gotta keep$Ryour distance when you fight.$W$P\"And if they do get close to$Ryou$S09...$S99 that's when you use the$Rground shot.$W$P\"The air shot flies in a weird$Rway, so take a good look at$Rit at the Test Range.$W$P\"...Want me to explain it again?\"$W$D"
  },
  {
   "id": "ch55_00CFA",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・それでサ、$R　アドバイスのかわりといっちゃ$R　何だけど・・・$W$P「$A00、$R　一つおねがいがあるんだ。$W$P「つぎはアニーじゃなくて$R　メイジェルで戦わせてくれ。$W$P「だいじょうぶ、$R　おたがいきけんはない。$W$R　そのために博士に来てもらってるんだ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...So, hey. I'm not$Rsaying you owe me for the$Radvice, but...$W$P\"$A00, I've$Rgot a favor to ask.$W$P\"Next time, let me fight with$RMajell instead of Annie.$W$P\"Don't worry. It's not dangerous$Rfor either of us.$W$P\"That's why I had the Professor$Rcome.\"$W"
  },
  {
   "id": "ch55_00E0C",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「それでも、　性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"Even so, I know its$Rperformance breaks the$Rregulations.$W$P\"But...$W$RI want to learn to handle this one$RRobo properly.$W$P\"It's my pride as a Commander,$Rand also...$W$RNo, never mind. Just fight me.$W$P\"I'll only use legal parts. Nothing$Rillegal. But all part transfers will$Rbe off.$W$P\"Those are my terms. Will you$Rfight me?\"$W$D"
  },
  {
   "id": "ch55_00FCF",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「戦う気があるなら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"If you're up for a fight,$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch55_0100A",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"I know its performance$Rbreaks the regulations.$W$P\"But...$W$RI want to learn to handle this one$RRobo properly.$W$P\"It's my pride as a Commander,$Rand also...$W$RNo, never mind. Just fight me.$W$P\"I'll only use legal parts. Nothing$Rillegal. But all part transfers will$Rbe off.$W$P\"Those are my terms. Will you$Rfight me?\"$W$D"
  },
  {
   "id": "ch55_011AF",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ありがとう、　$A00。$W$R　思いきり戦わせてもらうよ。$W$R$F01　・・・メイジェル、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Thanks, $A00.$W$RI'm gonna give it$Reverything I've got.$W$P$F01\"...Majell, it's time to fight!\"$W"
  },
  {
   "id": "ch55_0122E",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「す、　すごい・・・。$W$R　アタシ、　いぜんよりメイジェルの力を$R　ひき出せるようになってる・・・」$W",
-  "en": ""
+  "en": "$F00Nanase: \"W-wow...$W$RI can draw out way more of$RMajell's power than I used to...\"$W"
  },
  {
   "id": "ch55_012AC",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アタシもまだまだ$R　メイジェルのパワーをひき出せてるとは$R　いいがたいね。$W$P「・・・$A00、　ありがとう。$W$R　対戦あいてをひきうけてくれて。$W$P「タクマにはアンタがここをクリアしたこと、$R　つたえておいてやるよ。$W$R　じゃあな。　また会おうぜ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"I've got a long way to$Rgo before I'm really using$RMajell's full power.$W$P\"...Thanks, $A00.$W$RFor being my opponent.$W$P\"I'll let Takuma know you cleared$Rthis place.$W$RSee ya. Let's meet again.\"$W"
  },
  {
   "id": "ch55_013BA",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「おしゃべりしてるヒマがあったら$R　バトルだよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"If you've got time to$Rgab, you've got time to battle!\"$W"
  },
  {
   "id": "ch55_013F9",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「$A00、　たのむよ！$R　アタシと戦ってくれ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Please, $A00!$RFight me!\"$W"
  },
  {
   "id": "ch55_0145F",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「じゅんびができたら$R　デッキの前に立ちたまえ」$W",
-  "en": ""
+  "en": "$F00Licht: \"Once you're ready, kindly$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch55_0149C",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「やあ、　$A00君か。$R　こんなところで会うとはきぐうだね。$W$P「なぜボクがこんなところに$R　いるんだろうと思ってるね？$W$P「それはね、　あのナナセという人に$R　きょうみをもったのさ。$W$P「おもての世界とうらの世界を$R　行ったり来たりしてる人なんて$R　あまりいないからね。$W$P$F05「キミは、　うらの世界の人間なんて$R　悪いヤツばかりでゆるせないと$R　思ってるかもしれないけど、$W$P「ボクにいわせれば、$R　おもての世界できれいごとばかり$R　いってる人間の方が信用できないね。$W$P「世の中のうらのじじょうが$R　わからない人間は、$R　いつかどこかで大きなしっぱいをする。$W$P「おぼえておいた方がいい。$W$R　だから人間はちょっと悪いぐらいが$R　ちょうどいいのさ。$W$P$F00「さて、　そんなわけで、$R　ボクもナナセさんに協力するよ。$W$R$F01　バトルの用意はいいかい？」$W$D",
-  "en": ""
+  "en": "$F00Licht: \"Ah, $A00. What a$Rcoincidence, meeting you here.$W$P\"You're wondering what$RI'm doing in a place like$Rthis, aren't you?$W$P\"You see, I've taken an interest$Rin this Nanase person.$W$P\"Not many people drift back and$Rforth between the surface world$Rand the underworld.$W$P$F05\"Perhaps you think everyone in$Rthe underworld is an$Runforgivable villain.$W$P\"But if you ask me, the ones I$Rcan't trust are surface folk who$Rspeak only pretty words.$W$P\"Those who know nothing of the$Rworld's dark side will blunder$Rbadly someday, somewhere.$W$P\"You'd do well to remember that.$W$RA person should be just a little$Rbit bad. That's the ideal amount.$W$P$F00\"So that is why I'm lending$RNanase a hand.$W$R$F01Are you ready to battle?\"$W$D"
  },
  {
   "id": "ch55_017B2",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01リヒト「こんどこそボクの勝ちさ！」$W",
-  "en": ""
+  "en": "$F01Licht: \"This time, victory will be$Rmine!\"$W"
  },
  {
   "id": "ch55_017E5",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「キミ、　やみコマンダーの$R　戦い方もちょっと学ぶと$R　いいんじゃないかな、　ふふふ？」$W",
-  "en": ""
+  "en": "$F00Licht: \"Perhaps you should study$Rhow Dark Commanders fight. Hm$Rhm hm!\"$W"
  },
  {
   "id": "ch55_0184A",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02リヒト「くっ、$R　こ、　このガンこわれてるんじゃないか！？$W$P「いつもよりホーミング性能が$R　悪い気がするヨ！」$W",
-  "en": ""
+  "en": "$F02Licht: \"Ngh! I-is this Gun broken$Ror something!?$W$P\"I swear its homing is worse$Rthan usual!\"$W"
  },
  {
   "id": "ch55_018CA",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": ""
+  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
  },
  {
   "id": "ch55_01903",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"Why,$Rhello, $A00!$RFancy meeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W$D"
  },
  {
   "id": "ch55_01A46",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
-  "en": ""
+  "en": "$F01Professor: \"Now you'll see Prof.$RKusama get serious!$W$R$S09...$S99Muhah!\"$W"
  },
  {
   "id": "ch55_01AA3",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「もしかして、　$A00君、$R　スランプというやつではないかの？$W$P「そういうときは$R　しばらくロボバトルから$R　はなれてみるといいぞ。$W$P$F00「本をよむとか、$R　ほかのスポーツをするとか$R　気分をかえてみるのだ」$W",
-  "en": ""
+  "en": "$F05Prof. Kusama: \"Could it be$Ryou're in what they call a slump,$R$A00?$W$P\"When that happens, it's good to$Rstep away from Robo Battles for$Ra while.$W$P$F00\"Read a book, play some$Rother sport. A change of$Rpace, you see!\"$W"
  },
  {
   "id": "ch55_01B80",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「$A00、$R　キミの才能はすばらしいものだ。$W$P「けっしてその力を$R　おかしなほうこうに$R　使わないようにするのだぞ」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"$A00,$Ryour talent is a magnificent thing.$W$P\"See that you never$Ruse that power for$Rcrooked ends, my boy.\"$W"
  },
  {
   "id": "ch55_01C06",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そうなんだよ、　$A00君。$W$R　ナナセ君がどうしても$R　メイジェルを使いたいというんだよ。$W$P「それで、　いろいろしらべて$R　コマンダーのふたんがへるよう、$R　なおしていたのだ」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"That's right,$R$A00.$W$P\"Nanase insists on using Majell,$Rno matter what anyone says.$W$P\"So I've been studying it, and$Rtinkering with it to lighten the$Rstrain on its Commander.\"$W"
  },
  {
   "id": "ch55_01CD0",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"When you're ready, go$Rstand in front of the deck.\"$W"
  },
  {
   "id": "ch55_01D0B",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「オレ、　タクマ塾では$R　ナナセさんにずいぶんせわになったんだ。$W$P「ナナセさんはけっして悪い人じゃない。$R　また塾にむかえ入れてあげたいと$R　思うんだ。$W$P「・・・まあ、$R　今日は練習試合でもしていってよ。$R　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"Nanase really looked out$Rfor me back at Takuma$RAcademy.$W$P\"She's not a bad person at all.$RI'd like to welcome her back to$Rthe academy.$W$P\"...Well, for today, how about a$Rpractice match? Are you$Rready?\"$W$D"
  },
  {
   "id": "ch55_01E08",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ビィーーート！」$V60　$W",
-  "en": ""
+  "en": "$F01Boy: \"I look forward to a good$Rmatch!$W$R$S09...$S99Beeeeeat!\"$V60$W"
  },
  {
   "id": "ch55_01E57",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ありがとうございました！$W$R　・・・ナナセさんと修行するうちに$R　ウデを上げたかな？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Thank you for the match!$W$R...Maybe training with Nanase$Rhas made me better?\"$W"
  },
  {
   "id": "ch55_01EBA",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「ありがとうございました！$W$R　・・・ナナセさんはまたウデを上げてるよ。$R　キミもゆだんしないで！」$W",
-  "en": ""
+  "en": "$F02Boy: \"Thank you for the match!$W$R...Nanase's gotten even better.$RDon't let your guard down!\"$W"
  },
  {
   "id": "ch55_01F29",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, go ahead$Rand step up to the deck.\"$W"
  },
  {
   "id": "ch55_01F64",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ナナセさんのバトルには$R　見ならうところも多い。$W$P「しかも、　ナナセさんはまだまだ$R　これからのびる人だと思う。$W$P「だからボクは、$R　タクマさんやトラジさんからだけでなく、$R　ナナセさんからもバトルを学びたい。$W$P「かこがどうであれ、$R　今は悪とのかんけいをたちきってるんだ。$R　どうこういわれるすじ合いはない。$W$P$F01「さあ、　バトルをはじめるぞ！」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"There's a lot to learn from$Rthe way Nanase battles.$W$P\"And I think she still has plenty$Rof room to grow.$W$P\"So I don't want to learn only$Rfrom Takuma and Toraji. I want$Rto learn from Nanase too.$W$P\"Whatever her past was, she's$Rcut all ties with evil now. No one$Rhas any right to judge her.$W$P$F01\"Now, let's start the battle!\"$W$D"
  },
  {
   "id": "ch55_020D7",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ストラーーーイクッ！」$V60　$W",
-  "en": ""
+  "en": "$F01Boy: \"I look forward to a good$Rmatch!$W$R$S09...$S99Striiiiike!\"$V60$W"
  },
  {
   "id": "ch55_0212C",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ありがとうございました！$W$R　・・・ナナセさんから学んだものは$R　たしかに大きかったようだ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Thank you for the match!$W$R...I really have learned a lot from$RNanase!\"$W"
  },
  {
   "id": "ch55_02197",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「ありがとうございました！$W$R　・・・キミとナナセさんとのバトル、$R　楽しみだよ」$W",
-  "en": ""
+  "en": "$F02Boy: \"Thank you for the match!$W$R...I can't wait to see you battle$RNanase.\"$W"
  },
  {
   "id": "ch55_02221",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１２］「ナナセの修行場」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u12]$R\"Nanase's Training Ground\"$RWant to hear it?$D"
  },
  {
   "id": "ch55_02252",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch55_022B0",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch55_0231D",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch55_02338",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch55_0239B",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「やあ、　また会ったな。$R　そろそろ来るころだと思ってたよ。$W$P「アタシね、$R　しばらくあちこち回ってたんだけど、$R　今はここで修行してるんだよ。$W$P「タクマ塾の近くってことで$R　ちょっと気がひけたんだけど、$R　山の中でおちつきたくてね。$W$P「そうしたらサ、　何だか知らないけど、$R　いろんなヤツらが$R　出入りするようになっちゃってね。$W$P「まあ、　修行でバトルのあいてが$R　ほしいところだったから、$R　たすかってるんだけどサ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　今回はぜんいん、$R　遠きょり戦用のカスタマイズで$R　とういつしてもらった。$W$P「みんな、　きょりを大きくとって$R　せめてくるから、$R　そのつもりで心して戦いな。$W$P「・・・ききのがしたなら$R　もう１回説明するぞ？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hey, we meet$Ragain. I figured you'd$Rshow up about now.$W$P\"I was wandering all over for a$Rwhile, but now I'm training here.$W$P\"Being this close to Takuma$RAcademy felt kinda awkward.$W$P\"But I wanted to settle down in$Rthe mountains.$W$P\"Then, who knows why, all sorts$Rof folks started coming and$Rgoing.$W$P\"Well, I needed sparring partners$Ranyway, so I'm not complaining.$W$P\"...So. The rule at this Cottage is$Rthe Parts Forfeit Battle.$W$P\"And this time, I've had$Reveryone stick to long-range$Rcustomization.$W$P\"They'll all attack from way out,$Rso brace yourself.$W$P\"...If you missed any of that, I$Rcan say it again.\"$W"
  },
  {
   "id": "ch55_026C1",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フン、　みんなものずきだよねぇ。$R　アタシのところなんかに来て$R　何がおもしろいんだか。$W$P「じゃ、　さっそく行こうか。$W$R$F01　さいごはアタシと２連戦してもらうよ！$R　さあ、　用意はいいね？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph. You're all a$Rbunch of oddballs. What's so fun$Rabout coming to see me?$W$P\"Well, let's get to it.$W$R$F01To finish, you'll fight me twice in$Ra row! All set?\"$W"
  },
  {
   "id": "ch55_02792",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フフ、　ひさしぶりに$R　$A00のあついバトルに$R　ふれることができたよ。$W$P「・・・さて、　今アタシが使った$R　グライダーガンの使い方を$R　おしえといてやるよ。$W$P「ちょっとクセのあるガンだからな。$R　きいといてそんはないよ。$W$P「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Heh. It's been a while$Rsince I felt the heat of battle with$R$A00.$W$P\"...So. That Glider Gun I just$Rused? I'll teach you how to$Rhandle it.$W$P\"It's a quirky Gun, so it won't$Rhurt you to listen.$W$P\"The Glider Gun's strong when$Ryou fire it in the air from long$Rrange.$W$P\"So you've always gotta keep$Ryour distance when you fight.$W$P\"And if they do get close to$Ryou$S09...$S99 that's when you use the$Rground shot.$W$P\"The air shot flies in a weird$Rway, so take a good look at$Rit at the Test Range.$W$P\"...Want me to explain it again?\"$W"
  },
  {
   "id": "ch55_029DD",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"The Glider Gun's$Rstrong when you fire it in the air$Rfrom long range.$W$P\"So you've always gotta keep$Ryour distance when you fight.$W$P\"And if they do get close to$Ryou$S09...$S99 that's when you use the$Rground shot.$W$P\"The air shot flies in a weird$Rway, so take a good look at$Rit at the Test Range.$W$P\"...Want me to explain it again?\"$W"
  },
  {
   "id": "ch55_02B42",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「それでも、　性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Even so, I know its$Rperformance breaks the$Rregulations.$W$P\"But...$W$RI want to learn to handle this one$RRobo properly.$W$P\"It's my pride as a Commander,$Rand also...$W$RNo, never mind. Just fight me.$W$P\"I'll only use legal parts. Nothing$Rillegal. But all part transfers will$Rbe off.$W$P\"Those are my terms. Will you$Rfight me?\"$W"
  },
  {
   "id": "ch55_02CDD",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"I know its performance$Rbreaks the regulations.$W$P\"But...$W$RI want to learn to handle this one$RRobo properly.$W$P\"It's my pride as a Commander,$Rand also...$W$RNo, never mind. Just fight me.$W$P\"I'll only use legal parts. Nothing$Rillegal. But all part transfers will$Rbe off.$W$P\"Those are my terms. Will you$Rfight me?\"$W"
  },
  {
   "id": "ch55_02E6C",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「やあ、　$A00君か。$R　こんなところで会うとはきぐうだね。$W$P「なぜボクがこんなところに$R　いるんだろうと思ってるね？$W$P「それはね、　あのナナセという人に$R　きょうみをもったのさ。$W$P「おもての世界とうらの世界を$R　行ったり来たりしてる人なんて$R　あまりいないからね。$W$P$F05「キミは、　うらの世界の人間なんて$R　悪いヤツばかりでゆるせないと$R　思ってるかもしれないけど、$W$P「ボクにいわせれば、$R　おもての世界できれいごとばかり$R　いってる人間の方が信用できないね。$W$P「世の中のうらのじじょうが$R　わからない人間は、$R　いつかどこかで大きなしっぱいをする。$W$P「おぼえておいた方がいい。$W$R　だから人間はちょっと悪いぐらいが$R　ちょうどいいのさ。$W$P$F00「さて、　そんなわけで、$R　ボクもナナセさんに協力するよ。$W$R$F01　バトルの用意はいいかい？」$W",
-  "en": ""
+  "en": "$F00Licht: \"Ah, $A00. What a$Rcoincidence, meeting you here.$W$P\"You're wondering what$RI'm doing in a place like$Rthis, aren't you?$W$P\"You see, I've taken an interest$Rin this Nanase person.$W$P\"Not many people drift back and$Rforth between the surface world$Rand the underworld.$W$P$F05\"Perhaps you think everyone in$Rthe underworld is an$Runforgivable villain.$W$P\"But if you ask me, the ones I$Rcan't trust are surface folk who$Rspeak only pretty words.$W$P\"Those who know nothing of the$Rworld's dark side will blunder$Rbadly someday, somewhere.$W$P\"You'd do well to remember that.$W$RA person should be just a little$Rbit bad. That's the ideal amount.$W$P$F00\"So that is why I'm lending$RNanase a hand.$W$R$F01Are you ready to battle?\"$W"
  },
  {
   "id": "ch55_031AC",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"Why,$Rhello, $A00!$RFancy meeting you here!$W$P$F05\"As it happens, Nanase has$Rcome to me for advice on a$Rcertain matter.$W$P\"I'd been worried about$Rthe girl myself, so I$Ragreed to help her out.$W$P$F00\"But never mind that. Today, I'm$Rbattling too!$W$R$F01Well, my boy, are you ready?\"$W"
  },
  {
   "id": "ch55_0332E",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「オレ、　タクマ塾では$R　ナナセさんにずいぶんせわになったんだ。$W$P「ナナセさんはけっして悪い人じゃない。$R　また塾にむかえ入れてあげたいと$R　思うんだ。$W$P「・・・まあ、$R　今日は練習試合でもしていってよ。$R　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Nanase really looked out$Rfor me back at Takuma$RAcademy.$W$P\"She's not a bad person at all.$RI'd like to welcome her back to$Rthe academy.$W$P\"...Well, for today, how about a$Rpractice match? Are you$Rready?\"$W"
  },
  {
   "id": "ch55_0346A",
@@ -846,6 +846,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ナナセさんのバトルには$R　見ならうところも多い。$W$P「しかも、　ナナセさんはまだまだ$R　これからのびる人だと思う。$W$P「だからボクは、$R　タクマさんやトラジさんからだけでなく、$R　ナナセさんからもバトルを学びたい。$W$P「かこがどうであれ、$R　今は悪とのかんけいをたちきってるんだ。$R　どうこういわれるすじ合いはない。$W$P$F01「さあ、　バトルをはじめるぞ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"There's a lot to learn from$Rthe way Nanase battles.$W$P\"And I think she still has plenty$Rof room to grow.$W$P\"So I don't want to learn only$Rfrom Takuma and Toraji. I want$Rto learn from Nanase too.$W$P\"Whatever her past was, she's$Rcut all ties with evil now. No one$Rhas any right to judge her.$W$P$F01\"Now, let's start the battle!\"$W"
  }
 ]

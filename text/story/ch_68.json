@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch68_00194",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch68_0020C",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch68_00232",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch68_0040A",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　$A00！$W$R　アナタが１回戦のあいてとは$R　ビックリしちゃった。$W$P$F05「アナタ、　今回が初出場でしょ？$W$R　アタシもそうなんだ。$W$P「$S09・・・$S99こうしてアタシが$R　この場に立ってるなんて$R　今だにしんじられないよ。$W$P$F00「長年のゆめだったからね、　ヘヘヘ。$W$R　さ、　開会式がはじまるよ」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hey, $A00!$W$P\"I was so surprised when I saw$Ryou were my Round 1 opponent!$W$P$F05\"This is your first time here,$Rright?$W$RMe too.$W$P\"$S09...$S99I still can't believe I'm really$Rstanding here.$W$P$F00\"It's been my dream for years.$RHeh heh.$W$P\"Oh, the opening ceremony's$Rabout to start!\"$W"
  },
  {
   "id": "ch68_00557",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「$S09・・・$S99$W$R　あれ、　どうしたんだろう？$W$R　何だかウルウルしてきちゃった。$W$P「アハ$S09・・・$S99カッコ悪いな。$W$R　試合、　これからなのに、$R　何やってるんだろう、　アタシ・・・。$W$P「$S09・・・$S99$W$F00ゴメンね。　もうだいじょうぶ。$R　ゆめにまで見た本選なんで、$R　ちょっとグッと来ちゃった、　ハハ。$W$P$F01「さあ、　もういいよ。$R　バトル、　はじめようよ！$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F05Karin: \"$S09...$S99$W$RHuh? That's weird.$W$RI'm getting all teary-eyed.$W$P\"Aha$S09...$S99 how embarrassing.$W$RThe match is just about to start.$RWhat am I doing...?$W$P\"$S09...$S99$W$F00Sorry. I'm okay now.$W$P\"I've dreamed about these finals$Rfor so long, I got a little choked$Rup! Haha.$W$P$F01\"Okay, all better! Let's battle! Get$Rin front of the deck!\"$W"
  },
  {
   "id": "ch68_00704",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F01Karin: \"If you're ready, get in$Rfront of the deck!\"$W"
  },
  {
   "id": "ch68_0073F",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「今回ばかりは$R　ぜったい負けたくない気分だな・・・。$W$R$F01　さあ、　まったなしよ！　いいね！？」$W$D",
-  "en": ""
+  "en": "$F05Karin: \"This is one time I really,$Rreally don't want to lose...$W$P$F01\"Okay, no more waiting!$RReady!?\"$W$D"
  },
  {
   "id": "ch68_007BE",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「アタシ$S09・・・$S99$R　くいをのこすようなバトルは$R　ぜったいしない！」$W",
-  "en": ""
+  "en": "$F01Karin: \"I'm$S09...$S99 never going to fight$Ra battle I'll regret!\"$W"
  },
  {
   "id": "ch68_0081F",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「や、　やった$S09・・・$S99！$W$R　アタシ、　本選で１勝しちゃった・・・！$W$P$F00「シンちゃん、　アタシ、　やったよ！$W$R　・・・うえええん、　うれしいよ〜〜っ！」$W",
-  "en": ""
+  "en": "$F04Karin: \"I-I did it$S09...$S99!$W$RI actually won a match in the$Rfinals...!$W$P$F00\"Shinichi, I did it!$W$R...Waaah, I'm so happyyy!\"$W"
  },
  {
   "id": "ch68_008D0",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「いっしょうけんめい戦ったから$R　くいはないよ。$W$P$F00「$A00、　また来年も来いよ〜！$R　つぎはアタシがボコボコにしてやるよ！」$W",
-  "en": ""
+  "en": "$F05Karin: \"I fought with everything I$Rhad, so I've got no regrets.$W$P$F00\"$A00, you'd better come$Rback next year!$W$P\"Next time, I'm gonna$Rpound you flat!\"$W"
  },
  {
   "id": "ch68_00974",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「１回戦のあいては$R　おザコさんですわね、　オホホのホ」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"My Round 1$Ropponent is mere small$Rfry, I see. Oh ho ho ho!\"$W"
  },
  {
   "id": "ch68_009C2",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「ホロセウムのようせいは$R　いつでもゆうがに戦いますわ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"The fairy of the$RHolosseum battles with elegance$Rat all times!\"$W"
  },
  {
   "id": "ch68_00A0B",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「じゅんびがよろしければ$R　デッキの前にお立ちなさい」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"If you are quite ready,$Rdo step up to the deck.\"$W"
  },
  {
   "id": "ch68_00A50",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　$A00さん、$R　ごきげんうるわしゅう。$W$P「さいしょくけんびでゴージャスむすめの$R　このワタクシに、$R　ゆいいつたりないもの・・・$W$P「それがグレート・ロボカップ・$R　チャンピオンの称号ですわ。$W$P「ロボメーカー・ラムダ社のむすめが$R　ロボバトルでいちばんになれないなんて$R　くつじょくもいいところですわ。$W$P$F01「では、　まいりますわよ、$R　よろしくって！？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"Why, $A00. I$Rtrust you are well.$W$P\"I have beauty, brains, and a$Rfabulous fortune. Only one thing$Rdo I lack...$W$P\"The title of Great Robo Cup$RChampion.$W$P\"A daughter of Lambda, the$Rgreat Robo maker, not the best$Rat Robo Battle?$W$P\"The humiliation is simply too$Rmuch to bear!$W$P$F01\"Now then, here I come! Are you$Rquite ready!?\"$W$D"
  },
  {
   "id": "ch68_00BD3",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"Feast your eyes on$Rthe splendid dance of Belle,$R'Fairy of the Holosseum'!\"$W"
  },
  {
   "id": "ch68_00C2C",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「大ぶたいでの$R　けいけんの差が出たようですわね、$R　オーッホッホッホ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"It seems my grand$Rstage experience made all the$Rdifference. Oh ho ho ho!\"$W"
  },
  {
   "id": "ch68_00C85",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「$S09・・・$S99いいこと？$W$R　アナタはこのまま$R　無敗をつらぬきなさい！$W$P「そして、　チャンピオンになったアナタを$R　さいしょにまかすのはこのワタクシですわ！$W$P「・・・ワタクシはカトレア。$W$R　ラムダ社社長れいじょうにして$R　会長のまごむすめ。$W$P「ほこり高きレディ・コマンダー・・・$W$P$F00「負けたときだって、　むねをはって$R　さっそうと$R　たいじょうさせていただきますわ」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"$S09...$S99Now,$Ryou listen to me.$W$P\"You are to go on from here$Rwithout a single defeat!$W$P\"And once you are Champion,$Rthe first to defeat you shall be$Rnone other than I!$W$P\"...I am Cattleya.$W$P\"Daughter of Lambda's$Rpresident, and granddaughter of$Rits Chairman.$W$P\"A proud lady Commander...$W$P$F00\"Even in defeat, I shall hold my$Rhead high and make a most$Rgraceful exit.\"$W"
  },
  {
   "id": "ch68_00E25",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「$A00君か。$R　予選のかりはかえすぜ。$R　あたったときはかくごしな、　ふふふ」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Ah, $A00. I'll be$Rpaying you back for the$Rqualifiers.$W$P\"If we meet, brace yourself. Heh$Rheh heh.\"$W"
  },
  {
   "id": "ch68_00E80",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ケンゴ「ホロセウムの貴公子$R　ジャベリンのきれあじを見よ！」$W",
-  "en": ""
+  "en": "$F01Kengo: \"Witness the edge of$RJavelin, the Prince of the$RHolosseum!\"$W"
  },
  {
   "id": "ch68_00ECA",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「おたがい１回戦はぶじに$R　とっぱできたようだな、　ふふ」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Looks like we both$Rmade it safely through$RRound 1. Heh heh.\"$W"
  },
  {
   "id": "ch68_00F11",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Kengo: \"If you're ready, step up$Rto the deck.\"$W"
  },
  {
   "id": "ch68_00F4E",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「やあ、　$A00君、$R　さすがにあぶなげなく$R　ここまで勝ちぬいてきたようだな。$W$P「ボクもずっと特訓をつづけていた。$R　予選のときとおなじようには$R　行かないぜ。$W$P「この大かんしゅうの前で$R　けっちゃくをつけようじゃないか。$W$R$F01　さあ、　はじめるぞ？」$W$D",
-  "en": ""
+  "en": "$F00Kengo: \"Hello, $A00.$RYou've fought your way here$Rwithout breaking a sweat, I see.$W$P\"I've been training this whole$Rtime, too. It won't go like it did in$Rthe qualifiers.$W$P\"Let's settle this here, in front of$Rthis huge crowd.$W$R$F01Now, shall we begin?\"$W$D"
  },
  {
   "id": "ch68_0105F",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「ふふ、　あぜんとしてるようだな。$W$R　いや、　それともむかついて$R　こえも出ないといったところか？」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Heh heh, you look$Rstunned.$W$P\"Or are you too annoyed to$Reven speak?\"$W"
  },
  {
   "id": "ch68_010D2",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ケンゴ「$S09・・・$S99$A00君、$R　キミは大したコマンダーだよ。$W$R　３兄弟そろって完敗だな、　ふふ。$W$P$F00「がんばってくれ。　けんとうをいのる」$W",
-  "en": ""
+  "en": "$F02Kengo: \"$S09...$S99$A00, you're$Rquite a Commander.$W$P\"That makes it a clean sweep$Rover all three of us brothers.$RHeh heh.$W$P$F00\"Give it your all. I wish you the$Rbest of luck.\"$W"
  },
  {
   "id": "ch68_01179",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「何だ、　$A00か？$W$R　オマエのデッキはここじゃねえだろ。$R　何、　ねぼけてんだよ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"What, $A00?$W$RThis ain't your deck! You still half$Rasleep or something!?\"$W"
  },
  {
   "id": "ch68_011DC",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「早いところ$R　ギブアップしちまいな！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Hurry up and give up$Ralready!\"$W"
  },
  {
   "id": "ch68_01211",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「チャンピオンのヤロウに$R　ちょうせんするのはこのオレだ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"I'm the one who's$Rgonna challenge that blasted$RChampion!\"$W"
  },
  {
   "id": "ch68_01261",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「そのていどの攻撃じゃ$R　オレのソルには$R　きず一つつけられないぜ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Attacks like that won't$Rput a single scratch on my Sol!\"$W"
  },
  {
   "id": "ch68_012B4",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"If you're ready, get in$Rfront of the deck!\"$W"
  },
  {
   "id": "ch68_012ED",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「ふん、$R　オマエも勝ちぬいてきやがったのか？$W$P$F00「オレはチャンピオンのヤロウを$R　たおすためにここまで来たんだ。$W$P$F01「オマエなんか$S09・・・$S99$W$R　けちらしてやるぜ！$R　かくごはいいな！？」$W$D",
-  "en": ""
+  "en": "$F05Hayao: \"Hmph. So you made it$Rthis far too, huh?$W$P$F00\"I came all this way to beat that$Rblasted Champion.$W$P$F01\"And you$S09...$S99$W$RI'm gonna kick you aside! You$Rready!?\"$W$D"
  },
  {
   "id": "ch68_013C6",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「行くぜ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Here I come!\"$W"
  },
  {
   "id": "ch68_013DF",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「戦いのねんきの差が$R　出たようだな！$W$R　まだまだオマエはけいけんぶそくさ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"That's the difference$Ryears of fighting make!$W$RYou're still wet behind the ears!\"$W"
  },
  {
   "id": "ch68_0143C",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ハヤオ「チ$S09・・・$S99チックショー！！$W$P$F05「・・・オマエがタイトル戦まで$R　すすめるかどうか知らねえけど$R　おしえといてやる・・・。$W$P「チャンピオンは$R　オレとおなじシャイニングファイター型の$R　使い手だ。$W$P「$S09・・・$S99ヤツは強いぜ。$W$R$F00　せいぜいがんばるがいいさ」$W",
-  "en": ""
+  "en": "$F02Hayao: \"D$S09...$S99damn it all!!$W$P$F05\"...I don't know if you'll make it to$Rthe title match, but I'll tell you this$Rmuch...$W$P\"The Champion uses a Shining$RFighter, same as me.$W$P\"$S09...$S99The guy's tough.$W$R$F00Give it whatever you've got.\"$W"
  },
  {
   "id": "ch68_0156D",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「やあ、　$A00。$W$R　きいてると思うが、$R　すいせんをうけて出ることにしたよ。$W$P「じたいしようかとも思ったんだが、$R　タクマ塾のしょうらいをかんがえて、$R　せんでんもいいかと思ってな、　ふふ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Hello, $A00.$W$RI expect you have heard. I was$Rrecommended, so I am entering.$W$P\"I considered declining. But I$Rmust think of Takuma$RAcademy's future.$W$P\"The publicity may do us some$Rgood. Heh.\"$W"
  },
  {
   "id": "ch68_01645",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タクマ「・・・$R　（むごんで戦いに集中している）」$W",
-  "en": ""
+  "en": "$F01Takuma: \"... (He's silently$Rfocused on the battle.)\"$W"
  },
  {
   "id": "ch68_0167E",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「$A00、$R　やはりオマエが勝ち上がってきたか。$W$P「・・・こうしてると、$R　オマエがタクマ塾に$R　やってきた日のことを思い出すよ。$W$P「かなりの才能を$R　ひめているとは思っていたが、$R　これほどだったとはな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"$A00. So it is$Ryou who made it here, as I$Rexpected.$W$P\"...Standing here, I recall the day$Ryou first came to Takuma$RAcademy.$W$P\"I could tell you had great talent$Rhidden within you. But I never$Rimagined this much.\"$W"
  },
  {
   "id": "ch68_01766",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"When you are ready,$Rstand before the deck.\"$W"
  },
  {
   "id": "ch68_017A3",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タクマ「$A00、　戦おう！$R　思いきりな！」$W$D",
-  "en": ""
+  "en": "$F01Takuma: \"Let us fight,$R$A00! Hold nothing back!\"$W$D"
  },
  {
   "id": "ch68_017D6",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タクマ「いざ、　勝負！」$W",
-  "en": ""
+  "en": "$F01Takuma: \"Now, we battle!\"$W"
  },
  {
   "id": "ch68_017F5",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「いい試合だったな。$W$R　タイトル戦へは$R　オレがすすませてもらうぞ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"A fine match.$W$RI will be the one to go on to the$Rtitle match.\"$W"
  },
  {
   "id": "ch68_01848",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オマエのじょうたつぶりには$R　ほんとうにおどろかされるぜ。$W$P「どうだ？$R　オレの塾をひきついでくれないか？$W$R　$S09・・・$S99ふふ、　じょうだんだよ。$W$P「タイトル戦、$R　とおくから見まもらせてもらうぜ。$R　がんばれよ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Your progress truly$Rastonishes me.$W$P\"What do you say? Will you take$Rover my academy?$W$R$S09...$S99Heh. I jest.$W$P\"I will watch your title match$Rfrom afar. Fight well.\"$W"
  },
  {
   "id": "ch68_01935",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$A00よ、$R　オマエとこんな形で$R　また戦うことになるとはな」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"$A00.$RI never thought I'd fight$Ryou again like this.\"$W"
  },
  {
   "id": "ch68_01980",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「デュアル・ダイブを$R　こなせるコマンダーはほとんどいない。$W$R　兄弟やふたごでもそうらしいのだ。$W$P「そう、　これはオレたちにあたえられた$R　とくべつな才能だということがわかった」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hardly any$RCommander can pull$Roff a Dual Dive.$W$P\"Even among siblings and twins,$Rit's rare, they say.$W$P\"Yes. We've learned that this is$Ra special talent, given to us$Ralone.\"$W"
  },
  {
   "id": "ch68_01A43",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「さあ、　じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Now, if you're ready,$Rget in front of the deck!\"$W"
  },
  {
   "id": "ch68_01A84",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"If you're ready, step up$Rto the deck.\"$W"
  },
  {
   "id": "ch68_01ABB",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「見たか、　$A00！$W$R　これがオレたちの力だ！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"See that, $A00!?$W$RThis is our power!\"$W"
  },
  {
   "id": "ch68_01AF8",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、　今回はすなおに$R　オマエのタイトル戦を$R　おうえんさせてもらうぜ。$W$P「オレたちの地区の$R　レベルの高さを見せてやれ。$W$R　それがオマエのしめいだ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph. Just this once,$RI'll honestly cheer for you in the$Rtitle match.$W$P\"Show them how strong our$Rdistrict really is.$W$RThat's your mission.\"$W"
  },
  {
   "id": "ch68_01BAE",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「話をきいたとき、$R　さいしょはおどろいたが、$R　これはいい機会だと思ったぜ」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"I was surprised when I$Rfirst heard about it, but then I$Rfigured, what a great chance!\"$W"
  },
  {
   "id": "ch68_01C09",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「なら、　これをきわめていくのも$R　おもしろいと思ったわけさ。$W$P「まずはベイオネットを使っていくが、$R　やがてふつうのロボでも、　かなりの$R　パワーを出せるようになるはずだ」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"So I thought it'd be fun to$Rtake this thing as far as it'll go.$W$P\"We're starting out with$RBayonet.$W$P\"But someday, we'll get$Rserious power out of a$Rnormal Robo, too!\"$W"
  },
  {
   "id": "ch68_01CC6",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"If you're ready, get in$Rfront of the deck.\"$W"
  },
  {
   "id": "ch68_01CFD",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「このパワー$S09・・・$S99$R　やはりやみつきになるぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"This power$S09...$S99 Man, I can't$Rget enough of it!\"$W"
  },
  {
   "id": "ch68_01D42",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「$A00、$R　オマエというヤツは$R　どこまで強くなるんだ・・・。$W$P「ときどき、$R　もうおいつけないんじゃないかって$R　気がすることがあるぜ。$W$P$F05「$S09・・・$S99！　何をかんがえてるんだ！$W$R　オレとしたことが、$R　こんな弱気でどうする！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"$A00... Just how$Rstrong are you gonna get...?$W$P\"Sometimes I get the$Rfeeling I'll never be able$Rto catch up to you.$W$P$F05\"$S09...$S99! What am I thinking!?$W$RThis ain't like me! I can't go$Rgetting all wimpy now!\"$W"
  },
  {
   "id": "ch68_01E4E",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「キミが今年の$R　ちょうせん者の$A00君だね。$R　よろしく。$W$P「ボクもはじめてのぼうえい戦で$R　ちょっときんちょうしてるんだ。$W$P「$S09・・・$S99$W$R　キミ、　もしかして$R　前にどこかで会ったことあるかな？」$W$D",
-  "en": ""
+  "en": "$F00Champion: \"So you're this year's$Rchallenger, $A00. Nice to$Rmeet you.$W$P\"This is my first title defense, so$RI'm a little nervous.$W$P\"$S09...$S99$W$RSay, have we met somewhere$Rbefore, by any chance?\"$W$D"
  },
  {
   "id": "ch68_01F47",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「やっぱり、$R　どこかで会ってるんだね。$W$R　再会できてうれしいよ！」$W",
-  "en": ""
+  "en": "$F00Champion: \"I knew it! We have$Rmet somewhere.$W$RIt's great to see you again!\"$W"
  },
  {
   "id": "ch68_01FA9",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「そう、$R　じゃ、　ボクの気のせいか？」$W",
-  "en": ""
+  "en": "$F00Champion: \"Really? Then I guess$Rit's just my imagination.\"$W"
  },
  {
   "id": "ch68_01FE4",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「じゃ、$R　さっそくはじめようか。$W$P「じゅんびがよければ$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F00Champion: \"Well, let's get$Rstarted.$W$P\"If you're ready, step up to the$Rdeck!\"$W"
  },
  {
   "id": "ch68_0204B",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「じゅんびがよければ$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F00Champion: \"If you're ready, step$Rup to the deck!\"$W"
  },
  {
   "id": "ch68_0208C",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W$D",
-  "en": ""
+  "en": "$F01Champion: \"So your heart's$Rready, too?\"$W$D"
  },
  {
   "id": "ch68_020C5",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「レイはいいロボだよね。$W$R　ボクはこのロボが$R　いちばん体になじむよ」$W",
-  "en": ""
+  "en": "$F00Champion: \"Ray's a great Robo,$Risn't it?$W$P\"This is the one that suits me$Rbest.\"$W"
  },
  {
   "id": "ch68_02127",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「うーん、　やられたぁ！$W$R　早くも世代こうたいかな・・・。$W$P「でも、　いい試合だったね。$W$R　$A00君、　おめでとう！$R　キミが新しいチャンピオンだよ！」$W",
-  "en": ""
+  "en": "$F00Champion: \"Aw, you got me!$W$RIs it already time for a new$Rgeneration...?$W$P\"But that was a great match.$W$P\"$A00, congratulations!$RYou're the new Champion!\"$W"
  },
  {
   "id": "ch68_021E6",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「かてえこというなよ！$R　新チャンピオンはオレさまの$R　弟子なんだぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Aw, don't be a$Rstick-in-the-mud!$W$P\"The new Champion's a disciple$Rof the great Genta!\"$W"
  },
  {
   "id": "ch68_02244",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あ！$W$R$F02　ちょっとまてよ、　おい！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Ah!$W$R$F02Hey, wait a sec!\"$W"
  },
  {
   "id": "ch68_02298",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00会長「おめでとう、　$A00君！$W$R　すばらしい戦いをありがとう。$W$P「だが、　カスタムロボにおわりはない。$W$R　このくらいできわめたと$R　思っちゃいけないぞ。$W$P「くりかえしバトルすることで、$R　まだまだいろいろな新発見が$R　できるはずじゃ。$W$P「まあ、　これからは$R　気長にマイペースで楽しんでおくれ、$R　ふぉっふぉっふぉ」$W",
-  "en": ""
+  "en": "$F00Chairman: \"Congratulations,$R$A00!$W$P\"Thank you for a magnificent$Rbattle.$W$P\"But there is no end to Custom$RRobo.$W$P\"Don't go thinking you've$Rmastered it just yet!$W$P\"Battle again and again, and$Rthere are still all sorts of new$Rdiscoveries to be made.$W$P\"Well, from now on, take your$Rtime and enjoy it at your own$Rpace! Ho ho ho!\"$W"
  },
  {
   "id": "ch68_02400",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「参加コマンダーの$R　$A00君ですね。$W$R　５番デッキへすすんでください！」$W",
-  "en": ""
+  "en": "Attendant: \"You're one of our$Rentrants, Commander$R$A00, correct?$W$P\"Please proceed to Deck 5!\"$W"
  },
  {
   "id": "ch68_02451",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「１回戦の対戦あいてが$R　まっていますので$R　あいさつをしてください！」$W",
-  "en": ""
+  "en": "Attendant: \"Your Round 1$Ropponent is waiting. Please go$Rand say hello!\"$W"
  },
  {
   "id": "ch68_024A0",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「５番デッキへすすんで、$R　対戦あいてと$R　あいさつをかわしてください！」$W",
-  "en": ""
+  "en": "Attendant: \"Please go to Deck 5$Rand exchange greetings with your$Ropponent!\"$W"
  },
  {
   "id": "ch68_02501",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「指示されたばんごうの$R　デッキに行ってください」$W",
-  "en": ""
+  "en": "Attendant: \"Please go to the deck$Rwith the number you were given.\"$W"
  },
  {
   "id": "ch68_02545",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「さあ、　試合をはじめてください」$W",
-  "en": ""
+  "en": "Attendant: \"Now, please begin$Rthe match.\"$W"
  },
  {
   "id": "ch68_02577",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「指示された番号の$R　デッキへ行ってください」$W",
-  "en": ""
+  "en": "Attendant: \"Please go to the deck$Rwith the number you were given.\"$W"
  },
  {
   "id": "ch68_025AC",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「たいへんおまたせしました！$R　これよりグレート・ロボカップ本選を$R　かいしいたします！$W$P「今年もまた、$R　地区予選をとっぱしてきたゆうしゅうな$R　コマンダーたちがここにつどいました。$W$P「今年の見どころの一つは、$R　あのタクマ塾リーダー・タクマ君の$R　とくべつさんかといえるでしょう。$W$P「そして、　彼らとともにゴライアスを$R　かいめつさせた$A00君も、$R　ここまでコマをすすめています。$W$P「もちろん、　ここ数年の$R　じょうれんコマンダーも$R　多数さんかしており、$W$P「だれがチャンピオンへの$R　ちょうせんけんをえることができるか、$R　まったくよそくふかのうです！$W$P「さあ、　みなさんおまちかねですね！？$W$R　それではいよいよ１回戦、$R　かいしいたしましょう！$W$P「レディーーー、　$S09　　　　$S99$R　ゴーッ！！」$W",
-  "en": ""
+  "en": "Attendant: \"Thank you for$Rwaiting! We will now begin the$RGreat Robo Cup Finals!$W$P\"Once again, the finest$RCommanders to win their district$Rqualifiers have gathered here.$W$P\"One highlight this year is surely$Rthe special entry of Takuma$RAcademy's leader, Takuma!$W$P\"$A00, who joined with$Rthem to destroy Goliath, has$Rcome this far as well!$W$P\"And of course, many of our$Rregular Commanders from recent$Ryears are here.$W$P\"Who will win the right to$Rchallenge the Champion?$W$P\"It's absolutely impossible to$Rpredict!$W$P\"Now, is everyone ready!?$W$RThen at last, let Round 1 begin!$W$P\"Ready... $S09 $S99 GO!!\"$W"
  },
  {
   "id": "ch68_028A4",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「試合をはじめてください」$W",
-  "en": ""
+  "en": "Attendant: \"Please begin your$Rmatch.\"$W"
  },
  {
   "id": "ch68_028C5",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「では、$R　これより決勝戦をかいしします。$W$P「このバトルの勝者に$R　ディフェンディング・チャンピオンへの$R　ちょうせんけんがあたえられます。$W$P「２人とも全力をつくして$R　さいごまで戦いぬいてください。$W$P「では、　決勝用デッキへどうぞ！」$W",
-  "en": ""
+  "en": "Attendant: \"We will now begin the$Rchampionship match.$W$P\"The winner of this battle earns$Rthe right to challenge the$Rdefending Champion!$W$P\"Both of you, please give it your$Rall and fight to the very end.$W$P\"Now, please proceed to the$Rchampionship deck!\"$W"
  },
  {
   "id": "ch68_029C5",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「さあ、　試合をはじめてください！」$W",
-  "en": ""
+  "en": "Attendant: \"Now, please begin$Rthe match!\"$W"
  },
  {
   "id": "ch68_02A03",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「チャンピオンへの$R　ちょうせんけんかくとくおめでとう、$R　$A00君！$W$P「これよりいよいよタイトル戦なのですが$S09・・・$S99$W$P「その前に、　今年はとくべつに$R　エキシビション・マッチが$R　用意されています！」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Rearning the right to challenge the$RChampion, $A00!$W$P\"Next will be the title match$S09...$S99$W$P\"But before that, we have a$Rspecial exhibition match for you$Rthis year!\"$W"
  },
  {
   "id": "ch68_02ADC",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「ツルギ君、　ヤイバ君、$R　どうぞご入場ください！」$W",
-  "en": ""
+  "en": "Attendant: \"Tsurugi! Yaiba!$RPlease come on in!\"$W"
  },
  {
   "id": "ch68_02B17",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「こちらのツルギ君とヤイバ君は$R　ふたごのコマンダーです。$W$P「彼らがデュアル・ダイブによって$R　コマンドするロボ、$R　“ベイオネット”　は、$W$P「レギュレーション上、$R　いはんのあつかいになります。$W$P「そのため、$R　このロボで公式の大会に出場することは$R　できませんが、$W$P「そのあっとうてきなパワー、$R　そして、$R　彼らのデュアル・ダイブのセンスは、$W$P「げんざい、　たいへんなちゅうもくを$R　あつめています。$W$P「そこで、　今回とくべつに$R　エキシビション・マッチを$R　もうけることになりました！$W$P「タイトル戦へのちょうせん者である$R　$A00君と$R　彼ら２人とのバトルです！」$W",
-  "en": ""
+  "en": "Attendant: \"Tsurugi and Yaiba$Rhere are twin Commanders.$W$P\"The Robo they command$Rthrough a Dual Dive is 'Bayonet'.$W$P\"Under the regulations, it is$Rclassed as illegal.$W$P\"For that reason, it can't be$Rentered in official tournaments.$W$P\"But its overwhelming power, and$Rthe pair's flair for the Dual Dive,$W$P\"are drawing an enormous$Ramount of attention right now.$W$P\"And so, we've arranged this$Rspecial exhibition match!$W$P\"The title match challenger,$R$A00, will battle the two of$Rthem!\"$W"
  },
  {
   "id": "ch68_02D66",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「たいへん見ごたえのある$R　エキシビション・マッチでした。$W$P「$A00君と、$R　たいじょうするツルギ＆ヤイバ君コンビに$R　せいだいなはくしゅをおねがいします！」$W",
-  "en": ""
+  "en": "Attendant: \"What a spectacular$Rexhibition match that was!$W$P\"Let's have a big hand for$R$A00...$W$P\"and for the departing duo of$RTsurugi and Yaiba!\"$W"
  },
  {
   "id": "ch68_02E1A",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「では、　いよいよ$R　タイトル戦をかいししたいと思います！」$W",
-  "en": ""
+  "en": "Attendant: \"And now, at long$Rlast, we will begin the title match!\"$W"
  },
  {
   "id": "ch68_02E5D",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「みなさん、　おまちかね$S09・・・$S99$W$R　さくねん、　伝説のチャンピオン・$R　マモル君をやぶって王座についた$S09・・・$S99$W$P「ディフェンディング・チャンピオンの$R　入場です！」$W",
-  "en": ""
+  "en": "Attendant: \"Ladies and$Rgentlemen, the moment you've$Rbeen waiting for$S09...$S99$W$P\"Last year, he beat the legendary$RChampion, Mamoru, to take the$Rthrone$S09...$S99$W$P\"Here comes the defending$RChampion!\"$W"
  },
  {
   "id": "ch68_02F27",
@@ -1067,7 +1067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「たった今、$R　新チャンピオンがたんじょうしました！$W$P「グレート・ロボカップ新チャンピオン、$R　その名は$S09・・・$S99$W$R　$A00君です！！」$W",
-  "en": ""
+  "en": "Attendant: \"A new Champion has$Rjust been born!$W$P\"The new Great Robo Cup$RChampion's name is$S09...$S99$W$P\"$A00!!\"$W"
  },
  {
   "id": "ch68_02FC3",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「用意ができたら$R　デッキの前に立ってください」$W",
-  "en": ""
+  "en": "Attendant: \"Please step up to the$Rdeck when you're ready.\"$W"
  },
  {
   "id": "ch68_02FFA",
@@ -1093,7 +1093,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「準決勝戦とっぱおめでとう！$W$R　決勝のあいてには、$R　タクマ君がすでに勝ち上がっています。$W$P「さあ、　こちらへどうぞ！」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Rwinning the semifinal!$W$P\"Takuma has already won his$Rway through. He'll be your$Ropponent in the last match.$W$P\"Now, right this way!\"$W"
  },
  {
   "id": "ch68_0308A",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「準々決勝戦とっぱおめでとう！$W$R　つぎは準決勝戦です。$R　２番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Rwinning the quarterfinal!$W$P\"Next is the semifinal. Please$Rproceed to Deck 2.\"$W"
  },
  {
   "id": "ch68_030ED",
@@ -1119,7 +1119,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「がんばってください！」$W",
-  "en": ""
+  "en": "Attendant: \"Good luck!\"$W"
  },
  {
   "id": "ch68_0310C",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは準決勝戦です。$R　２番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Next is the semifinal.$RPlease proceed to Deck 2.\"$W"
  },
  {
   "id": "ch68_0314D",
@@ -1145,7 +1145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「２回戦とっぱおめでとう！$W$R　つぎは準々決勝戦です。$R　３番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Rwinning Round 2!$W$P\"Next is the quarterfinal. Please$Rproceed to Deck 3.\"$W"
  },
  {
   "id": "ch68_031AE",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは準々決勝戦です。$R　３番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Next is the$Rquarterfinal. Please proceed to$RDeck 3.\"$W"
  },
  {
   "id": "ch68_031F1",
@@ -1171,7 +1171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「対戦あいてがまっていますので$R　あいさつをしてください！」$W",
-  "en": ""
+  "en": "Attendant: \"Your opponent is$Rwaiting. Please go and say$Rhello!\"$W"
  },
  {
   "id": "ch68_03234",
@@ -1184,7 +1184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「１回戦とっぱおめでとう！$W$R　つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Rwinning Round 1!$W$P\"Next is Round 2. Please proceed$Rto Deck 4.\"$W"
  },
  {
   "id": "ch68_03291",
@@ -1197,7 +1197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Round two is next.$RPlease proceed to deck No. 4.\"$W"
  },
  {
   "id": "ch68_032D9",
@@ -1210,7 +1210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ぼうしをかぶっていたら$R　みんなザコだと思ってるな・・・」$W",
-  "en": ""
+  "en": "$F00Boy: \"You think everyone in a$Rcap is small fry, don't you...\"$W"
  },
  {
   "id": "ch68_03320",
@@ -1223,7 +1223,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「うう、$R　オレはやはりおザコさんなのか・・・」$W",
-  "en": ""
+  "en": "$F01Boy: \"Ugh, so I'm just small fry$Rafter all...\"$W"
  },
  {
   "id": "ch68_0335B",
@@ -1236,7 +1236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「くおぉぉっ！$R　地元では敵なしのこのオレが$S09・・・$S99$R　負ける！？」$W",
-  "en": ""
+  "en": "$F01Boy: \"Gaaah! Nobody back$Rhome can touch me$S09...$S99 and I'm$Rlosing!?\"$W"
  },
  {
   "id": "ch68_033B0",
@@ -1249,7 +1249,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「立ち上がってくれ、$R　オレの銀髪翁〜〜！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Get up! Please, my dear$RGinpatsuo!\"$W"
  },
  {
   "id": "ch68_033E7",
@@ -1262,7 +1262,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「こ、　ここで勝てば決勝戦・・・！」$W",
-  "en": ""
+  "en": "$F01Boy: \"I-if I win this one, I'm in the$Rchampionship match...!\"$W"
  },
  {
   "id": "ch68_0341F",
@@ -1275,7 +1275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「ケンゴさんか、　強敵ね・・・。$W$R　ワタシの地区でも$R　その名は知られているわ」$W",
-  "en": ""
+  "en": "$F00Girl: \"Kengo, huh?$RHe's a tough one...$W$P\"Even in my district, everyone$Rknows that name.\"$W"
  },
  {
   "id": "ch68_0347C",
@@ -1288,7 +1288,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「自分で　“貴公子”　って$R　いうなっつーの」$W",
-  "en": ""
+  "en": "$F01Girl: \"Who calls himself a$R'Prince', anyway? Sheesh!\"$W"
  },
  {
   "id": "ch68_034B5",
@@ -1301,7 +1301,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「ワタシも地区だいひょう者！$R　あいてがだれであろうとひるまないわ！」$W",
-  "en": ""
+  "en": "$F01Girl: \"I represent my district, too!$RI won't flinch, no matter who I'm$Rup against!\"$W"
  },
  {
   "id": "ch68_03506",
@@ -1314,7 +1314,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ハヤオか$S09・・・$S99。$W$R　きょねん、　決勝まで$R　すすんだヤツだな・・・」$W",
-  "en": ""
+  "en": "$F00Boy: \"Hayao, huh$S09...$S99$W$RHe's the one who made it to the$Rchampionship match last year...\"$W"
  },
  {
   "id": "ch68_03561",
@@ -1327,7 +1327,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「うおお！$R　ウ、　ウワサどおり、　コイツ、　強ええ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Whoa! Th-this guy's as$Rstrong as they say!\"$W"
  },
  {
   "id": "ch68_035A4",
@@ -1340,7 +1340,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「これがタクマ塾リーダーの実力$S09・・・$S99！$R　な、　何てパワーだ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"So this is what Takuma$RAcademy's leader can do$S09...$S99!$RWh-what power!\"$W"
  },
  {
   "id": "ch68_03609",
@@ -1353,7 +1353,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「何だ、　新がおか？$W$R　なれなれしくしないでもらいたいな。$W$P「オレは　“土佐の荒法師〔あらほうし〕”　！$R　今年で５年れんぞくの$R　本選出場コマンダーさ。$W$P「土佐のあらなみで$R　修行をつづけたオレの敵はただ一人、$R　チャンピオンだけだ！」$W",
-  "en": ""
+  "en": "Boy: \"What's this, a newcomer?$W$RDon't go getting chummy with me.$W$P\"I am the 'Wild Monk of Tosa'! A$Rfinals Commander five years$Rrunning!$W$P\"I trained in the raging waves of$RTosa. Only one man is my enemy:$Rthe Champion!\"$W"
  },
  {
   "id": "ch68_03713",
@@ -1366,7 +1366,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ウチは　“サイの目のお京”　や、$R　よろしゅうな。$W$P「ウチにはな、　ひでんのワザがあるんや。$W$R　キューブのうち出しで$R　あいてより悪い目はぜったい出さんのや。$W$P「アンタの変形がおわる前に、　ウチの$R　“スパイラル・クインビー・コンボ”　で$R　勝負はきまりや」$W",
-  "en": ""
+  "en": "Girl: \"They call me 'Okyo of the$RDice'. Pleased to meet ya, hon.$W$P\"I got me a secret trick, see?$W$RWhen I launch my Cube, I never$Rroll worse than the other guy.$W$P\"Before you're done transformin',$Rmy 'Spiral Queen Bee Combo' will$Rhave it all sewn up!\"$W"
  },
  {
   "id": "ch68_0383C",
@@ -1379,7 +1379,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オイドンは$R　“南国の大モグラ”　の異名をもつ$R　コマンダーでごわす。$W$P「砂地〔すなじ〕のホロセウムを$R　とくいとしているでごわす。$W$P「オイドンの実家は$R　すなぶろおんせんでごわす。$R　そこで毎日特訓してるでごわす！」$W",
-  "en": ""
+  "en": "Boy: \"I'm the Commander they$Rcall the 'Great Mole of the South',$RI tell ya!$W$P\"Sandy Holosseums are my$Rspecialty, I tell ya!$W$P\"My folks run a hot sand bath$Rspa. I train there every single$Rday, I tell ya!\"$W"
  },
  {
   "id": "ch68_03930",
@@ -1392,7 +1392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$S09・・・$S99$W$R　話しかけないでもらいたい」$W",
-  "en": ""
+  "en": "Boy: \"$S09...$S99$W$RI'd rather you didn't talk to me.\"$W"
  },
  {
   "id": "ch68_03974",
@@ -1405,7 +1405,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエも$R　ウワサくらいきいてるだろう。$W$P「となりにいる無口なヤツが$R　“死神〔しにがみ〕のシオン”　だ。$W$P「何しろ予選でヤツとあたったコマンダーは$R　ことごとくなぞのびょうきや事故にあい、$W$P「ヤツは全試合を$R　不戦勝ですすんできたというんだからな。$W$P「何ともブキミな男だよ$S09・・・$S99$W$R　オマエも気をつけた方がいいぜ」$W",
-  "en": ""
+  "en": "Boy: \"I'm sure you've heard the$Rrumors, too.$W$P\"The quiet guy next to me is$R'Shion the Reaper'.$W$P\"Every Commander he drew in$Rthe qualifiers had an accident or$Ra mysterious illness.$W$P\"They say he got here by winning$Revery last match by default.$W$P\"The guy's downright creepy$S09...$S99$W$RYou'd better watch out, too.\"$W"
  },
  {
   "id": "ch68_03AD6",
@@ -1418,7 +1418,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレは７年もの山ごもりの末、$R　ついにカスタムロボの$R　奥義〔おうぎ〕をきわめた！$W$P「よこくしてやろう。$W$R　オレはベーシックガンだけで$R　決勝まですすむつもりだ、　ふふふ」$W",
-  "en": ""
+  "en": "Boy: \"I spent seven long years$Rtraining in the mountains.$W$P\"And at last, I've mastered the$Rsecrets of Custom Robo!$W$P\"Let me make a prediction.$W$P\"I'm going all the way to the$Rchampionship match with nothing$Rbut the Basic Gun! Heh heh heh.\"$W"
  },
  {
   "id": "ch68_03B9C",
@@ -1431,7 +1431,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「はーい、　アタシ、$R　ルクス使いのミミよ。$W$P「アナタがゴライアスをかいめつさせた$R　$A00ね。$R　ウワサはきいてるよ。$W$P「アタシね、　ロボをキューブにして$R　はこぶのキライなの。$W$P「だって、　ロボはお友だちでしょ。$W$R　だからいつもロボのすがたのままで$R　だっこしてあるいてるのぉ」$W",
-  "en": ""
+  "en": "Girl: \"Hiii! I'm Mimi, and I use Lux!$W$P\"You're $A00, the one who$Rwiped out Goliath, right? I've$Rheard all about you!$W$P\"You know, I hate turning my$RRobo into a Cube to carry it$Raround.$W$P\"I mean, Robos are$Rour friends, right?$W$P\"So I always leave mine just the$Rway it is and carry it around in$Rmy arms!\"$W"
  },
  {
   "id": "ch68_03CD0",
@@ -1444,7 +1444,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレのロボは$R　“カスタム・レンジャー５”　と$R　よばれている！$W$P「オレはな、　あいてのレベルに合わせて$R　５体のロボを使いわけるのさ。$W$P「どうしようもなく弱いあいてなら$R　こちらもＥランクの弱いロボ・・・$W$P「ちょっとはまともに戦えるヤツなら$R　Ｄランクのロボを出す、$R　というぐあいさ、　ふふふ。$W$P「まあ、　ロボカップ本選なら$R　Ｃランクからはじめて$R　ちょうどいいくらいだな。$W$P「だが、　このオレにＡランクのロボを$R　使わせたヤツはいまだかつていない。$W$P「オレがＡランクのロボを出したとき$S09・・・$S99$R　そのときオマエらは$R　真のきょうふを見ることだろう・・・」$W",
-  "en": ""
+  "en": "Boy: \"My Robos are known as$Rthe 'Custom Rangers 5'!$W$P\"See, I have five Robos,$Rand I pick one to match$Rmy opponent's level.$W$P\"If they're hopelessly weak, I use$Ra weak E-rank Robo to match...$W$P\"If they can put up a bit of a fight,$Rout comes my D-rank Robo. You$Rget the idea. Heh heh heh.$W$P\"Well, since this is the Robo Cup$Rfinals, starting from C-rank$Rsounds about right.$W$P\"But no one has ever made me$Ruse my A-rank Robo.$W$P\"When my A-rank$RRobo comes out$S09...$S99$W$P\"that's when you'll all know true$Rterror...\"$W"
  },
  {
   "id": "ch68_03F28",
@@ -1457,7 +1457,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ワタシね、　おさないころ、$R　お母さんと生きわかれになったの・・・。$W$P「カスタムロボをはじめたのは、$R　ゆうめいになって$R　お母さんと再会するためなの。$W$P「グレート・ロボカップなら$R　テレビちゅうけいもされてるわ。$W$P「決勝まですすめば$R　インタビューのチャンスもできる。$W$R　お母さん、　まっててね・・・」$W",
-  "en": ""
+  "en": "Girl: \"You see, when I was little, I$Rgot separated from my mom...$W$P\"I started Custom Robo so I$Rcould get famous and find her$Ragain.$W$P\"The Great Robo Cup is even$Rshown on TV.$W$P\"If I make it to the championship$Rmatch, I might get interviewed.$W$RWait for me, Mom...\"$W"
  },
  {
   "id": "ch68_04078",
@@ -1470,7 +1470,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエが$A00だな。$W$R　あんまり強そうには見えんな、　わはは。$W$P「おっと自己紹介がおくれたな。$W$R　ワシの名は　“北海のシロクマ”　じゃ。$W$P「ワシの地区で$R　Ｖレーザー使いのポーラベアーといえば$R　知らんヤツはいない。$W$P「タクマ塾だか何だか知らんが、$R　オマエもタクマも$R　ぶちのめしてくれるわい！」$W",
-  "en": ""
+  "en": "Boy: \"So you're $A00.$W$RYou don't look all that strong!$RWahaha!$W$P\"Oh, I should introduce myself.$W$RThe name's the 'White Bear of$Rthe North Sea'!$W$P\"In my district, everybody knows$Rthe Polar Bear user with the$RV-Laser!$W$P\"I don't care about any Takuma$RAcademy! I'll clobber you and$RTakuma both!\"$W"
  },
  {
   "id": "ch68_041C4",
@@ -1483,7 +1483,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ワタシは$R　“コメット使いのクミコ”　よ。$R　よろしくね。$W$P「姉も　“コメット使いのユミコ”　って$R　名前でゆうめいだったんだけど、$R　きょねん、　いんたいしちゃったの。$W$P「このコメットは$R　姉からゆずってもらったものなのよ。$W$P「ユミコ姉さんがはたせなかった$R　チャンピオンのゆめ、$R　ワタシがきっとはたすわ！」$W",
-  "en": ""
+  "en": "Girl: \"I'm 'Kumiko, the Comet$Ruser'. Nice to meet you.$W$P\"My big sister was famous as$R'Yumiko, the Comet user', but she$Rretired last year.$W$P\"She handed this$RComet down to me.$W$P\"Yumiko never got to be$RChampion. I'll make that dream$Rcome true for her!\"$W"
  },
  {
   "id": "ch68_0430B",
@@ -1496,7 +1496,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「あ、　こら！$R　ダメだよ！$R　試合場におりてきちゃ！」$W",
-  "en": ""
+  "en": "Attendant: \"Ah! Hey! You can't$Rcome down onto the arena$Rfloor!\"$W"
  },
  {
   "id": "ch68_0434A",
@@ -1509,7 +1509,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「あー、　ダメダメ！$R　かんきゃくせきにもどりなさい！」$W",
-  "en": ""
+  "en": "Attendant: \"No, no, no! Please go$Rback to your seats in the$Rstands!\"$W"
  },
  {
   "id": "ch68_0439B",
@@ -1522,7 +1522,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W$D",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba: \"Let's go!\"$W$D"
  },
  {
   "id": "ch68_043BE",
@@ -1535,7 +1535,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ$R「デュアル・ダイブ・ゴー！」$W",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba:$R\"Dual Dive, go!\"$W"
  },
  {
   "id": "ch68_044AC",
@@ -1548,7 +1548,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ２５］「グレート・ロボカップ本選」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u25] \"Great Robo Cup Finals\"$RWant to hear it?$D"
  },
  {
   "id": "ch68_044E7",
@@ -1574,7 +1574,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch68_0454F",
@@ -1587,7 +1587,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch68_045BC",
@@ -1600,7 +1600,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch68_045D7",
@@ -1613,7 +1613,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch68_0463A",
@@ -1639,7 +1639,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「今回ばかりは$R　ぜったい負けたくない気分だな・・・。$W$R$F01　さあ、　まったなしよ！　いいね！？」$W",
-  "en": ""
+  "en": "$F05Karin: \"This is one time I really,$Rreally don't want to lose...$W$P$F01\"Okay, no more waiting!$RReady!?\"$W"
  },
  {
   "id": "ch68_046EA",
@@ -1665,7 +1665,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　$A00さん、$R　ごきげんうるわしゅう。$W$P「さいしょくけんびでゴージャスむすめの$R　このワタクシに、$R　ゆいいつたりないもの・・・$W$P「それがグレート・ロボカップ・$R　チャンピオンの称号ですわ。$W$P「ロボメーカー・ラムダ社のむすめが$R　ロボバトルでいちばんになれないなんて$R　くつじょくもいいところですわ。$W$P$F01「では、　まいりますわよ、$R　よろしくって！？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Why, $A00. I$Rtrust you are well.$W$P\"I have beauty, brains, and a$Rfabulous fortune. Only one thing$Rdo I lack...$W$P\"The title of Great Robo Cup$RChampion.$W$P\"A daughter of Lambda, the$Rgreat Robo maker, not the best$Rat Robo Battle?$W$P\"The humiliation is simply too$Rmuch to bear!$W$P$F01\"Now then, here I come! Are you$Rquite ready!?\"$W"
  },
  {
   "id": "ch68_048B0",
@@ -1691,7 +1691,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「やあ、　$A00君、$R　さすがにあぶなげなく$R　ここまで勝ちぬいてきたようだな。$W$P「ボクもずっと特訓をつづけていた。$R　予選のときとおなじようには$R　行かないぜ。$W$P「この大かんしゅうの前で$R　けっちゃくをつけようじゃないか。$W$R$F01　さあ、　はじめるぞ？」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Hello, $A00.$RYou've fought your way here$Rwithout breaking a sweat, I see.$W$P\"I've been training this whole$Rtime, too. It won't go like it did in$Rthe qualifiers.$W$P\"Let's settle this here, in front of$Rthis huge crowd.$W$R$F01Now, shall we begin?\"$W"
  },
  {
   "id": "ch68_049FE",
@@ -1717,7 +1717,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「ふん、$R　オマエも勝ちぬいてきやがったのか？$W$P$F00「オレはチャンピオンのヤロウを$R　たおすためにここまで来たんだ。$W$P$F01「オマエなんか$S09・・・$S99$W$R　けちらしてやるぜ！$R　かくごはいいな！？」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Hmph. So you made it$Rthis far too, huh?$W$P$F00\"I came all this way to beat that$Rblasted Champion.$W$P$F01\"And you$S09...$S99$W$RI'm gonna kick you aside! You$Rready!?\"$W"
  },
  {
   "id": "ch68_04B14",
@@ -1743,7 +1743,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タクマ「$A00、　戦おう！$R　思いきりな！」$W",
-  "en": ""
+  "en": "$F01Takuma: \"Let us fight,$R$A00! Hold nothing back!\"$W"
  },
  {
   "id": "ch68_04B86",
@@ -1795,7 +1795,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00チャンピオン「キミが今年の$R　ちょうせん者の$A00君だね。$R　よろしく。$W$P「ボクもはじめてのぼうえい戦で$R　ちょっときんちょうしてるんだ。$W$P「$S09・・・$S99$W$R　キミ、　もしかして$R　前にどこかで会ったことあるかな？」$W",
-  "en": ""
+  "en": "$F00Champion: \"So you're this year's$Rchallenger, $A00. Nice to$Rmeet you.$W$P\"This is my first title defense, so$RI'm a little nervous.$W$P\"$S09...$S99$W$RSay, have we met somewhere$Rbefore, by any chance?\"$W"
  },
  {
   "id": "ch68_04D2E",
@@ -1808,7 +1808,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W",
-  "en": ""
+  "en": "$F01Champion: \"So your heart's$Rready, too?\"$W"
  },
  {
   "id": "ch68_04D65",
@@ -2146,6 +2146,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba: \"Let's go!\"$W"
  }
 ]

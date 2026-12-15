@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「スクロール速度を$R　チェックするのだ〜！」$W$D",
-  "en": ""
+  "en": "$F01Fukashi: \"Time to check the$Rscroll speed!\"$W$D"
  },
  {
   "id": "ch40_00089",
@@ -23,7 +23,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「そ、　それはないのだ！」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"Th-that's too cruel!\"$W"
  },
  {
   "id": "ch40_000B0",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04フカシ「速度５０で行くぞ！」$W",
-  "en": ""
+  "en": "$F04Fukashi: \"Full ahead$Rat speed 50!\"$W"
  },
  {
   "id": "ch40_000D3",
@@ -49,7 +49,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04フカシ「帰りは速度４５なのだ！」$W",
-  "en": ""
+  "en": "$F04Fukashi: \"And now, the way$Rback at speed 45!\"$W"
  },
  {
   "id": "ch40_000FA",
@@ -62,7 +62,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「以上だ！」$W",
-  "en": ""
+  "en": "$F03Fukashi: \"That is all!\"$W"
  },
  {
   "id": "ch40_00171",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "フカシ水着「マリンパーク中央広場に$R　行くのだー」$W",
-  "en": ""
+  "en": "Swimsuit Fukashi: \"Off to the$RMarine Park central plaza!\"$W"
  },
  {
   "id": "ch40_001D0",
@@ -88,7 +88,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サル「去るキー」$W",
-  "en": ""
+  "en": "Monkey: \"Time to swing on outta$Rhere, ook!\"$W"
  },
  {
   "id": "ch40_00217",
@@ -101,7 +101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "陸イルカ「マリンパークへ移動します。$R　向こうのイルカに話しかけると戻ります」$W",
-  "en": ""
+  "en": "Land Dolphin: \"Moving to Marine$RPark. Talk to the dolphin over$Rthere to come back.\"$W"
  },
  {
   "id": "ch40_00273",
@@ -114,7 +114,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "イルカ「広場に戻ります」$W",
-  "en": ""
+  "en": "Dolphin: \"Returning to the plaza.\"$W"
  },
  {
   "id": "ch40_00423",
@@ -127,7 +127,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ママ「リビングへ移動します。$R　フタバに話しかけると戻ります」$W",
-  "en": ""
+  "en": "Mom: \"Moving to the living room.$RTalk to Futaba to come back.\"$W"
  },
  {
   "id": "ch40_004B0",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "フタバ「さらばでしゅ」$W",
-  "en": ""
+  "en": "Futaba: \"Fare thee well!\"$W"
  },
  {
   "id": "ch40_00569",
@@ -153,7 +153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "主人公２「ぼくの部屋２に移動します」$W",
-  "en": ""
+  "en": "Hero 2: \"Moving to My Room 2.\"$W"
  },
  {
   "id": "ch40_005F0",
@@ -166,6 +166,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "黒ネコ「帰るニャー」$W",
-  "en": ""
+  "en": "Black Cat: \"I'm going home right$Rmeow.\"$W"
  }
 ]

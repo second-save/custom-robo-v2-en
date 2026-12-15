@@ -907,7 +907,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「いや$S09・・・$S99、$R　タクマ、　そうはいってない」$W",
-  "en": ""
+  "en": "$F05Jiro: \"No$S09...$S99 Takuma, that's not$Rwhat I'm saying.\"$W"
  },
  {
   "id": "ch22_00698",
@@ -920,7 +920,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「タクマ、　オレはオマエらを$R　しんじてる。$W$P「・・・だが、　オマエ、$R　オレも知らない何かを$R　かくしてるんじゃないか？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"I trust you people,$RTakuma.$W$P\"...But aren't you hiding$Rsomething even I don't know$Rabout?\"$W"
  },
  {
   "id": "ch22_00723",
@@ -933,7 +933,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「タクマ・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Takuma...\"$W"
  },
  {
   "id": "ch22_00740",
@@ -946,7 +946,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「いいえ、　火のないところに$R　けむりは立たないっていうけど、$R　おかしなことが多すぎるわ！$W$P「ケンゴさんの話もそうよ。$W$R　事故をもくげきした人が$R　ほとんどいないってどういうことなの？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"No. They say there's no$Rsmoke without fire, and far too$Rmuch here is strange!$W$P\"Take the story about Kengo.$W$RWhy did hardly anyone see the$Raccident happen?\"$W"
  },
  {
   "id": "ch22_00814",
@@ -959,7 +959,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ふぅん、　あやしいものね。$W$R　・・・ハッキリいうわ！$W$P「アナタたちがコマンダーを$R　外国の戦場におくり出しているという$R　ウワサもあるのよ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Hmm, how suspicious.$W$R...I'll say it plainly!$W$P\"Rumor has it you people are$Rsending Commanders to$Rbattlefields in other countries!\"$W"
  },
  {
   "id": "ch22_008B5",
@@ -972,7 +972,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ここにとまる？$W$R　ここの人間といっしょなんてしんぱいだわ。$W$P「宿舎を一つあけわたしてちょうだい。$W$R　ワタシたちはみんな$R　そこでねとまりするわ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Stay here?$W$RI don't feel safe under the same$Rroof as you people.$W$P\"Give us one of the lodges.$W$RWe'll all sleep there.\"$W"
  },
  {
   "id": "ch22_00962",
@@ -985,7 +985,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・では何か？$W$P「今、　ひんぱつしてるじけんに、$R　このタクマ塾がかんけいしてると、$R　オマエたちはいいたいわけか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...What is this, then?$W$P\"You claim Takuma Academy is$Rbehind these incidents?\"$W"
  },
  {
   "id": "ch22_009EB",
@@ -998,7 +998,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・あれは夜中の訓練中の$R　できごとだったんだ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...It happened during$Rnight training.\"$W"
  },
  {
   "id": "ch22_00A33",
@@ -1011,7 +1011,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「そんなことは知らん！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"I know$Rnothing of that!\"$W"
  },
  {
   "id": "ch22_00A58",
@@ -1024,7 +1024,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「$S09・・・$S99$W$R　今日はもうおそい。$W$R　ここにとまっていけ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"$S09...$S99$W$RIt is late.$W$RStay here for the night.\"$W"
  },
  {
   "id": "ch22_00AA7",
@@ -1037,7 +1037,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「フン、$R　ずいぶんとしつれいな話ね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph. You've got$Rsome nerve.\"$W"
  },
  {
   "id": "ch22_00ADA",
@@ -1050,7 +1050,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「タ、　タクマ、$R　こんなヤツら、　とめることないよ！$W$R　おいかえしちゃいなよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"T-Takuma, don't let$Rthese people stay here!$W$RJust throw them out!\"$W"
  },
  {
   "id": "ch22_00B3B",
@@ -1063,7 +1063,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...\"$W"
  },
  {
   "id": "ch22_00B52",
@@ -1076,7 +1076,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ハイハイ、$R　おおせのとおりにいたしましょう、$R　おじょうさま」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Yeah, yeah. Just as$Ryou command, your ladyship.\"$W"
  },
  {
   "id": "ch22_00BA9",
@@ -1089,7 +1089,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「$S09・・・$S99$A00君、　キミもか？$W$R　キミもそのウワサをしんじてるのか？」$W$D",
-  "en": ""
+  "en": "$F05Toraji: \"$S09...$S99$A00, you too?$W$RDo you believe that rumor too?\"$W$D"
  },
  {
   "id": "ch22_00C12",
@@ -1102,7 +1102,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「・・・そうか、　ざんねんだな。$W$R　訓練の日々で、　少しは心が$R　かよい合ったと思っていたのに・・・」$W",
-  "en": ""
+  "en": "$F05Toraji: \"...I see. That's a shame.$W$P\"I thought all those days of$Rtraining had brought us a little$Rcloser...\"$W"
  },
  {
   "id": "ch22_00C8C",
@@ -1115,7 +1115,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「そうか、　ありがとう。$R　しんじてくれてると思っていたよ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"I see. Thanks! I knew$Ryou'd believe in us.\"$W"
  },
  {
   "id": "ch22_00CD5",
@@ -1128,7 +1128,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ナナセ君、　そんなこというなよ。$W$R　一日おいて、　またゆっくり$R　話し合おうじゃないか」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Aw, don't be like that,$RNanase.$W$P\"Let's all sleep on it and talk$Rthings over calmly tomorrow.\"$W"
  },
  {
   "id": "ch22_00D3E",
@@ -1141,7 +1141,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"$S09...$S99\"$W"
  },
  {
   "id": "ch22_00D5D",
@@ -1154,7 +1154,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"$S09...$S99\"$W"
  },
  {
   "id": "ch22_00E10",
@@ -1167,7 +1167,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１７ａ］「狂気のうたげＡ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v17a] \"Banquet of$RMadness A\"$RWant to hear it?$D"
  },
  {
   "id": "ch22_00E43",
@@ -1245,7 +1245,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「$S09・・・$S99$A00君、　キミもか？$W$R　キミもそのウワサをしんじてるのか？」$W",
-  "en": ""
+  "en": "$F05Toraji: \"$S09...$S99$A00, you too?$W$RDo you believe that rumor too?\"$W"
  },
  {
   "id": "ch22_00FB7",

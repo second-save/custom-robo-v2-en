@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch69_0014E",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch69_001C6",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch69_001EC",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch69_00459",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch69_005D5",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ふふふ、$R　やってきましたでしゅね、　お兄ちゃん。$W$P「ここはフーちゃんが支配〔しはい〕する$R　きょーふの時計塔〔とけいとう〕でしゅ。$W$P「ここにまちうけるコマンダーは$R　みんなフーちゃんのいきのかかった$R　手だれの者たちでしゅよ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Heh heh heh... So$Ryou've come at last, Big Bro!$W$P\"This is the Clock Tower of$RTerror, and Fufu is its ruler!$W$P\"All the Commanders lying in$Rwait here are Fufu's own$Rhand-picked elites!\"$W"
  },
  {
   "id": "ch69_006CC",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「フーちゃんは$R　かれいな女ボシュ〔ボス〕でしゅから$R　塔のてっぺんでまってるでしゅ！$W$P「みごと最上階まで$R　やってくることができたら$R　おあいてしたげるでしゅ！$W$P「ルールは$R　“パーツレンタル・バトル”　でしゅ。$R　こううんをいのるでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Fufu's the glamorous$Rlady boss, so I'll be waiting at$Rthe tippy-top!$W$P\"If you make it all the way to the$Rtop floor, I'll play with you!$W$P\"The rules are 'Parts Rental$RBattle'! I wish you luck!\"$W"
  },
  {
   "id": "ch69_0081D",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「じゅんびができたら$R　デッキの前に立つでしゅ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"When you're ready, get$Rin front of the deck!\"$W"
  },
  {
   "id": "ch69_0085A",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「来ましたね、　お兄ちゃん！$R　最上階へようこそでしゅ。$W$P「お兄ちゃん、$R　フーちゃんをいつまでも$R　ちっちゃな子どもだと思ってましゅね。$W$P「子どもはせーちょーするものでしゅよ。$W$R　すぐに大きく強くなっちゃうのでしゅ。$W$P「　“パーミル使いのフタバ”　は$R　今やコマンダー・$A00に$R　おいつこうとしてましゅ。$W$P$F01「それでは行くでしゅ、　バトルでしゅ！」$W$D",
-  "en": ""
+  "en": "$F00Futaba: \"You made it, Big Bro!$RWelcome to the top floor!$W$P\"You think Fufu's gonna be an$Ritty-bitty kid forever, don't you?$W$P\"Well, kids grow, you know!$W$RWe get big and strong$Rin no time at all!$W$P\"'Futaba, the Permil user' is hot$Ron the heels of Commander$R$A00!$W$P$F01\"So here I come! It's battle time!\"$W$D"
  },
  {
   "id": "ch69_009DC",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu, moving ouuut!\"$W"
  },
  {
   "id": "ch69_00A1D",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「アサガオはフタバからはじまり、$R　やがてきれいな花をさかせましゅ。$W$P$F00「フーちゃんも夏のアサガオのような$R　コマンダーになりたいでしゅ」$W",
-  "en": ""
+  "en": "$F01Futaba: \"A morning glory starts$Ras a 'futaba', a teeny sprout,$Rthen grows a pretty flower.$W$P$F00\"Fufu wants to be a Commander$Rjust like a summer morning$Rglory!\"$W"
  },
  {
   "id": "ch69_00AC5",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「また負けちゃったでしゅー・・・。$W$P「お兄ちゃん、$R　どうしてそんなに強いんでしゅか？$W$R　フーちゃん、　わかんないでしゅ。$W$P$F00「こういう日は$R　ママにホットケーキつくってもらって$R　ハグハグたべてねるでしゅね」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Awww, I lost again...$W$P\"How come you're so strong,$RBig Bro?$W$RFufu doesn't get it.$W$P$F00\"On days like this, I get Mom to$Rmake me pancakes,$W$P\"then I munch 'em all up and go$Rto bed!\"$W"
  },
  {
   "id": "ch69_00BC0",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「オレをたおさないと$R　上の階へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Boy: \"You can't go up to the$Rnext floor until you beat me.\"$W"
  },
  {
   "id": "ch69_00BFB",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Boy: \"When you're ready, get in$Rfront of the deck.\"$W"
  },
  {
   "id": "ch69_00C32",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「フタバちゃんって$R　$A00の妹だったのかぁ。$W$R　どうりで強いわけだ・・・。$W$P「この前バトルをいどまれて、$R　なあんだ、　こんな小さい子、$R　と思ってあいてをしたら・・・$W$P$F02「みごとにオレの１０れんぱい。$R　ううう$S09・・・$S99。$W$P「おかげでオレは$R　女王フタバさまのしもべということに$R　なってしまった、　とほほ。$W$P$F00「この子、　このまま行ったら$R　すごいコマンダーになるぞ。$W$P「$A00もおいぬかれる日が来る$R　$S09・・・$S99かもよ？$W$P$F01「さあ、　戦うぜ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"So Futaba's your little$Rsister, $A00?$W$RNo wonder she's so strong...$W$P\"The other day she challenged$Rme. I figured, aw, what a tiny kid,$Rand took her on...$W$P$F02\"She beat me ten$Rtimes in a row! Ugh$S09...$S99$W$P\"And thanks to that, I've ended$Rup as Queen Futaba's servant.$RSigh...$W$P$F00\"If she keeps this up, that kid's$Rgoing to be an incredible$RCommander.$W$P\"The day may come when she$Rpasses you by,$R$A00$S09...$S99maybe?$W$P$F01\"All right, let's fight! Ready?\"$W$D"
  },
  {
   "id": "ch69_00E2B",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「オマエをつかれさせるのが$R　オレのやくわりだ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"My job is$Rto wear you out!\"$W"
  },
  {
   "id": "ch69_00E68",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「おいおい、　妹の方が強いってのは$R　ちょっともんだいじゃないか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Whoa, whoa. Isn't it kind$Rof a problem if your little sister's$Rstronger?\"$W"
  },
  {
   "id": "ch69_00EB7",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「フタバさま$S09・・・$S99$W$R　もうしわけございません$S09・・・$S99$W$R$F00　ちょっとオレ、　なりきりすぎ？」$W",
-  "en": ""
+  "en": "$F02Boy: \"Lady Futaba$S09...$S99$W$RI am so terribly sorry$S09...$S99$W$R$F00Am I too into this?\"$W"
  },
  {
   "id": "ch69_00F52",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレをたおさないと$R　上の階へはすすめないぜ」$W",
-  "en": ""
+  "en": "Boy: \"You can't go up to the next$Rfloor until you beat me.\"$W"
  },
  {
   "id": "ch69_00F89",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "Boy: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch69_00FBC",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「フタバちゃん、$R　いつもキミの話ばかりしてるんだよな。$W$P「よほど気になるそんざいらしいな、$R　ははは。$W$R$F01　さあ、　戦うぜ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"Futaba never stops talking$Rabout you, you know.$W$P\"She must really think a lot of$Ryou! Haha.$W$R$F01All right, let's fight! Ready?\"$W$D"
  },
  {
   "id": "ch69_0105F",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「悪いがここでは$R　フタバちゃんの味方をさせてもらうぜ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Sorry, but in here I'm on$RFutaba's side!\"$W"
  },
  {
   "id": "ch69_010A4",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「おいおい、　ここはまだ２階だぜ。$R　カッコつかないなぁ」$W",
-  "en": ""
+  "en": "$F00Boy: \"Hey now, this is only the$Rsecond floor. That's not a good$Rlook.\"$W"
  },
  {
   "id": "ch69_010E9",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「最上階までたどりつけたら$R　フタバちゃんによろしくな」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you make it to the top$Rfloor, say hi to Futaba for me.\"$W"
  },
  {
   "id": "ch69_0113A",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「オレをたおさないと$R　上の階へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F05Hayao: \"You can't go up to the$Rnext floor until you beat me.\"$W"
  },
  {
   "id": "ch69_01177",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F05Hayao: \"When you're ready, get$Rin front of the deck.\"$W"
  },
  {
   "id": "ch69_011B0",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「オマエの妹、　きたないぞ！$W$P「この階の番人をすれば、$R　ユリエの写真をくれるとか$R　いいやがって！$W$P「まったくオマエらは$R　兄妹そろってむかつくぜ！$W$R$F01　ええい、　勝負だ！」$W$D",
-  "en": ""
+  "en": "$F05Hayao: \"Your little$Rsister plays dirty!$W$P\"She goes and says she'll give$Rme a photo of Yurie if I guard$Rthis floor!$W$P\"I swear, you and your sister$Rboth tick me off!$W$R$F01Argh, let's fight!\"$W$D"
  },
  {
   "id": "ch69_01277",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「うおぉ、　行くぜぇ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Raaah! Here I come!\"$W"
  },
  {
   "id": "ch69_0129C",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「よし、　やくそくの写真を$R　うけとりに行くとするか」$W",
-  "en": ""
+  "en": "$F00Hayao: \"All right, time to go$Rcollect that photo I was$Rpromised.\"$W"
  },
  {
   "id": "ch69_012DF",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「ちっ、　やられたぜ！$W$R　あとで写真をうけとりに行くと$R　妹につたえておけ」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Tch! You got me!$W$RTell your sister I'm coming by$Rlater to pick up my photo.\"$W"
  },
  {
   "id": "ch69_01345",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「あとで写真をうけとりに行くと$R　妹につたえておけ」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Tell your sister I'm$Rcoming by later to pick up my$Rphoto.\"$W"
  },
  {
   "id": "ch69_013A3",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「ワタシをたおさないと$R　上の階へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Girl: \"You can't go up to the next$Rfloor until you beat me.\"$W"
  },
  {
   "id": "ch69_013E0",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「じゅんびができたら$R　デッキの前に立って」$W",
-  "en": ""
+  "en": "$F00Girl: \"When you're ready, get in$Rfront of the deck.\"$W"
  },
  {
   "id": "ch69_01417",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「フタバちゃんとは$R　この前はじめてバトルをしたんだけど、$R　うまいわねえ、　あの子。$W$P「すごくしょうらいせいがあるから$R　アタシたちのなかまにしちゃおうかしら、$R　ウフフ。$W$P$F01「さあ、　はじめるよ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F00Girl: \"I battled Futaba for the first$Rtime the other day. She's good,$Rthat kid!$W$P\"She's got such a bright$Rfuture, maybe we should$Rrecruit her! Hehe.$W$P$F01\"Well, let's begin. Are you$Rready?\"$W$D"
  },
  {
   "id": "ch69_01506",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
-  "en": ""
+  "en": "$F01Girl: \"Big sis is gonna take you$R$S09to hea-ven!$S99\"$W"
  },
  {
   "id": "ch69_01547",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「お兄ちゃんがダウンしてる間に$R　フタバちゃん、$R　つれて行っちゃおうかなぁ」$W",
-  "en": ""
+  "en": "$F01Girl: \"While her big brother's$Rdown, maybe I'll just run off with$RFutaba!\"$W"
  },
  {
   "id": "ch69_015A0",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少女「やるね、　アンタ！$W$R　フタバちゃんと同じくらい$R　才能があるよ」$W",
-  "en": ""
+  "en": "$F02Girl: \"Hey, you're good!$W$RYou've got as much talent as$RFutaba!\"$W"
  },
  {
   "id": "ch69_015FD",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ワタシをたおさないと$R　上の階へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"You can't go up to the$Rnext floor until you beat me.\"$W"
  },
  {
   "id": "ch69_0163C",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"If you're ready, step up to$Rthe deck,$S06 $S99okay?\"$W"
  },
  {
   "id": "ch69_01683",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ジャジャーン！$R　ごきげんいかが？　ユリエちゃんだよ。$W$P「やっぱりここは$R　フーちゃんの師匠〔ししょう〕である$R　ワタシが出るしかないでしょう！$W$P「フーちゃん、　すごいよね。$W$R　さすが$A00の妹だけあって$R　センスばつぐんだわ。$W$P「ま、　アニキの方に才能があると$R　妹にもセンスがあるってのはけいけん上、$R　わかってたからね、　テヘ。$W$P$F01「じゃ、　バトルしましょうか？」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"Ta-daaa! How are we$Rtoday? It's me, Yurie!$W$P\"Well, I am Fufu's mentor. Of$Rcourse I had to show up here!$W$P\"Fufu's amazing, isn't she?$W$P\"That's your sister for you,$R$A00! Her instincts are$Rincredible!$W$P\"I know from experience that a$Rtalented big brother means a$Rgifted little sister. Teehee!$W$P$F01\"Well, shall we battle?\"$W$D"
  },
  {
   "id": "ch69_01810",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「ワタシに勝てたら$R　フーちゃんのところよ！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Beat me, and Fufu's$Rnext!\"$W"
  },
  {
   "id": "ch69_0184B",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「あ〜らら、$R　お兄ちゃん、　だらしないでしゅねー、$R　ムフフー」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Oh deary me, Big Bro,$Rthat was pitiful! Tee-hee-hee!\"$W"
  },
  {
   "id": "ch69_0189A",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「さすがは$A00ね。$R　今回は負けをみとめましょう。$W$P$F00「さあ、　この上にフーちゃんがまってるよ！$R　早く行きなさい」$W",
-  "en": ""
+  "en": "$F02Yurie: \"That's $A00 for$Ryou. I'll admit defeat this time.$W$P$F00\"Now, Fufu's waiting for you$Rupstairs! Better hurry!\"$W"
  },
  {
   "id": "ch69_0191F",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「さすがは$A00ね。$R　今回は負けをみとめましょう。$W$P「さあ、　この上にフーちゃんがまってるよ！$R　早く行きなさい」$W",
-  "en": ""
+  "en": "$F00Yurie: \"That's $A00 for$Ryou. I'll admit defeat this time.$W$P\"Now, Fufu's waiting for you$Rupstairs! Better hurry!\"$W"
  },
  {
   "id": "ch69_019C0",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「　“ふくらしこ”　のことよ。$W$R　これを入れると$R　ケーキがふっくらとやけるのよ」$W",
-  "en": ""
+  "en": "$F00Mom: \"It's what makes cakes$Rrise, dear.$W$P\"Put some in, and they bake up$Rnice and fluffy.\"$W"
  },
  {
   "id": "ch69_01A2A",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「ありがとうね、　ユリエちゃん。$W$R　これでおかわりしてもだいじょうぶよ、$R　みんな」$W",
-  "en": ""
+  "en": "$F00Mom: \"Thank you, Yurie, dear.$W$RNow there's plenty for seconds,$Reveryone!\"$W"
  },
  {
   "id": "ch69_01AA7",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ママ「$A00、$R　今日はお友だちに家中のホットケーキ$R　たべられちゃってゴメンね。$W$P$F00「明日の朝もういちど$R　ホットケーキつくりましょう、$R　$A00のために。$W$P「ママ、　早おきして$R　ざいりょうかっておくわね、　ウフフ」$W",
-  "en": ""
+  "en": "$F05Mom: \"$A00, I'm sorry$Ryour friends ate every last$Rpancake in the house today.$W$P$F00\"Tomorrow morning, let's make$Rpancakes again, just for you,$R$A00.$W$P\"I'll get up early and buy$Reverything we need. Hehe!\"$W"
  },
  {
   "id": "ch69_01B93",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「いやー、$R　ママさんのホットケーキ、$R　やたらうまいですねー！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Man, Mom, these$Rpancakes of yours are crazy$Rgood!\"$W"
  },
  {
   "id": "ch69_01BE2",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ひゃっほーい！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Woo-hoo!\"$W"
  },
  {
   "id": "ch69_01C0A",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「いや、　ポイントはやっぱり$R　タマゴをふんだんに使うことだと思うよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"No, I think the real secret$Ris using lots and lots of eggs.\"$W"
  },
  {
   "id": "ch69_01C68",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「コレステロールって何・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"What's cholesterol...?\"$W"
  },
  {
   "id": "ch69_01C97",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「まだまだ行けるよ、　ボク！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I can still eat plenty$Rmore!\"$W"
  },
  {
   "id": "ch69_01CCB",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「何だよ$S09・・・$S99$R　ベーキング・パウダーって？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"What the heck$S09...$S99 is$Rbaking powder?\"$W"
  },
  {
   "id": "ch69_01D0E",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「タマゴは$R　コレステロールがたまって$R　体によくないだろ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Eggs are bad$Rfor you. They make your$Rcholesterol build up.\"$W"
  },
  {
   "id": "ch69_01D57",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ジロウ$S09・・・$S99$R　アンタ、　何でそんなことに$R　いろいろくわしいのよ？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Jiro$S09...$S99 How come you$Rknow so much about this stuff?\"$W"
  },
  {
   "id": "ch69_01DB4",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ふうん・・・$R　ただの風来坊バカじゃないんだねぇ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Huh... So you're not$Rjust some drifter with rocks for$Rbrains.\"$W"
  },
  {
   "id": "ch69_01DFC",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ママさん、$R　これ、　ベーキング・パウダーが$R　ちがうでしょ？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Say, Mom, you use a$Rdifferent kind of baking powder in$Rthese, don't ya?\"$W"
  },
  {
   "id": "ch69_01E4B",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オマエ、$R　そんなことも知らないのかよ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"You don't even know$Rthat?\"$W"
  },
  {
   "id": "ch69_01E82",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「最近の研究では$R　そんなことはないって話だぜ。$W$P「ふつうにけんこうな人が$R　タマゴを１日いくつかたべるのは$R　体にいいんだよ。$W$P「タマゴには$R　たんぱくしつやビタミンが$R　ほうふにふくまれてるしな」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Nah, the latest research$Rsays that ain't so.$W$P\"For your average healthy$Rperson, a few eggs a day are$Rgood for you.$W$P\"Eggs are chock-full of protein$Rand vitamins, after all.\"$W"
  },
  {
   "id": "ch69_01F5B",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「人の体の中にあるぶっしつで、$R　これが多すぎても少なすぎても$R　体によくないんだ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"It's a substance in the$Rhuman body. Too much or too$Rlittle of it is bad for you.\"$W"
  },
  {
   "id": "ch69_01FBC",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「武者修行に$R　しっかりしたけんこうかんりは$R　あたり前のことだろ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"When you're on the road$Rtraining, looking after your health$Ris a given.\"$W"
  },
  {
   "id": "ch69_0200D",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「オマエ・・・$R　オレを何だと思ってたんだ・・・？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Hey... Just what did you$Rtake me for...?\"$W"
  },
  {
   "id": "ch69_02057",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ついにナナセお姉ちゃんまで$R　うちにいつくようになっちゃったでしゅ。$W$P「フーちゃんち、　ふーらいぼーの$R　たまり場になってるでしゅ・・・」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Now even Nanase's$Rstarted hanging around our$Rhouse.$W$P\"Fufu's home is turning into a$Rdrifters' den...\"$W"
  },
  {
   "id": "ch69_020F2",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "フタバ「ムニャムニャ・・・$W$R　フーちゃんはきっと$R　花をさかせましゅ・・・」$W",
-  "en": ""
+  "en": "Futaba: \"Mumble, mumble...$W$RFufu's gonna bloom one day,$Ryou'll see... Zzz...\"$W"
  },
  {
   "id": "ch69_02143",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「はい、　ママ、$R　バターかってきました」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Here you are, Mom. I$Rbought the butter!\"$W"
  },
  {
   "id": "ch69_0217A",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「$A00、$R　何、　そんなとこにつっ立ってるのよ？$W$R　ジャマでしょ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"$A00, what are$Ryou standing around there for?$W$RYou're in the way!\"$W"
  },
  {
   "id": "ch69_02200",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch69_0225A",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "マリンパーク・フェスティバルのトロフィー$R「　“海”　という字をごらんなさい。$W$R　そこには　“母”　がいるのです」$W",
-  "en": ""
+  "en": "Marine Park Festival Trophy$R\"Behold the character for 'sea.'$W$RWithin it dwells 'mother.'\"$W"
  },
  {
   "id": "ch69_022F3",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ２６］「フタバの時計塔」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u26] \"Futaba's Clock Tower\"$RWant to hear it?$D"
  },
  {
   "id": "ch69_02324",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch69_02382",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch69_023EF",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch69_0240A",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch69_0246D",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch69_02555",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「来ましたね、　お兄ちゃん！$R　最上階へようこそでしゅ。$W$P「お兄ちゃん、$R　フーちゃんをいつまでも$R　ちっちゃな子どもだと思ってましゅね。$W$P「子どもはせーちょーするものでしゅよ。$W$R　すぐに大きく強くなっちゃうのでしゅ。$W$P「　“パーミル使いのフタバ”　は$R　今やコマンダー・$A00に$R　おいつこうとしてましゅ。$W$P$F01「それでは行くでしゅ、　バトルでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"You made it, Big Bro!$RWelcome to the top floor!$W$P\"You think Fufu's gonna be an$Ritty-bitty kid forever, don't you?$W$P\"Well, kids grow, you know!$W$RWe get big and strong$Rin no time at all!$W$P\"'Futaba, the Permil user' is hot$Ron the heels of Commander$R$A00!$W$P$F01\"So here I come! It's battle time!\"$W"
  },
  {
   "id": "ch69_02705",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「フタバちゃんって$R　$A00の妹だったのかぁ。$W$R　どうりで強いわけだ・・・。$W$P「この前バトルをいどまれて、$R　なあんだ、　こんな小さい子、$R　と思ってあいてをしたら・・・$W$P$F02「みごとにオレの１０れんぱい。$R　ううう$S09・・・$S99。$W$P「おかげでオレは$R　女王フタバさまのしもべということに$R　なってしまった、　とほほ。$W$P$F00「この子、　このまま行ったら$R　すごいコマンダーになるぞ。$W$P「$A00もおいぬかれる日が来る$R　$S09・・・$S99かもよ？$W$P$F01「さあ、　戦うぜ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"So Futaba's your little$Rsister, $A00?$W$RNo wonder she's so strong...$W$P\"The other day she challenged$Rme. I figured, aw, what a tiny kid,$Rand took her on...$W$P$F02\"She beat me ten$Rtimes in a row! Ugh$S09...$S99$W$P\"And thanks to that, I've ended$Rup as Queen Futaba's servant.$RSigh...$W$P$F00\"If she keeps this up, that kid's$Rgoing to be an incredible$RCommander.$W$P\"The day may come when she$Rpasses you by,$R$A00$S09...$S99maybe?$W$P$F01\"All right, let's fight! Ready?\"$W"
  },
  {
   "id": "ch69_0293D",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「フタバちゃん、$R　いつもキミの話ばかりしてるんだよな。$W$P「よほど気になるそんざいらしいな、$R　ははは。$W$R$F01　さあ、　戦うぜ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Futaba never stops talking$Rabout you, you know.$W$P\"She must really think a lot of$Ryou! Haha.$W$R$F01All right, let's fight! Ready?\"$W"
  },
  {
   "id": "ch69_02A1F",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「オマエの妹、　きたないぞ！$W$P「この階の番人をすれば、$R　ユリエの写真をくれるとか$R　いいやがって！$W$P「まったくオマエらは$R　兄妹そろってむかつくぜ！$W$R$F01　ええい、　勝負だ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Your little$Rsister plays dirty!$W$P\"She goes and says she'll give$Rme a photo of Yurie if I guard$Rthis floor!$W$P\"I swear, you and your sister$Rboth tick me off!$W$R$F01Argh, let's fight!\"$W"
  },
  {
   "id": "ch69_02B25",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「フタバちゃんとは$R　この前はじめてバトルをしたんだけど、$R　うまいわねえ、　あの子。$W$P「すごくしょうらいせいがあるから$R　アタシたちのなかまにしちゃおうかしら、$R　ウフフ。$W$P$F01「さあ、　はじめるよ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F00Girl: \"I battled Futaba for the first$Rtime the other day. She's good,$Rthat kid!$W$P\"She's got such a bright$Rfuture, maybe we should$Rrecruit her! Hehe.$W$P$F01\"Well, let's begin. Are you$Rready?\"$W"
  },
  {
   "id": "ch69_02C53",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ジャジャーン！$R　ごきげんいかが？　ユリエちゃんだよ。$W$P「やっぱりここは$R　フーちゃんの師匠〔ししょう〕である$R　ワタシが出るしかないでしょう！$W$P「フーちゃん、　すごいよね。$W$R　さすが$A00の妹だけあって$R　センスばつぐんだわ。$W$P「ま、　アニキの方に才能があると$R　妹にもセンスがあるってのはけいけん上、$R　わかってたからね、　テヘ。$W$P$F01「じゃ、　バトルしましょうか？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Ta-daaa! How are we$Rtoday? It's me, Yurie!$W$P\"Well, I am Fufu's mentor. Of$Rcourse I had to show up here!$W$P\"Fufu's amazing, isn't she?$W$P\"That's your sister for you,$R$A00! Her instincts are$Rincredible!$W$P\"I know from experience that a$Rtalented big brother means a$Rgifted little sister. Teehee!$W$P$F01\"Well, shall we battle?\"$W"
  },
  {
   "id": "ch69_02E1F",

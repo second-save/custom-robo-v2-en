@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch71_00149",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch71_001C1",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch71_001EE",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch71_0044D",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch71_00566",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「ひゃっひゃっひゃ！$R　またいっぱいコマンダーが$R　あつまったようだな！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Heheheh! Looks like$Rwe've rounded up another big$Rbunch of Commanders!\"$W"
  },
  {
   "id": "ch71_005C6",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「今回のチップは$R　前とおなじ方法では見つからないように$R　改良してあるからな。$W$P「うまく各地のロボショップに$R　もぐりこませることができたぜい！$W$R　$S09・・・$S99ん？」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"We've souped up the$Rchips this time, so they can't be$Rspotted the same way as before.$W$P\"And we slipped 'em into Robo$RShops all over the place!$W$R$S09...$S99Huh?\"$W"
  },
  {
   "id": "ch71_00683",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「うっ！$W$R　オ、　オマエ$S09・・・$S99、$R　$A00じゃねえか！？$W$P「もうここをかぎつけたのか！？$R　カンのいいヤロウだぜ！」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"Urk!$W$RH-hey, you're$S09...$S99$RYou're $A00!?$W$P\"You sniffed us out already!?$RYou've got some sharp instincts,$Rpunk!\"$W"
  },
  {
   "id": "ch71_00710",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「もちろん！$W$R　アイツらにくいとめさせようぜ！$W$P「$A00よ！$R　ここにはオイラたちがさいみんにかけた$R　コマンダーたちがまってる！$W$P「それも、　今回はリトルレイダーと$R　リトルスプリンターばかりなんだなぁ。$W$P「へっへ〜、$R　あのタイプのすばやいうごきに$R　ついてこられるかな〜！？$W$P$F01「いいか！$R　オイラたち悪はぜったいにほろびないぜ、$R　ひゃっひゃっひゃ！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Ain't it obvious!?$W$RWe'll have that lot stop him!$W$P\"Listen up, $A00! This$Rplace is crawling with$RCommanders we hypnotized!$W$P\"And this time, they're nearly all$RLittle Raiders and Little Sprinters!$W$P\"Heh heh! Think you can keep up$Rwith speedsters like those~!?$W$P$F01\"Get this! Bad guys like us will$Rnever, ever die out! Heheheh!\"$W"
  },
  {
   "id": "ch71_008ED",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「戦う気なら$R　デッキの前に立てよー！」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"If you wanna fight, get$Rin front of the deck already!\"$W"
  },
  {
   "id": "ch71_00924",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「オマエ、$R　ホントむかつくヤツだなー！$W$P$F00「オイラはな、　ゴライアスの中でも$R　天才児〔てんさいじ〕って$R　よばれてたんだぞ。$W$P「オイラより年上のヤツらが$R　だれもオイラにはかなわないんだ！$W$P「$S09・・・$S99ロウガさんや$R　ボロンジのじっちゃんだけは$R　べつだったけどな。$W$P$F02「それなのに、　何だよ、　オマエ！$W$R　オマエみたいなガキンチョが$R　オレより強いなんてゆるせないんだよ！$W$P「この、　ヘボ$A00の$R　イモ$A00！$W$R　$A00なんてへんな名前っ！$W$P$F01「こんどこそやっつけてやる！　勝負だ！」$W$D",
-  "en": ""
+  "en": "$F02Kotengu: \"Man, you REALLY tick$Rme off!$W$P$F00\"I'll have you know that even in$RGoliath, they called me a child$Rprodigy!$W$P\"Guys way older than me, and$Rnot one of 'em could beat me!$W$P\"$S09...$S99Well, except for Roga and ol'$RGramps Borongi.$W$P$F02\"And then YOU come along!$W$RNo way I'm letting some little brat$Rlike you be stronger than me!$W$P\"You lousy $A00! You$Rbumpkin $A00!$W$P\"What kinda dumb name is$R$A00 anyway!?$W$P$F01\"This time, I'm gonna cream you!$RLet's fight!\"$W$D"
  },
  {
   "id": "ch71_00B3E",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「こんどこそホントにホントの$R　コテング殺法を見せてやるぞ！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"This time I'm really,$Rtruly gonna show you my$RKotengu Killer Technique!\"$W"
  },
  {
   "id": "ch71_00B95",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「こんどこそオイラの勝ちだぁい！$W$R　やーい、　イモ$A00！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"I win$Rthis time, so there!$W$P\"Nyah nyah, $A00 the$Rbumpkin!\"$W"
  },
  {
   "id": "ch71_00BE0",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「$S09う、　うぐぐ・・・$S99、$W$R　オマエ、　もうぜったい$R　ゆるしてやんねえ！$W$P$F00「いいか、　ゴライアスはもうほとんど$R　ふっかつしてるんだぞ！$W$P$F01「オイラたちの新しい基地まで来てみろ！$W$R　オマエなんか$R　みんなでボコボコにしてやる！」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"$S09Ugh, grrrgh...$S99$W$RThat does it! I'm never, ever$Rforgiving you!$W$P$F00\"Listen up! Goliath's almost$Rcompletely back in business!$W$P$F01\"Just try coming$Rto our new base!$W$P\"We'll all gang up and$Rbeat you to a pulp!\"$W"
  },
  {
   "id": "ch71_00CF3",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「・・・オレをたおさないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "Genta: \"...You can't go any$Rfarther until you defeat me.\"$W"
  },
  {
   "id": "ch71_00D2E",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「・・・デッキの前に立て」$W",
-  "en": ""
+  "en": "Genta: \"...Step up to the deck.\"$W"
  },
  {
   "id": "ch71_00D51",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「$S09・・・$S99オレと$S09・・・$S99戦え」$W$D",
-  "en": ""
+  "en": "Genta: \"$S09...$S99Fight$S09...$S99me.\"$W$D"
  },
  {
   "id": "ch71_00D86",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「・・・」$W",
-  "en": ""
+  "en": "Genta: \"...\"$W"
  },
  {
   "id": "ch71_00D99",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「$S09・・・$S99オレの勝ちだ・・・。$R　ゴライアスにえいこうあれ・・・」$W",
-  "en": ""
+  "en": "Genta: \"$S09...$S99I win... Glory to$RGoliath...\"$W"
  },
  {
   "id": "ch71_00DEA",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「う$S09・・・$S99ううん・・・」$W",
-  "en": ""
+  "en": "$F02Genta: \"Ugh$S09...$S99 Mmngh...\"$W"
  },
  {
   "id": "ch71_00E29",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「・・・$A00か？$W$R$F05　オ、　オレはいったい$R　どうしていたんだ？」$W",
-  "en": ""
+  "en": "$F00Genta: \"...That you, $A00?$W$R$F05Wh-what the heck$Rhappened to me?\"$W"
  },
  {
   "id": "ch71_00E83",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「それにしても$R　ゴライアスがふっかつだなんて・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Man, I can't believe$RGoliath's back...\"$W"
  },
  {
   "id": "ch71_00ECD",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「何だと！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"What'd you say!?\"$W"
  },
  {
   "id": "ch71_00EE8",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オマエはこの$A00の$R　すごさがぜんぜんわかってねえだろ！？$W$P「オレたちはホントに$R　ヤツらのボスまでやっつけたんだよ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"You've got no clue$Rhow amazing $A00$Rhere is, do ya!?$W$P\"We really did take those guys$Rdown, right up to their boss!\"$W"
  },
  {
   "id": "ch71_00F71",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「うむ$S09・・・$S99。$W$R　$A00、　気をつけろよ。$W$P「オマエは悪の組織のれんちゅうにも$R　ちゅうもくされてるはずだからな。$W$P$F00「１人でへんなエリアに$R　まよいこんだりしないようにしろよ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yeah$S09...$S99$W$RYou watch your back,$R$A00.$W$P\"I bet you've got every crook in$Rthose evil syndicates keeping an$Reye on ya.$W$P$F00\"So don't go wandering off alone$Rinto any weird areas, got it?\"$W"
  },
  {
   "id": "ch71_0104E",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「・・・ワタシをたおさないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Girl: \"...You can't go any farther$Runtil you defeat me.\"$W"
  },
  {
   "id": "ch71_0108D",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「・・・デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Girl: \"...Step up to the deck.\"$W"
  },
  {
   "id": "ch71_010B2",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「$S09・・・$S99ワタシと$S09・・・$S99戦え」$W$D",
-  "en": ""
+  "en": "$F01Girl: \"$S09...$S99Fight$S09...$S99me.\"$W$D"
  },
  {
   "id": "ch71_010EB",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「・・・」$W",
-  "en": ""
+  "en": "$F01Girl: \"...\"$W"
  },
  {
   "id": "ch71_01100",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「$S09・・・$S99ワタシの勝ちだ・・・。$R　ゴライアスにえいこうあれ・・・」$W",
-  "en": ""
+  "en": "$F00Girl: \"$S09...$S99I win... Glory to Goliath...\"$W"
  },
  {
   "id": "ch71_01155",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少女「う$S09・・・$S99ううん・・・」$W",
-  "en": ""
+  "en": "$F02Girl: \"Ugh$S09...$S99 Mmm...\"$W"
  },
  {
   "id": "ch71_01180",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch71_011B1",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「・・・ボクをたおさないと$R　先へはすすめないよ。$W$R　もう２度と説明しないよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"...You can't go any$Rfarther until you defeat me.$W$RI won't explain it a second time.\"$W"
  },
  {
   "id": "ch71_01210",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「・・・デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"...Step up to the deck.\"$W"
  },
  {
   "id": "ch71_01239",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シンイチ「$S09・・・$S99ボクと$S09・・・$S99戦え」$W$D",
-  "en": ""
+  "en": "$F01Shinichi: \"$S09...$S99Fight$S09...$S99me.\"$W$D"
  },
  {
   "id": "ch71_01274",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シンイチ「・・・ギタギタの$R　ズタズタにしてあげるよ」$W",
-  "en": ""
+  "en": "$F01Shinichi: \"...I'll rip you to itty-bitty$Rshreds.\"$W"
  },
  {
   "id": "ch71_012B1",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シンイチ「$S09・・・$S99もう１回$S09・・・$S99勝負する？」$W",
-  "en": ""
+  "en": "Shinichi: \"$S09...$S99One more$S09...$S99 battle?\"$W"
  },
  {
   "id": "ch71_012EE",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02シンイチ「う$S09・・・$S99ううん・・・」$W",
-  "en": ""
+  "en": "$F02Shinichi: \"Ugh$S09...$S99 Mmngh...\"$W"
  },
  {
   "id": "ch71_0131D",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「・・・あれ？$W$R　・・・ここはどこ？$R　・・・ボクはいったい？」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"...Huh?$W$R...Where is this? ...What was I$Rdoing?\"$W"
  },
  {
   "id": "ch71_0136E",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「$A00君が$R　いなかったら、　たいへんなことに$R　なってたかもしれないね$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"If you hadn't been here,$R$A00, this could have$Rturned into a real disaster$S09...$S99\"$W"
  },
  {
   "id": "ch71_013D5",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「ま、　まあまあ、$R　２人ともやめなよ！」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"C-come on, you two!$RCut it out!\"$W"
  },
  {
   "id": "ch71_0140E",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「ゴライアスどころか$R　ドレッドまでふっかつしたって$R　ウワサがあるからね。$W$P「悪のパワーは$R　かぎりないってことなんだよ」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"It's not just Goliath.$RThere are rumors that even$RDread is back.$W$P\"I guess the power of evil really$Rdoes know no bounds.\"$W"
  },
  {
   "id": "ch71_014A2",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「・・・ボクをたおさないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "Licht: \"...You can't go any farther$Runtil you defeat me.\"$W"
  },
  {
   "id": "ch71_014DD",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「・・・デッキの前に立て」$W",
-  "en": ""
+  "en": "Licht: \"...Step up to the deck.\"$W"
  },
  {
   "id": "ch71_01500",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「$S09・・・$S99ボクと$S09・・・$S99戦いたまえ」$W$D",
-  "en": ""
+  "en": "Licht: \"$S09...$S99Do$S09...$S99 fight me.\"$W$D"
  },
  {
   "id": "ch71_0153B",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「・・・」$W",
-  "en": ""
+  "en": "Licht: \"...\"$W"
  },
  {
   "id": "ch71_0154E",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「$S09・・・$S99ボクの勝ちだ・・・。$R　ドレッド$S09・・・$S99$W$R　じゃなくてゴライアスにえいこうあれ」$W",
-  "en": ""
+  "en": "Licht: \"$S09...$S99I win... Glory to Dread$S09...$S99$W$RI mean, glory to Goliath.\"$W"
  },
  {
   "id": "ch71_015BF",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02リヒト「む$S09・・・$S99むうん・・・」$W",
-  "en": ""
+  "en": "$F02Licht: \"Mm$S09...$S99 Mmmh...\"$W"
  },
  {
   "id": "ch71_015EC",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「・・・何だかとても$R　いい気分だったな・・・」$W",
-  "en": ""
+  "en": "$F00Licht: \"...You know, that actually$Rfelt rather wonderful...\"$W"
  },
  {
   "id": "ch71_01629",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05リヒト「まったくひどい目にあわされたな。$R　まだあたまがフラフラしてるヨ」$W",
-  "en": ""
+  "en": "$F05Licht: \"What a dreadful$Rexperience. My head is still$Rspinning.\"$W"
  },
  {
   "id": "ch71_0167A",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05リヒト「キミたちのグループが$R　かいめつさせたとかいう話だけど、$W$P「ずいぶんとちゅうとはんぱな$R　かつやくだったもんだねぇ、$R　えへへ」$W",
-  "en": ""
+  "en": "$F05Licht: \"Supposedly, your little$Rgroup wiped Goliath out.$W$P\"It would seem your grand$Rheroics were awfully half-baked.$RHeheh.\"$W"
  },
  {
   "id": "ch71_0170B",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05リヒト「ふん、　どうだかねえ」$W",
-  "en": ""
+  "en": "$F05Licht: \"Hmph. I have my doubts.\"$W"
  },
  {
   "id": "ch71_0173B",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「新しいさいみんチップは$R　じゅんちょうにさどうしてるようです！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"The new$RHypno Chips appear to be$Rworking without a hitch!\"$W"
  },
  {
   "id": "ch71_0178C",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「コ、　コテングさま！$R　いかがいたしましょう！？」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"K-Kotengu,$Rsir! What are your orders!?\"$W"
  },
  {
   "id": "ch71_017CF",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「アタシをたおさなきゃ$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"You're not$Rgoing any farther unless you$Rdefeat me.\"$W"
  },
  {
   "id": "ch71_0180C",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「戦う気なら$R　デッキの前に立ちなさい」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"If you mean$Rto fight, step up to the deck.\"$W"
  },
  {
   "id": "ch71_01843",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「あら、　もうここまで来たの？$W$R　さすがにやるわね、　アンタ！$W$P「われらがゴライアスを$R　“かいめつすんぜん”　まで$R　おいこんだのはダテじゃないわね。$W$P「$S09・・・$S99ウフフ、　そうなのよ。$R　“かいめつすんぜん”　よ。$W$R　“かいめつ”　じゃないわ！$W$P「コテングさまをはじめ、$R　何人かはすでに$R　ろうごくからにげ出しているの。$W$P「ゴライアスはもうふっかつしつつあるのよ！$W$P$F01「こんどこそアンタなんかに$R　ジャマさせない！$W$R　さあ、　バトルよ！」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"Oh my, here$Ralready?$W$RI've got to hand it to you!$W$P\"I see it was no fluke that you$Rdrove our Goliath to the 'brink of$Rdestruction.'$W$P\"$S09...$S99Hehe, that's right. The 'BRINK$Rof destruction.'$W$RNot 'destruction'!$W$P\"Kotengu and several of the$Rothers have already broken out$Rof prison.$W$P\"Goliath is rising again as we$Rspeak!$W$P$F01\"And this time, we won't let you$Rget in our way!$W$RNow, let's battle!\"$W$D"
  },
  {
   "id": "ch71_01A26",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ゴライアスにえいこうあれ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"Glory to$RGoliath!\"$W"
  },
  {
   "id": "ch71_01A53",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ホーッホッホッホ！$R　ゴライアスはふめつよ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Hoh hoh hoh$Rhoh! Goliath is immortal!\"$W"
  },
  {
   "id": "ch71_01A92",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02やみ戦士「う$S09・・・$S99うぐぐ$S09・・・$S99$R　またアンタに$R　メチャメチャにされるのか・・・」$W",
-  "en": ""
+  "en": "$F02Dark Commander: \"Ugh$S09...$S99 Grrgh$S09...$S99$RAre you going to wreck$Reverything for us again...?\"$W"
  },
  {
   "id": "ch71_01B31",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ２８］「はいビルにひそむ悪」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u28] \"Ruined Building Evil\"$RWant to hear it?$D"
  },
  {
   "id": "ch71_01B66",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch71_01BC8",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch71_01C35",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch71_01C50",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch71_01CB3",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch71_01D9F",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「オマエ、$R　ホントむかつくヤツだなー！$W$P$F00「オイラはな、　ゴライアスの中でも$R　天才児〔てんさいじ〕って$R　よばれてたんだぞ。$W$P「オイラより年上のヤツらが$R　だれもオイラにはかなわないんだ！$W$P「$S09・・・$S99ロウガさんや$R　ボロンジのじっちゃんだけは$R　べつだったけどな。$W$P$F02「それなのに、　何だよ、　オマエ！$W$R　オマエみたいなガキンチョが$R　オレより強いなんてゆるせないんだよ！$W$P「この、　ヘボ$A00の$R　イモ$A00！$W$R　$A00なんてへんな名前っ！$W$P$F01「こんどこそやっつけてやる！　勝負だ！」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"Man, you REALLY tick$Rme off!$W$P$F00\"I'll have you know that even in$RGoliath, they called me a child$Rprodigy!$W$P\"Guys way older than me, and$Rnot one of 'em could beat me!$W$P\"$S09...$S99Well, except for Roga and ol'$RGramps Borongi.$W$P$F02\"And then YOU come along!$W$RNo way I'm letting some little brat$Rlike you be stronger than me!$W$P\"You lousy $A00! You$Rbumpkin $A00!$W$P\"What kinda dumb name is$R$A00 anyway!?$W$P$F01\"This time, I'm gonna cream you!$RLet's fight!\"$W"
  },
  {
   "id": "ch71_01FE5",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「$S09・・・$S99オレと$S09・・・$S99戦え」$W",
-  "en": ""
+  "en": "Genta: \"$S09...$S99Fight$S09...$S99me.\"$W"
  },
  {
   "id": "ch71_0205D",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「$S09・・・$S99ワタシと$S09・・・$S99戦え」$W",
-  "en": ""
+  "en": "$F01Girl: \"$S09...$S99Fight$S09...$S99me.\"$W"
  },
  {
   "id": "ch71_020D9",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シンイチ「$S09・・・$S99ボクと$S09・・・$S99戦え」$W",
-  "en": ""
+  "en": "$F01Shinichi: \"$S09...$S99Fight$S09...$S99me.\"$W"
  },
  {
   "id": "ch71_0219C",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "リヒト「$S09・・・$S99ボクと$S09・・・$S99戦いたまえ」$W",
-  "en": ""
+  "en": "Licht: \"$S09...$S99Do$S09...$S99 fight me.\"$W"
  },
  {
   "id": "ch71_0221A",
@@ -1067,6 +1067,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「あら、　もうここまで来たの？$W$R　さすがにやるわね、　アンタ！$W$P「われらがゴライアスを$R　“かいめつすんぜん”　まで$R　おいこんだのはダテじゃないわね。$W$P「$S09・・・$S99ウフフ、　そうなのよ。$R　“かいめつすんぜん”　よ。$W$R　“かいめつ”　じゃないわ！$W$P「コテングさまをはじめ、$R　何人かはすでに$R　ろうごくからにげ出しているの。$W$P「ゴライアスはもうふっかつしつつあるのよ！$W$P$F01「こんどこそアンタなんかに$R　ジャマさせない！$W$R　さあ、　バトルよ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Oh my, here$Ralready?$W$RI've got to hand it to you!$W$P\"I see it was no fluke that you$Rdrove our Goliath to the 'brink of$Rdestruction.'$W$P\"$S09...$S99Hehe, that's right. The 'BRINK$Rof destruction.'$W$RNot 'destruction'!$W$P\"Kotengu and several of the$Rothers have already broken out$Rof prison.$W$P\"Goliath is rising again as we$Rspeak!$W$P$F01\"And this time, we won't let you$Rget in our way!$W$RNow, let's battle!\"$W"
  }
 ]

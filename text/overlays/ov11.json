@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C4BC",
@@ -1255,7 +1255,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C554",
@@ -1289,7 +1289,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C5F0",
@@ -1323,7 +1323,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C684",
@@ -1357,7 +1357,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C718",
@@ -1391,7 +1391,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C7AC",
@@ -1425,7 +1425,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C840",
@@ -1459,7 +1459,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C8D8",
@@ -1493,7 +1493,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全７戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}7 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027C970",
@@ -1527,7 +1527,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CA0C",
@@ -1561,7 +1561,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CAA8",
@@ -1595,7 +1595,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027CB40",
@@ -1629,7 +1629,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CBDC",
@@ -1663,7 +1663,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027CC6C",
@@ -1697,7 +1697,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CD08",
@@ -1731,7 +1731,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027CDA4",
@@ -1765,7 +1765,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CE40",
@@ -1799,7 +1799,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CED8",
@@ -1833,7 +1833,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027CF70",
@@ -1867,7 +1867,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}8 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027D000",
@@ -1901,7 +1901,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}8 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027D090",
@@ -1935,7 +1935,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027D128",
@@ -1969,7 +1969,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027D1C4",
@@ -2003,7 +2003,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D25C",
@@ -2037,7 +2037,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D2F4",
@@ -2071,7 +2071,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D390",
@@ -2105,7 +2105,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}5 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D424",
@@ -2139,7 +2139,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D4BC",
@@ -2173,7 +2173,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D554",
@@ -2207,7 +2207,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D5F0",
@@ -2241,7 +2241,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
-  "en": ""
+  "en": "There are {col:M}6 battles{col:N} here!{br}The rules: {col:M}Parts Rental Battle{col:N}!{br}Fight with the parts provided!"
  },
  {
   "id": "ov11_8027D684",
@@ -2275,7 +2275,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
-  "en": ""
+  "en": "There are {col:M}8 battles{col:N} here!{br}The rules: {col:M}No-Limit Battle{col:N}!{br}You can use any parts you like!"
  },
  {
   "id": "ov11_8027D718",
@@ -2309,7 +2309,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}10 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027D7B8",
@@ -2343,7 +2343,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}10 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027D858",
@@ -2377,7 +2377,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
-  "en": ""
+  "en": "There are {col:M}10 battles{col:N} here!{br}The rules: {col:M}Parts Forfeit Battle{col:N}!{br}Each win leaves fewer parts to use!"
  },
  {
   "id": "ov11_8027D990",

@@ -17,7 +17,7 @@ class TestWrap(unittest.TestCase):
         return batches.wrap_text(en, richtext=richtext, max_px=px, max_lines=lines, metrics=crv2_text.get_tuned_metrics())
 
     def test_fitting_text_is_untouched(self):
-        en = '$F00Mom: "Here you go."$W$P"Have fun$Rout there!"$W'
+        en = '$F00Mom: "Here you go."$W$P"Have a lot of fun, dear,$Rout there!"$W'
         self.assertEqual(self.wrap(en), en)
 
     def test_overflow_is_paged_without_losing_words(self):
@@ -28,6 +28,11 @@ class TestWrap(unittest.TestCase):
         self.assertTrue(out.endswith('"$W'))
         words = lambda s: s.replace("$W", "").replace("$P", " ").replace("$R", " ").replace('"', "").split()
         self.assertEqual(words(out), words(en))
+
+    def test_stub_lines_and_quote_before_portrait_are_repaired(self):
+        out = self.wrap('$F00Mom: "Hi."$W$P"$F05I wonder how$Rhe\'s$Rdoing out there today."$W')
+        self.assertIn('$P$F05"I wonder', out)
+        self.assertNotIn("$Rhe's$R", out)
 
     def test_richtext_keeps_items_apart(self):
         out = self.wrap("Type: A{br}" + "word " * 30, richtext=True, px=120, lines=9)

@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch56_00123",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch56_0019B",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch56_001C1",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch56_003C9",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「$S09・・・$S99$Wムキ・・・$W$R　（とらえろ・・・）」$W",
-  "en": ""
+  "en": "Caesar: \"$S09...$S99$W Mookee...$W$R(Seize them...)\"$W"
  },
  {
   "id": "ch56_00423",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ウキャ$W$R　（ちょっとたてこんでいた。$R　またせてすまなかったな。$W$P「ボクたちはここに$R　“サルのコマンダー軍団”$R　けっせいをせんげんする！$W$P「サル・コマンダーの明日のため、$R　未来のため、　ボクらは戦う！）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Ookya.$W$R(Things got a bit hectic there.$RSorry to keep you waiting.$W$P\"We hereby proclaim the birth of$Rthe Monkey Commander Corps!$W$P\"For the tomorrow of all Monkey$RCommanders, for our future, we$Rshall fight!)\"$W"
  },
  {
   "id": "ch56_0050C",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ヒッキー$W$R　（だまらないとひっかきますよ、$R　フカシさん）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Hickeee.$W$R(Be quiet or I'll scratch you,$RFukashi.)\"$W"
  },
  {
   "id": "ch56_00564",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「キー$W$R　（・・・さて、　このやかたのルールは$R　おなじみ　“パーツとりあげバトル”　だ。$W$P「それから、　ここではすべてのロボが$R　“ジャイアント”　パーツを$R　かならずそうびしている。$W$P「なぜかって？$W$R　それはボクらがサルだからだ！$W$R　・・・もう１回説明するか？）」$W$D",
-  "en": ""
+  "en": "$F00Caesar: \"Keee.$W$R(...So, the rule of this mansion is$Rthe familiar Parts Forfeit Battle.$W$P\"Also, every Robo here is$Requipped with Giant parts.$W$P\"And why is that?$W$RBecause we're$Rmonkeys, that's why!$W$P\"...Shall I explain it again?)\"$W$D"
  },
  {
   "id": "ch56_0068B",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シーザー「ウキャ！$W$R　（せいえいの四猿王〔しえんのう〕が$R　おあいてしよう！）」$W",
-  "en": ""
+  "en": "$F01Caesar: \"Ookya!$W$R(Our elite Four Monkey Kings will$Rtake you on!)\"$W"
  },
  {
   "id": "ch56_00703",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シーザー「マキャキャ$W$R　（ボクのじゅんばんはまだだよ）」$W",
-  "en": ""
+  "en": "$F05Caesar: \"Makyakya.$W$R(It's not my turn yet.)\"$W"
  },
  {
   "id": "ch56_00766",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_0079D",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ウキャ$W$R　（四猿王もキミの手にかかれば$R　小ザルの手をひねるようなものか・・・。$W$P$F01「だが$S09・・・$S99$R　ボクたちは人間をこえる！$W$R　さあ、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F00Caesar: \"Ookya.$W$R(So you beat the Four Monkey$RKings...$W$P\"For you, it was like taking a$Rbanana from a baby, I suppose.$W$P$F01\"However$S09...$S99 we shall surpass$Rhumankind!$W$RNow, here I come!)\"$W$D"
  },
  {
   "id": "ch56_00869",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シーザー「キシャーッ！$W$R　（野生の血がさわぐぜ！）」$W",
-  "en": ""
+  "en": "$F01Caesar: \"Kishaaa!$W$R(My wild blood is boiling!)\"$W"
  },
  {
   "id": "ch56_008B0",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ホワホワフヒ〜$W$R　（しょせんキミも$R　サル山のたいしょうだったのかな？）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Howa-howa-fuheee!$W$R(So you were only the king of$RMonkey Hill after all?)\"$W"
  },
  {
   "id": "ch56_0091A",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02シーザー「ムギャーナ$W$R　（ボクの負けだ。$R　サルも木からおちたようだな、　ははは）」$W",
-  "en": ""
+  "en": "$F02Caesar: \"Mugyaana.$W$R(I lose. Well, even monkeys fall$Rfrom trees, ha ha ha.)\"$W"
  },
  {
   "id": "ch56_00977",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウ$S09・・・$S99ウキュ〜・・・」$W",
-  "en": ""
+  "en": "Caesar: \"Oo$S09...$S99ookyuuu...\"$W"
  },
  {
   "id": "ch56_009A4",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウェップ、　ハァハァ・・・」$W",
-  "en": ""
+  "en": "Caesar: \"Urrrp! Hahh, hahh...\"$W"
  },
  {
   "id": "ch56_009CD",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキー$S09・・・$S99$W$R　（フカシさん、　ボク$S09・・・$S99$R　ボク・・・）」$W",
-  "en": ""
+  "en": "Caesar: \"Ookeee$S09...$S99$W$R(Fukashi, I$S09...$S99 I...)\"$W"
  },
  {
   "id": "ch56_00A28",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキャ・・・$W$R　（さいきん、　サルの$R　コマンダーなかまがふえたでしょ・・・。$W$P「何だか、　フカシさんの気もちが$R　ボクいがいのサルたちに$R　行っちゃったような気がして・・・$W$P「だから、　だから、　さびしくて、$R　フカシさんにボクの気もち、$R　わかってほしくて$S09・・・$S99$W$P「それで、　みんなをそそのかして$R　こんなことを$S09・・・$S99。$W$R　フカシさん、　ゴ、　ゴメンなさ〜い！）」$W",
-  "en": ""
+  "en": "Caesar: \"Ookya...$W$R(You have so many other monkey$RCommander friends now...$W$P\"I started to feel like you only$Rcared about the other monkeys,$Rand not me...$W$P\"So... So I was lonely! I wanted$Ryou to know how I felt, Fukashi$S09...$S99$W$P\"So I egged everybody on, and$Rthat's how it came to this$S09...$S99$W$RFukashi, I-I'm so sorry!)\"$W"
  },
  {
   "id": "ch56_00BBF",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウギャアァァァ・・・！！$V60　$W$R　（うええん、　フカシさーーーん！！）」$W",
-  "en": ""
+  "en": "Caesar: \"Oogyaaaaah...!!$V60$W$R(Waaah! Fukashiiiii!!)\"$W"
  },
  {
   "id": "ch56_00C16",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキウキ$W$R　（でもね、　フカシさん！$R　これだけはきいてほしいんだ！$W$P「サル・コマンダーの地位向上のために$R　戦いたいという気もちに$R　いつわりはないよ！）」$W",
-  "en": ""
+  "en": "Caesar: \"Ooki-ooki.$W$R(But Fukashi! Please hear me out$Ron this one thing!$W$P\"I really do want to fight to raise$Rthe standing of Monkey$RCommanders! That was no lie!)\"$W"
  },
  {
   "id": "ch56_00CC5",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サルいちどう$R「ウキャアァァァ・・・！$W$R　（オオォーーーッ！）」$V90　$W",
-  "en": ""
+  "en": "All the Monkeys:$R\"Ookyaaaaah...!$W$R(Yeahhhhhh!)\"$V90$W"
  },
  {
   "id": "ch56_00D10",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ウッキーナー$W$R　（おしゃれな会話を楽しみたいのは$R　わかるが、　今はバトルだ）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Ookkeenaa.$W$R(Sparkling conversation is fun,$RI know. But now we battle.)\"$W"
  },
  {
   "id": "ch56_00D7A",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「シ、　シーザー！$W$R　オマエならわかってくれるだろ！？$W$P「こ、　これは、　ごかいなのだ！$W$R　話せばわかるのだ！$W$R　バナナチップたべるのだ！」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"C-Caesar!$W$RYou, at least,$Runderstand, don't you!?$W$P\"Th-this is all a$Rmisunderstanding!$W$RLet us talk it over!$W$P\"H-have some banana chips!\"$W"
  },
  {
   "id": "ch56_00E1B",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「シ〜ザ〜〜〜ッ！$R　オレさまが悪かったのだぁ〜っ！」$V90　$W",
-  "en": ""
+  "en": "$F02Fukashi: \"Caeeesaaaar! The$Rmighty Fukashi was wroooong!\"$V90$W"
  },
  {
   "id": "ch56_00E64",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「オマエら、$R　どけどけどくのだぁーーーっ！」$V40　$W",
-  "en": ""
+  "en": "$F01Fukashi: \"Out of the way, you$Rlot! Move, move, MOOOVE!\"$V40$W"
  },
  {
   "id": "ch56_00EBB",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「シーザーはときどき$R　“ダイブよい”　することがあるのだ！$W$P「そういうときは$R　このクスリをのませるよう、$R　びょういんからいわれてるのだ！$W$P「シーザー、　だいじょうぶなのだ！$R　何もしんぱいすることはないのだ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"From time to time,$RCaesar gets Dive-sick!$W$P\"The hospital told me to give him$Rthis medicine whenever it$Rhappens!$W$P\"It's all right, Caesar! There is$Rnothing at all to fear!\"$W"
  },
  {
   "id": "ch56_00FA4",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「シーザー、$R　もうだいじょうぶそうなのだ。$R　なおってよかったのだ」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Caesar, you look all$Rright now. I am so glad you're$Rbetter.\"$W"
  },
  {
   "id": "ch56_00FF7",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「シーザー、$R　もう何もいわなくていいのだ」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Caesar, you need not$Rsay another word.\"$W"
  },
  {
   "id": "ch56_01030",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「シ、　シーザー・・・」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"C-Caesar...\"$W"
  },
  {
   "id": "ch56_01055",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「うおお、　シーザーーーッ！！」$V90　$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Ohhhhh,$RCAESAAAAAR!!\"$V90$W"
  },
  {
   "id": "ch56_01088",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「おお、　シーザーよ！$R　男いっぴきフカシさま、$R　体をはって協力してやるのだ！」$W",
-  "en": ""
+  "en": "$F01Fukashi: \"Ohh, Caesar!$W$P\"The mighty Fukashi, a man$Ramong men, shall risk life and$Rlimb to help you!\"$W"
  },
  {
   "id": "ch56_010E7",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「何をいっておるのだ！$W$R$F03　このフカシさま、$R　３歩あるいたら何でも水にながす男！$W$P$F00「そんなことはとっくに$R　わすれな草をアナタになのだ！$W$R$F01　さあ、　ともに戦おうぞ、　わが友よ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"What are you talking$Rabout!?$W$P$F03\"Fukashi lets bygones be$Rbygones after three steps!$W$P$F00\"That's long forgotten already!$RAnd for you, forget-me-nots!$W$P$F01\"Come, let us fight side by side,$Rmy friend!\"$W"
  },
  {
   "id": "ch56_011B8",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サル「ムギャムギャホイーッ！$W$R　（フカシさん、　アナタのおうぼうには$R　もうたえられません！）」$W",
-  "en": ""
+  "en": "Monkey: \"Mugya-mugya-hoyyy!$W$R(Fukashi, we can't take your$Rtyranny any longer!)\"$W"
  },
  {
   "id": "ch56_01226",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00パンチ「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Punch: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_0125B",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01パンチ「ウキャキッキー$W$R　（ふふふ、　われわれが何のさくもなしに$R　ここに来てると思うか？$W$P「われわれをあなどってはいけない。$R　そんなはずがなかろう！$W$P「われわれはそのきどう力を生かし$S09・・・$S99$W$R　一流コマンダーのロボを$R　こっそりコピーしてきた！$W$P「ふだんお目にかかれないような$R　フルコース・メニューを$R　お見せしようではないか。$W$P「では、　四猿王第１のしかく、$R　パンチ、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F01Punch: \"Ookya-kikkee.$W$R(Heh heh heh. Did you think we'd$Rcome here without a plan?$W$P\"Never underestimate us! As if$Rwe'd be so careless!$W$P\"We used our monkey agility$S09...$S99$W$Rto secretly copy the Robos of$Rtop Commanders!$W$P\"Allow us to serve you a$Rfull-course meal you won't find$Ron any ordinary menu.$W$P\"Now! First assassin of the Four$RMonkey Kings, Punch, here I$Rcome!)\"$W$D"
  },
  {
   "id": "ch56_013FE",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01パンチ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
-  "en": ""
+  "en": "$F01Punch: \"Kishaaa!$W$R(Humans are nothing to us!)\"$W"
  },
  {
   "id": "ch56_0143D",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00パンチ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Punch: \"Ho-ho-hoyyyyy!$W$R(We have surpassed$Rhumankiiiiind!)\"$W"
  },
  {
   "id": "ch56_0148A",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02パンチ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
-  "en": ""
+  "en": "$F02Punch: \"Mugyaana.$W$R(You really know how to monkey$Raround! I'll give you this one.)\"$W"
  },
  {
   "id": "ch56_014EB",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パンチ「？　キキッ？$W$R　（シーザー、　どうした？）」$W",
-  "en": ""
+  "en": "Punch: \"? Kikee?$W$R(Caesar, what's wrong?)\"$W"
  },
  {
   "id": "ch56_01524",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サル「ムギーッ！$W$R　（ワタシたちサル・コマンダーの$R　地位向上〔ちいこうじょう〕を$W$P「はかってくれるなんていって、$R　フカシさんは口ばっかりだ！！）」$W",
-  "en": ""
+  "en": "Monkey: \"Mugeee!$W$R(You promised to raise Monkey$RCommanders' standing!$W$P\"But you're all talk, Fukashi!!)\"$W"
  },
  {
   "id": "ch56_015CA",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴロー「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Goro: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_015FF",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「ウキャ$W$R　（四猿王の２ばんて、　ゴローだ。$W$P「では、　サルサル$S09・・・$S99$R　もとい、　サクサク行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F01Goro: \"Ookya.$W$R(I'm Goro, the second of the Four$RMonkey Kings.$W$P\"Now, let's get bananas$S09...$S99$RI mean, let's get going!)\"$W$D"
  },
  {
   "id": "ch56_01682",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「キシャーッ！$W$R　（人間なんかいじめてやれ！）」$W",
-  "en": ""
+  "en": "$F01Goro: \"Kishaaa!$W$R(Let's pick on the human!)\"$W"
  },
  {
   "id": "ch56_016C1",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴロー「ホホホイーーーッ$W$R　（キャーッ！　人間に勝ったぞぉーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Goro: \"Ho-ho-hoyyyyy!$W$R(Eeeek! I beat a humaaaaan!)\"$W"
  },
  {
   "id": "ch56_01712",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴロー「ムギャーナ$W$R　（人間に勝とうなんて、$R　しょせんサルぢえだったのか・・・）」$W",
-  "en": ""
+  "en": "$F02Goro: \"Mugyaana.$W$R(Beating a human... Was it just a$Rsilly monkey dream after all?)\"$W"
  },
  {
   "id": "ch56_0176F",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サル「ムゴーッ！$W$R　（アナタはワタシたちをしもべとして$R　こきつかってるだけじゃないか！）」$W",
-  "en": ""
+  "en": "Monkey: \"Mugohhh!$W$R(All you do is work us to the$Rbone like we're your servants!)\"$W"
  },
  {
   "id": "ch56_017D0",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「ウキャキッキー$W$R　（四猿王第２のしかく、$R　ゴロー、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F01Goro: \"Ookya-kikkee.$W$R(Second assassin of the Four$RMonkey Kings, Goro, is here!)\"$W$D"
  },
  {
   "id": "ch56_01825",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
-  "en": ""
+  "en": "$F01Goro: \"Kishaaa!$W$R(Humans are nothing to us!)\"$W"
  },
  {
   "id": "ch56_01864",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴロー「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Goro: \"Ho-ho-hoyyyyy!$W$R(We have surpassed$Rhumankiiiiind!)\"$W"
  },
  {
   "id": "ch56_018B1",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴロー「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
-  "en": ""
+  "en": "$F02Goro: \"Mugyaana.$W$R(You really know how to monkey$Raround! I'll give you this one.)\"$W"
  },
  {
   "id": "ch56_01919",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゴロー「キキャッ？$W$R　（何かようすがへんだぞ？）」$W",
-  "en": ""
+  "en": "Goro: \"Kikya?$W$R(Something's not right here.)\"$W"
  },
  {
   "id": "ch56_01950",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゴロー「ウイウイ・・・？$W$R　（フカシさん、$R　ワタシたちをゆるしてくれるのか・・・？$W$P「はんらんをおこして$R　アナタをひどいめにあわせた$R　ワタシたちを・・・）」$W",
-  "en": ""
+  "en": "Goro: \"Ooee-ooee...?$W$R(Fukashi, are you really going to$Rforgive us...?$W$P\"Even though we rebelled and$Rtreated you so horribly...?)\"$W"
  },
  {
   "id": "ch56_019F9",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サル「ムガーッ！$W$R　（はんらんだー！　かくめいをおこせー！）」$W",
-  "en": ""
+  "en": "Monkey: \"Mugahhh!$W$R(Rebellion! Start the revolution!)\"$W"
  },
  {
   "id": "ch56_01A3C",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Pepe: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_01A6F",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ウキャキッキー$W$R　（四猿王第４のしかく、$R　ペペ、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F00Pepe: \"Ookya-kikkee.$W$R(Fourth assassin of the Four$RMonkey Kings, Pepe, is here!)\"$W$D"
  },
  {
   "id": "ch56_01AC0",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ペペ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
-  "en": ""
+  "en": "$F01Pepe: \"Kishaaa!$W$R(Humans are nothing to us!)\"$W"
  },
  {
   "id": "ch56_01AFD",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Pepe: \"Ho-ho-hoyyyyy!$W$R(We have surpassed$Rhumankiiiiind!)\"$W"
  },
  {
   "id": "ch56_01B48",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ペペ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
-  "en": ""
+  "en": "$F02Pepe: \"Mugyaana.$W$R(You really know how to monkey$Raround! I'll give you this one.)\"$W"
  },
  {
   "id": "ch56_01BA7",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロディ「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Rody: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_01BDC",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロディ「ウキャキッキー$W$R　（四猿王第３のしかく、$R　ロディ、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F00Rody: \"Ookya-kikkee.$W$R(Third assassin of the Four$RMonkey Kings, Rody, is here!)\"$W$D"
  },
  {
   "id": "ch56_01C31",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロディ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
-  "en": ""
+  "en": "$F01Rody: \"Kishaaa!$W$R(Humans are nothing to us!)\"$W"
  },
  {
   "id": "ch56_01C70",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロディ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Rody: \"Ho-ho-hoyyyyy!$W$R(We have surpassed$Rhumankiiiiind!)\"$W"
  },
  {
   "id": "ch56_01CBD",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロディ「ムギャーナ$W$R　（ロボのせんたくをまちがえたか。$W$R　オオカミはイヌ科だからな・・・）」$W",
-  "en": ""
+  "en": "$F00Rody: \"Mugyaana.$W$R(Did I pick the wrong Robo?$W$P\"Wolves are in the dog family,$Rand monkeys never get on with$Rdogs...)\"$W"
  },
  {
   "id": "ch56_01D24",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ロディ「キィキィ！$W$R　（気分が悪そうだぞ！？）」$W",
-  "en": ""
+  "en": "Rody: \"Kee-kee!$W$R(He doesn't look so good!)\"$W"
  },
  {
   "id": "ch56_01D59",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ウキャキッキキー$W$R　（ぬーすんできたぞ、$R　ぬーすんできたぞ！$W$P「オイラも一流コマンダーのロボ、$R　ぬーすんできーたぞっ！$W$P「ロボのデータをぬすまれたことにも$R　気づかない$R　ウスノロ・コマンダーやーい！$W$P「ヒッヒー！$R　四猿王第４のしかく、　ペペ、$R　行くぞーっ！）」$W$D",
-  "en": ""
+  "en": "$F00Pepe: \"Ookya-kikikee.$W$R(I stole it, I sto-ole$Rit! Nyah nyah nyah!$W$P\"A top Commander's Robo!$RYours truly went and sto-ole it!$W$P\"You didn't even notice your$RRobo data was gone, you$Rslowpoke Commander!$W$P\"Hee-heee! Fourth assassin of$Rthe Four Monkey Kings, Pepe,$Rhere I come!)\"$W$D"
  },
  {
   "id": "ch56_01E7E",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ペペ「ムギョーナ$W$R　（しょせんはサルマネということか。$R　うひゃあ、　たいさん、　たいさん！）」$W",
-  "en": ""
+  "en": "$F02Pepe: \"Mugyohna.$W$R(So it was only monkey see,$Rmonkey do. Eek! Run away!)\"$W"
  },
  {
   "id": "ch56_01EE7",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ペペ「キキィ！$W$R　（シーザー！　シーザー！？）」$W",
-  "en": ""
+  "en": "Pepe: \"Kikeee!$W$R(Caesar! Caesar!?)\"$W"
  },
  {
   "id": "ch56_01F23",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00サルムラ「ウッキニー$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "$F00Sarumura: \"Ookkeenee.$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch56_01F5A",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01サルムラ「ウキャキッキー$W$R　（四猿王第７のしかく、$R　サルムラ、　行くぞ！）」$W$D",
-  "en": ""
+  "en": "$F01Sarumura: \"Ookya-kikkee.$W$R(Seventh assassin of the Four$RMonkey Kings is I, Sarumura!)\"$W$D"
  },
  {
   "id": "ch56_01FB3",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01サルムラ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
-  "en": ""
+  "en": "$F01Sarumura: \"Kishaaa!$W$R(Humans are nothing to us!)\"$W"
  },
  {
   "id": "ch56_01FF4",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00サルムラ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
-  "en": ""
+  "en": "$F00Sarumura: \"Ho-ho-hoyyyyy!$W$R(We have surpassed$Rhumankiiiiind!)\"$W"
  },
  {
   "id": "ch56_02043",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00サルムラ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
-  "en": ""
+  "en": "$F00Sarumura: \"Mugyaana.$W$R(You really know how to monkey$Raround! I'll give you this one.)\"$W"
  },
  {
   "id": "ch56_020B6",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「シ、　シ〜ザァ〜〜〜ッ！$V60　$W$R　オマエもか？$R$F01　なのだあぁ$S09ぁぁぁ$F02・・・！」$R$F03　　　　$W",
-  "en": ""
+  "en": "$F00Fukashi: \"C-Caeeesaaaar!$V60$W$REt tu...!?$R$F01I say, et tuuuu$S09uuuu$F02...!\"$F03$W"
  },
  {
   "id": "ch56_0215A",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１３］「おサルのやかた」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u13] \"Mansion of Monkeys\"$RWant to hear it?$D"
  },
  {
   "id": "ch56_0218B",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch56_021E9",
@@ -1028,7 +1028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch56_02256",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch56_02271",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch56_022D4",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「キー$W$R　（・・・さて、　このやかたのルールは$R　おなじみ　“パーツとりあげバトル”　だ。$W$P「それから、　ここではすべてのロボが$R　“ジャイアント”　パーツを$R　かならずそうびしている。$W$P「なぜかって？$W$R　それはボクらがサルだからだ！$W$R　・・・もう１回説明するか？）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Keee.$W$R(...So, the rule of this mansion is$Rthe familiar Parts Forfeit Battle.$W$P\"Also, every Robo here is$Requipped with Giant parts.$W$P\"And why is that?$W$RBecause we're$Rmonkeys, that's why!$W$P\"...Shall I explain it again?)\"$W"
  },
  {
   "id": "ch56_0242C",
@@ -1093,7 +1093,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シーザー「ウキャ$W$R　（四猿王もキミの手にかかれば$R　小ザルの手をひねるようなものか・・・。$W$P$F01「だが$S09・・・$S99$R　ボクたちは人間をこえる！$W$R　さあ、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F00Caesar: \"Ookya.$W$R(So you beat the Four Monkey$RKings...$W$P\"For you, it was like taking a$Rbanana from a baby, I suppose.$W$P$F01\"However$S09...$S99 we shall surpass$Rhumankind!$W$RNow, here I come!)\"$W"
  },
  {
   "id": "ch56_024E1",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01パンチ「ウキャキッキー$W$R　（ふふふ、　われわれが何のさくもなしに$R　ここに来てると思うか？$W$P「われわれをあなどってはいけない。$R　そんなはずがなかろう！$W$P「われわれはそのきどう力を生かし$S09・・・$S99$W$R　一流コマンダーのロボを$R　こっそりコピーしてきた！$W$P「ふだんお目にかかれないような$R　フルコース・メニューを$R　お見せしようではないか。$W$P「では、　四猿王第１のしかく、$R　パンチ、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F01Punch: \"Ookya-kikkee.$W$R(Heh heh heh. Did you think we'd$Rcome here without a plan?$W$P\"Never underestimate us! As if$Rwe'd be so careless!$W$P\"We used our monkey agility$S09...$S99$W$Rto secretly copy the Robos of$Rtop Commanders!$W$P\"Allow us to serve you a$Rfull-course meal you won't find$Ron any ordinary menu.$W$P\"Now! First assassin of the Four$RMonkey Kings, Punch, here I$Rcome!)\"$W"
  },
  {
   "id": "ch56_026FA",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「ウキャ$W$R　（四猿王の２ばんて、　ゴローだ。$W$P「では、　サルサル$S09・・・$S99$R　もとい、　サクサク行くぞ！）」$W",
-  "en": ""
+  "en": "$F01Goro: \"Ookya.$W$R(I'm Goro, the second of the Four$RMonkey Kings.$W$P\"Now, let's get bananas$S09...$S99$RI mean, let's get going!)\"$W"
  },
  {
   "id": "ch56_027BC",
@@ -1184,7 +1184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴロー「ウキャキッキー$W$R　（四猿王第２のしかく、$R　ゴロー、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F01Goro: \"Ookya-kikkee.$W$R(Second assassin of the Four$RMonkey Kings, Goro, is here!)\"$W"
  },
  {
   "id": "ch56_02850",
@@ -1210,7 +1210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ウキャキッキー$W$R　（四猿王第４のしかく、$R　ペペ、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F00Pepe: \"Ookya-kikkee.$W$R(Fourth assassin of the Four$RMonkey Kings, Pepe, is here!)\"$W"
  },
  {
   "id": "ch56_028E0",
@@ -1236,7 +1236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロディ「ウキャキッキー$W$R　（四猿王第３のしかく、$R　ロディ、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F00Rody: \"Ookya-kikkee.$W$R(Third assassin of the Four$RMonkey Kings, Rody, is here!)\"$W"
  },
  {
   "id": "ch56_02974",
@@ -1262,7 +1262,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ペペ「ウキャキッキキー$W$R　（ぬーすんできたぞ、$R　ぬーすんできたぞ！$W$P「オイラも一流コマンダーのロボ、$R　ぬーすんできーたぞっ！$W$P「ロボのデータをぬすまれたことにも$R　気づかない$R　ウスノロ・コマンダーやーい！$W$P「ヒッヒー！$R　四猿王第４のしかく、　ペペ、$R　行くぞーっ！）」$W",
-  "en": ""
+  "en": "$F00Pepe: \"Ookya-kikikee.$W$R(I stole it, I sto-ole$Rit! Nyah nyah nyah!$W$P\"A top Commander's Robo!$RYours truly went and sto-ole it!$W$P\"You didn't even notice your$RRobo data was gone, you$Rslowpoke Commander!$W$P\"Hee-heee! Fourth assassin of$Rthe Four Monkey Kings, Pepe,$Rhere I come!)\"$W"
  },
  {
   "id": "ch56_02AD8",
@@ -1288,7 +1288,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01サルムラ「ウキャキッキー$W$R　（四猿王第７のしかく、$R　サルムラ、　行くぞ！）」$W",
-  "en": ""
+  "en": "$F01Sarumura: \"Ookya-kikkee.$W$R(Seventh assassin of the Four$RMonkey Kings is I, Sarumura!)\"$W"
  },
  {
   "id": "ch56_02B70",

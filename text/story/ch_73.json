@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch73_00148",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch73_001C0",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch73_001E6",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch73_0043E",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch73_005B3",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シノノメ「戦うかくごができたなら$R　デッキの前に立つがよい」$W",
-  "en": ""
+  "en": "$F00Shinonome: \"When you are$Rprepared to fight, you may step$Rup to the deck.\"$W"
  },
  {
   "id": "ch73_005F6",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シノノメ「ここまでやってくるとは$R　みごとなものだな、$R　$A00君。$W$P「ワタシがドレッドの総帥、$R　シノノメだ。$W$P「$S09・・・$S99ここまでの道のりは長かった。$W$P「けいむしょからだっそうし、$R　ちりぢりばらばらになった$R　なかまをあつめ・・・$W$P「ようやくここまで$R　組織をさいけんすることができた。$W$P「われわれがいない間にゴライアスが$R　せいりょくをかくだいするなど、$R　はがゆい思いもしてきた。$W$P「だが、　もうそれもおわりだ。$R　ドレッドふっかつのときは来た！$W$P$F01「リハビリもかねて$R　キミをひねりつぶしてあげよう。$W$R　さあ、　用意はいいかね？」$W$D",
-  "en": ""
+  "en": "$F00Shinonome: \"That you have$Rmade it this far is truly$Rimpressive, $A00.$W$P\"I am Shinonome, Supreme$RCommander of Dread.$W$P\"$S09...$S99It has been a long$Rroad to get here.$W$P\"I escaped from prison and$Rgathered my scattered$Rcomrades...$W$P\"And now, at long last, we have$Rrebuilt our organization.$W$P\"It was galling to watch$RGoliath expand its power$Rwhile we were gone.$W$P\"But all of that ends now. The$Rtime of Dread's revival has$Rcome!$W$P$F01\"Crushing you will make for fine$Rrehabilitation.$W$RNow, are you ready?\"$W$D"
  },
  {
   "id": "ch73_0083A",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シノノメ「しんのやみを見せてやろうぞ！」$W",
-  "en": ""
+  "en": "$F01Shinonome: \"I shall show you$Rwhat true darkness is!\"$W"
  },
  {
   "id": "ch73_00873",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シノノメ「ふふふ、$R　ワタシにたてついたそのどきょう、$R　悪くはないな。$W$P「オマエのその力、$R　ドレッドにあずけてはみないか？」$W",
-  "en": ""
+  "en": "$F00Shinonome: \"Heh heh heh. The$Rnerve it took to defy me... I$Rrather like it.$W$P\"Would you not consider lending$Rthat power of yours to Dread?\"$W"
  },
  {
   "id": "ch73_00909",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02シノノメ「うがあぁぁぁ・・・、$W$R　こ、　こんな$S09・・・$S99バカな$S09・・・$S99$W$P$F04「世界せいふくのゆめは$S09・・・$S99$W$R　ここで$S09・・・$S99$Wまたも$S09・・・$S99$W$R　ついえる$S09・・・$S99のか$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Shinonome: \"Gwaaaaagh...$W$RTh-this$S09...$S99 is absurd$S09...$S99$W$P$F04\"My dream of world conquest$S09...$S99$W$RIs it here$S09...$S99$W that once again$S09...$S99$W$Rit comes$S09...$S99 to naught$S09...$S99?\"$W"
  },
  {
   "id": "ch73_00A14",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「おくには$R　地獄のコマンダーたちが$R　まちうけているよ！$W$P「とくに四天王は手ごわいよ！$W$R　そこまでたどりつければいいけどね、$R　ホーッホッホッホ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Commanders$Rstraight from hell are waiting for$Ryou up ahead!$W$P\"And the Dread Four are the$Rtoughest of all!$W$P\"That's if you even make it that$Rfar! Hoh hoh hoh hoh!\"$W"
  },
  {
   "id": "ch73_00ABE",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「アタシをたおさないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"You're not$Rgoing any farther until you$Rdefeat me.\"$W"
  },
  {
   "id": "ch73_00AFB",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"If you're$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch73_00B38",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ドレッドふっかつのため、$R　アタシは戦う！$R　さあ、　行くよ！」$W$D",
-  "en": ""
+  "en": "$F01Dark Commander: \"I fight for the$Rrevival of Dread! Now, here I$Rcome!\"$W$D"
  },
  {
   "id": "ch73_00B8B",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ブッちぎりで行くよ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I'm gonna$Rcrush you by a mile!\"$W"
  },
  {
   "id": "ch73_00BB2",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「これがドレッドの$R　やみコマンダーの力よ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"That's the$Rpower of Dread's Dark$RCommanders!\"$W"
  },
  {
   "id": "ch73_00BEF",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02やみ戦士「ぐっ$S09・・・$S99$R　シノノメさま、$R　も、　もうしわけございません」$W",
-  "en": ""
+  "en": "$F02Dark Commander: \"Gah$S09...$S99 Lord$RShinonome, I-I have no$Rexcuse...\"$W"
  },
  {
   "id": "ch73_00C58",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch73_00C80",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「アタシをたおさないと$R先へはすすめないよ」$W",
-  "en": ""
+  "en": "Dark Commander: \"You're$Rnot going any farther until$Ryou defeat me.\"$W"
  },
  {
   "id": "ch73_00CB7",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "Dark Commander: \"Once you're$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch73_00CF0",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ワタシたちドレッドと$R　ゴライアスは、$R　むかしからライバルどうしなのよ。$W$P「ワタシ、　ホントは$R　どっちに入団してもよかったんだけど$S09・・・$S99$R　きめ手はユニフォームね。$W$P「ゴライアスのユニフォーム、$R　あれだけはちょっと・・・。$W$P「でも、　ああいうのが$R　すきな子もいるのよねぇ。$W$P$F01「・・・まあ、　そんな話はどうでもいいわ。$R　バトルと行きましょうか？」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"We of$RDread have been rivals$Rwith Goliath for ages.$W$P\"To tell you the truth, I'd have$Rbeen fine joining either one$S09...$S99 It$Rwas the uniform that decided it.$W$P\"That Goliath uniform... I'm sorry,$Rbut I just couldn't...$W$P\"Then again, some girls actually$Rlike that sort of thing.$W$P$F01\"...Well, never mind all that. Shall$Rwe battle?\"$W$D"
  },
  {
   "id": "ch73_00E79",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ブッたくってやるよ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I'm gonna$Rcrush you and clean you out!\"$W"
  },
  {
   "id": "ch73_00EA0",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「これがドレッドの$R　やみコマンダーの力よ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"That's the$Rpower of Dread's Dark$RCommanders!\"$W"
  },
  {
   "id": "ch73_00EE0",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ドレッドのやかたへようこそ！$W$P「さっそく説明といこうか。$R　ここのルールは$R　“ノンリミット・バトル”　だ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Welcome to$RDread Mansion!$W$P\"Let's get right to the explanation.$RThe rule here is 'No-Limit Battle'!\"$W"
  },
  {
   "id": "ch73_00F5D",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「それと、$R　総帥〔そうすい〕シノノメさまから$R　ことづてが一つある。$W$P「ここではパーツ転送を$R　すべてオンにしてやるそうだ。$W$P「つまり、　オマエが勝ったばあい、$R　われわれの使っていた違法パーツも$R　手に入れることができるのだ。$W$P「ここまで１人でやってきた$R　オマエへのごほうびというわけだ。$W$P「違法パーツはいいぞ、　ふふふ。$W$R　オマエも違法パーツの$R　みりょくにとりつかれるがいい」$W",
-  "en": ""
+  "en": "Dark Commander: \"Also, I have$Ra message for you from Supreme$RCommander Shinonome.$W$P\"He says that all parts transfers$Rwill be turned on here.$W$P\"In other words, if you win, you$Rget to keep the Illegal Parts we$Rwere using.$W$P\"Think of it as your reward for$Rmaking it here all on your own.$W$P\"Illegal Parts are wonderful$Rthings. Heh heh heh.$W$P\"May you, too, fall under their$Rspell.\"$W"
  },
  {
   "id": "ch73_010F4",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「オレをたおさないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"You$Rwon't get any farther$Runtil you defeat me.\"$W"
  },
  {
   "id": "ch73_0112F",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ビルの地下などにある$R　やみのかけバトル会場を$R　見たことがあるかもしれないが、$W$P「あれはわれわれ$R　ドレッドがかいさいしていたものなのだ。$W$P「今はやすんでいるが、　もう少ししたら$R　またはじめたいものだ、　ふふふ。$W$P$F01「さて、　バトルをはじめようか！」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"Ever seen$Rthose betting halls for Dark$RBattles, under the buildings?$W$P\"Well, it was we of Dread who$Rran those.$W$P\"They're closed for now, but$Rwe'd like to start them up again$Rbefore long. Heh heh heh.$W$P$F01\"Now then, let the battle begin!\"$W$D"
  },
  {
   "id": "ch73_01248",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ブッちらかしてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I'm gonna$Rcrush you and scatter the$Rpieces!\"$W"
  },
  {
   "id": "ch73_01271",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「これがドレッドの$R　やみコマンダーの力だ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"This is the$Rpower of Dread's Dark$RCommanders!\"$W"
  },
  {
   "id": "ch73_012C0",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ワシをたおさないと$R　先へはすすめないズラ」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Ya ain't goin' no$Rfarther till ya knock me down,$Ry'hear?\"$W"
  },
  {
   "id": "ch73_012FD",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴウセツ「戦うかくごができたなら$R　デッキの前に立つズラ」$W",
-  "en": ""
+  "en": "$F01Gosetsu: \"When yer good an'$Rready to fight, mosey on up to$Rthat there deck!\"$W"
  },
  {
   "id": "ch73_0133E",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ドレッドのやかたに$R　よう来たズラ！$W$P「ドレッド四天王の１人$R　“あらぶる鬼神”$R　ゴウセツズラ！$W$P「いっておくが、　ほんとうは$R　ドレッドの基地はこんなひんじゃくじゃ$R　なかったズラぞ。$W$P「むかしはもっと$R　りっぱな基地があったけど、$R　今はこんなところでがまんしてるズラ。$W$P$F01「さあ、　勝負ズラ！」$W$D",
-  "en": ""
+  "en": "$F00Gosetsu: \"Well, howdy! Welcome$Rto Dread Mansion!$W$P\"I'm one o' the Dread Four, the$R'Raging Demon God.' Name's$RGosetsu!$W$P\"Now, I'll have ya know, Dread's$Rbase didn't used to be this puny,$Rno sirree.$W$P\"We had us a mighty fine base$Rback in the day. Now we're just$Rmakin' do with this here place.$W$P$F01\"C'mon, let's have us a$Rshowdown!\"$W$D"
  },
  {
   "id": "ch73_01489",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴウセツ「行くズラ！$R　ワシのパワーバトルにおどろくズラ！」$W",
-  "en": ""
+  "en": "$F01Gosetsu: \"Here I come! My$Rpower battlin's gonna knock yer$Rsocks off!\"$W"
  },
  {
   "id": "ch73_014CC",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Hyuk hyuk hyuk! That$Rthere's the might o' Gosetsu of$Rthe Dread Four!\"$W"
  },
  {
   "id": "ch73_0151F",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴウセツ「グハアァーッツ！$R　ズラズラズラの・・・$W$R　ズララララアァッ・・・！！」$W",
-  "en": ""
+  "en": "$F02Gosetsu: \"GWAAAAGH!$RDagnab-nab-nabbit...$W$RDaggone iiiiiiit...!!\"$W"
  },
  {
   "id": "ch73_0158E",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ミナモ「アタシをたおさなきゃ$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Minamo: \"You're not getting any$Rfarther unless you take me$Rdown.\"$W"
  },
  {
   "id": "ch73_015C9",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ミナモ「戦うかくごができたなら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Minamo: \"When you're prepared$Rto fight, get in front of the deck.\"$W"
  },
  {
   "id": "ch73_01606",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「おっと、　あせっちゃダメよ、$R　ぼうや。$W$P「今、　アタシのバネッサに$R　アイシャドーしてる$S04と・こ・な・の$S99。$W$P$F00「$S09・・・$S99$Wさあ、　できたわ。$W$R　バネッサ$S09・・・$S99アナタ、$R　アタシににて、　ホントにキレイだねぇ。$W$P「さて、　アナタとは$R　いちど研究所で会ってたわね。$W$P「あらためて自己紹介するわね。$W$R　“妖艶〔ようえん〕の女戦士”$R　ミナモよ！$W$P$F01「さあ、　はじめましょうか。$W$R　お姉さんがかわいがってあげるよ！」$W$D",
-  "en": ""
+  "en": "$F05Minamo: \"Ah-ah-ah, don't rush$Rme, little boy.$W$P\"I'm putting eye shadow on my$RVanessa $S04right... this... minute.$S99$W$P$F00\"$S09...$S99$WThere, all done.$W$RVanessa$S09...$S99 You really are$Rgorgeous. Just like me.$W$P\"Now then, you and I have met$Ronce before, at the lab.$W$P\"Let me introduce myself$Rproperly.$W$P\"I'm the 'Bewitching Warrior$RWoman,' Minamo!$W$P$F01\"Well, shall we get started?$W$RThis big sis is going to take good$Rcare of you!\"$W$D"
  },
  {
   "id": "ch73_017DB",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ミナモ「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
-  "en": ""
+  "en": "$F01Minamo: \"Let this big sis take$Ryou all the way to $S09hea... ven...$S99!\"$W"
  },
  {
   "id": "ch73_0181E",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ミナモ「アラ〜、　お姉さん、$R　ちょっとせめすぎちゃったかしらン？」$W",
-  "en": ""
+  "en": "$F01Minamo: \"Ohhh dear, was big sis$Ra teensy bit too rough on you?\"$W"
  },
  {
   "id": "ch73_01869",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ミナモ「アンタ、　やるわね・・・！$W$R$F05　お子ちゃまあつかいしたことだけは$R　わびておくわ。$W$P$F00「・・・アンタ、　よく見るとカワイイね。$R　お姉さんのタイプかも、　ウフフ」$W",
-  "en": ""
+  "en": "$F02Minamo: \"You're good...!$W$R$F05I'm sorry for treating you like a$Rlittle kid. That much I'll give you.$W$P$F00\"...You know, you're kinda cute$Rup close. You might just be big$Rsis's type. Hehe!\"$W"
  },
  {
   "id": "ch73_01930",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ボクをたおさなければ$R　先へはすすめないぞ」$W",
-  "en": ""
+  "en": "$F01Homura: \"You won't$Rbe going any farther$Runless you defeat me.\"$W"
  },
  {
   "id": "ch73_0196B",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「戦うかくごができたなら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F01Homura: \"Once you're prepared$Rto fight, kindly step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch73_019AC",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ホムラ「やあ、　$A00君、$R　ドレッドふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「あらためて自己紹介しておこうか。$W$R　“異端〔いたん〕のやみ軍師〔ぐんし〕”$R　ホムラだ。$W$P「ボクはもともとドレッドの人間でね。$R　古巣〔ふるす〕へもどってきたわけさ。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W$D",
-  "en": ""
+  "en": "$F00Homura: \"Hello, $A00.$RCome to celebrate Dread's$Rrevival, have you?$W$P\"Allow me to introduce myself$Rproperly.$W$P\"I'm Homura, the 'Heretic Dark$RStrategist.'$W$P\"I belonged to Dread originally,$Ryou see. I've simply come home$Rto my old nest.$W$P$F01\"Now then, are we all ready?\"$W$D"
  },
  {
   "id": "ch73_01AED",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ムーブ・オン！$R　オラクルヘッド！」$W",
-  "en": ""
+  "en": "$F01Homura: \"Move on! Oracle$RHead!\"$W"
  },
  {
   "id": "ch73_01B20",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ボクの自律機動型ロボは$R　パーフェクトなのさ、$R　あーっはははははっ！」$W",
-  "en": ""
+  "en": "$F01Homura: \"My autonomous Robo$Ris simply perfect!$RAaah-hahahahaha!\"$W"
  },
  {
   "id": "ch73_01B77",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ホムラ「ぐっ$S09・・・$S99、$R　ボクのプログラムが$R　またしてもやぶれるとは・・・」$W",
-  "en": ""
+  "en": "$F02Homura: \"Gah$S09...$S99 To think my$Rprogram would be beaten yet$Ragain...\"$W"
  },
  {
   "id": "ch73_01BD2",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（もはや戦意を$R　うしなっているみたいだ）$W",
-  "en": ""
+  "en": "(The will to fight seems to be$Rcompletely gone.)$W"
  },
  {
   "id": "ch73_01C13",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00スバル「ボクをたおさなければ$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Subaru: \"You won't be going any$Rfarther unless you defeat me.\"$W"
  },
  {
   "id": "ch73_01C4E",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00スバル「戦うかくごができたなら$R　デッキの前に立ちなよ」$W",
-  "en": ""
+  "en": "$F00Subaru: \"Once you're prepared$Rto fight, do step up to the deck.\"$W"
  },
  {
   "id": "ch73_01C8D",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00スバル「やあ、　$A00君、$R　また会えたね。$W$P「あらためて自己紹介しよう。$R　“伝説のカマイタチ”　スバルさ。$W$R　いい異名〔いみょう〕だろ、　ふふふ。$W$P「ボクはね、　キミのような$R　強いコマンダーに会えると$R　ゾクゾクしてくるんだ。$W$P「それも、　おもての世界で正義づらして、$R　けんぜんにバトルしてるような$R　ヤツなら、　なおさらね。$W$P「そういうコマンダーを$R　立ちなおれないほどにたたきつぶすのが$R　かいかんなのさ！$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W$D",
-  "en": ""
+  "en": "$F00Subaru: \"Well, well, $A00.$RWe meet again.$W$P\"Allow me to introduce myself$Rproperly. Subaru, the 'Legendary$RKamaitachi.'$W$P\"A lovely alias, isn't$Rit? Heh heh heh.$W$P\"You see, meeting a strong$RCommander like you sends$Rshivers down my spine.$W$P\"Especially some do-gooder$Rfrom the surface world who$Rbattles good and clean.$W$P\"Crushing a Commander like that$Rso badly they never recover...$ROh, it's pure ecstasy!$W$P$F01\"Now, let's enjoy our little$Rgame!\"$W$D"
  },
  {
   "id": "ch73_01E70",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01スバル「ふふふ、$R　たっぷりあそんであげるよ！」$W",
-  "en": ""
+  "en": "$F01Subaru: \"Heh heh heh. I'm$Rgoing to have so much$Rfun playing with you!\"$W"
  },
  {
   "id": "ch73_01EA7",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05スバル「キミ、　まさかそれでおわりかい？$W$R　$S09・・・$S99チェッ、　ガッカリだよ！$W$P$F00「あとはせいぜい$R　“正義の心”　と　“勇気”　を$R　おもちなぐらいかな、　ははは」$W",
-  "en": ""
+  "en": "$F05Subaru: \"Don't tell me that's all$Ryou've got?$W$R$S09...$S99Tch. How disappointing!$W$P$F00\"I suppose all you have left is$Ryour 'heart of justice' and your$R'courage.' Hahaha.\"$W"
  },
  {
   "id": "ch73_01F5E",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02スバル「やみ戦士のエリートと$R　よばれたこのボクが$S09・・・$S99$R　ま、　またしても$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Subaru: \"But I'm the elite of the$RDark Commanders$S09...$S99 N-not$Ragain$S09...$S99\"$W"
  },
  {
   "id": "ch73_01FF6",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ３０］「ドレッドのやかた」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u30] \"Dread Mansion\"$RWant to hear it?$D"
  },
  {
   "id": "ch73_02029",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch73_02089",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch73_020F6",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch73_02111",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch73_02174",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch73_0225E",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シノノメ「ここまでやってくるとは$R　みごとなものだな、$R　$A00君。$W$P「ワタシがドレッドの総帥、$R　シノノメだ。$W$P「$S09・・・$S99ここまでの道のりは長かった。$W$P「けいむしょからだっそうし、$R　ちりぢりばらばらになった$R　なかまをあつめ・・・$W$P「ようやくここまで$R　組織をさいけんすることができた。$W$P「われわれがいない間にゴライアスが$R　せいりょくをかくだいするなど、$R　はがゆい思いもしてきた。$W$P「だが、　もうそれもおわりだ。$R　ドレッドふっかつのときは来た！$W$P$F01「リハビリもかねて$R　キミをひねりつぶしてあげよう。$W$R　さあ、　用意はいいかね？」$W",
-  "en": ""
+  "en": "$F00Shinonome: \"That you have$Rmade it this far is truly$Rimpressive, $A00.$W$P\"I am Shinonome, Supreme$RCommander of Dread.$W$P\"$S09...$S99It has been a long$Rroad to get here.$W$P\"I escaped from prison and$Rgathered my scattered$Rcomrades...$W$P\"And now, at long last, we have$Rrebuilt our organization.$W$P\"It was galling to watch$RGoliath expand its power$Rwhile we were gone.$W$P\"But all of that ends now. The$Rtime of Dread's revival has$Rcome!$W$P$F01\"Crushing you will make for fine$Rrehabilitation.$W$RNow, are you ready?\"$W"
  },
  {
   "id": "ch73_024CC",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ドレッドふっかつのため、$R　アタシは戦う！$R　さあ、　行くよ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I fight for the$Rrevival of Dread! Now, here I$Rcome!\"$W"
  },
  {
   "id": "ch73_02560",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ワタシたちドレッドと$R　ゴライアスは、$R　むかしからライバルどうしなのよ。$W$P「ワタシ、　ホントは$R　どっちに入団してもよかったんだけど$S09・・・$S99$R　きめ手はユニフォームね。$W$P「ゴライアスのユニフォーム、$R　あれだけはちょっと・・・。$W$P「でも、　ああいうのが$R　すきな子もいるのよねぇ。$W$P$F01「・・・まあ、　そんな話はどうでもいいわ。$R　バトルと行きましょうか？」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"We of$RDread have been rivals$Rwith Goliath for ages.$W$P\"To tell you the truth, I'd have$Rbeen fine joining either one$S09...$S99 It$Rwas the uniform that decided it.$W$P\"That Goliath uniform... I'm sorry,$Rbut I just couldn't...$W$P\"Then again, some girls actually$Rlike that sort of thing.$W$P$F01\"...Well, never mind all that. Shall$Rwe battle?\"$W"
  },
  {
   "id": "ch73_0272A",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ビルの地下などにある$R　やみのかけバトル会場を$R　見たことがあるかもしれないが、$W$P「あれはわれわれ$R　ドレッドがかいさいしていたものなのだ。$W$P「今はやすんでいるが、　もう少ししたら$R　またはじめたいものだ、　ふふふ。$W$P$F01「さて、　バトルをはじめようか！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Ever seen$Rthose betting halls for Dark$RBattles, under the buildings?$W$P\"Well, it was we of Dread who$Rran those.$W$P\"They're closed for now, but$Rwe'd like to start them up again$Rbefore long. Heh heh heh.$W$P$F01\"Now then, let the battle begin!\"$W"
  },
  {
   "id": "ch73_02884",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ドレッドのやかたに$R　よう来たズラ！$W$P「ドレッド四天王の１人$R　“あらぶる鬼神”$R　ゴウセツズラ！$W$P「いっておくが、　ほんとうは$R　ドレッドの基地はこんなひんじゃくじゃ$R　なかったズラぞ。$W$P「むかしはもっと$R　りっぱな基地があったけど、$R　今はこんなところでがまんしてるズラ。$W$P$F01「さあ、　勝負ズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Well, howdy! Welcome$Rto Dread Mansion!$W$P\"I'm one o' the Dread Four, the$R'Raging Demon God.' Name's$RGosetsu!$W$P\"Now, I'll have ya know, Dread's$Rbase didn't used to be this puny,$Rno sirree.$W$P\"We had us a mighty fine base$Rback in the day. Now we're just$Rmakin' do with this here place.$W$P$F01\"C'mon, let's have us a$Rshowdown!\"$W"
  },
  {
   "id": "ch73_02A10",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「おっと、　あせっちゃダメよ、$R　ぼうや。$W$P「今、　アタシのバネッサに$R　アイシャドーしてる$S04と・こ・な・の$S99。$W$P$F00「$S09・・・$S99$Wさあ、　できたわ。$W$R　バネッサ$S09・・・$S99アナタ、$R　アタシににて、　ホントにキレイだねぇ。$W$P「さて、　アナタとは$R　いちど研究所で会ってたわね。$W$P「あらためて自己紹介するわね。$W$R　“妖艶〔ようえん〕の女戦士”$R　ミナモよ！$W$P$F01「さあ、　はじめましょうか。$W$R　お姉さんがかわいがってあげるよ！」$W",
-  "en": ""
+  "en": "$F05Minamo: \"Ah-ah-ah, don't rush$Rme, little boy.$W$P\"I'm putting eye shadow on my$RVanessa $S04right... this... minute.$S99$W$P$F00\"$S09...$S99$WThere, all done.$W$RVanessa$S09...$S99 You really are$Rgorgeous. Just like me.$W$P\"Now then, you and I have met$Ronce before, at the lab.$W$P\"Let me introduce myself$Rproperly.$W$P\"I'm the 'Bewitching Warrior$RWoman,' Minamo!$W$P$F01\"Well, shall we get started?$W$RThis big sis is going to take good$Rcare of you!\"$W"
  },
  {
   "id": "ch73_02C26",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ホムラ「やあ、　$A00君、$R　ドレッドふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「あらためて自己紹介しておこうか。$W$R　“異端〔いたん〕のやみ軍師〔ぐんし〕”$R　ホムラだ。$W$P「ボクはもともとドレッドの人間でね。$R　古巣〔ふるす〕へもどってきたわけさ。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W",
-  "en": ""
+  "en": "$F00Homura: \"Hello, $A00.$RCome to celebrate Dread's$Rrevival, have you?$W$P\"Allow me to introduce myself$Rproperly.$W$P\"I'm Homura, the 'Heretic Dark$RStrategist.'$W$P\"I belonged to Dread originally,$Ryou see. I've simply come home$Rto my old nest.$W$P$F01\"Now then, are we all ready?\"$W"
  },
  {
   "id": "ch73_02DA8",
@@ -1028,6 +1028,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00スバル「やあ、　$A00君、$R　また会えたね。$W$P「あらためて自己紹介しよう。$R　“伝説のカマイタチ”　スバルさ。$W$R　いい異名〔いみょう〕だろ、　ふふふ。$W$P「ボクはね、　キミのような$R　強いコマンダーに会えると$R　ゾクゾクしてくるんだ。$W$P「それも、　おもての世界で正義づらして、$R　けんぜんにバトルしてるような$R　ヤツなら、　なおさらね。$W$P「そういうコマンダーを$R　立ちなおれないほどにたたきつぶすのが$R　かいかんなのさ！$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W",
-  "en": ""
+  "en": "$F00Subaru: \"Well, well, $A00.$RWe meet again.$W$P\"Allow me to introduce myself$Rproperly. Subaru, the 'Legendary$RKamaitachi.'$W$P\"A lovely alias, isn't$Rit? Heh heh heh.$W$P\"You see, meeting a strong$RCommander like you sends$Rshivers down my spine.$W$P\"Especially some do-gooder$Rfrom the surface world who$Rbattles good and clean.$W$P\"Crushing a Commander like that$Rso badly they never recover...$ROh, it's pure ecstasy!$W$P$F01\"Now, let's enjoy our little$Rgame!\"$W"
  }
 ]

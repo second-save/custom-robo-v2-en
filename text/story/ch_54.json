@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch54_00121",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch54_00199",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch54_001BF",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch54_003B9",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクはしじゅう元気だよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　ここのロボは、$R　ぜんぶ重量級〔じゅうりょうきゅう〕で$R　かためてみたぞ。$W$P「つまり、$R　メタルグラップラー型と$R　ファッティバイス型ということだ。$W$P「耐久〔たいきゅう〕性にすぐれ、$R　ダウンしにくいロボのこわさを$R　知ってもらおうと思ってね。$W$P「・・・もう１回説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Toraji: \"Hey there, $A00!$RKeeping well?$W$P\"Me, I'm in tip-top shape all year$Rround!$W$P\"...So! The rule at this Cottage is$Rthe Parts Forfeit Battle.$W$P\"Oh, and I've made it so every$RRobo here is a heavyweight.$W$P\"In other words, they're all Metal$RGrapplers and Fatty Vices.$W$P\"They're sturdy and hard to$Rknock down. I want you to learn$Rhow scary that can be!$W$P\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch54_0058A",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01トラジ「では、　さっそく！$R　強$V30　力$V30　無$V30　$W$R$F02　・・・ボクのじゅんばんはまだだったね」$W",
-  "en": ""
+  "en": "$F01Toraji: \"All right, here goes!$RUn$V30-ri$V30-valed$V30 mi--$W$R$F02...Oh, right. It's not my turn yet.\"$W"
  },
  {
   "id": "ch54_0061D",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ボクのじゅんばんはまだだ。$R　ヒンズー・スクワットをしながら$R　まってるよ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"It's not my turn yet. I'll be$Rover here doing Hindu squats$Rwhile I wait!\"$W"
  },
  {
   "id": "ch54_0069A",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"If you're good to go,$Rstep on up to the deck.\"$W"
  },
  {
   "id": "ch54_006D7",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「何だか、$R　今回はへんな感じのコマンダーが多いね。$W$P「前より入門きぼう者を$R　ひろくうけ入れるようにしたせいかな・・・。$W$P$F01「さて、　重量級バトル、$R　ラストはもちろん、　ボクだ。$W$R　じゅんびはいいかな？」$W$D",
-  "en": ""
+  "en": "$F02Toraji: \"We sure have a lot of$Rodd Commanders here this time.$W$P\"Maybe that's what I get for$Ropening the doors to more new$Rstudents...$W$P$F01\"So, for the last heavyweight$Rbout, it's me, of course!$W$RAre you ready?\"$W$D"
  },
  {
   "id": "ch54_007D3",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01トラジ「　強$V30　力$V30　無$V30　双ッ$V30　！$W$R　ゴォホオォォォーーーッ！！」$V99　$W",
-  "en": ""
+  "en": "$F01Toraji: \"Un$V30-ri$V30-valed$V30 MIGHT$V30!!$W$RGwohhhhhhh!!\"$V99$W"
  },
  {
   "id": "ch54_0083A",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Phewwww!!$W$RMuch obliged, champ!!\"$W"
  },
  {
   "id": "ch54_00880",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「ふはーーーっ！！$W$R　ごっつあんです！！$W$P$F00「やるな！　$A00君！$W$R　キミがここをクリアしたこと、$R　リーダーにつたえておくよ。$W$P「でも、　重量級ロボを敵に回すと$R　こわいということもわかったろう？$W$R　よかったらいろいろ使ってみてくれよ！」$W",
-  "en": ""
+  "en": "$F02Toraji: \"Phwaaaah!!$W$RMuch obliged for the bout!!$W$P$F00\"Not bad, $A00!$W$RI'll tell our leader you cleared$Rthis place.$W$P\"But now you know how$Rscary heavyweight$RRobos are to fight, right?$W$P\"Give them a try yourself$Rsometime!\"$W"
  },
  {
   "id": "ch54_00987",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「さあ、$R　みんなはまた訓練のつづきだ！$W$P$F00「ヒンズー・スクワット５００本、$R　行くぞ！$W$R　ゴォホオォォォーーーッ！！」$V40　$W",
-  "en": ""
+  "en": "$F00Toraji: \"All right, everybody!$RBack to training!$W$P$F00\"Five hundred Hindu squats, let's$Rgo!$W$RGwohhhhhhh!!\"$V40$W"
  },
  {
   "id": "ch54_00A21",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05トラジ「おしゃべりしてないで$R　バトルをはじめよう！」$W",
-  "en": ""
+  "en": "$F05Toraji: \"Enough yakking! Let's$Rget this battle started!\"$W"
  },
  {
   "id": "ch54_00A74",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, get up to$Rthe deck.\"$W"
  },
  {
   "id": "ch54_00AA9",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「ゴライアスのじけんがあってから、$R　ボクらもかんがえるところがあった。$W$P「タクマ塾は礼儀や心をおもんじると$R　いいながら、$R　それが形だけになってなかったか？$W$P「ほんとうにだいじなのは、$R　バトルをつうじてあいてと$R　心のこうりゅうをはかること・・・。$W$P「カスタムロボはそういうことのできる$R　武道〔ぶどう〕のようなものだと$R　思うんだよ。$W$P「では、　お手なみはいけん！$R　バトルと行こうか！」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"The Goliath incident gave$Rus all a lot to think about.$W$P\"Takuma Academy says it$Rvalues courtesy and heart. But$Rhad those become empty words?$W$P\"What really matters is$Rconnecting with your opponent's$Rheart through battle...$W$P\"That's what Custom$RRobo can do. I think it's$Ra kind of martial art.$W$P\"Now, show me what you've got!$RLet's battle!\"$W$D"
  },
  {
   "id": "ch54_00C4A",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ナマステーーーッ！」$V60　$W",
-  "en": ""
+  "en": "$F01Boy: \"I look forward to a good$Rmatch!$W$R$S09...$S99Namasteee!\"$V60$W"
  },
  {
   "id": "ch54_00C9D",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ありがとうございました！$W$R　・・・心のこうりゅうができたな！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Thank you for the match!$W$R...Our hearts truly connected!\"$W"
  },
  {
   "id": "ch54_00CEA",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「ありがとうございました！$W$R　・・・負けていっぺんのくいなし。$W$R　$S09・・・$S99でもないけどね」$W",
-  "en": ""
+  "en": "$F02Boy: \"Thank you for the match!$W$R...I lost, but I have no regrets.$W$R$S09...$S99Well, maybe a few.\"$W"
  },
  {
   "id": "ch54_00D69",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Step up to the deck$Rwhen you're ready, okay?\"$W"
  },
  {
   "id": "ch54_00DA6",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「重量級ロボを$R　あつめたいとかで、$R　トラジさんによばれてきたよ。$W$P「うふふ、　ボクの実力も$R　みとめられつつあるということかな。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"Toraji said he wanted to$Rgather some heavyweight$RRobos, so he asked me to come.$W$P\"Heehee! I guess people are$Rstarting to notice how good I am.$W$R$F01Okay, are you ready?\"$W$D"
  },
  {
   "id": "ch54_00E61",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タイヘイ「ボクの新たなちょうせんに$R　ちゅうもくしてね！」$W",
-  "en": ""
+  "en": "$F01Taihei: \"Keep your eyes on me$Ras I take on a new challenge!\"$W"
  },
  {
   "id": "ch54_00EA2",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんとオヤツ、　たべてないね？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Um, $A00? Have$Ryou been skipping your snacks?\"$W"
  },
  {
   "id": "ch54_00EE9",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00は$R　重量級ロボあいてだって敵なしだね！$W$P「だって、$R　ふだんからボクやジロウさんとも$R　戦っているんだから！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Even heavyweight$RRobos are no match for you,$R$A00!$W$P\"After all, you're always battling$Rpeople like me and Jiro!\"$W"
  },
  {
   "id": "ch54_00F87",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"When you're ready, go$Rstand in front of the deck.\"$W"
  },
  {
   "id": "ch54_00FC2",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「あ、$R　ボクはタクマ塾のメンバーじゃないよ。$W$P「タクマ塾のウワサをきいて$R　はるばるやってきたんだ。$W$P「いやー、　ここは$R　ねっしんでゆうしゅうなコマンダーが$R　多いねえ。$W$P「いろいろ見せてもらってるよ、　へへへ。$W$R　じゃ、　戦おうか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"Oh, I'm not a member of$RTakuma Academy.$W$P\"I heard so much about the$Rplace that I came all the way$Rhere to see it.$W$P\"Wow, there sure are a lot of$Rkeen, talented Commanders here!$W$P\"I'm getting a real good look at$Reverything, heh heh heh.$W$RSo, shall we fight?\"$W$D"
  },
  {
   "id": "ch54_010C7",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「行くぞ、　このヤロー！$W$R　・・・あ、　ゴメン。$R　ちょっとこうふんしちゃって」$W",
-  "en": ""
+  "en": "$F01Boy: \"Bring it on, ya punk!$W$R...Oh, sorry. I got a little carried$Raway there.\"$W"
  },
  {
   "id": "ch54_01124",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少年「ふはは、　表の世界の$R　コマンダーのウデもおちたものだな。$W$R　・・・あ、　いや、　何でもない」$W",
-  "en": ""
+  "en": "$F05Boy: \"Bwahaha! So this is how$Rfar the surface world's$RCommanders have fallen!$W$P\"...Er, I mean, never mind.\"$W"
  },
  {
   "id": "ch54_01191",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ケッ！　ホロセウムが悪いぜ。$R　ケリ入れたろか！$W$R　・・・あ、　何でもないよ」$W",
-  "en": ""
+  "en": "$F00Boy: \"Bah! It's the$Rstupid Holosseum's$Rfault! I oughta kick it in!$W$P\"...Er, it's nothing, really.\"$W"
  },
  {
   "id": "ch54_011F5",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ボクもタクマ塾の$R　メンバーじゃないんだ。$W$P「いやー、$R　ここはいろいろと勉強になるねぇ、$R　ふふふ。$W$P「じゃ、　戦おうか、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"I'm not a member of$RTakuma Academy either.$W$P\"Wow, I'm learning all kinds of$Ruseful things here, heh heh heh.$W$P\"So, shall we fight? Are you$Rready?\"$W$D"
  },
  {
   "id": "ch54_01298",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ふはは、　表の世界の$R　コマンダーのウデもおちたものだな。$W$R　・・・あ、　いや、　何でもない」$W",
-  "en": ""
+  "en": "$F00Boy: \"Bwahaha! So this is how$Rfar the surface world's$RCommanders have fallen!$W$P\"...Er, I mean, never mind.\"$W"
  },
  {
   "id": "ch54_01305",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「チッ！$R　こんな使えんロボはゴミばこ行きだぜ！$W$R　・・・あ、　何でもないよ」$W",
-  "en": ""
+  "en": "$F02Boy: \"Tch! This useless hunk of$Rjunk is goin' straight in the trash!$W$R...Er, it's nothing, really.\"$W"
  },
  {
   "id": "ch54_01374",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "大男「じゅんびができたら$R　デッキの前に立つズ$S06・・・$S99$R　立ってね」$W",
-  "en": ""
+  "en": "Big Man: \"When yer ready, git on$Rup to the-- $S06...$S99 Please step up to$Rthe deck.\"$W"
  },
  {
   "id": "ch54_013C1",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "いように大きな男$R「このタクマ塾ってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　修行にさんかさせてもらってるズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W$D",
-  "en": ""
+  "en": "Unusually Big Man:$R\"This Takuma Academy's a right$Rfine place, ain't-- $S06...$S99 is it not?$W$P\"This ol' boy-- $S06...$S99 I mean, I came$Rto do me some trainin'-- $S06...$S99 some$Rtraining, after all I'd heard.$W$P\"Now let's git to fightin'-- $S06...$S99 Shall$Rwe begin?\"$W$D"
  },
  {
   "id": "ch54_014BE",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "大男「ワシのパワーバトルにおどろくズラ！$W$R　$S06・・・$S99ズラ$S06・・・$S99$W$P「・・・$C04スズメ$C07のくれた$C04つズラ$C07、$R　ボクなら大きい方をもらいますね、$R　ははは・・・」$W",
-  "en": ""
+  "en": "Big Man: \"Y'all are gonna be$Rfloored by my power battlin'!$W$R$S06...$S99Y'all$S06...$S99$W$P\"...Yawl! I said $C04yawl$C07! As in a$R$C04sailboat$C07! I'd pick the big one$Rmyself, ha ha ha...\"$W"
  },
  {
   "id": "ch54_01577",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00大男「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！$W$P「$S09・・・$S99$W$R$F02　はうーっ！$R　ぜんぶしゃべっちゃったズラ！」$V90　$W",
-  "en": ""
+  "en": "$F00Big Man: \"Mwahaha! That$Rthere's the power of Gosetsu of$Rthe Dread Four!$W$P\"$S09...$S99$W$R$F02Waaagh! I went and blabbed the$Rwhole dang thing!\"$V90$W"
  },
  {
   "id": "ch54_01614",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "大男「グェェッ！$R　ま、　また負けたズラ！$W$P「・・・い、　いえ、　はじめてですよね、$R　ボクらが会うのは・・・」$W",
-  "en": ""
+  "en": "Big Man: \"Gwehhh! I-I went and$Rlost again!$W$P\"...N-no, I mean, this is the first$Rtime we've ever met, isn't it...\"$W"
  },
  {
   "id": "ch54_016B6",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１１］「トラジの修行場」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u11] \"Toraji's Training Ground\"$RWant to hear it?$D"
  },
  {
   "id": "ch54_016E7",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch54_01745",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch54_017B2",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch54_017CD",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch54_01830",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクはしじゅう元気だよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　ここのロボは、$R　ぜんぶ重量級〔じゅうりょうきゅう〕で$R　かためてみたぞ。$W$P「つまり、$R　メタルグラップラー型と$R　ファッティバイス型ということだ。$W$P「耐久〔たいきゅう〕性にすぐれ、$R　ダウンしにくいロボのこわさを$R　知ってもらおうと思ってね。$W$P「・・・もう１回説明しようか？」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Hey there, $A00!$RKeeping well?$W$P\"Me, I'm in tip-top shape all year$Rround!$W$P\"...So! The rule at this Cottage is$Rthe Parts Forfeit Battle.$W$P\"Oh, and I've made it so every$RRobo here is a heavyweight.$W$P\"In other words, they're all Metal$RGrapplers and Fatty Vices.$W$P\"They're sturdy and hard to$Rknock down. I want you to learn$Rhow scary that can be!$W$P\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch54_01A32",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「何だか、$R　今回はへんな感じのコマンダーが多いね。$W$P「前より入門きぼう者を$R　ひろくうけ入れるようにしたせいかな・・・。$W$P$F01「さて、　重量級バトル、$R　ラストはもちろん、　ボクだ。$W$R　じゅんびはいいかな？」$W",
-  "en": ""
+  "en": "$F02Toraji: \"We sure have a lot of$Rodd Commanders here this time.$W$P\"Maybe that's what I get for$Ropening the doors to more new$Rstudents...$W$P$F01\"So, for the last heavyweight$Rbout, it's me, of course!$W$RAre you ready?\"$W"
  },
  {
   "id": "ch54_01B17",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「ゴライアスのじけんがあってから、$R　ボクらもかんがえるところがあった。$W$P「タクマ塾は礼儀や心をおもんじると$R　いいながら、$R　それが形だけになってなかったか？$W$P「ほんとうにだいじなのは、$R　バトルをつうじてあいてと$R　心のこうりゅうをはかること・・・。$W$P「カスタムロボはそういうことのできる$R　武道〔ぶどう〕のようなものだと$R　思うんだよ。$W$P「では、　お手なみはいけん！$R　バトルと行こうか！」$W",
-  "en": ""
+  "en": "$F01Boy: \"The Goliath incident gave$Rus all a lot to think about.$W$P\"Takuma Academy says it$Rvalues courtesy and heart. But$Rhad those become empty words?$W$P\"What really matters is$Rconnecting with your opponent's$Rheart through battle...$W$P\"That's what Custom$RRobo can do. I think it's$Ra kind of martial art.$W$P\"Now, show me what you've got!$RLet's battle!\"$W"
  },
  {
   "id": "ch54_01CF7",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「重量級ロボを$R　あつめたいとかで、$R　トラジさんによばれてきたよ。$W$P「うふふ、　ボクの実力も$R　みとめられつつあるということかな。$W$R$F01　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Toraji said he wanted to$Rgather some heavyweight$RRobos, so he asked me to come.$W$P\"Heehee! I guess people are$Rstarting to notice how good I am.$W$R$F01Okay, are you ready?\"$W"
  },
  {
   "id": "ch54_01DF1",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「あ、$R　ボクはタクマ塾のメンバーじゃないよ。$W$P「タクマ塾のウワサをきいて$R　はるばるやってきたんだ。$W$P「いやー、　ここは$R　ねっしんでゆうしゅうなコマンダーが$R　多いねえ。$W$P「いろいろ見せてもらってるよ、　へへへ。$W$R　じゃ、　戦おうか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Oh, I'm not a member of$RTakuma Academy.$W$P\"I heard so much about the$Rplace that I came all the way$Rhere to see it.$W$P\"Wow, there sure are a lot of$Rkeen, talented Commanders here!$W$P\"I'm getting a real good look at$Reverything, heh heh heh.$W$RSo, shall we fight?\"$W"
  },
  {
   "id": "ch54_01F35",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ボクもタクマ塾の$R　メンバーじゃないんだ。$W$P「いやー、$R　ここはいろいろと勉強になるねぇ、$R　ふふふ。$W$P「じゃ、　戦おうか、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F00Boy: \"I'm not a member of$RTakuma Academy either.$W$P\"Wow, I'm learning all kinds of$Ruseful things here, heh heh heh.$W$P\"So, shall we fight? Are you$Rready?\"$W"
  },
  {
   "id": "ch54_02017",
@@ -742,6 +742,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "いように大きな男$R「このタクマ塾ってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　修行にさんかさせてもらってるズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W",
-  "en": ""
+  "en": "Unusually Big Man:$R\"This Takuma Academy's a right$Rfine place, ain't-- $S06...$S99 is it not?$W$P\"This ol' boy-- $S06...$S99 I mean, I came$Rto do me some trainin'-- $S06...$S99 some$Rtraining, after all I'd heard.$W$P\"Now let's git to fightin'-- $S06...$S99 Shall$Rwe begin?\"$W"
  }
 ]

@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch51_0014D",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch51_001C5",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch51_001EB",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch51_00461",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch51_00598",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「何ということだ！$R　まさかドレッドがふっかつしたとは・・・！？」$W",
-  "en": ""
+  "en": "$F05Professor: \"Good heavens! To$Rthink that Dread has come back$Rto life...!?\"$W"
  },
  {
   "id": "ch51_005E5",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「ま、　まて！」$W",
-  "en": ""
+  "en": "$F05Professor: \"W-wait!\"$W"
  },
  {
   "id": "ch51_00600",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「$A00君！$R　見ていたのか！？$W$R　たいへんなことがおこってしまった！$W$P「１年前にかいめつしたはずの$R　悪の組織　“ドレッド”　が$R　ふっかつしたらしいのだ！$W$P「ヤツらめ、$R　メインコンピュータ・ルームから$R　きみつデータをぬすみ出すつもりだ！$W$P「$A00君、　たのむ！$R　ヤツらの悪事をくいとめてくれ！」$W",
-  "en": ""
+  "en": "$F05Professor: \"$A00! You$Rsaw that!?$W$RSomething terrible has happened!$W$P\"Dread, that wicked syndicate,$Rwas supposed to have been$Rwiped out a year ago!$W$P\"But now it seems they're back!$W$P\"Those scoundrels mean to$Rsteal classified data from the$Rmain computer room!$W$P\"$A00, I beg of you! Put a$Rstop to their evil scheme!\"$W"
  },
  {
   "id": "ch51_00783",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「$A00君、　たのんだぞ！」$W",
-  "en": ""
+  "en": "$F05Professor: \"I'm counting on you,$R$A00!\"$W"
  },
  {
   "id": "ch51_007A8",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そうか。$R　ドレッドのれんちゅうはとりにがしたが、$R　データはぶじというわけか！」$W",
-  "en": ""
+  "en": "$F00Professor: \"I see. So those$RDread rascals got away, but the$Rdata is safe!\"$W"
  },
  {
   "id": "ch51_00807",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「ドレッドがふっかつとは$R　たいへんなことになってしまったのぅ・・・」$W",
-  "en": ""
+  "en": "$F05Professor: \"Dread, back from the$Rdead... What a dreadful turn of$Revents...\"$W"
  },
  {
   "id": "ch51_00858",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「それはそうと、　$A00君、$R　だいじな話をわすれるところだった。$W$P「キミをここによんだのはな、$R　またバトルのデータを$R　とらせてもらおうと思っていたんだよ。$W$P「だが、　ここはじけんのあとで$R　ゴタゴタしとるし、　めいわくだろう。$W$R　ばしょをかえよう。$W$P「すまないが、$R　この先のエリアにあるワシの研究所まで$R　来てくれないか。$W$P「　“ロボ博士の課題パート１”$R　というたてものだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"By the way,$R$A00, I nearly forgot$Rsomething important.$W$P\"You see, I called you here$Rbecause I wanted to collect your$Rbattle data again.$W$P\"But after that incident, this$Rplace is in such a muddle that$Rwe'd only be in the way.$W$P\"Let's go somewhere else.$W$P\"Sorry to trouble you, but could$Ryou come to my own lab, in the$Rarea up ahead?$W$P\"It's the building called 'Robo$RDoctor's Trial Pt. 1.'\"$W"
  },
  {
   "id": "ch51_009EB",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「は、　博士、　まずいぞ！」$W",
-  "en": ""
+  "en": "Chairman Lambda:$R\"Pr-Professor, this is bad!\"$W"
  },
  {
   "id": "ch51_00A14",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「ヤツらはすべての部屋を$R　せんきょしているようじゃ。$W$P「とちゅうの部屋の$R　やみコマンダーをたおさんと$R　先へはすすめない！$W$P「気をつけていくんじゃぞ！」$W",
-  "en": ""
+  "en": "Chairman Lambda: \"It seems$Rthose ruffians have taken over$Revery room.$W$P\"We can't go any farther without$Rbeating the Dark Commanders in$Rthe rooms along the way!$W$P\"Do be careful in there!\"$W"
  },
  {
   "id": "ch51_00AC1",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「$A00君、$R　キミのかつやくはきいておる。$R　キミならできるはずじゃ！」$W",
-  "en": ""
+  "en": "Chairman Lambda: \"$A00,$RI've heard all about your exploits.$RIf anyone can do it, you can!\"$W"
  },
  {
   "id": "ch51_00B16",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「$A00君、$R　ほんとうにありがとう、$R　ふぉっふぉっふぉ。$W$P「キミのおかげで$R　だいじなロボの研究データを$R　悪用されなくてすんだよ」$W",
-  "en": ""
+  "en": "Chairman Lambda: \"$A00,$Rthank you so very much!$RHo-ho-ho!$W$P\"Thanks to you, our precious$RRobo research data was kept out$Rof evil hands.\"$W"
  },
  {
   "id": "ch51_00BAB",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「ポリス隊には$R　すでにれんらくずみですじゃ。$R　すぐにちょうさが入ることでしょう」$W",
-  "en": ""
+  "en": "Chairman Lambda: \"I've already$Rcontacted the Robo Police.$W$P\"They'll be here to investigate$Rshortly.\"$W"
  },
  {
   "id": "ch51_00C0C",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ラムダ会長「$A00君、$R　ワタシからもおれいをさせてほしい。$W$P「今いるエリアから$R　ちょくせつ移動できるエリアには$R　すべて行けるようにしておこう。$W$P「これで、　行動できるはんいが$R　いっきにふえるぞ。$W$P「あちこち行ってみるとよい、$R　ふぉっふぉっふぉ」$W",
-  "en": ""
+  "en": "Chairman Lambda: \"$A00,$Rallow me to thank you as well.$W$P\"I'll see to it that you can enter$Revery area directly connected to$Rthis one.$W$P\"That should open up a whole lot$Rmore places for you to go.$W$P\"Do have a good look around!$RHo-ho-ho!\"$W"
  },
  {
   "id": "ch51_00D1E",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00女「ロボメーカー・ラムダ社の$R　セキュリティも大したことないね、$R　フフフ」$W",
-  "en": ""
+  "en": "$F00Woman: \"So much for security$Rat the great Robo maker Lambda$RCorp. Heheheh.\"$W"
  },
  {
   "id": "ch51_00D71",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00女「ゴウセツ！$R　きみつデータをコピーしに行くよ！」$W",
-  "en": ""
+  "en": "$F00Woman: \"Gosetsu! Let's go copy$Rthat classified data!\"$W"
  },
  {
   "id": "ch51_00DB5",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「クソッ！$W$R　さっきからきみつデータのコピーを$R　こころみてるんだけど・・・$W$P$F02「プロテクトが$S09・・・$S99$R　どうしてもはずれないんだよ！」$W",
-  "en": ""
+  "en": "$F05Minamo: \"Blast it!$W$RI've been trying to copy the$Rclassified data all this time...$W$P$F02\"But the copy protection$S09...$S99 It just$Rwon't come off!\"$W"
  },
  {
   "id": "ch51_00E56",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「コンピュータから$R　ひみつをとり出せないように$R　カギがかけられてるってことさ！$W$P$F02「まさか、　こんなに何重にも$R　げんじゅうにかけられてるとは$R　思わなかったよ！」$W",
-  "en": ""
+  "en": "$F05Minamo: \"It means they've put a$Rlock on the computer so nobody$Rcan take its secrets!$W$P$F02\"I never thought they'd have this$Rmany layers of locks on it!\"$W"
  },
  {
   "id": "ch51_00F0F",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「何だって・・・！？$W$R　こんなガキがオマエを$R　たおしたっていうのかい！？」$W",
-  "en": ""
+  "en": "$F05Minamo: \"What did you say...!?$W$RYou're telling me this brat beat$Ryou!?\"$W"
  },
  {
   "id": "ch51_00F6A",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ミナモ「くっ・・・！$W$R　コマンダーってのはこれだから$R　こわいんだよ。$W$P$F05「年れいにかんけいなく、$R　ときどき天才的な才能を$R　もったヤツがあらわれるんだ」$W",
-  "en": ""
+  "en": "$F02Minamo: \"Tch...!$W$RThis is what's so scary about$RCommanders.$W$P$F05\"Age has nothing to do with it.$REvery so often, one with a gift$Rfor it just pops up.\"$W"
  },
  {
   "id": "ch51_0102E",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ミナモ「戦うんだろ？$R　デッキの前に立ちな。$R　それともにがしてくれるのかい？」$W",
-  "en": ""
+  "en": "$F00Minamo: \"Here to fight, are you?$RThen get up to the deck. Or will$Ryou let us go?\"$W"
  },
  {
   "id": "ch51_01085",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「今回のさくせんはしっぱいだ！$W$R$F01　オマエをたおしてにげる！$R　さあ、　勝負よ！」$W$D",
-  "en": ""
+  "en": "$F05Minamo: \"This operation's a$Rbust!$W$R$F01I'll beat you and get out of here!$W$P\"Now, let's fight!\"$W$D"
  },
  {
   "id": "ch51_010F3",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ミナモ「アタシはゴウセツほど$R　たんじゅんじゃないよ！」$W",
-  "en": ""
+  "en": "$F01Minamo: \"I'm not as simple as$RGosetsu!\"$W"
  },
  {
   "id": "ch51_0113C",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ミナモ「ア〜ラ、　ボクちゃん、$R　お姉さんのみりょくにダウンかな〜？」$W",
-  "en": ""
+  "en": "$F01Minamo: \"Awww, little boy, did$Rbig sister's charms knock you off$Ryour feet?\"$W"
  },
  {
   "id": "ch51_01190",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ミナモ「くっ！　なるほど$S09・・・$S99$W$R　やるね、　アンタ」$W",
-  "en": ""
+  "en": "$F02Minamo: \"Ngh! Now I see$S09...$S99$W$RYou're good, kid.\"$W"
  },
  {
   "id": "ch51_011D5",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「もうアタシたちは戦えない・・・。$W$R　かんねんするから$R　もうロボをしまっておくれよ・・・。$W$P「違法パーツをつけて戦うと$R　パワーのしょうひもはげしいんだ。$W$P「ほら$S09・・・$S99さわってごらん。$W$R　お姉さんのしんぞう、$R　バクバクいってるだろ・・・？」$W",
-  "en": ""
+  "en": "$F05Minamo: \"We can't fight$Ranymore...$W$P\"We give up, so please, put your$RRobo away...$W$P\"Fighting with Illegal Parts burns$Rup a lot of strength, too.$W$P\"Here$S09...$S99 Put your hand here.$W$RFeel how hard big sister's heart$Ris pounding...?\"$W"
  },
  {
   "id": "ch51_012F5",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ミナモ「バカが！　ひっかかったね！$W$P「あのていどのバトルで$R　うごけなくなるほど$R　ヤワなきたえ方はしてないよ！$W$P$F00「さあ、　ゴウセツ、　にげるよ！」$W",
-  "en": ""
+  "en": "$F01Minamo: \"You fool! You fell for it!$W$P\"I'm not such a weakling that$Rone little battle like that could$Rstop me!$W$P$F00\"Come on, Gosetsu, we're$Rgetting out of here!\"$W"
  },
  {
   "id": "ch51_013AC",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00大男「ムッシッシ！$R　この研究所はワシら　“ドレッド”　が$R　せんきょしたズラ！」$W",
-  "en": ""
+  "en": "$F00Big Man: \"Mwehheheh! This here$Rlab's been taken over by us folks$Rfrom Dread, I tell ya!\"$W"
  },
  {
   "id": "ch51_01405",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴウセツ「はいズラ、　ミナモのアネさん！」$W",
-  "en": ""
+  "en": "$F01Gosetsu: \"Right ya are, Boss$RMinamo!\"$W"
  },
  {
   "id": "ch51_0143B",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「おっと$R　ワシをたおさないかぎり、$R　先へはすすめないズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Whoa there!$RYa ain't gettin' past me$R'less ya beat me first!\"$W"
  },
  {
   "id": "ch51_0148A",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「戦うかくごができたなら$R　デッキの前に立つズラ」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"If yer ready to fight,$Rmosey on up to the deck!\"$W"
  },
  {
   "id": "ch51_014CB",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「フガーッ！？$R　もうここまでたどりついたズラか！？$W$P「今、　おくでミナモのアネさんが$R　データをコピーするところズラ！$W$P「その間、　ワシが時間かせぎをするズラ！$W$R$F01　だから勝負ズラ！」$W$D",
-  "en": ""
+  "en": "$F00Gosetsu: \"Hwaaagh!? Ya done$Rmade it all the way here$Ralready!?$W$P\"Boss Minamo's in the$Rback right now, fixin' to$Rcopy that there data!$W$P\"And I'm gonna buy her some$Rtime!$W$R$F01So put up yer dukes!\"$W$D"
  },
  {
   "id": "ch51_0159E",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゴウセツ「ワシのパワーバトルに$R　おどろくズラ！」$W",
-  "en": ""
+  "en": "$F01Gosetsu: \"My power battlin's$Rgonna knock yer socks off!\"$W"
  },
  {
   "id": "ch51_015D7",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ムッシッシ！$R　これが　“ドレッド四天王”$R　ゴウセツさまの実力ズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Mwehheheh! That$Rthere's the might of Gosetsu of$Rthe Dread Four, I tell ya!\"$W"
  },
  {
   "id": "ch51_01630",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴウセツ「グェェッ！$R　こ、　こんなバカなズラ！$W$R　ズラかるズラズラ！」$W",
-  "en": ""
+  "en": "$F02Gosetsu: \"Gwehhh! Th-this can't$Rbe happenin'!$W$RI'm hightailin' it outta here!\"$W"
  },
  {
   "id": "ch51_01681",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「ミナモのアネさん、$R　も、　もうしわけないズラ！$W$P「ワシ、　負けちまったズラ！$W$R　おっ手をくいとめられなかったズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Boss Minamo, I-I'm$Rawful sorry!$W$P\"I went and lost!$W$RI couldn't hold off the one comin'$Rafter us!\"$W"
  },
  {
   "id": "ch51_0170C",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴウセツ「ア、　アネさん、$R　ワシにもわかるように$R　説明してほしいズラ！」$W",
-  "en": ""
+  "en": "$F02Gosetsu: \"B-Boss, ya gotta$Rexplain it so's even I can$Runderstand!\"$W"
  },
  {
   "id": "ch51_0175F",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゴウセツ「アネさん！$W$R　もうそこにおっ手が・・・！」$W",
-  "en": ""
+  "en": "$F02Gosetsu: \"Boss!$W$RThey done caught up with us...!\"$W"
  },
  {
   "id": "ch51_0179C",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「アネさん、$R　コイツ、　けっこうやるズラよ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Boss, this one's$Rmighty good, I tell ya!\"$W"
  },
  {
   "id": "ch51_017E9",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「せめて違法パーツを$R　ひとそろいもってきてれば・・・$R　『こうかい先に立たず』　ズラ」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"If only I'd brung a full$Rset of Illegal Parts with me...$W$P\"But it's 'no use cryin' over spilt$Rmilk,' I reckon.\"$W"
  },
  {
   "id": "ch51_0185E",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「おっと$R　オレをたおさないかぎり、$R　先へはすすめないぜ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Whoa there!$RYou're not going any farther$Runless you beat me!\"$W"
  },
  {
   "id": "ch51_018AB",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"If you're$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch51_018E8",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ドレッドを立てなおすため、$R　われわれには$R　さいしんの研究データがひつようなのだ！$W$P「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W$D",
-  "en": ""
+  "en": "$F01Dark Commander: \"We must$Rhave the latest research data to$Rrebuild Dread!$W$P\"You're not getting past me! Now$Rfight!\"$W$D"
  },
  {
   "id": "ch51_01985",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ブッつぶしてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I'm gonna$Rcrush you!\"$W"
  },
  {
   "id": "ch51_019AC",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ドレッドふっかつの$R　ジャマをする者は、$R　ようしゃなくたたきつぶす！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Stand in$Rthe way of Dread's revival, and$Rwe'll smash you without mercy!\"$W"
  },
  {
   "id": "ch51_01A05",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02やみ戦士「ぐ$S09・・・$S99$R　ミ、　ミナモさま、　ゴウセツさま、$R　も、　もうしわけございません・・・」$W",
-  "en": ""
+  "en": "$F02Dark Commander: \"Ugh$S09...$S99 L-Lady$RMinamo... Lord Gosetsu...$RF-forgive me...\"$W"
  },
  {
   "id": "ch51_01A86",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch51_01AAE",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W$D",
-  "en": ""
+  "en": "$F01Dark Commander: \"You're not$Rgetting past me! Now fight!\"$W$D"
  },
  {
   "id": "ch51_01B0A",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「おっと$R　アタシをたおさないかぎり、$R　先へはすすめないよ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Whoa there!$RYou don't go one step further$Runtil you've beaten me!\"$W"
  },
  {
   "id": "ch51_01B59",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"If you're$Rready to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch51_01B98",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ここをとおすわけには$R　いかないよ！　アタシと勝負だ！」$W$D",
-  "en": ""
+  "en": "$F01Dark Commander: \"I can't let you$Rthrough here! You and me, right$Rnow!\"$W$D"
  },
  {
   "id": "ch51_01BE3",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ブッつぶしてやるよ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I'll smash$Ryou to bits!\"$W"
  },
  {
   "id": "ch51_01C37",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "研究員「ドレッドが$R　ふっかつしていたとは・・・」$W",
-  "en": ""
+  "en": "Researcher: \"I can't believe$RDread is back in action...\"$W"
  },
  {
   "id": "ch51_01C77",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "研究員「おくの部屋には$R　カスタムロボにかんする$R　さいしんの研究データがあるんだ。$W$P「これをぬすまれたら$R　たいへんなことになるぞ」$W",
-  "en": ""
+  "en": "Researcher: \"All our latest$RCustom Robo research data is in$Rthe back room.$W$P\"If they steal it, we'll be in serious$Rtrouble!\"$W"
  },
  {
   "id": "ch51_01D2F",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ０８］「研究所をねらうカゲ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u08] \"Shadow Over the Lab\"$RWant to hear it?$D"
  },
  {
   "id": "ch51_01D64",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch51_01DC6",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch51_01E33",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch51_01E4E",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch51_01EB1",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"This transporter will take you$Routside the building.$W$P\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch51_01F9D",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ミナモ「今回のさくせんはしっぱいだ！$W$R$F01　オマエをたおしてにげる！$R　さあ、　勝負よ！」$W",
-  "en": ""
+  "en": "$F05Minamo: \"This operation's a$Rbust!$W$R$F01I'll beat you and get out of here!$W$P\"Now, let's fight!\"$W"
  },
  {
   "id": "ch51_020B1",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゴウセツ「フガーッ！？$R　もうここまでたどりついたズラか！？$W$P「今、　おくでミナモのアネさんが$R　データをコピーするところズラ！$W$P「その間、　ワシが時間かせぎをするズラ！$W$R$F01　だから勝負ズラ！」$W",
-  "en": ""
+  "en": "$F00Gosetsu: \"Hwaaagh!? Ya done$Rmade it all the way here$Ralready!?$W$P\"Boss Minamo's in the$Rback right now, fixin' to$Rcopy that there data!$W$P\"And I'm gonna buy her some$Rtime!$W$R$F01So put up yer dukes!\"$W"
  },
  {
   "id": "ch51_021BF",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ドレッドを立てなおすため、$R　われわれには$R　さいしんの研究データがひつようなのだ！$W$P「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"We must$Rhave the latest research data to$Rrebuild Dread!$W$P\"You're not getting past me! Now$Rfight!\"$W"
  },
  {
   "id": "ch51_0229F",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"You're not$Rgetting past me! Now fight!\"$W"
  },
  {
   "id": "ch51_02325",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ここをとおすわけには$R　いかないよ！　アタシと勝負だ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"I can't let you$Rthrough here! You and me, right$Rnow!\"$W"
  },
  {
   "id": "ch51_023F8",

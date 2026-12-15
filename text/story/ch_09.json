@@ -726,7 +726,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「すみませんねぇ、　ママさん。$R　朝食までおせわになっちゃって。$W$R　ンガググ・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Thanks for feedin' us$Rbreakfast too, Mom! Sorry for$Rthe trouble!$W$P\"Mmgh... *gulp*\"$W"
  },
  {
   "id": "ch09_00603",
@@ -739,7 +739,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おう、　$A00、$R　おはよう！$W$R　さっそく行くか！$W$P「おら、　タイヘイ、$R　いつまで食ってんだ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! Mornin'!$W$RLet's get goin'!$W$P\"Hey, Taihei, how long ya gonna$Rkeep stuffin' your face!?\"$W"
  },
  {
   "id": "ch09_0067B",
@@ -752,7 +752,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ええと、　あのですね、$R　タクマ塾というところへ$R　ウデだめしに行ってみようかと・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Uh, well, ya see, we$Rfigured we'd go to this place$Rcalled Takuma Academy and$W$P\"test our skills...\"$W"
  },
  {
   "id": "ch09_006E2",
@@ -765,7 +765,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あぁ、　えと、　コマンダーの$R　養成所〔ようせいじょ〕なんスよ。$W$P$F00「まぁ、　おあそびみたいなもんだから、$R　しんぱいないッスよ、　へへ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Uh, yeah, it's a trainin'$Rschool for Commanders, ma'am.$W$P$F00\"It's all just fun and games, so$Rthere's nothin' to worry about!$RHeheh.\"$W"
  },
  {
   "id": "ch09_0077F",
@@ -778,7 +778,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「ゲッ・・・、$W$R$F05　し、　知ってたんスか・・・」$W",
-  "en": ""
+  "en": "$F02Genta: \"Yikes...$W$R$F05Y-ya heard about that...?\"$W"
  },
  {
   "id": "ch09_007C0",
@@ -791,7 +791,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ママさん、　オレより$R　情報通かも・・・。$W$R　負けそう・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Your mom might be$Rbetter informed than me...$W$RI think I've met my match...\"$W"
  },
  {
   "id": "ch09_0080F",
@@ -804,7 +804,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「では、$R　ママさんのＯＫもとれましたので、$R　行ってまいります！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Well, now that we've got$RMom's okay, we're headin' out!\"$W"
  },
  {
   "id": "ch09_00869",
@@ -817,7 +817,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「いいうんどうに$R　なるだろうが。$R　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F05Genta: \"It'll be good exercise for$Rya! Heh-heh-heh!\"$W"
  },
  {
   "id": "ch09_008A8",
@@ -830,7 +830,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あれは精神力を使ってるだけで、$R　自分の体はうごかしてねえっての」$W",
-  "en": ""
+  "en": "$F05Genta: \"That only takes$Rbrainpower! Your own body ain't$Rmovin' one bit!\"$W"
  },
  {
   "id": "ch09_008F9",
@@ -843,7 +843,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よ〜し、　それじゃ$R　出発進行〔しゅっぱつしんこう〕〜！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Alriiight! All aboard, full$Rspeed ahead!\"$W"
  },
  {
   "id": "ch09_0094B",
@@ -856,7 +856,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さあ、　この先だ。$W$R　行くぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Okay, it's just up ahead.$W$RLet's go!\"$W"
  },
  {
   "id": "ch09_00991",
@@ -869,7 +869,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「な、　何だ、　オマエたち？」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-hey, who're you$Rguys?\"$W"
  },
  {
   "id": "ch09_009BC",
@@ -882,7 +882,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「オレたちゃな、$R　そのタクマ塾に用があって来たんだよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"We came 'cause we've$Rgot business with Takuma$RAcademy!\"$W"
  },
  {
   "id": "ch09_00A01",
@@ -895,7 +895,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へっ？$R$F05　・・・そんなもん、　ねえよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Huh?$R$F05...Nah, we ain't got one of those.\"$W"
  },
  {
   "id": "ch09_00A3A",
@@ -908,7 +908,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ちょ、　ちょ、$R　ちょっとまてよ、　おい！」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-hey! Hey, wait a sec,$Rwill ya!?\"$W"
  },
  {
   "id": "ch09_00A75",
@@ -921,7 +921,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「アイツら〜、$R　もんぜんばらいとは、$R　いいこんじょうしてやがる！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Why, those...! Turnin' us$Raway at the gate! They've got$Rsome nerve!\"$W"
  },
  {
   "id": "ch09_00AC8",
@@ -934,7 +934,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「このままひき下がる$R　ゲンタさまじゃねえぞ！　行くぜ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"The great Genta don't$Rgive up that easy! C'mon!\"$W"
  },
  {
   "id": "ch09_00B0F",
@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へっへっへ、$R　どーだい、　こんなもんよ？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heh-heh-heh! How d'ya$Rlike that?\"$W"
  },
  {
   "id": "ch09_00B4A",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「いや知らん。　　$W$R　カンだよ、　“カン”」$W",
-  "en": ""
+  "en": "$F00Genta: \"Nope, never knew about$Rit.$W$RI just followed my gut. My gut!\"$W"
  },
  {
   "id": "ch09_00B85",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「それほどの山おくじゃねえって。$W$R　さあ、　先をいそぐぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"We ain't that deep in the$Rmountains.$W$RC'mon, let's keep movin'!\"$W"
  },
  {
   "id": "ch09_00BD0",
@@ -986,7 +986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ん？$W　何だ？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Huh?$W What's that?\"$W"
  },
  {
   "id": "ch09_00BF6",
@@ -999,7 +999,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オマエは・・・？$W$R　タクマ塾の人間か？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Who're you...?$W$RYou from Takuma Academy?\"$W"
  },
  {
   "id": "ch09_00C2F",
@@ -1012,7 +1012,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へん、　きいておどろけ！$W$P「オレたちはな、$R　ウワサのタクマ塾にちょうせんじょうを$R　たたきつけに来たのさ。$W$P「ま、　“どうじょうやぶり”$R　ってところかな、　へへ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hah! Get a load of this!$W$P\"We came to slap a challenge$Rdown in front of the famous$RTakuma Academy!$W$P\"We're here to take on the whole$Rschool, ya might say. Heheh!\"$W"
  },
  {
   "id": "ch09_00CE8",
@@ -1025,7 +1025,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「な・・・何だとぉ！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wh-what'd you say!?\"$W"
  },
  {
   "id": "ch09_00D0D",
@@ -1038,7 +1038,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「こ、　このナマイキ女・・・！$R　いわせておきゃあ・・・」$W",
-  "en": ""
+  "en": "$F01Genta: \"Why, you stuck-up$Rlittle...! I let ya talk, and this is$Rwhat I get!?\"$W"
  },
  {
   "id": "ch09_00D54",
@@ -1051,7 +1051,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「くっ、$R　このゲンタさまをなめるな！」$W",
-  "en": ""
+  "en": "$F01Genta: \"Grr! Don't you look down$Ron the great Genta!\"$W"
  },
  {
   "id": "ch09_00D89",
@@ -1064,7 +1064,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「コ、　コイツ・・・！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Th-this girl's...!?\"$W"
  },
  {
   "id": "ch09_00DB0",
@@ -1077,7 +1077,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「チ、　チクショー・・・！」$W",
-  "en": ""
+  "en": "$F02Genta: \"D-dang it...!\"$W"
  },
  {
   "id": "ch09_00DD9",
@@ -1090,7 +1090,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「・・・って、$R　おめおめとかえれるかい！$W$R$F05　$A00、　オマエのでばんだ！」$W",
-  "en": ""
+  "en": "$F01Genta: \"...Like heck I'm gonna$Rslink off home!$W$R$F05$A00, you're up!\"$W"
  },
  {
   "id": "ch09_00E36",
@@ -1103,7 +1103,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイ、　何かいったか？$W$R$F00　さあ、　$A00、　たのんだぞ！$R　ギューギューいわせてやれ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"You say somethin',$RTaihei?$W$P$F00\"Alright, $A00, it's all on$Ryou! Make her cry uncle!\"$W"
  },
  {
   "id": "ch09_00EA5",
@@ -1116,7 +1116,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　気をぬくな！$R　コイツ、　たしかに強え！$W$P「レイⅡでもジャベリンでも、$R　オマエのとくいなロボで$R　戦うんだぞ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Stay sharp, $A00!$RThis girl's the real deal!$W$P\"Ray Mk II or Javelin, whichever$Ryou're best with! Use that one!\"$W"
  },
  {
   "id": "ch09_00F30",
@@ -1129,7 +1129,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へへ、　レアものだろ？$W$R　プレゼントのちゅうせんで$R　手に入れたんだぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heheh, rare, ain't it?$W$RHe won it in a sweepstakes!\"$W"
  },
  {
   "id": "ch09_00FA0",
@@ -1142,7 +1142,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ギューギューいわせてやれ！$R　ギューギューだ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Make her cry uncle!$RC'mon, make her cry uncle!\"$W"
  },
  {
   "id": "ch09_00FDF",
@@ -1155,7 +1155,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00よーーー！$W$R　ここでかえっちゃ$R　カッコ悪すぎるぜぇぇぇっ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"$A00! C'mooon!$W$RIf we go home now, we're gonna$Rlook like total chumps!\"$W"
  },
  {
   "id": "ch09_01032",
@@ -1168,7 +1168,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「どうだ、　見たかい、$R　$A00の力を！」$W",
-  "en": ""
+  "en": "$F00Genta: \"How about that! Now ya$Rknow what $A00 can do!\"$W"
  },
  {
   "id": "ch09_01067",
@@ -1181,7 +1181,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ま、　負けたくせに、$R　えらそうなこといってんじゃねえよ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Y-you lost, so quit actin'$Rso high and mighty!\"$W"
  },
  {
   "id": "ch09_010B2",
@@ -1194,7 +1194,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「負けおしみいってんじゃねえよ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Aw, don't be such a$Rsore loser!\"$W"
  },
  {
   "id": "ch09_010E1",
@@ -1207,7 +1207,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「お、　おい、$R　オマエ、　いったい何者だよ！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-hey, who the heck are$Rya, anyway!?\"$W"
  },
  {
   "id": "ch09_01120",
@@ -1220,7 +1220,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・何なんだ、　アイツは？」$W",
-  "en": ""
+  "en": "$F05Genta: \"...What's$Rthe deal with her?\"$W"
  },
  {
   "id": "ch09_0114D",
@@ -1233,7 +1233,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ちっ、　たしかにヤバそうだな。$W$R　しかたねえ、　行くぞ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Tch, yeah, this looks$Rbad.$W$RNo choice. Let's scram!\"$W"
  },
  {
   "id": "ch09_01198",
@@ -1246,7 +1246,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「むぅ〜、　あのユリエとかいう女に$R　ちょうしをくずされたぜ。$W$R　また出なおしてくるか」$W",
-  "en": ""
+  "en": "$F05Genta: \"Grr, that Yurie girl totally$Rthrew me off my game.$W$P\"Guess we'll have to try again$Rsome other time.\"$W"
  },
  {
   "id": "ch09_011FF",
@@ -1259,7 +1259,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「う〜ん、　たしかになぁ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hmm, yeah, ya got a$Rpoint...\"$W"
  },
  {
   "id": "ch09_0122C",
@@ -1272,7 +1272,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「タイヘイ、　ナイス・アイデアだ！$W$R　それだよ、　それ、$R　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Taihei, that's a great$Ridea!$W$RThat's it! That's the ticket!$W$P\"Heh-heh-heh!\"$W"
  },
  {
   "id": "ch09_01283",
@@ -1285,7 +1285,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「この目玉やきの$R　はんじゅくぐあいが$R　ぜつみょうですよね、　モガモガ・・・」$W",
-  "en": ""
+  "en": "$F00Taihei: \"These fried eggs are$Rrunny in just the right way!$RMunch, munch...\"$W"
  },
  {
   "id": "ch09_012E2",
@@ -1298,7 +1298,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「・・・そんなくわしい話まで・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"...You even know all the$Rdetails...\"$W"
  },
  {
   "id": "ch09_01315",
@@ -1311,7 +1311,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ママさん、$R　$A00のこと、$R　しんぱいじゃないんですか・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Um, aren't you worried$Rabout $A00, Mom...?\"$W"
  },
  {
   "id": "ch09_01366",
@@ -1324,7 +1324,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「山の中か〜。　きびしいなぁ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Up in the mountains,$Rhuh? This is going to be rough...\"$W"
  },
  {
   "id": "ch09_01393",
@@ -1337,7 +1337,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「うんどうなら、$R　いつもホロセウムの中で$R　うごき回ってるよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I already get plenty of$Rexercise running around in the$RHolosseum.\"$W"
  },
  {
   "id": "ch09_013E2",
@@ -1350,7 +1350,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「わかってます。$R　いってみただけ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I know. I was just$Rsaying.\"$W"
  },
  {
   "id": "ch09_01415",
@@ -1363,7 +1363,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゴクリ・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Gulp...\"$W"
  },
  {
   "id": "ch09_01434",
@@ -1376,7 +1376,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「むやみに知らない人を$R　とおしたりしないんだね」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I guess they don't just$Rlet any stranger walk in.\"$W"
  },
  {
   "id": "ch09_01475",
@@ -1389,7 +1389,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh...?\"$W"
  },
  {
   "id": "ch09_01494",
@@ -1402,7 +1402,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「へぇ〜、　ゲンちゃん、$R　こんなウラ道、　知ってたんだ？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Wow, Gen, you knew$Rabout this back way in?\"$W"
  },
  {
   "id": "ch09_014DF",
@@ -1415,7 +1415,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ひぃ〜、　またムチャなぁ〜。$R　みんなしてそうなんしたら$R　どうするつもりだったのぉ！」$V60　$W",
-  "en": ""
+  "en": "$F05Taihei: \"Eeek, you're crazy! What$Rif we'd all gotten lost in the$Rmountains!?\"$V60 $W"
  },
  {
   "id": "ch09_0154E",
@@ -1428,7 +1428,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「クスン・・・もうやだ・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Sniff... I can't take any$Rmore...\"$W"
  },
  {
   "id": "ch09_0157B",
@@ -1441,7 +1441,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「この女の子・・・、　速い！」$W",
-  "en": ""
+  "en": "$F05Taihei: \"This girl... She's fast!\"$W"
  },
  {
   "id": "ch09_015A8",
@@ -1454,7 +1454,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「はじめっから$R　そうすればいいのに・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Why didn't you just do$Rthat in the first place...?\"$W"
  },
  {
   "id": "ch09_015E3",
@@ -1467,7 +1467,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「この町に$R　こんなうまい女の子がいたなんて・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I had no idea there was$Ra girl this good in our town...\"$W"
  },
  {
   "id": "ch09_01626",
@@ -1480,7 +1480,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やった！$R　$A00、　すごい！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"You did it!$R$A00, that was amazing!\"$W"
  },
  {
   "id": "ch09_01655",
@@ -1493,7 +1493,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲ、　ゲンちゃん、$R　とりあえずボクらもにげようよぉ！$R　きっとおこられるよ〜！」$W",
-  "en": ""
+  "en": "$F05Taihei: \"G-Gen, let's just run for$Rit too! We're going to get in$Rtrouble!\"$W"
  },
  {
   "id": "ch09_016B8",
@@ -1506,7 +1506,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「でもゲンちゃん・・・、$R　紹介なしに行っても$R　ムリっぽいふんいきだったよね」$W",
-  "en": ""
+  "en": "$F05Taihei: \"But Gen... It didn't look$Rlike they'd let us in without an$Rintroduction.\"$W"
  },
  {
   "id": "ch09_01717",
@@ -1519,7 +1519,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「そうだ！$W$R　ロボ博士にそうだんしてみようか？$W$P「博士なら、　かおもひろそうだし$R　うまくすれば紹介じょうを$R　書いてくれたりして・・・？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I know!$W$RWhy don't we ask the Robo$RDoctor for advice?$W$P\"The Professor must know lots$Rof people.$W$P\"If we're lucky, maybe he'll write$Rus a letter of introduction...?\"$W"
  },
  {
   "id": "ch09_017B6",
@@ -1532,7 +1532,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「えへへ、$R　じゃ、　ステーションにゴーだね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Hehe! Okay, off to the$RStation we go!\"$W"
  },
  {
   "id": "ch09_017F5",
@@ -1545,7 +1545,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「この人たち、$R　どんどんあつかましくなってましゅね・・・」$W",
-  "en": ""
+  "en": "$F00Futaba: \"These two get cheekier$Revery single day...\"$W"
  },
  {
   "id": "ch09_0183E",
@@ -1558,7 +1558,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「おおっ！$W$R　ママ、　カッコイイでしゅ！$W$P「世にいう、　『ヒヒがわが子を$R　ベンジンの谷につきおとす』$W$R　・・・ってヤツでしゅね！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Ooooh!$W$RMom, you're so cool!$W$P\"It's just like they say! 'The$Rlioness tosses her cubs into the$RValley of Gravy!'$W$P\"...Right?\"$W"
  },
  {
   "id": "ch09_018D5",
@@ -1571,7 +1571,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「どんどん食べてってね。$R　このパンもおいしいお店で$R　買ってきてるのよ」$W",
-  "en": ""
+  "en": "$F00Mom: \"Eat as much as you like! I$Rgot this bread at a really good$Rbakery, too.\"$W"
  },
  {
   "id": "ch09_0192A",
@@ -1584,7 +1584,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「今日はみんなでどこに行くの？」$W",
-  "en": ""
+  "en": "$F00Mom: \"So, where are you all off$Rto today?\"$W"
  },
  {
   "id": "ch09_01955",
@@ -1597,7 +1597,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ママ「タクマ塾？」$W",
-  "en": ""
+  "en": "$F05Mom: \"Takuma Academy?\"$W"
  },
  {
   "id": "ch09_0196E",
@@ -1610,7 +1610,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ママ「コマンダーのケンゴさんって人が$R　なくなられたところね？」$W",
-  "en": ""
+  "en": "$F05Mom: \"That's the place where$Rthe Commander named Kengo$Rpassed away, isn't it?\"$W"
  },
  {
   "id": "ch09_019B5",
@@ -1623,7 +1623,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ママ「ケンゴさんのパパさんから$R　お話をきいたの。$W$P「弟のツルギ君がタクマ塾に$R　行ってるんでしょ。$W$R$F00　ようすを見てきてあげなさいよ」$W",
-  "en": ""
+  "en": "$F05Mom: \"Kengo's dad told me all$Rabout it.$W$P\"His little brother Tsurugi goes$Rto Takuma Academy now,$Rdoesn't he?$W$P$F00\"You should go and see how$Rhe's doing.\"$W"
  },
  {
   "id": "ch09_01A4A",
@@ -1636,7 +1636,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「ほら、　ひっこしのごあいさつで、$R　手づくりのおかしとかもって$R　ご近所を回るのよ。$W$P「それで、　あちらのパパさんとも、$R　いろいろお話しするようになってね、$R　ウフフ」$W",
-  "en": ""
+  "en": "$F00Mom: \"You know how it is. When$Ryou move in, you go and say$Rhello to the neighbors.$W$P\"I took them homemade sweets$Rand everything.$W$P\"That's how I got to chatting$Rwith their dad about all sorts of$Rthings. Hehe.\"$W"
  },
  {
   "id": "ch09_01B03",
@@ -1649,7 +1649,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「こまってるお友だちがいるんでしょ？$W$R　それをほうっておくような子は$R　うちの子じゃないわ」$W",
-  "en": ""
+  "en": "$F00Mom: \"You have a friend$Rwho's going through a$Rhard time, don't you?$W$P\"No child of mine would just$Rleave him to it.\"$W"
  },
  {
   "id": "ch09_01B6C",
@@ -1662,7 +1662,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「がんばってらっしゃいね〜」$W",
-  "en": ""
+  "en": "$F00Mom: \"Give it your all, dear!\"$W"
  },
  {
   "id": "ch09_01BAA",
@@ -1675,7 +1675,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「ふう・・・。$W$R　これいじょうのふか入りはきけんね。$W$R　今回はこれくらいにしておきましょう」$W",
-  "en": ""
+  "en": "$F00Girl: \"Phew...$W$RGoing any deeper would be$Rdangerous.$W$P\"I'd better call it a day here.\"$W"
  },
  {
   "id": "ch09_01C15",
@@ -1688,7 +1688,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「・・・はっ！？$W$P$F00「・・・なんだぁ、$R　アナタたち、　ここの人間じゃなさそうね。$W$R　ビックリさせないでよぉ」$W",
-  "en": ""
+  "en": "$F05Girl: \"...Ah!?$W$P$F00\"...Oh, phew. You guys don't look$Rlike you're from this place.$W$RDon't scare me like that!\"$W"
  },
  {
   "id": "ch09_01C94",
@@ -1701,7 +1701,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「さあ、　何者でしょう、　エヘヘ。$W$P$F05「それよりアナタたちこそ、$R　こんなところで何してるのよ？」$W",
-  "en": ""
+  "en": "$F00Girl: \"Who am I? I wonder!$RTeehee!$W$P$F05\"More to the point, what are you$Rguys doing out here?\"$W"
  },
  {
   "id": "ch09_01D05",
@@ -1714,7 +1714,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「・・・$Wプッ、　アハハッ。$W$R　多いのよねぇ、$R　そういう身のほど知らずな子が。$W$P$F05「やめときなさい。　いたい目みるわよ。$W$R　ここがどういうところだか$R　わかってるの？」$W",
-  "en": ""
+  "en": "$F00Girl: \"...$WPfft! Ahaha!$W$RThere sure are a lot of kids who$Rdon't know their own limits!$W$P$F05\"Give it up. You'll only get hurt.$W$RDo you even know what kind of$Rplace this is?\"$W"
  },
  {
   "id": "ch09_01DC2",
@@ -1727,7 +1727,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「ワタシにはわかるわ。$W$R　アナタたち、$R　ぜんぜん強そうに見えないよ。$W$P$F00「悪いこといわないから、$R　町のこうえんあたりで$R　バトルしてなさいって」$W",
-  "en": ""
+  "en": "$F05Girl: \"I can tell just by looking.$W$RYou guys don't$Rseem strong at all.$W$P$F00\"Trust me, you're better off$Rsticking to battles in the town$Rpark.\"$W"
  },
  {
   "id": "ch09_01E67",
@@ -1740,7 +1740,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「ウフフ、　ワタシと戦うつもり？$W$R　りょーかい、　オッケーよ！$W$P$F01「身のほど知らずがつみだってこと、$R　おしえてあげるっ！」$W",
-  "en": ""
+  "en": "$F00Girl: \"Hehe, you want to battle$Rme?$W$RRoger! You're on!$W$P$F01\"I'll teach you that not knowing$Ryour limits is a crime!\"$W"
  },
  {
   "id": "ch09_01EFF",
@@ -1753,7 +1753,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「エヘヘ、　こっち、　こっち！」$W",
-  "en": ""
+  "en": "$F00Girl: \"Teehee! Over here, over$Rhere!\"$W"
  },
  {
   "id": "ch09_01F2A",
@@ -1766,7 +1766,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「少しは自分の実力がわかった？$W$R　じゃ、$S09　$S99ハイ、$S09　$S99回れー右っ！$W$R　バイバーイ！」$W",
-  "en": ""
+  "en": "$F00Girl: \"Now do you see where you$Rstand?$W$ROkay, then!$S09 $S99Aaand$S09 $S99about-face!$W$P\"Bye-bye!\"$W"
  },
  {
   "id": "ch09_01F99",
@@ -1779,7 +1779,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「こんどはキミがあいて？$W$R　だれが出てきても$R　いっしょだと思うけどぉ？」$W",
-  "en": ""
+  "en": "$F00Girl: \"Oh, you're up next?$W$RI don't think it'll make any$Rdifference who I fight, you know.\"$W"
  },
  {
   "id": "ch09_01FF0",
@@ -1792,7 +1792,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「・・・　“レイⅡ”　？」$W",
-  "en": ""
+  "en": "$F05Girl: \"...Is that a Ray Mk II?\"$W"
  },
  {
   "id": "ch09_0201E",
@@ -1805,7 +1805,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「ふうん、　実力もないくせに、$R　えいこうある$R　レイ・シリーズをもってるわけ？$W$P$F01「ナッマイキー！$R　そういう子はおしおきね！$W$R　さあ、　行くわよ！？」$W$D",
-  "en": ""
+  "en": "$F05Girl: \"Hmm. So you've got no$Rskill, but you own one of the$Rglorious Ray series?$W$P$F01\"What nerve! Somebody needs$Rto be taught a lesson!$W$ROkay, ready or not!?\"$W$D"
  },
  {
   "id": "ch09_020D7",
@@ -1818,7 +1818,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「あら、　にげるの？$W$R　気がかわったら、$R　ホロセウムの前に立ちなさいね」$W",
-  "en": ""
+  "en": "$F00Girl: \"Oh my, running away?$W$RIf you change your mind, come$Rstand in front of the Holosseum.\"$W"
  },
  {
   "id": "ch09_02135",
@@ -1831,7 +1831,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「気がかわったら$R　ホロセウムの前に立ちなさいね」$W",
-  "en": ""
+  "en": "$F00Girl: \"If you change your mind,$Rcome stand in front of the$RHolosseum.\"$W"
  },
  {
   "id": "ch09_02172",
@@ -1844,7 +1844,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「戦う気になった？$R　あいてだけはしてあげるよ？」$W$D",
-  "en": ""
+  "en": "$F00Girl: \"Feel like battling$Rnow? I guess I can play$Rwith you for a bit.\"$W$D"
  },
  {
   "id": "ch09_021B1",
@@ -1857,7 +1857,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「・・・プラネッタよ、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Girl: \"...Planetta, lend me your$Rpower!\"$W"
  },
  {
   "id": "ch09_0220D",
@@ -1870,7 +1870,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「バーンッ！$V40　$W$R　・・・ナ〜ンちゃって、　ウフフ」$W",
-  "en": ""
+  "en": "$F00Girl: \"Bang!$V40 $W$R...Just kidding! Hehe.\"$W"
  },
  {
   "id": "ch09_02250",
@@ -1883,7 +1883,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「へぇ、　思ったよりやるじゃない？$W$R　まだ初心者って感じだけど、$R　悪くないね」$W",
-  "en": ""
+  "en": "$F00Girl: \"Well, well, you're better$Rthan I thought.$W$P\"You still fight like a beginner, but$Ryou're not bad.\"$W"
  },
  {
   "id": "ch09_022AD",
@@ -1896,7 +1896,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「なーに、　いってんの。$W$R　ワタシはまだ力を半分も出してないわ」$W",
-  "en": ""
+  "en": "$F00Girl: \"What are you talking$Rabout?$W$P\"I wasn't even using half my$Rstrength.\"$W"
  },
  {
   "id": "ch09_022FA",
@@ -1909,7 +1909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「フフ、　ホントにそう思うの？$W$R　戦った$A00君とやらは、$R　ちゃんとわかっていたと思うけどね。$W$P$F05「あっ・・・」$W",
-  "en": ""
+  "en": "$F00Girl: \"Hehe, you really think so?$W$RI'll bet your friend $A00$Rhere could tell.$W$P$F05\"Oh...\"$W"
  },
  {
   "id": "ch09_0237B",
@@ -1922,7 +1922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「まずいわね、$R　いったんにげないと・・・。$W$P「悪いことはいわないわ。$R　アナタたちも今日のところは$R　かえった方がいいよ。$W$P$F00「・・・$A00っていったよね？$W$R　すじはいいけど、$R　まだ、　けいけんがたりないね。$W$P「もう少しウデをみがいてらっしゃい！$W$R　じゃあね！」$W",
-  "en": ""
+  "en": "$F05Girl: \"Uh-oh. I'd better get out of$Rhere for now...$W$P\"Take my advice. You guys$Rshould go home for today, too.$W$P$F00\"...It's $A00, right?$W$RYou've got talent, but not enough$Rexperience yet.$W$P\"Go and polish your skills a little$Rmore!$W$RSee you!\"$W"
  },
  {
   "id": "ch09_0249A",
@@ -1935,7 +1935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「自己紹介がまだだったわね。$W$R　ワタシの名前はユリエ。$W$R　また近いうちに会えるかもね！」$W",
-  "en": ""
+  "en": "$F00Girl: \"Oh, I never introduced$Rmyself.$W$RMy name is Yurie.$W$P\"Maybe we'll meet again soon!\"$W"
  },
  {
   "id": "ch09_0250E",
@@ -1948,7 +1948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここから先はタクマ塾のしきちだ。$R　とおすわけにはいかない」$W",
-  "en": ""
+  "en": "Boy: \"Everything past here$Rbelongs to Takuma Academy. We$Rcan't let you through.\"$W"
  },
  {
   "id": "ch09_02553",
@@ -1961,7 +1961,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「話にならんな。　かえれ！」$W",
-  "en": ""
+  "en": "Boy: \"Then we've got nothing to$Rtalk about. Go home!\"$W"
  },
  {
   "id": "ch09_02576",
@@ -1974,7 +1974,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こらー、　そこ！$W$R　門の前で何をやってる！？」$W",
-  "en": ""
+  "en": "Boy: \"Hey! You over there!$W$RWhat are you doing in front of$Rour gate!?\"$W"
  },
  {
   "id": "ch09_025BC",
@@ -1987,7 +1987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「だれかの紹介じょうは$R　もってきてる？」$W",
-  "en": ""
+  "en": "Girl: \"Did you bring a letter of$Rintroduction from somebody?\"$W"
  },
  {
   "id": "ch09_02652",
@@ -2000,7 +2000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch09_026CA",
@@ -2013,7 +2013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ０７］「なぞの少女」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v07] \"The Mystery Girl\"$RListen?$D"
  },
  {
   "id": "ch09_026F7",
@@ -2091,7 +2091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05少女「ふうん、　実力もないくせに、$R　えいこうある$R　レイ・シリーズをもってるわけ？$W$P$F01「ナッマイキー！$R　そういう子はおしおきね！$W$R　さあ、　行くわよ！？」$W",
-  "en": ""
+  "en": "$F05Girl: \"Hmm. So you've got no$Rskill, but you own one of the$Rglorious Ray series?$W$P$F01\"What nerve! Somebody needs$Rto be taught a lesson!$W$ROkay, ready or not!?\"$W"
  },
  {
   "id": "ch09_02899",
@@ -2104,7 +2104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「戦う気になった？$R　あいてだけはしてあげるよ？」$W",
-  "en": ""
+  "en": "$F00Girl: \"Feel like battling$Rnow? I guess I can play$Rwith you for a bit.\"$W"
  },
  {
   "id": "ch09_028D6",

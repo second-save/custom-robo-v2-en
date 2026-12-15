@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch70_00150",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch70_001C8",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch70_001EE",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch70_00441",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"This transporter$Rleads out of the cave.$W$P\"If you go outside, you'll have to$Rstart all the battles here over$Ragain.$W$P\"Do you really want to go$Routside?\"$W$D"
  },
  {
   "id": "ch70_005C3",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Mamoru: \"If you're ready, please$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch70_00600",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W$D",
-  "en": ""
+  "en": "$F00Mamoru: \"Impressive,$R$A00.$W$P\"Those were tough$Ropponents, and you still$Rmade it all the way here.$W$P\"I've been hearing about you$Reverywhere. They say you're a$Rsuperb Commander.$W$P\"...That reminds me. I'm sorry$Rabout that time at the Battle$RSquare.$W$P$F05\"When it comes to Yurie, I just$Rcan't help getting touchy.$W$P\"I can't shake the image of her$Rback when she was frail.$W$P$F00\"Even though she's so full of life$Rnow! Haha.$W$P$F05\"...But$W$Rnow that she's doing so well,$Rmaybe she doesn't need me.$W$P$F02\"That makes me a little sad$S09...$S99$RSniff.$W$RI wonder what Yurie thinks...$W$P$F05\"Oh, whoops...$W$P$F00\"You came all this way. Let's get$Rright to our battle.$W$P\"I'm more back in form than I$Rwas last time. This should be a$Rgood fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W$D"
  },
  {
   "id": "ch70_0093A",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01マモル「さあ、　行くぞ！」$W",
-  "en": ""
+  "en": "$F01Mamoru: \"All right, here I come!\"$W"
  },
  {
   "id": "ch70_00965",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05マモル「キミはゆうしゅうなコマンダーだよ。$W$R　ただ、　ちょっとだけつめがあまいな」$W",
-  "en": ""
+  "en": "$F05Mamoru: \"You're a superb$RCommander.$W$P\"It's just that you're a little weak$Rwhen it comes to the finish.\"$W"
  },
  {
   "id": "ch70_009CD",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02マモル「うむ、　キミの真の力を$R　体感〔たいかん〕させてもらった$R　気がするよ。$W$P$F00「年々、　コマンダーのレベルも$R　上がってるってことなのかな。$W$P$F05「ポリス隊へ入隊できたあとも$R　きびしい訓練をつづけなくちゃな、　ふふ」$W",
-  "en": ""
+  "en": "$F02Mamoru: \"Yes, I feel like I got to$Rexperience your true power$Rfirsthand.$W$P$F00\"I guess the level of$RCommanders really does rise$Rwith every year.$W$P$F05\"Even once I'm in the Robo$RPolice, I'll have to keep up my$Rtough training. Heh.\"$W"
  },
  {
   "id": "ch70_00AD1",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「ああ、　$A00君は$R　大したコマンダーだよ。$W$P「だいぶ、　カンがとりもどせた気がする。$W$R　みんな、　ありがとう」$W",
-  "en": ""
+  "en": "$F00Mamoru: \"Yes, $A00 is$Rquite a Commander.$W$P\"I feel like I've gotten a lot of my$Rold touch back.$W$RThank you, everyone.\"$W"
  },
  {
   "id": "ch70_00B52",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02マモル「ユリエ$S09・・・$S99$W$R$F00　だいじょうぶだ。$R　そんなにしんぱいするな。$W$P「たまには家にかえることも$R　ゆるされてるんだよ」$W",
-  "en": ""
+  "en": "$F02Mamoru: \"Yurie$S09...$S99$W$R$F00I'll be fine. Don't worry so much.$W$P\"They do let us come home once$Rin a while, you know.\"$W"
  },
  {
   "id": "ch70_00BE1",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「ああ、　やくそくするって。$W$R　ウソついたらニードルガン千本のむよ、$R　ははは」$W",
-  "en": ""
+  "en": "$F00Mamoru: \"Yes, yes, I promise.$W$RIf I'm lying, I'll swallow a$Rthousand Needle Guns! Haha.\"$W"
  },
  {
   "id": "ch70_00C4C",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　$A00。$W$R　いつでも元気じるしの$R　コマンダーむすめカリンよ。$W$P「きいてると思うけど、$R　おくでマモルさんが修行中なの。$W$P「マモルさんと戦いたければ$R　とちゅうの部屋にいるコマンダーを$R　ぜんいんたおすことね。$W$P$F05「このいみがわかる？$W$R　それだけの力をもった人としか$R　マモルさんは戦わないといってるのよ。$W$P「はんぱな実力のコマンダーがあいてじゃ$R　マモルさんの修行にならないからね。$W$P$F01「それじゃ、　はじめるね。$W$R　ルールは　“ノンリミット・バトル”　よ」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hey, $A00!$W$RIt's me, Karin, the Commander$Rgirl with energy to spare!$W$P\"You probably heard already,$Rbut Mamoru's in the back,$Rtraining.$W$P\"If you want to fight him, you've$Rgotta beat every Commander in$Rthe rooms on the way.$W$P$F05\"You know what that means?$W$RHe'll only fight someone who's$Rstrong enough to do that.$W$P\"Half-baked Commanders$Rwouldn't be any good for his$Rtraining.$W$P$F01\"Okay, let's get started!$W$P\"The rules are 'No-Limit Battle'!\"$W"
  },
  {
   "id": "ch70_00E44",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「アタシに勝たないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Karin: \"You can't go any farther$Runtil you beat me!\"$W"
  },
  {
   "id": "ch70_00E7D",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「じゅんびができたら$R　デッキの前に立って」$W",
-  "en": ""
+  "en": "$F00Karin: \"When you're ready, get in$Rfront of the deck!\"$W"
  },
  {
   "id": "ch70_00EB6",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「マモルさんはね、$R　グレート・ロボカップ３年れんぞく$R　チャンピオンだった人なの。$W$P「ポリス隊をめざすため、$R　競技バトルからは$R　いんたいしちゃったんだけどね。$W$P「ワタシ、　妹のユリエちゃんと親友で、$R　むかしからよく家へ$R　あそびに行ってたの。$W$P$F05「家にマモルさんがいると$R　いつもドキドキしてたな・・・。$W$P「いつの間にか、$R　ユリエちゃんに会いに行くんだか、$R　マモルさんに会いに行くんだか、$W$P「自分でもよくわからなくなったりして$R　・・・ハハ・・・。$W$P$F04「あ！$W$R　なな、　何で、　アナタにこんなこと$R　しゃべってるんだろ、　アタシ！？$W$P$F01「は、　はじめるよ、　バトルするよ！」$W$D",
-  "en": ""
+  "en": "$F00Karin: \"You know, Mamoru won$Rthe Great Robo Cup three years$Rin a row!$W$P\"He retired from competition so$Rhe could join the Robo Police,$Rthough.$W$P\"His sister Yurie's my best friend,$Rso I've always gone over to$Rtheir place to hang out.$W$P$F05\"And whenever Mamoru was$Rhome, my heart would just start$Rpounding...$W$P\"After a while, I couldn't tell if I$Rwas going there to see Yurie or$Rto see Mamoru.$W$P\"I got all mixed up about it...$RAhaha...$W$P$F04\"Ah!$W$RWh-wh-why am I$Rtelling YOU all this!?$W$P$F01\"L-let's get started already! Time$Rto battle!\"$W$D"
  },
  {
   "id": "ch70_01125",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「マモルさんのあいてに$R　ふさわしいコマンダーかどうか、$R　アタシが見きわめてあげる！」$W",
-  "en": ""
+  "en": "$F01Karin: \"I'll judge whether you're a$RCommander worthy of Mamoru!\"$W"
  },
  {
   "id": "ch70_0118A",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「ダメね。$R　アナタなんかマモルさんの足もとにも$R　およばないわ！」$W",
-  "en": ""
+  "en": "$F05Karin: \"Nope. Not even close.$RYou couldn't hold a candle to$RMamoru!\"$W"
  },
  {
   "id": "ch70_011DB",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「わかったわ。$W$R　やくそくどおり、　先へすすんでいいよ」$W",
-  "en": ""
+  "en": "$F00Karin: \"All right, all right.$W$RA promise is a promise. You can$Rgo on ahead.\"$W"
  },
  {
   "id": "ch70_01234",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「やくそくどおり、$R　先へすすんでいいよ」$W",
-  "en": ""
+  "en": "$F00Karin: \"A promise is a promise.$RYou can go on ahead.\"$W"
  },
  {
   "id": "ch70_0126B",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「マモルさん、$R　もうすぐポリス隊の二次しけんですよね。$W$R　がんばってくださいね！」$W",
-  "en": ""
+  "en": "$F00Karin: \"Mamoru, your second$RRobo Police exam's coming up$Rsoon, right?$W$P\"Good luck! I'm rooting for you!\"$W"
  },
  {
   "id": "ch70_012CE",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よかったじゃん、　ユリエちゃん！」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hey, good for you,$RYurie!\"$W"
  },
  {
   "id": "ch70_0130D",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃんに勝たないと$R　先へはすすめないでしゅ」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Nobody gets past Fufu$Rwithout beating her first!\"$W"
  },
  {
   "id": "ch70_0134E",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「じゅんびができたら$R　デッキの前に立つでしゅ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"When you're ready, get$Rin front of the deck!\"$W"
  },
  {
   "id": "ch70_0138B",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「マモルちゃんは$R　とってもカッコイイでしゅ。$W$P「フーちゃん一発で$R　大ファンになりましたでしゅ。$W$P$F01「フーちゃんに負けるような$R　お兄ちゃんなら、$R　ここはとおせませんでしゅ！$W$P「それでは行くでしゅ、　バトルでしゅ！」$W$D",
-  "en": ""
+  "en": "$F00Futaba: \"Mamoru is sooo cool!$W$P\"It only took one look, and Fufu$Rbecame his number one fan!$W$P$F01\"If you can't even beat Fufu, Big$RBro, then I can't let you through!$W$P\"Okay, here I come!$RIt's battle time!\"$W$D"
  },
  {
   "id": "ch70_0147E",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu, moving ouuut!\"$W"
  },
  {
   "id": "ch70_014B5",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「いだいなるマモルちゃんは$R　遠そうでしゅね、　お兄ちゃん！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Looks like the great$RMamoru is still way out of your$Rreach, Big Bro!\"$W"
  },
  {
   "id": "ch70_01500",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「お兄ちゃん、$R　マモルちゃんにも負けないくらい$R　強いかもしれないでしゅね」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Big Bro, you just might$Rbe as strong as Mamoru!\"$W"
  },
  {
   "id": "ch70_01562",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「オレに勝たないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Hayao: \"You're not going any$Rfarther until you beat me.\"$W"
  },
  {
   "id": "ch70_01599",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「じゅんびができたら$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"When you're ready,$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch70_015D2",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「ユリエから$R　マモルの修行に協力しろって$R　たのまれちまったよ。$W$P「マモルは強いぜ。$W$R　オマエなんかケチョンケチョンに$R　やられるだけさ。$W$P「行くだけムダだから$R　ここでオレがあきらめさせてやるよ。$W$R$F01　さあ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F00Hayao: \"Yurie asked me to help$Rout with Mamoru's training.$W$P\"Mamoru's strong.$W$RHe'll wipe the floor with the likes$Rof you.$W$P\"You'd only be wasting your$Rtime, so I'll make you give up$Rright here.$W$P$F01\"Now, are you ready?\"$W$D"
  },
  {
   "id": "ch70_016D1",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「行くぜ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Here I come!\"$W"
  },
  {
   "id": "ch70_016EA",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「もうマモル・ユリエ兄妹に$R　近づこうなんて思わないことだな」$W",
-  "en": ""
+  "en": "$F00Hayao: \"Don't even think about$Rgoing near Mamoru and Yurie$Ragain.\"$W"
  },
  {
   "id": "ch70_01735",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「ふん！$R　マモルと戦って自分の力のなさを$R　思い知るがいいさ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Hmph! Go fight Mamoru,$Rthen, and find out just how weak$Ryou are!\"$W"
  },
  {
   "id": "ch70_01792",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オレに勝たないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"You'll have to beat me if$Ryou want to go any farther.\"$W"
  },
  {
   "id": "ch70_017C9",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「じゅんびができたら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch70_01800",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オレはとうとう$R　いちどもマモルに$R　勝つことができなかった。$W$P「でも、　今思いかえすと$R　負けつづけたこともいい思い出さ、$R　ふふふ。$W$P「マモルは強いだけの男じゃない。$W$R　人間的にもしっかりしたいいヤツだ。$W$P$F05「・・妹のことになると$R　われをうしなうことがあるけどな、　はは。$W$P$F01「オレに勝てれば先へすすませてやる。$R　さあ、　はじめようか！」$W$D",
-  "en": ""
+  "en": "$F00Jiro: \"In the end, I never$Rmanaged to beat Mamoru. Not$Reven once.$W$P\"But looking back, even all that$Rlosing makes for a good$Rmemory. Heh heh heh.$W$P\"Mamoru's more than just$Rstrong.$W$RHe's a solid, decent guy, too.$W$P$F05\"...Though he does lose his head$Rwhen it comes to his sister.$RHaha.$W$P$F01\"Beat me, and I'll let you through.$RAll right, let's get to it!\"$W$D"
  },
  {
   "id": "ch70_01979",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジロウ「オマエの実力、$R　今いちどためさせてもらう！」$W",
-  "en": ""
+  "en": "$F01Jiro: \"Let me put those skills of$Ryours to the test one more time!\"$W"
  },
  {
   "id": "ch70_019B6",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「オレはかつて$R　マモルのライバルといわれた男。$R　その名のおもさを知るがいい！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"They used to call me$RMamoru's rival. Now you know$Rhow heavy that title is!\"$W"
  },
  {
   "id": "ch70_01A15",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「マモルに対して$R　つまらない戦いをするんじゃないぞ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Don't you go giving$RMamoru a boring fight, now.\"$W"
  },
  {
   "id": "ch70_01A5F",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「こんなところに$R　オレたちがいるなんておどろいたかな、$R　ふふふ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Surprised to find us in$Ra place like this? Heh heh heh.\"$W"
  },
  {
   "id": "ch70_01AB0",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「オレたちに勝たないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"You go no farther$Runless you beat us.\"$W"
  },
  {
   "id": "ch70_01AEB",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「じゅんびができたら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"When you're ready,$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch70_01B22",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ここではデュアル・ダイブで$R　勝負させてもらうぞ、　いいな？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"We'll settle this one$Rwith a Dual Dive. Any$Robjections?\"$W"
  },
  {
   "id": "ch70_01B6F",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふふふ、　手ごたえを感じるぜ！$R　ベイオネットはやはりすばらしい！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Heh heh heh. Now that$Rfelt right! Bayonet truly is$Rmagnificent!\"$W"
  },
  {
   "id": "ch70_01BC2",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「今回は負けをみとめよう$S09・・・$S99。$W$R　やくそくだ、　先へすすめ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"I'll admit defeat this$Rtime$S09...$S99$W$RA deal's a deal. Go on ahead.\"$W"
  },
  {
   "id": "ch70_01C17",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「今回は負けをみとめよう・・・。$W$R　やくそくだ、　先へすすめ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"I'll admit defeat this$Rtime...$W$RA deal's a deal. Go on ahead.\"$W"
  },
  {
   "id": "ch70_01C6B",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「オレたちはな、$R　伝説の男マモルさんに$R　けいこをつけてもらいにきてるのさ」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"We're here to train with$Rthe living legend himself,$RMamoru!\"$W"
  },
  {
   "id": "ch70_01CC6",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「オレたちに勝たないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"You ain't gettin' past till$Ryou beat the both of us!\"$W"
  },
  {
   "id": "ch70_01D01",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「じゅんびができたら$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Get yourself ready, then$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch70_01D3A",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「マモルさんのところに$R　特訓に来たかいが$R　あったというものだな！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Looks like comin'$Rhere to train with Mamoru$Rwas worth the trip!\"$W"
  },
  {
   "id": "ch70_01D8D",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「チキショウ！$R　あとひといきだったのに・・・！」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"Dammit! We were so$Rclose...!\"$W"
  },
  {
   "id": "ch70_01DCC",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「チキショウ！$R　あとひといきだったのに・・・！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Dammit! We were so$Rclose...!\"$W"
  },
  {
   "id": "ch70_01E19",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アタシに勝たないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"You're not going any$Rfarther until you beat me.\"$W"
  },
  {
   "id": "ch70_01E52",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"When you're ready, get$Rover to the deck.\"$W"
  },
  {
   "id": "ch70_01E8B",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「修行をつづけて$R　あちこちフラフラしてるうちに、$R　マモルさんと出会ってね。$W$P「しばらくけいこをつけてもらってたよ。$W$R　いい人だね、　マモルさん。$W$P「実力的にもウワサどおり・・・$W$R　タクマと互角〔ごかく〕ってところかも$R　しれないね。$W$P「ただ、　まだ完全には$R　ちょうしがもどってないようだけどね。$W$P「メイジェルを使った練習にも$R　つき合ってもらったよ。$W$P$F01「アンタともこのロボで戦ってみたいんだ。$W$R　勝負してくれるね？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"I was wandering all$Rover, training as I went, when I$Rran into Mamoru.$W$P\"He's been training me for a$Rwhile now.$W$RHe's a good man, that Mamoru.$W$P\"And he's every bit as skilled as$Rthey say...$W$P\"He might even be on par with$RTakuma.$W$P\"He's still not quite back in top$Rform, though.$W$P\"He even helped me practice$Rwith Majell.$W$P$F01\"I want to try this Robo out on$Ryou, too.$W$RYou'll fight me, won't you?\"$W$D"
  },
  {
   "id": "ch70_02054",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「メイジェル、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Majell, it's time to$Rfight!\"$W"
  },
  {
   "id": "ch70_02081",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「世間はひろいね。$W$R　あの男と出会って$R　何かをつかめた気がするよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"It's a big$Rworld out there.$W$P\"Meeting him, I feel like I've$Rfinally grasped something.\"$W"
  },
  {
   "id": "ch70_020D4",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「あいかわらずやるな。$W$R　だが、　いつまでもこのままで$R　すます気はないよ。$W$P「さあ、　先へすすみな。$W$R　うるさいおじょうちゃんがまってるよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Still as$Rgood as ever, I see.$W$P\"But don't think I'm$Rgoing to leave it at this.$W$P\"Well, go on ahead.$W$RThere's a noisy little lady waiting$Rfor you.\"$W"
  },
  {
   "id": "ch70_0217C",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「ワタシに勝たないと$R　お兄ちゃんのところへは行けないよ」$W",
-  "en": ""
+  "en": "$F01Yurie: \"You can't go see my$Rbrother until you beat me.\"$W"
  },
  {
   "id": "ch70_021C3",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「じゅんびがよければ$R　デッキの前に立ちなさい！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"If you're all ready, then$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch70_02202",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「やっぱりここまで$R　たどりついたわね。$R　さすがは$A00。$W$P$F05「マモルお兄ちゃんは$R　ワタシにとってだれよりもたいせつな人。$W$P「ワタシに何かあったら$R　どんなところにもかけつけてくれる$R　ステキな王子さま、　テヘ。$W$P「お兄ちゃんの修行のためなら$S09・・・$S99$W$R$F01　ワタシはイヤな$R　小じゅうとめにだってなるわ！$W$P「さあ、　行くわよ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"I knew you'd make it this$Rfar. That's $A00 for you.$W$P$F05\"My big brother Mamoru means$Rmore to me than anyone in the$Rworld.$W$P\"If anything ever happens to me,$Rhe'll come running, wherever I$Ram. He's my Prince Charming.$W$P\"Teehee!$W$P\"And for his training$S09...$S99$W$R$F01I'll even play the wicked little$Rsister-in-law!$W$P\"Now, here I come! Are you$Rready?\"$W$D"
  },
  {
   "id": "ch70_0237F",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「プラネッタとマモルお兄ちゃん、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Planetta! Mamoru! Lend$Rme your strength!\"$W"
  },
  {
   "id": "ch70_023C8",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「エヘヘ、　マモル＆ユリエは$R　世界最強のコマンダー兄妹よ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Teehee! We're Mamoru$Rand Yurie!$W$P\"The strongest$Rbrother-and-sister Commanders$Rin the world!\"$W"
  },
  {
   "id": "ch70_02413",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「もう〜、　$A00、$R　ぜったいユリエのこと$R　勝たせてくれないからキライ！$W$P$F01「お兄ちゃんに$R　コテンパンにされるといいわ！$R　フーンだ！」$W",
-  "en": ""
+  "en": "$F02Yurie: \"Ohhh, $A00, you$Rnever, ever let me win! I can't$Rstand you!$W$P$F01\"I hope my brother gives you a$Rgood thrashing! Hmph!\"$W"
  },
  {
   "id": "ch70_024B0",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「もう〜、　$A00、$R　ぜったいユリエのこと$R　勝たせてくれないからキライ！$W$P$F01「お兄ちゃんに$R　コテンパンにされるといいわ！$R　フーンだ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Ohhh, $A00, you$Rnever, ever let me win! I can't$Rstand you!$W$P$F01\"I hope my brother gives you a$Rgood thrashing! Hmph!\"$W"
  },
  {
   "id": "ch70_0254D",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「お兄ちゃん」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Big Brother!\"$W"
  },
  {
   "id": "ch70_02568",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「お兄ちゃん、　どうだった？$R　いい練習になった？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"How was it, Big$RBrother? Did you get$Rsome good practice in?\"$W"
  },
  {
   "id": "ch70_025A9",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ポリス隊に入隊しちゃうと$R　しばらく寮生活〔りょうせいかつ〕$R　なんだよね。$W$P$F02「お兄ちゃんに会えなくなると$R　さびしいな・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Once you join the Robo$RPolice, you'll be living in the$Rdorms for a while, won't you?$W$P$F02\"I'll be lonely if I can't see you,$RBig Brother...\"$W"
  },
  {
   "id": "ch70_0263E",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ホント？$W$R　ぜったいぜったいかえってくるね？$R　やくそくだよ？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Really?$W$RYou'll come back for sure? For$Rsuper-duper sure? Promise?\"$W"
  },
  {
   "id": "ch70_0268F",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「あぁ、$R　ちょっとだけ安心したよ、　テヘ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Ahh, now I feel a little bit$Rbetter. Teehee!\"$W"
  },
  {
   "id": "ch70_026C8",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「そうだ、　お兄ちゃん、$R　ワタシね$S09・・・$S99$W$R　プレゼントがあるの！$W$P「しけんのときのおまもりよ。$W$R　はい、　新しいマスコット人形！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Oh, that's right! Big$RBrother, I$S09...$S99$W$RI have a present for you!$W$P\"It's a good luck charm for your$Rexam.$W$P\"Here you go! A brand-new$Rmascot doll!\"$W"
  },
  {
   "id": "ch70_02767",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「マモルさんなら$R　じつぎしけんにうからないはずないよ。$W$P「なんたって元グレート・ロボカップ・$R　チャンピオンなんだから」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"There's no way$RMamoru could fail the practical$Rexam.$W$P\"After all, he's a former Great$RRobo Cup Champion!\"$W"
  },
  {
   "id": "ch70_02800",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W$D",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba: \"Let's go!\"$W$D"
  },
  {
   "id": "ch70_02823",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ$R「デュアル・ダイブ・ゴー！」$W",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba:$R\"Dual Dive, go!\"$W"
  },
  {
   "id": "ch70_0287C",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ２７］「マモルの修行どうくつ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u27] \"Mamoru's Training Cave\"$RWant to hear it?$D"
  },
  {
   "id": "ch70_028B3",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch70_02917",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch70_02984",
@@ -1067,7 +1067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch70_0299F",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch70_02A02",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"This is the transporter that$Rleads out of the cave.$W$P\"If you go outside, you'll have to$Rstart the battles here over from$Rthe beginning.$W$P\"Do you really want to leave?\"$W"
  },
  {
   "id": "ch70_02AF0",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W",
-  "en": ""
+  "en": "$F00Mamoru: \"Impressive,$R$A00. You beat all those$Rtough opponents to get here.$W$P\"I've been hearing about you$Reverywhere I go. They say$Ryou're quite the Commander.$W$P\"...Oh, that reminds me. I'm sorry$Rabout what happened at Battle$RSquare that time.$W$P$F05\"I can't help getting$Roverprotective when$Rit comes to Yurie.$W$P\"I still can't shake the$Rimage of her from back$Rwhen she was so frail.$W$P$F00\"And look how lively she is now!$RHahaha.$W$P$F05\"...But,$W$Rnow that she's so lively, maybe$Rshe doesn't need me anymore.$W$P$F02\"That makes me a little sad$S09...$S99$R*sniff*$W$RI wonder how Yurie feels...$W$P$F05\"Ah! Er...$W$R$F00You came all this way to see me.$RLet's get right to our battle.$W$P\"I'm in better form than$RI was last time. This$Rshould be a good fight.$W$P$F01\"All right, here I come! Are you$Rready?\"$W"
  },
  {
   "id": "ch70_02E58",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「マモルさんはね、$R　グレート・ロボカップ３年れんぞく$R　チャンピオンだった人なの。$W$P「ポリス隊をめざすため、$R　競技バトルからは$R　いんたいしちゃったんだけどね。$W$P「ワタシ、　妹のユリエちゃんと親友で、$R　むかしからよく家へ$R　あそびに行ってたの。$W$P$F05「家にマモルさんがいると$R　いつもドキドキしてたな・・・。$W$P「いつの間にか、$R　ユリエちゃんに会いに行くんだか、$R　マモルさんに会いに行くんだか、$W$P「自分でもよくわからなくなったりして$R　・・・ハハ・・・。$W$P$F04「あ！$W$R　なな、　何で、　アナタにこんなこと$R　しゃべってるんだろ、　アタシ！？$W$P$F01「は、　はじめるよ、　バトルするよ！」$W",
-  "en": ""
+  "en": "$F00Karin: \"You know, Mamoru won$Rthe Great Robo Cup three years$Rin a row!$W$P\"He retired from competition so$Rhe could join the Robo Police,$Rthough.$W$P\"His sister Yurie's my best friend,$Rso I've always gone over to$Rtheir place to hang out.$W$P$F05\"And whenever Mamoru was$Rhome, my heart would just start$Rpounding...$W$P\"After a while, I couldn't tell if I$Rwas going there to see Yurie or$Rto see Mamoru.$W$P\"I got all mixed up about it...$RAhaha...$W$P$F04\"Ah!$W$RWh-wh-why am I$Rtelling YOU all this!?$W$P$F01\"L-let's get started already! Time$Rto battle!\"$W"
  },
  {
   "id": "ch70_0310C",
@@ -1184,7 +1184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「マモルちゃんは$R　とってもカッコイイでしゅ。$W$P「フーちゃん一発で$R　大ファンになりましたでしゅ。$W$P$F01「フーちゃんに負けるような$R　お兄ちゃんなら、$R　ここはとおせませんでしゅ！$W$P「それでは行くでしゅ、　バトルでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Mamoru is sooo cool!$W$P\"It only took one look, and Fufu$Rbecame his number one fan!$W$P$F01\"If you can't even beat Fufu, Big$RBro, then I can't let you through!$W$P\"Okay, here I come!$RIt's battle time!\"$W"
  },
  {
   "id": "ch70_03244",
@@ -1210,7 +1210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「ユリエから$R　マモルの修行に協力しろって$R　たのまれちまったよ。$W$P「マモルは強いぜ。$W$R　オマエなんかケチョンケチョンに$R　やられるだけさ。$W$P「行くだけムダだから$R　ここでオレがあきらめさせてやるよ。$W$R$F01　さあ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F00Hayao: \"Yurie asked me to help$Rout with Mamoru's training.$W$P\"Mamoru's strong.$W$RHe'll wipe the floor with the likes$Rof you.$W$P\"You'd only be wasting your$Rtime, so I'll make you give up$Rright here.$W$P$F01\"Now, are you ready?\"$W"
  },
  {
   "id": "ch70_03388",
@@ -1236,7 +1236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オレはとうとう$R　いちどもマモルに$R　勝つことができなかった。$W$P「でも、　今思いかえすと$R　負けつづけたこともいい思い出さ、$R　ふふふ。$W$P「マモルは強いだけの男じゃない。$W$R　人間的にもしっかりしたいいヤツだ。$W$P$F05「・・妹のことになると$R　われをうしなうことがあるけどな、　はは。$W$P$F01「オレに勝てれば先へすすませてやる。$R　さあ、　はじめようか！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"In the end, I never$Rmanaged to beat Mamoru. Not$Reven once.$W$P\"But looking back, even all that$Rlosing makes for a good$Rmemory. Heh heh heh.$W$P\"Mamoru's more than just$Rstrong.$W$RHe's a solid, decent guy, too.$W$P$F05\"...Though he does lose his head$Rwhen it comes to his sister.$RHaha.$W$P$F01\"Beat me, and I'll let you through.$RAll right, let's get to it!\"$W"
  },
  {
   "id": "ch70_03546",
@@ -1288,7 +1288,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「修行をつづけて$R　あちこちフラフラしてるうちに、$R　マモルさんと出会ってね。$W$P「しばらくけいこをつけてもらってたよ。$W$R　いい人だね、　マモルさん。$W$P「実力的にもウワサどおり・・・$W$R　タクマと互角〔ごかく〕ってところかも$R　しれないね。$W$P「ただ、　まだ完全には$R　ちょうしがもどってないようだけどね。$W$P「メイジェルを使った練習にも$R　つき合ってもらったよ。$W$P$F01「アンタともこのロボで戦ってみたいんだ。$W$R　勝負してくれるね？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"I was wandering all$Rover, training as I went, when I$Rran into Mamoru.$W$P\"He's been training me for a$Rwhile now.$W$RHe's a good man, that Mamoru.$W$P\"And he's every bit as skilled as$Rthey say...$W$P\"He might even be on par with$RTakuma.$W$P\"He's still not quite back in top$Rform, though.$W$P\"He even helped me practice$Rwith Majell.$W$P$F01\"I want to try this Robo out on$Ryou, too.$W$RYou'll fight me, won't you?\"$W"
  },
  {
   "id": "ch70_037E4",
@@ -1314,7 +1314,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「やっぱりここまで$R　たどりついたわね。$R　さすがは$A00。$W$P$F05「マモルお兄ちゃんは$R　ワタシにとってだれよりもたいせつな人。$W$P「ワタシに何かあったら$R　どんなところにもかけつけてくれる$R　ステキな王子さま、　テヘ。$W$P「お兄ちゃんの修行のためなら$S09・・・$S99$W$R$F01　ワタシはイヤな$R　小じゅうとめにだってなるわ！$W$P「さあ、　行くわよ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I knew you'd make it this$Rfar. That's $A00 for you.$W$P$F05\"My big brother Mamoru means$Rmore to me than anyone in the$Rworld.$W$P\"If anything ever happens to me,$Rhe'll come running, wherever I$Ram. He's my Prince Charming.$W$P\"Teehee!$W$P\"And for his training$S09...$S99$W$R$F01I'll even play the wicked little$Rsister-in-law!$W$P\"Now, here I come! Are you$Rready?\"$W"
  },
  {
   "id": "ch70_039A6",
@@ -1353,6 +1353,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W",
-  "en": ""
+  "en": "$F01Tsurugi & Yaiba: \"Let's go!\"$W"
  }
 ]

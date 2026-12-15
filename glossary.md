@@ -23,16 +23,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ゲンタ | Genta | | Hero's brash best friend; boastful, loyal | |
 | ゲンちゃん | Gen | | Taihei's affectionate nickname for Genta | Gen-chan |
 | タイヘイ | Taihei | | Hero's cautious, polite friend | |
-| ママ | Mom | | Hero & Futaba's mother | Mama, Mother |
+| ママ | Mom | | Hero & Futaba's mother | Mama |
 | ユリエ | Yurie | | Mamoru's younger sister; playful, observant (hide relation to Mamoru until revealed) | |
 | プロフェッサー・クサマ / 博士 / ロボ博士 | Prof. Kusama / the Professor / Professor / Robo Doctor / Doc | | Lab Director & Robo scientist | Dr. Kusama, Hakase |
 | ジロウ | Jiro | | Wandering veteran Commander from *Custom Robo* (uses Metal Bear + Rayfall) | Jirou |
 | マモル | Mamoru | | Returning 3-time champion, now Robo Police officer & Yurie's brother | Mason |
 | タクマ | Takuma | | Founder/master of Takuma Academy; stern mentor | |
-| ナナセ | Nanase | | Takuma's daughter; proud, focused martial Commander | |
+| ナナセ | Nanase | | Senior Commander at Takuma Academy; revealed in `ch_30` as the daughter of Goliath's leader Rokudo | |
 | ケンゴ | Kengo | | Eldest brother of Tsurugi & Yaiba; thought vanished, alive underground | |
-| ツルギ | Tsurugi | | Middle brother; cool, infiltrates Goliath undercover (keep ambiguous early) | |
-| ヤイバ | Yaiba | | Youngest brother; hot-blooded, trash-talks | |
+| ツルギ | Tsurugi | | Yaiba's twin, Kengo's younger brother; cool, infiltrates Goliath undercover (keep ambiguous early) | |
+| ヤイバ | Yaiba | | Tsurugi's twin, Kengo's younger brother; hot-blooded, trash-talks | |
 | カリン | Karin | | Aerial Beauty commander (`Flare`) | Carin |
 | シンイチ | Shinichi | | Little Raider commander (`Robin`) | |
 | フカシ | Fukashi | | Boastful Fatty Vice commander (`Dodecane`); later trains Cleopatra | Hukasi, Hukashi |
@@ -40,7 +40,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | リヒト | Licht | | Cool, aloof rival (`Strike Vanisher`) | Riht, Liht |
 | ジェイク | Jake | | Flamboyant foreigner (`Jane`); playful broken-English flair (`...dees` -> energetic cadence/interjections, no racial caricature) | |
 | カトレア | Cattleya | | Wealthy Lambda Corp. heiress | Catherine, Katorea |
-| シーザー | Caesar | | Cattleya's loyal old butler | Shiza, Ceasar |
+| シーザー | Caesar | | Fukashi's pet monkey (cries plus parenthesized thoughts). Cattleya's butler is never named: `じい` | Shiza, Ceasar |
 | クレオパトラ | Cleopatra | | Fukashi's Robo-diving dolphin (`Kyui!` / parenthesized thought translation) | |
 | ロボキチ | Robokichi | | Eccentric old man (`Funny Old Man` enthusiast; `ワシ`/`じゃ`) | |
 | ハヤオ | Hayao | | Wandering martial rival in training | |
@@ -125,6 +125,27 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ヒロシ | Hiroshi | | Boy Commander | |
 | ヨシオ | Yoshio | | Boy Commander | |
 
+## Terms settled after the first translation wave
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 自律機動ロボ | autonomous / automated | | `automated` only in `ch17_02FF9`, a choice row too narrow for `autonomous` | |
+| 合体ロボ | Fusion Robo | | Bayonet | |
+| 試し撃ち | Test Range | | Menu name | Test Fire |
+| シナリオモード | Story Mode | | Matches the title-screen button | Scenario Mode |
+| 攻略アドバイス | Strategy Tips | | Menu name | |
+| 用語解説 | Glossary | | Menu name | |
+| コテング殺法 | Kotengu Killer Technique | | Running gag | Killer Combo |
+| 多段ジャンプ | air jump / air-jump / extra jump / jump over and over | | | multi-jump |
+| 攻撃系 / 対空系 / 移動系 / 回避系 | Assault / Anti-Air / Movement / Evasion | | Attack types | |
+| ノーマル・チェンジ | Normal Change | | 2-on-2 | |
+| ダウン中チェンジ | Down Change | | 2-on-2 | |
+| 五重の塔 | Five-Story Pagoda | | | |
+| 総統 | Supreme Commander | | Rokudo | |
+| ビクトリー・ウェイ | Victory Way | | | |
+| ヘッドクラッシャー・コンボ | Head Crusher Combo | | | |
+
+Takuma Academy's `幹部` are `officers`. Blast types: Normal, Geyser, Horizon, Burst, Destroy, Flipper, Pillar, Stun, Traction, Cyclone.
+
 ## General terms (advisory: use these unless the sentence needs another word)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -176,7 +197,7 @@ Sex of recurring characters (for pronouns). Women and girls: Futaba, Mom, Yurie,
 | セクシースタンナー | Sexy Stunner | | Annie, Pamela, Jane, Amy, Vanessa | |
 | リトルレイダー | Little Raider | | Parrot, Luke, Robin, Dicky, Drake | |
 | リトルスプリンター | Little Sprinter | | Permil, Lux, Belle, Pico, Bit | |
-| ファニーオールドマン | Funny Old Man | | Buryusai, Komuso, Dokuganjii, Togensai, Ginpatsuo | |
+| ファニーオールドマン | Funny Old Man | | Oolongsai, Komuso, Dokuganjii, Togensai, Ginpatsuo | |
 | ファッティバイス | Fatty Vice | | Halogen, Heptane, Dodecane, Propane, Butyl | |
 | トリックフライヤー | Trick Flyer | | Hawkman, Gorion, Dolphy, Wolfen, Tricera-O | |
 | バーニングビースト | Burning Beast | | Wild beast model class (`ov10` label) | |
@@ -266,7 +287,7 @@ Sex of recurring characters (for pronouns). Women and girls: Futaba, Mom, Yurie,
 | ベル | Belle |
 | ピコ | Pico |
 | ビット | Bit |
-| 武龍斎 | Buryusai |
+| 武龍斎 | Oolongsai |
 | 虚無僧 | Komuso |
 | 独眼爺 | Dokuganjii |
 | 頭源斎 | Togensai |

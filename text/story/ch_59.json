@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch59_00125",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch59_0019D",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch59_001C3",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch59_003BF",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハハハハッ！$R　ロボキチさんじょう！$W$P「・・・さて、　このコテージのルールは$R　“パーツとりあげバトル”　じゃ！$W$P「そして、　ここではホロセウムの$R　セレクションで$R　オリジナリティを出してみたぞい。$W$P「そのどれもが、　うごくもののある、$R　トリッキーな（ややこしい）$R　ホロセウムじゃ！$W$P「うごきのない$R　おとなしいホロセウムなんぞ$R　ヌルくていかんわ！$W$P「・・・今いちどの指南がひつようかの？」$W$D",
-  "en": ""
+  "en": "$F00Robokichi: \"Nwahahahahaha!$RRobokichi has arrived!$W$P\"...Now, the rule at this Cottage$Ris the Parts Forfeit Battle!$W$P\"I have also shown a touch of$Roriginality in my selection of$RHolosseums.$W$P\"Every last one has moving$Rparts! They are tricky (that is to$Rsay, confounding) Holosseums!$W$P\"Quiet Holosseums where$Rnothing moves are far too tepid$Rfor me!$W$P\"...Do you require my guidance$Ronce more?\"$W$D"
  },
  {
   "id": "ch59_00572",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「でぇーーーはぁ$S09・・・$S99、$R　レディゴーじゃ！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"Nooow theeen$S09...$S99$Rready, GO!\"$W"
  },
  {
   "id": "ch59_005DD",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ワシのじゅんばんはまだじゃ！$R　回転しながらまっとるぞい」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"It is not my turn yet! I$Rshall wait here, twirling all the$Rwhile!\"$W"
  },
  {
   "id": "ch59_0064A",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「じゅんびがよければ$R　デッキの前に立つのじゃ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"When you are ready,$Rdo step up to the deck!\"$W"
  },
  {
   "id": "ch59_0068B",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
-  "en": ""
+  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W$D"
  },
  {
   "id": "ch59_00727",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"Come, show me thy$RCommander's spirit!\"$W"
  },
  {
   "id": "ch59_00776",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「何と、　ひょうしぬけじゃのぅ！$W$R　もっと強い子どもと戦いたいものだのぅ、$R　ヌハハハハ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"My, what a letdown!$W$RHow I long to fight a stronger$Rchild! Nwahahaha!\"$W"
  },
  {
   "id": "ch59_007F0",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ふふふ、$R　オヌシやるではないか！$W$P「だが、　カスタムロボ道は、$R　マリアナ海こうよりふかきふかき道じゃ！$R　さらなるしょうじんをせい！$W$P「$S09・・・$S99そこで、　海こうといえば海。$W$R　海といえばマリンパークじゃ！$W$P「このコテージの先にマリンパークがある。$R　そこへ行くがよい。$W$P$F01「イルカのクレオパトラちゃんをはじめとする$R　コマンダーたちがまちうけておるぞい！$W$P$F00「サザエのつぼやきは$R　うっておらんがの。$W$P$F01「それでは、　オヌシの$R　武運長久〔ぶうんちょうきゅう〕を$R　いのる！$W$P$F00「・・・ヌハハ、$R　チトむずかしいことばじゃったかの？$W$R　ではさらばじゃ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Heh heh heh! You$Rare quite good, aren't you!$W$P\"But the Way of Custom Robo is$Rdeeper still than the Mariana$RTrench! Train ever harder!$W$P\"$S09...$S99Now, speaking of trenches$Rbrings us to the sea.$W$P\"And speaking of the sea brings$Rus to Marine Park!$W$P\"Marine Park lies just beyond$Rthis Cottage. Off you go!$W$P$F01\"Cleopatra the dolphin and$Rmany other Commanders$Rawait you there!$W$P$F00\"Though I'm afraid they don't sell$Rgrilled turban shells.$W$P$F01\"And so, may the fortunes of$Rwar smile upon you evermore!$W$P$F00\"...Nwahaha! Was that a tad too$Rhighbrow for you?$W$RWell then, I bid you adieu!\"$W"
  },
  {
   "id": "ch59_00A58",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「そんなところで$R　おしゃべりしてるヒマがあったら$R　バトルをするぞい！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"If you have time to$Rstand there chatting, you have$Rtime to battle!\"$W"
  },
  {
   "id": "ch59_00AC1",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「じゅんびができたら$R　デッキの前に立ちたまえ」$W",
-  "en": ""
+  "en": "$F00Licht: \"Once you're ready, kindly$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch59_00AFE",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「いやあ、$R　キミはほんとうに強いねえ。$R　あちこちでウワサだよ。$W$P「でも、　そのゆうめいぶりが$R　ぼけつをほることになるのさ！$W$P「キミのバトルデータは$R　十分すぎるくらい$R　あつめさせてもらったよ。$W$P「もうキミに勝ち目はないよ。$R　今からそれをたしかめようじゃないか。$W$R$F01　さあ、　じゅんびはいいかな？」$W$D",
-  "en": ""
+  "en": "$F00Licht: \"My, you really are strong.$RPeople are talking about you$Reverywhere.$W$P\"But that very fame is going to$Rdig your grave!$W$P\"You see, I've collected more$Rthan enough of your battle data.$W$P\"You have no chance$Rof winning now. Let's$Rgo ahead and prove it.$W$P$F01\"Well, are you ready?\"$W$D"
  },
  {
   "id": "ch59_00C49",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01リヒト「キミに勝ち目はないよ！」$W",
-  "en": ""
+  "en": "$F01Licht: \"You haven't got a$Rchance!\"$W"
  },
  {
   "id": "ch59_00C70",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01リヒト「もしかして$R　Ｖコマンダーってのは$R　だれでももらえる称号なのかい？」$W",
-  "en": ""
+  "en": "$F01Licht: \"Could it be they hand out$Rthe V-Commander title to just$Ranyone?\"$W"
  },
  {
   "id": "ch59_00CC5",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02リヒト「むぅ、$R　こういうせわしないホロセウムは$R　ボクのセンスに合わないんだヨ！」$W",
-  "en": ""
+  "en": "$F02Licht: \"Mrgh! These hectic$RHolosseums just don't suit my$Rrefined tastes!\"$W"
  },
  {
   "id": "ch59_00D2E",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"If you're ready, get up to$Rthe deck!\"$W"
  },
  {
   "id": "ch59_00D67",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「このところ、$R　ケンゴアニキとツルギと３人で$R　ずっと特訓をつづけている。$W$P「ハッキリいって$R　かなりじゅうじつしてるぜ。$R　力がみなぎってくるようだ。$W$P$F05「オマエにはちょっとばかり$R　先に行かれちまってたが、$R　そろそろつぶさせてもらう。$W$P$F01「まったなしだ、　行くぜ！」$W$D",
-  "en": ""
+  "en": "$F00Yaiba: \"Lately me, Tsurugi and$Rour big bro Kengo have been$Rtrainin' nonstop.$W$P\"Gotta say, it's been real good. I$Rfeel like I'm burstin' with power!$W$P$F05\"Ya got a little ahead of me$Rthere, but it's about time I$Rcrushed ya.$W$P$F01\"No time-outs! Here I come!\"$W$D"
  },
  {
   "id": "ch59_00E92",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「われらコマンダー３兄弟の$R　上に立つことはゆるさん！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"Nobody stands above us$Rthree Commander brothers!\"$W"
  },
  {
   "id": "ch59_00ED7",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ストライクバニッシャー３兄弟は$R　まだまだ上をめざす！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"The three Strike$RVanisher brothers are only$Rgonna keep climbin'!\"$W"
  },
  {
   "id": "ch59_00F1E",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「くぅ！$W$R　なぜ$S09・・・$S99$R　オマエはいつも一歩オレの前を行く！？」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"Grrr!$W$RWhy$S09...$S99 why are you always one$Rstep ahead of me!?\"$W"
  },
  {
   "id": "ch59_00F85",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"When you're ready, go$Rstand in front of the deck.\"$W"
  },
  {
   "id": "ch59_00FC0",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"Custom Robo$RWorld runs deep.$W$P\"There are still Commanders$Rwith amazing customizations and$Rstrategies you've never seen.$W$P\"And I'm about to show you$Rsome.$W$RSo, are you ready?\"$W$D"
  },
  {
   "id": "ch59_01091",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「行くぞ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Here I come!\"$W"
  },
  {
   "id": "ch59_010A8",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「カスタムロボのおくのふかさ、$R　あらためてわかってくれたかな」$W",
-  "en": ""
+  "en": "$F00Boy: \"Now do you see just how$Rdeep Custom Robo can be?\"$W"
  },
  {
   "id": "ch59_010F3",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「キミならカスタムロボを$R　きわめることができるかもしれないね」$W",
-  "en": ""
+  "en": "$F02Boy: \"You just might be the one$Rto truly master Custom Robo.\"$W"
  },
  {
   "id": "ch59_0114C",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Jiro: \"If you're ready, step up to$Rthe deck.\"$W"
  },
  {
   "id": "ch59_01183",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、　$A00、$R　がんばってるか？$W$P「じつはオレもこのところ$R　自分なりに新しいことに$R　ちょうせんしてるんだ。$W$P「レイフォールガンばかりでもいかんと$R　思いはじめててな。$W$R　べつのガンをためしているところだ。$W$P「まあ、　ちょっとはビックリさせてやるよ。$W$R$F01　行くぜ、　じゅんびはいいか！？」$W$D",
-  "en": ""
+  "en": "$F00Jiro: \"Hey there, $A00.$RKeeping at it?$W$P\"Truth is, I've been trying out$Rsome new things of my own$Rlately.$W$P\"I got to thinking I can't just use$Rthe Rayfall Gun forever.$W$P\"So I've been testing$Rout another Gun.$W$P\"Well, I'll give you a little$Rsurprise.$W$R$F01Here I come! Ready!?\"$W$D"
  },
  {
   "id": "ch59_012C4",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジロウ「今やオマエはわがライバル！$R　本気で行くぜ！」$W",
-  "en": ""
+  "en": "$F01Jiro: \"You're my rival now! So$RI'm not holding anything back!\"$W"
  },
  {
   "id": "ch59_01301",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ふふふ、$R　どんなカスタマイズでも$R　じざいに使いこなすぜ！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Heh heh. Any$Rcustomization you like, I can$Rhandle it!\"$W"
  },
  {
   "id": "ch59_0134E",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「くっ・・・！　何てヤツだ。$R　ここまで実力をのばしていたか！$W$P$F02「やはりオレは$R　レイフォール・バカ一代で$R　行くしかないのか・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Ngh...! You're really$Rsomething. I had no idea you'd$Rcome this far!$W$P$F02\"Guess I'm stuck being a$Rone-trick Rayfall fool for life...\"$W"
  },
  {
   "id": "ch59_013EE",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"If you're ready, step up to$Rthe deck,$S06 $S99okay?\"$W"
  },
  {
   "id": "ch59_01435",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$W$R　ごきげんいかが？$W$P$F05「$S09・・・$S99と、　そういえば、$R　ドレッドがふっかつしたんだって？$W$P「ヤツらもゴライアスに負けずおとらず$R　おそろしいれんちゅうよ。$W$R　$A00君も気をつけてね。$W$P$F00「・・・ワタシもまた$R　つかまったりしないようにしなきゃ。$W$P$F01「じゃ、　バトルと行きましょうか。$R　さあ、　行くわよ！」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"Hello, $A00.$W$RHow are you today?$W$P$F05\"$S09...$S99Oh, that reminds me. I hear$RDread has come back.$W$P\"They're every bit as frightening$Ras Goliath was.$W$RDo be careful, $A00.$W$P$F00\"...And I'd better make sure I$Rdon't get captured again.$W$P$F01\"Well then, shall we battle? Here$RI come!\"$W$D"
  },
  {
   "id": "ch59_015A4",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Planetta, lend me your$Rstrength!\"$W"
  },
  {
   "id": "ch59_015DD",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「やったぁ！$W$R　つぼみだったワタシが花ひらいたって$R　ところかな！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I did it!$W$RI guess this little bud has finally$Rburst into bloom!\"$W"
  },
  {
   "id": "ch59_01630",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「$S09・・・$S99$W$R　クスン$S09・・・$S99もう$A00なんか$R　デートしてあげなーい！」$W",
-  "en": ""
+  "en": "$F02Yurie: \"$S09...$S99$W$RSniff$S09...$S99 I'm never going on a date$Rwith you again, $A00!\"$W"
  },
  {
   "id": "ch59_016BE",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１６］「ロボキチのコテージ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u16] \"Robokichi's Cottage\"$RWant to hear it?$D"
  },
  {
   "id": "ch59_016F3",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch59_01755",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch59_017C2",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch59_017DD",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch59_01840",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハハハハッ！$R　ロボキチさんじょう！$W$P「・・・さて、　このコテージのルールは$R　“パーツとりあげバトル”　じゃ！$W$P「そして、　ここではホロセウムの$R　セレクションで$R　オリジナリティを出してみたぞい。$W$P「そのどれもが、　うごくもののある、$R　トリッキーな（ややこしい）$R　ホロセウムじゃ！$W$P「うごきのない$R　おとなしいホロセウムなんぞ$R　ヌルくていかんわ！$W$P「・・・今いちどの指南がひつようかの？」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Nwahahahahaha!$RRobokichi has arrived!$W$P\"...Now, the rule at this Cottage$Ris the Parts Forfeit Battle!$W$P\"I have also shown a touch of$Roriginality in my selection of$RHolosseums.$W$P\"Every last one has moving$Rparts! They are tricky (that is to$Rsay, confounding) Holosseums!$W$P\"Quiet Holosseums where$Rnothing moves are far too tepid$Rfor me!$W$P\"...Do you require my guidance$Ronce more?\"$W"
  },
  {
   "id": "ch59_01A28",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"And now, the star of$Rthe show! Enter Robokichi!$W$P$F01\"Come, let us enjoy an elegant$Rduel! Is your heart prepared?\"$W"
  },
  {
   "id": "ch59_01AAD",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00リヒト「いやあ、$R　キミはほんとうに強いねえ。$R　あちこちでウワサだよ。$W$P「でも、　そのゆうめいぶりが$R　ぼけつをほることになるのさ！$W$P「キミのバトルデータは$R　十分すぎるくらい$R　あつめさせてもらったよ。$W$P「もうキミに勝ち目はないよ。$R　今からそれをたしかめようじゃないか。$W$R$F01　さあ、　じゅんびはいいかな？」$W",
-  "en": ""
+  "en": "$F00Licht: \"My, you really are strong.$RPeople are talking about you$Reverywhere.$W$P\"But that very fame is going to$Rdig your grave!$W$P\"You see, I've collected more$Rthan enough of your battle data.$W$P\"You have no chance$Rof winning now. Let's$Rgo ahead and prove it.$W$P$F01\"Well, are you ready?\"$W"
  },
  {
   "id": "ch59_01C3B",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「このところ、$R　ケンゴアニキとツルギと３人で$R　ずっと特訓をつづけている。$W$P「ハッキリいって$R　かなりじゅうじつしてるぜ。$R　力がみなぎってくるようだ。$W$P$F05「オマエにはちょっとばかり$R　先に行かれちまってたが、$R　そろそろつぶさせてもらう。$W$P$F01「まったなしだ、　行くぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Lately me, Tsurugi and$Rour big bro Kengo have been$Rtrainin' nonstop.$W$P\"Gotta say, it's been real good. I$Rfeel like I'm burstin' with power!$W$P$F05\"Ya got a little ahead of me$Rthere, but it's about time I$Rcrushed ya.$W$P$F01\"No time-outs! Here I come!\"$W"
  },
  {
   "id": "ch59_01DA9",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Custom Robo$RWorld runs deep.$W$P\"There are still Commanders$Rwith amazing customizations and$Rstrategies you've never seen.$W$P\"And I'm about to show you$Rsome.$W$RSo, are you ready?\"$W"
  },
  {
   "id": "ch59_01EBD",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、　$A00、$R　がんばってるか？$W$P「じつはオレもこのところ$R　自分なりに新しいことに$R　ちょうせんしてるんだ。$W$P「レイフォールガンばかりでもいかんと$R　思いはじめててな。$W$R　べつのガンをためしているところだ。$W$P「まあ、　ちょっとはビックリさせてやるよ。$W$R$F01　行くぜ、　じゅんびはいいか！？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Hey there, $A00.$RKeeping at it?$W$P\"Truth is, I've been trying out$Rsome new things of my own$Rlately.$W$P\"I got to thinking I can't just use$Rthe Rayfall Gun forever.$W$P\"So I've been testing$Rout another Gun.$W$P\"Well, I'll give you a little$Rsurprise.$W$R$F01Here I come! Ready!?\"$W"
  },
  {
   "id": "ch59_02041",
@@ -755,6 +755,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「こんにちは、　$A00君。$W$R　ごきげんいかが？$W$P$F05「$S09・・・$S99と、　そういえば、$R　ドレッドがふっかつしたんだって？$W$P「ヤツらもゴライアスに負けずおとらず$R　おそろしいれんちゅうよ。$W$R　$A00君も気をつけてね。$W$P$F00「・・・ワタシもまた$R　つかまったりしないようにしなきゃ。$W$P$F01「じゃ、　バトルと行きましょうか。$R　さあ、　行くわよ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Hello, $A00.$W$RHow are you today?$W$P$F05\"$S09...$S99Oh, that reminds me. I hear$RDread has come back.$W$P\"They're every bit as frightening$Ras Goliath was.$W$RDo be careful, $A00.$W$P$F00\"...And I'd better make sure I$Rdon't get captured again.$W$P$F01\"Well then, shall we battle? Here$RI come!\"$W"
  }
 ]

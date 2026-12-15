@@ -726,7 +726,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「えいようバランスは$R　かんがえられてる感じだったけどな」$W",
-  "en": ""
+  "en": "$F05Genta: \"They sure had the$Rnutrition part figured out,$Rthough.\"$W"
  },
  {
   "id": "ch12_005C6",
@@ -739,7 +739,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さて、$R　そろそろ練習かいしの時間だろ。$R　行くか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Well, it's about time for$Rpractice to start. Let's go!\"$W"
  },
  {
   "id": "ch12_00609",
@@ -752,7 +752,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さあな。$R　こっそり、　かんげいパーティの$R　じゅんびでもしてくれてんのかね？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Beats me. Maybe they're$Rsecretly settin' up a welcome$Rparty for us?\"$W"
  },
  {
   "id": "ch12_0068B",
@@ -765,7 +765,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「や$S05・・・$S99、$R　やってやろうじゃねえか！」$W",
-  "en": ""
+  "en": "$F05Genta: \"B$S05...$S99bring it$Ron! We'll show ya!\"$W"
  },
  {
   "id": "ch12_006CA",
@@ -778,7 +778,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「あんまりパッとしない$R　朝食だったねぇ・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"That wasn't much of a$Rbreakfast, was it...?\"$W"
  },
  {
   "id": "ch12_00709",
@@ -791,7 +791,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「でも$S03・・・$S99、$R　$A00のママの$R　朝食がなつかしいなぁ・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"But$S03...$S99I really miss$R$A00's mom's$Rbreakfasts...\"$W"
  },
  {
   "id": "ch12_0075E",
@@ -804,7 +804,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「何でボクらだけ$R　またされたんだろうね・・・？$W$P「ほかの人たちは$R　とっくに行っちゃったのに・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I wonder why we're the$Ronly ones they told to wait...$W$P\"Everybody else left ages ago...\"$W"
  },
  {
   "id": "ch12_007D5",
@@ -817,7 +817,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ？$R　ゲンちゃんや$A00と$R　はなればなれになるの！？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh? I'm getting split up$Rfrom Gen and $A00!?\"$W"
  },
  {
   "id": "ch12_00820",
@@ -830,7 +830,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「そ、　そんなぁ・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Oh, nooo...\"$W"
  },
  {
   "id": "ch12_00853",
@@ -843,7 +843,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、$R　さっそくようすを見にきてやったぜ。$R　がんばれよ。$W$P$F05「・・・ところで、　ちょっとききたいんだが、$R　さいきん、　この町に来た$R　女の子を知らないかな。$W$P「ユリエっていう$R　オテンバで、　ちょっとナマイキな$R　コマンダーなんだが・・・？」$W$D",
-  "en": ""
+  "en": "$F00Jiro: \"Hey there. Came to check$Ron you already. Hang in there,$Rall right?$W$P$F05\"...By the way, have you seen a$Rgirl who came to this town not$Rlong ago?$W$P\"Her name's Yurie. She's a$Rtomboy, and a bit of a cheeky$RCommander...\"$W$D"
  },
  {
   "id": "ch12_0096E",
@@ -856,7 +856,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「そうか、　知ってるか。$W$R　思ったいじょうに$R　あちこちうごき回ってるな・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"So you do know her.$W$RShe's been getting around even$Rmore than I figured...\"$W"
  },
  {
   "id": "ch12_009CD",
@@ -869,7 +869,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「いや・・・、$R　知らなければいいんだ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Nah... If you don't know,$Rforget I asked.\"$W"
  },
  {
   "id": "ch12_00A1B",
@@ -882,7 +882,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「タクマ塾こうれいのかんげい会、$R　ぶじとっぱできたようだな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"I see you survived the$Rtraditional Takuma Academy$Rwelcome party.\"$W"
  },
  {
   "id": "ch12_00A6D",
@@ -895,7 +895,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「どうだ、　$A00、$R　キツかったか？」$W$D",
-  "en": ""
+  "en": "$F00Takuma: \"Well, $A00?$RWas it tough?\"$W$D"
  },
  {
   "id": "ch12_00AB6",
@@ -908,7 +908,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ふっ、　しょうじきだな。$W$P「だが、　このていどで$R　ねをあげているようじゃ、$R　この先もたんぞ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Heh. An honest$Ranswer.$W$P\"But if this much has you$Rwhimpering, you will not last long$Rhere.\"$W"
  },
  {
   "id": "ch12_00B30",
@@ -921,7 +921,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ふっ、$R　まだ強がりをいうよゆうがあるようだな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Heh. So you still have$Rthe strength to bluff.\"$W"
  },
  {
   "id": "ch12_00B6F",
@@ -934,7 +934,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「たっぷりしごいてやってくれ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Work him hard. Hold$Rnothing back.\"$W"
  },
  {
   "id": "ch12_00BA9",
@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・まぁ、$R　ちょっとはホネがありそうね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...Well, maybe you've$Rgot a little backbone after all.\"$W"
  },
  {
   "id": "ch12_00BF2",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ふふふ、　来たな、$R　$A00君。$W$P「きねんすべき訓練初日だ。$W$R　キミのために$R　かんげいのバトルを用意してあるぞ。$W$P「さあ、　こちらへ来たまえ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Heh heh heh! There you$Rare, $A00!$W$P\"Today's a big one: your very$Rfirst day of training!$W$P\"So we whipped up some$Rwelcome battles, just for you.$W$P\"Come on, right this way!\"$W"
  },
  {
   "id": "ch12_00C95",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「キミには、$R　今からやすみなしで$R　５連バトルにちょうせんしてもらう。$W$P「あいても、$R　それなりのコマンダーが本気で来るから$R　かなりキツイぞ。$W$P「これはな、　わがタクマ塾に$R　新人が来たら必ずおこなう$R　かんげい会みたいなものさ。$W$P「今ごろゲンタ君とタイヘイ君も$R　やらされてるはずだ、$R　ふふふ。$W$P「さあ、　$A00君、$R　前にすすみたまえ。$W$P「にげることはゆるさないよ。$W$R　キミはもうタクマ塾の$R　メンバーなんだからね」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Here's the deal: you're$Rtaking on five battles in a row.$RNo breaks!$W$P\"And these Commanders know$Rtheir stuff. They'll be coming at$Ryou for real, so it's gonna hurt.$W$P\"Think of it as a welcome party.$REvery newcomer to Takuma$RAcademy gets one.$W$P\"Genta and Taihei should be$Rgoing through the same thing$Rright about now. Heh heh heh!$W$P\"Okay, $A00, step on up!$W$P\"And no running away, got it?$W$RYou're a member of Takuma$RAcademy now!\"$W"
  },
  {
   "id": "ch12_00E6F",
@@ -986,7 +986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ヒマなときには$R　ひたすらヒンズー・スクワットだ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Got time to kill? Then it's$RHindu squats, Hindu squats, and$Rmore Hindu squats!\"$W"
  },
  {
   "id": "ch12_00EB0",
@@ -999,7 +999,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「やあ、$R　２人とも来てたんですかあ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Heyyy! So you're both$Rhere already!\"$W"
  },
  {
   "id": "ch12_00EE3",
@@ -1012,7 +1012,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「へ〜い、　よろこんで〜」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Riiight away! With$Rpleasure!\"$W"
  },
  {
   "id": "ch12_00F0A",
@@ -1025,7 +1025,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「さあ、　$A00君、$R　これからが本番だ。$W$P「タクマ塾のノルマは１日１００バトル。$R　ガンガン行くぞ！$W$P「しんぱいするな。$W$R　たおれないていどに$R　やすみを入れてやる」$W",
-  "en": ""
+  "en": "$F00Toraji: \"All right, $A00,$Rnow the real fun begins!$W$P\"The quota at Takuma Academy$Ris 100 battles a day. Let's get$Rcracking!$W$P\"Aw, don't look so worried.$W$RI'll give you just enough breaks$Rto keep you from keeling over!\"$W"
  },
  {
   "id": "ch12_00FC3",
@@ -1038,7 +1038,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「よーし、　１００バトル終了！$R　今日の練習はここまで！！$W$P「$A00君、$R　よくがんばったな、　ははは。$W$P「では、　そうじ当番は$R　デッキをみがいてからかえるように！」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Aaand that's 100$Rbattles! That's it for today's$Rtraining!$W$P\"You hung in there, $A00!$RHa ha ha!$W$P\"Cleaning crew, polish those$Rdecks before you head back!\"$W"
  },
  {
   "id": "ch12_01081",
@@ -1051,7 +1051,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ「オレは・・・$R　だれよりも強くなる！」$W",
-  "en": ""
+  "en": "$F01Tsurugi: \"I will become...$Rstronger than anyone!\"$W"
  },
  {
   "id": "ch12_010DA",
@@ -1064,7 +1064,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "Boy: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch12_0110B",
@@ -1077,7 +1077,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「へへへ、　来たな。$R　ボクちゃん、$R　この５連バトルにたえられるかな？$W$P「人よんで$S05・・・$S99、$R　タクマ塾　“フィンガー・コマンダー５”　が$R　おあいてしよう。$W$P「さっそく行くぜ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Heh heh heh, you made it.$RThink you can survive these five$Rbattles in a row, little man?$W$P\"They call us$S05...$S99 Takuma$RAcademy's 'Finger Commander$RFive'! And we're your opponents.$W$P\"Let's get right to it. Are you$Rready?\"$W$D"
  },
  {
   "id": "ch12_011E8",
@@ -1090,7 +1090,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「にげようったって、$R　どこへもにげられないぜ」$W",
-  "en": ""
+  "en": "Boy: \"Run all you want. There's$Rnowhere to run to!\"$W"
  },
  {
   "id": "ch12_0121F",
@@ -1103,7 +1103,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・と、$R　このままバトルに入りたいところだが、$R　アドバイスもするようにいわれている。$W$P「ありがたく耳をかたむけるがいい！」$W",
-  "en": ""
+  "en": "Boy: \"...Now, I'd love to jump right$Rinto the battle, but they told me to$Rgive you some advice, too.$W$P\"So listen up, and be grateful!\"$W"
  },
  {
   "id": "ch12_012B6",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ゆっくりとんでくる$R　ホーミングの強い弾は、$R　ズバリ、　こうやってよけるのだ。$W$P$C07「$C02ギリギリまでひきつけてから、$R　ジャンプして弾の上をとびこえる！$W$P$C07「$C02ジャンプのあとは、$R　着地のときにスキができるから$R　気をつけるんだぞ。$W$P$C07「・・・もういちど説明するか？」$W$D",
-  "en": ""
+  "en": "Boy: \"$C02When a slow shot with$Rstrong homing comes at you,$Rhere's exactly how you dodge it.$W$P$C07\"$C02Let it get as close as you dare,$Rthen jump right over the top of it!$W$P$C07\"$C02You're wide open when you land$Rafter the jump, though, so be$Rcareful.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch12_0140C",
@@ -1143,7 +1143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99アチャーーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"Let's have a good match!$W$R$S09...$S99Atchaaa!\"$V60 $W"
  },
  {
   "id": "ch12_01470",
@@ -1156,7 +1156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・ふっ、　もうギブアップか？」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Heh. Giving up already?\"$W"
  },
  {
   "id": "ch12_014B9",
@@ -1169,7 +1169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・みごとだ。　さあ、　先へすすめ」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Impressive. Go on, move$Rahead.\"$W"
  },
  {
   "id": "ch12_01514",
@@ -1182,7 +1182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「みごとだ。$R　さあ、　先へすすめ」$W",
-  "en": ""
+  "en": "Boy: \"Impressive. Go on, move$Rahead.\"$W"
  },
  {
   "id": "ch12_01565",
@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「まだワタシの番じゃないわ」$W",
-  "en": ""
+  "en": "Girl: \"It's not my turn yet.\"$W"
  },
  {
   "id": "ch12_01588",
@@ -1208,7 +1208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「じゅんびがよければ$R　デッキの前に立ちなさい」$W",
-  "en": ""
+  "en": "Girl: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch12_015BF",
@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ビビッて急流〔きゅうりゅう〕に$R　のまれないようにね、　ウフフ。$W$P「さあ、　２戦目よ。　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "Girl: \"Don't get scared and fall$Rinto the rapids, now. Hee hee!$W$P\"Okay, battle number two. Are$Ryou ready?\"$W$D"
  },
  {
   "id": "ch12_01636",
@@ -1234,7 +1234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「この急流をおよいででもかえる、$R　ウフフ？」$W",
-  "en": ""
+  "en": "Girl: \"Or would you rather$Rswim home through these$Rrapids? Hee hee!\"$W"
  },
  {
   "id": "ch12_0166B",
@@ -1261,7 +1261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02攻撃するときは$R　障害物〔しょうがいぶつ〕を$R　うまく使わなくちゃダメよ。$W$P$C07「$C02あいてに近づくばかりでなく、$R　かべのカゲからボムをうったり、$W$P$C07「$C02おなじく、　かべのカゲから、$R　小さくジャンプして$R　ガンをうったりするの。$W$P$C07「$C02そうすれば、　攻撃のあとも$R　自分はかくれたままだから、$R　スキをねらわれなくてすむでしょ。$W$P$C07「・・・もういちど説明しましょうか？」$W$D",
-  "en": ""
+  "en": "Girl: \"$C02When you attack, you have$Rto make good use of obstacles.$W$P$C07\"$C02Don't just charge at your$Ropponent. Try firing Bombs from$Rbehind a wall...$W$P$C07\"$C02Or stay behind that$Rsame wall, do a small$Rjump, and fire your Gun.$W$P$C07\"$C02That way you stay hidden after$Ryou attack, so no one can catch$Ryou off guard.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch12_01819",
@@ -1274,7 +1274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「よろしくおねがいします！$W$R　$S09・・・$S99ハイサーーーッ！」$V60　$W",
-  "en": ""
+  "en": "Girl: \"Let's have a good match!$W$R$S09...$S99Haisaaa!\"$V60 $W"
  },
  {
   "id": "ch12_01873",
@@ -1287,7 +1287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・まだ、　おねんねには早いわよ」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...It's a little early for a nap, you$Rknow.\"$W"
  },
  {
   "id": "ch12_018BE",
@@ -1300,7 +1300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・やられたわ。　先へすすみなさい」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...You got me. Go on ahead.\"$W"
  },
  {
   "id": "ch12_01912",
@@ -1313,7 +1313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・やられたわ。$R　先へすすみなさい」$W",
-  "en": ""
+  "en": "Girl: \"...You got me. Go on$Rahead.\"$W"
  },
  {
   "id": "ch12_01943",
@@ -1326,7 +1326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「まだオレの番じゃないぞ」$W",
-  "en": ""
+  "en": "Boy: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch12_01964",
@@ -1339,7 +1339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅんびがよければ$R　デッキの前に立て、　わはは」$W",
-  "en": ""
+  "en": "Boy: \"If you're ready, step up to$Rthe deck! Wa ha ha!\"$W"
  },
  {
   "id": "ch12_0199F",
@@ -1352,7 +1352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「急流の音をききながらのバトルも$R　気もちいいものだろう、　わはは！$W$P「さあ、　３戦目だ。　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Nothing beats a battle with$Rthe sound of the rapids in your$Rears! Wa ha ha!$W$P\"All right, battle number three!$RAre you ready?\"$W$D"
  },
  {
   "id": "ch12_01A1A",
@@ -1365,7 +1365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うしろに下がるときは$R　足もとに気をつけろよ。$R　川におちるぞ、　わはは」$W",
-  "en": ""
+  "en": "Boy: \"Watch your step if you're$Rbacking off, or you'll end up in the$Rriver! Wa ha ha!\"$W"
  },
  {
   "id": "ch12_01A6D",
@@ -1392,7 +1392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ガンの中には、$R　弾がおそいかわりに、　かくじつに$R　あいてをおいかけるタイプもあるんだ。$W$P$C07「$C02そういうガンと戦うときのために$R　オーバーロード・システムを$R　知っておいた方がいいぞ。$W$P$C07「$C02両方のロボがガンをうちあったとき、$R　その弾でどちらかがダウンすると、$R　ダウンしたロボの弾はきえてしまうんだ。$W$P$C07「$C02つまり、　おそい弾がとんできたら、$R　それより先にこっちの速い弾をあてて$R　ダウンさせれば、$W$P$C07「$C02あいての弾をまったくうけずにすむ。$R　これをオーバーロードというのだ。$W$P$C07「$C02だいじなことだからくりかえすけど、$R　ガンでダウンさせないと$R　オーバーロードにはならないぞ！$W$P$C07「わはは、　もういちど説明するか？」$W$D",
-  "en": ""
+  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked Down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them Down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them Down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W$D"
  },
  {
   "id": "ch12_01D29",
@@ -1405,7 +1405,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99キョエーーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"Let's have a good match!$W$R$S09...$S99Kyoehhh!\"$V60 $W"
  },
  {
   "id": "ch12_01D83",
@@ -1418,7 +1418,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　まだまだヒヨッ子だな、　わはは」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$RYou're still just a baby chick! Wa$Rha ha!\"$W"
  },
  {
   "id": "ch12_01DCA",
@@ -1431,7 +1431,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　やられたー、　わはは」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$RAw, you got me! Wa ha ha!\"$W"
  },
  {
   "id": "ch12_01E07",
@@ -1444,7 +1444,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「やられたー、　わはは」$W",
-  "en": ""
+  "en": "Boy: \"Aw, you got$Rme! Wa ha ha!\"$W"
  },
  {
   "id": "ch12_01E26",
@@ -1457,7 +1457,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「どう？　キツイ？$R　みんなこれをやらされてきたのよ。$W$P「じゃ、　４戦目ね。　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "Girl: \"So? Pretty rough, huh?$RWe've all been through this.$W$P\"Okay, battle number four. Are$Ryou ready?\"$W$D"
  },
  {
   "id": "ch12_01E91",
@@ -1470,7 +1470,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「もうひといきよ。　がんばりなさい」$W",
-  "en": ""
+  "en": "Girl: \"You're almost there. Hang$Rin there!\"$W"
  },
  {
   "id": "ch12_01EBC",
@@ -1497,7 +1497,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02アタックはロボごとに$R　まったくちがうからちゅういするのよ。$W$P$C07「$C02アタックのしゅるいを$R　かんたんにわけると、$R　つぎの４つになるの。$W$P$C07「$C02攻撃系〔こうげきけい〕：$R　あいてにつっこんでいく。$W$P$C07「$C02対空系〔たいくうけい〕：$R　空中にとんでいく。$W$P$C07「$C02移動系〔いどうけい〕：$R　かべなどをのりこえる。$W$P$C07「$C02回避系〔かいひけい〕：$R　無敵で攻撃をかわす。$W$P$C07「・・・まあ、$R　これはさんこうにするくらいがいいわね。$W$P$C07「じっさいに使ってみて、$R　どんなときにやく立つか、$R　自分でかんがえてみるといいわよ。$W$P$C07「・・・もういちど説明しましょうか？」$W$D",
-  "en": ""
+  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch12_0213C",
@@ -1510,7 +1510,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「よろしくおねがいします！$W$R　$S09・・・$S99デリャアーーーッ！」$V60　$W",
-  "en": ""
+  "en": "Girl: \"Let's have a good match!$W$R$S09...$S99Deryaaa!\"$V60 $W"
  },
  {
   "id": "ch12_02198",
@@ -1523,7 +1523,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・もう少しだったのにネ」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...You were so close, too!\"$W"
  },
  {
   "id": "ch12_021DB",
@@ -1536,7 +1536,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・よかったわよ。　先へすすみなさい」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...That was good. Go on ahead.\"$W"
  },
  {
   "id": "ch12_0222A",
@@ -1549,7 +1549,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「よかったわよ。　先へすすみなさい」$W",
-  "en": ""
+  "en": "Girl: \"That was good. Go on$Rahead.\"$W"
  },
  {
   "id": "ch12_02255",
@@ -1562,7 +1562,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレがさいごの５人目だ！$W$P「オレをたおせば$R　なかまとしてみとめてやる！$W$R　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"I'm number$Rfive, the last one!$W$P\"Beat me, and we'll accept you$Ras one of us!$W$RWell, are you ready?\"$W$D"
  },
  {
   "id": "ch12_022CC",
@@ -1575,7 +1575,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここまで来て$R　オマエはあきらめるのか？」$W",
-  "en": ""
+  "en": "Boy: \"You came all this way, and$Rnow you're giving up?\"$W"
  },
  {
   "id": "ch12_022FF",
@@ -1615,7 +1615,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ボムとポッドの爆風について$R　ひととおりおしえてやるよ。$W$P$C07「$C02名前のさいごに#Gとか#Hなどの$R　マークがないのはノーマル型、$R　これが基本のタイプ。$W$P$C07「$C02爆風にあたると、$R　ななめ上にふきとばされるんだ。$W$P$C07「$C02名前のさいごに#Gがついてるのは$R　“ゲイザー型”、$R　あたると上にふきとばされる。$W$P$C07「$C02#Hは　“ホライゾン型”、$R　よこにひくく、　ゆっくりふきとばされる。$W$P$C07「$C02#Bは　“バースト型”、$R　よこにひくくふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Dは　“デストロイ型”、$R　ななめ上にふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Fは　“フリッパー型”、$R　よこにひくくふきとばされる。$W$P$C07「$C02#Pは　“ピラー型”、$R　上にふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Sは　“スタン型”、$R　いっしゅん、　そのばでうごけなくなる。$W$P$C07「$C02#Uは　“トラクション型”、$R　あたったあいては$R　自分の方向にふきとばされる。$W$P$C07「$C02#Cは　“サイクロン型”、$R　上にゆっくりふきとばされる。$W$P$C07「・・・といったところだね。$R　知っておくとコンボのくみ立てに$R　やく立つと思うよ。$W$P$C07「・・・もういちど説明するか？」$W$D",
-  "en": ""
+  "en": "Boy: \"$C02Let me run you through$RBomb and Pod blasts.$W$P$C07\"$C02If there's no mark like #G or #H at$Rthe end of the name, it's a Normal$Rtype. That's the basic one.$W$P$C07\"$C02Its blast knocks you diagonally$Rupward.$W$P$C07\"$C02#G at the end of the name means$R'Geyser' type. It knocks you$Rstraight up.$W$P$C07\"$C02#H is 'Horizon' type. It knocks$Ryou sideways, low and slow.$W$P$C07\"$C02#B is 'Burst' type. It knocks you$Rsideways and low, and the blast$Rlingers for a while.$W$P$C07\"$C02#D is 'Destroy' type. It knocks$Ryou diagonally up, and the blast$Rlingers for a while.$W$P$C07\"$C02#F is 'Flipper' type. It knocks you$Rsideways and low.$W$P$C07\"$C02#P is 'Pillar' type. It knocks you$Rstraight up, and the blast lingers$Rfor a while.$W$P$C07\"$C02#S is 'Stun' type. It freezes you$Ron the spot for an instant.$W$P$C07\"$C02#U is 'Traction' type. It knocks$Rwhoever it hits toward the one$Rwho fired it.$W$P$C07\"$C02#C is 'Cyclone' type. It knocks$Ryou slowly upward.$W$P$C07\"...And that's about it. It should$Rhelp you put combos together.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch12_027B2",
@@ -1628,7 +1628,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99ホイヤーーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"Let's have a good match!$W$R$S09...$S99Hoiyaaa!\"$V60 $W"
  },
  {
   "id": "ch12_0280C",
@@ -1641,7 +1641,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・あと一歩だったな」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...You were just one step short.\"$W"
  },
  {
   "id": "ch12_0284B",
@@ -1654,7 +1654,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・おめでとう！　よくやったな！」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Congratulations!$RYou really did it!\"$W"
  },
  {
   "id": "ch12_0289F",
@@ -1667,7 +1667,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「早く行け。　トラジさんがまってる」$W",
-  "en": ""
+  "en": "Boy: \"Get going. Toraji's waiting$Rfor you.\"$W"
  },
  {
   "id": "ch12_028D6",
@@ -1680,7 +1680,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ダメだ。$R　練習中にここを出ることはゆるさん！」$W",
-  "en": ""
+  "en": "Boy: \"No way. Nobody leaves$Rhere during training!\"$W"
  },
  {
   "id": "ch12_02918",
@@ -1693,7 +1693,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タクマさんってりっぱな人だよ。$W$R　ああいう人に$R　いつまでもついていきたいものだよ」$W",
-  "en": ""
+  "en": "Boy: \"Takuma's$Rsuch a great man.$W$P\"Someone like that, I'd follow him$Rforever.\"$W"
  },
  {
   "id": "ch12_02980",
@@ -1706,7 +1706,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タクマ塾ナンバー１は$R　とうぜんタクマさんとして、$R　ナンバー２はびみょうなところかもね。$W$P「ナナセさんだと思ってる人が多いけど、$R　じつはトラジさんじゃないかと$R　オレは思うんだがね」$W",
-  "en": ""
+  "en": "Boy: \"Takuma's obviously No. 1$Rhere at Takuma Academy. But$Rwho's No. 2? That's a tricky one.$W$P\"Most people say Nanase, but if$Ryou ask me, it's actually Toraji.\"$W"
  },
  {
   "id": "ch12_02A4E",
@@ -1719,7 +1719,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここをそつぎょうしたコマンダーの$R　多くはポリス隊にスカウトされるんだ。$W$P「だから、　きびしい訓練でも$R　みんなたえているのさ」$W",
-  "en": ""
+  "en": "Boy: \"A lot of the Commanders$Rwho graduate from here get$Rscouted by the Robo Police.$W$P\"That's why everyone puts up$Rwith the harsh training.\"$W"
  },
  {
   "id": "ch12_02AE2",
@@ -1732,7 +1732,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ケンゴさんは訓練中に$R　この急流〔きゅうりゅう〕にのまれて$R　かえらぬ人となったらしいんだ。$W$P「ボクはその場に$R　いあわせたわけじゃないんだけどね。$W$P「・・・じつはそのとき、$R　そこにいたのはケンゴさんとタクマさんと$R　ナナセさんだけだったらしいよ」$W",
-  "en": ""
+  "en": "Boy: \"They say these rapids$Rswept Kengo away in training,$Rand he never came back.$W$P\"Not that I was there to see it$Rmyself.$W$P\"...Actually, I heard the only ones$Rthere at the time were Kengo,$RTakuma, and Nanase.\"$W"
  },
  {
   "id": "ch12_02BF2",
@@ -1745,7 +1745,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「トラジさんって、$R　あのえがおにダマされるんだけど、$R　キビシイよな〜」$W",
-  "en": ""
+  "en": "Boy: \"Toraji's smile always fools$Ryou, but man, is he strict!\"$W"
  },
  {
   "id": "ch12_02C4C",
@@ -1758,7 +1758,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・ナナセさんの$R　あのキツイしゃべり方$S09・・・$S99$R　いいよね。$W$P「男みたいなことばでシゴかれると、$R　天にものぼる気もちに$S09・・・$S99$W$R　あ、　イヤ、　ゴホン！」$W",
-  "en": ""
+  "en": "Boy: \"...That harsh way Nanase$Rtalks$S09...$S99 It's great, isn't it?$W$P\"When she barks at me in that$Rtough-guy voice, I'm in seventh$Rheaven$S09...$S99$W$P\"Ah, I mean, ahem!\"$W"
  },
  {
   "id": "ch12_02D0E",
@@ -1771,7 +1771,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレ、$R　もうやめた方がいいかもしれないな・・・。$W$R　ここんとこ、　のびなやんでるし・・・」$W",
-  "en": ""
+  "en": "Boy: \"Maybe I oughta just quit...$W$RI've really hit a wall lately...\"$W"
  },
  {
   "id": "ch12_02D7E",
@@ -1784,7 +1784,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「そんなこといわないで。$W$R　負けちゃダメだよ！」$W",
-  "en": ""
+  "en": "Girl: \"Don't say that.$W$RYou can't let it beat you!\"$W"
  },
  {
   "id": "ch12_02DC2",
@@ -1797,7 +1797,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うるさい！　ジャマするな」$W",
-  "en": ""
+  "en": "Boy: \"Shut up! Don't bother me!\"$W"
  },
  {
   "id": "ch12_02DF0",
@@ -1810,7 +1810,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うおお、　まだ勝負はついてない！」$W",
-  "en": ""
+  "en": "Boy: \"Raaah! This isn't over yet!\"$W"
  },
  {
   "id": "ch12_02E26",
@@ -1823,7 +1823,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よし、　もらったぁ！」$W",
-  "en": ""
+  "en": "Boy: \"All right, this one's mine!\"$W"
  },
  {
   "id": "ch12_02E50",
@@ -1836,7 +1836,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「練習中に話しかけるな！」$W",
-  "en": ""
+  "en": "Boy: \"Don't talk to me while I'm$Rtraining!\"$W"
  },
  {
   "id": "ch12_02E7C",
@@ -1849,7 +1849,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「朝のダイブは気もちがいいぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Nothing feels better than a$Rmorning Dive!\"$W"
  },
  {
   "id": "ch12_02EAE",
@@ -1862,7 +1862,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「みどりにかこまれてのダイブは$R　いい気分だなぁ」$W",
-  "en": ""
+  "en": "Boy: \"A Dive with greenery all$Raround sure feels good.\"$W"
  },
  {
   "id": "ch12_02EF2",
@@ -1875,7 +1875,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タクマ塾のメンバーは$R　どいつもコイツも手ごたえがあるぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Everybody here at Takuma$RAcademy puts up a real fight!\"$W"
  },
  {
   "id": "ch12_02F42",
@@ -1888,7 +1888,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「レッツ・ゴーゴーゴー！」$W",
-  "en": ""
+  "en": "Boy: \"Let's go, go, go!\"$W"
  },
  {
   "id": "ch12_02F6E",
@@ -1901,7 +1901,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「コイツ$S05・・・$S99$W$R　日に日にウデを$S05・・・$S99$W$R　上げてやがる」$W",
-  "en": ""
+  "en": "Boy: \"This one$S05...$S99$W$Rgets better$S05...$S99$W$Revery single day!\"$W"
  },
  {
   "id": "ch12_02FCE",
@@ -1914,7 +1914,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うひー、$R　今日はキューブの出目が悪いぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Yeesh, my Cube rolls are$Rrotten today!\"$W"
  },
  {
   "id": "ch12_03010",
@@ -1927,7 +1927,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おらおら！$R　ダイブがあさいぞ、　ダイブがぁ！」$W",
-  "en": ""
+  "en": "Boy: \"C'mon, c'mon! Your Dive's$Rtoo shallow! Too shallow, I say!\"$W"
  },
  {
   "id": "ch12_03056",
@@ -1940,7 +1940,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「何回いったらわかるんだ！$R　バトルは手かずだけじゃないぞ！」$W",
-  "en": ""
+  "en": "Boy: \"How many times do I have$Rto tell you? Battles aren't just$Rabout throwing more punches!\"$W"
  },
  {
   "id": "ch12_030A8",
@@ -1953,7 +1953,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こら！$R　そんなカスタマイズで$R　近きょり戦をいどむヤツがあるか！」$W",
-  "en": ""
+  "en": "Boy: \"Hey! Who picks a$Rclose-range fight with a setup like$Rthat?!\"$W"
  },
  {
   "id": "ch12_03100",
@@ -1966,7 +1966,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「しっ！　バトル中よ」$W",
-  "en": ""
+  "en": "Girl: \"Shh! We're in a battle!\"$W"
  },
  {
   "id": "ch12_03128",
@@ -1979,7 +1979,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「これで勝てば８連勝よ！」$W",
-  "en": ""
+  "en": "Girl: \"Win this, and that's eight in$Ra row!\"$W"
  },
  {
   "id": "ch12_03154",
@@ -1992,7 +1992,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「バトルは集中力よ！」$W",
-  "en": ""
+  "en": "Girl: \"Battles are all about$Rfocus!\"$W"
  },
  {
   "id": "ch12_0317C",
@@ -2005,7 +2005,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あぁ、　体がほてる！$R　バトルしてるとあつくなっていくわ！」$W",
-  "en": ""
+  "en": "Girl: \"Oh, I'm burning up! Battling$Ralways gets me so fired up!\"$W"
  },
  {
   "id": "ch12_031CC",
@@ -2018,7 +2018,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「出目をいいわけにするコマンダーは$R　しょせんヘボよ！」$W",
-  "en": ""
+  "en": "Girl: \"Any Commander who$Rblames the Cube roll is a total$Rhack!\"$W"
  },
  {
   "id": "ch12_03216",
@@ -2031,7 +2031,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「アンタ、　そんな空中戦じゃ$R　ハエもおとせないわよ！」$W",
-  "en": ""
+  "en": "Girl: \"You couldn't swat a fly with$Raerial moves like those!\"$W"
  },
  {
   "id": "ch12_03255",
@@ -2044,7 +2044,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よし、　３人とも来たな。$W$P「オマエらはみんな$R　べつべつの訓練場に行かせるよう、$R　指示〔しじ〕をうけてる」$W",
-  "en": ""
+  "en": "Boy: \"Good, all three$Rof you are here.$W$P\"My orders are to send each of$Ryou to a different training$Rground.\"$W"
  },
  {
   "id": "ch12_032CC",
@@ -2057,7 +2057,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そうだ」$W",
-  "en": ""
+  "en": "Boy: \"That's right.\"$W"
  },
  {
   "id": "ch12_032DD",
@@ -2070,7 +2070,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「まず、　ゲンタ・・・」$W",
-  "en": ""
+  "en": "Boy: \"First up, Genta...\"$W"
  },
  {
   "id": "ch12_032FC",
@@ -2083,7 +2083,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエはむこうのとびらだ。　行け」$W",
-  "en": ""
+  "en": "Boy: \"Yours is the door over$Rthere. Go.\"$W"
  },
  {
   "id": "ch12_03327",
@@ -2096,7 +2096,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タイヘイ、$R　オマエはむこうのとびらだ。　行け」$W",
-  "en": ""
+  "en": "Boy: \"Taihei, yours is the door$Rover there. Go.\"$W"
  },
  {
   "id": "ch12_03360",
@@ -2109,7 +2109,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さいごに$A00、$R　オマエはこちらのとびらにすすめ」$W",
-  "en": ""
+  "en": "Boy: \"And last, $A00. You$Rtake this door here.\"$W"
  },
  {
   "id": "ch12_0339B",
@@ -2122,7 +2122,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さあ、　行け！$R　今日の訓練がまっているぞ」$W",
-  "en": ""
+  "en": "Boy: \"Now go! Today's training is$Rwaiting for you!\"$W"
  },
  {
   "id": "ch12_033E4",
@@ -2135,7 +2135,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「お、　オマエか、$R　ナナセさんに勝負をいどんだっていう$R　ウワサの男は？$W$P「なら、　ナナセさんのこと、$R　くわしく知りたいんじゃないか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Hey, are you the guy$Reveryone's talking about? The$Rone who challenged Nanase?$W$P\"Then I bet you want to know$Rmore about her, huh?\"$W$D"
  },
  {
   "id": "ch12_0347B",
@@ -2148,7 +2148,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ナナセさんが$R　このタクマ塾に来たのは、$R　３年くらい前らしいんだ。$W$P「何でも身よりがないらしくて、$R　それからずっとここにすんで$R　訓練をつづけているそうだよ」$W",
-  "en": ""
+  "en": "Boy: \"They say Nanase first$Rcame to Takuma Academy about$Rthree years ago.$W$P\"I hear she has no family, so$Rshe's lived and trained here ever$Rsince.\"$W"
  },
  {
   "id": "ch12_03528",
@@ -2161,7 +2161,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そう。$W$R　知りたくないなら$R　ムリには話さないよ」$W",
-  "en": ""
+  "en": "Boy: \"I see.$W$RWell, if you don't want to know, I$Rwon't force it on you.\"$W"
  },
  {
   "id": "ch12_03572",
@@ -2174,7 +2174,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「しばらく前まで、$R　ここのナンバー２といえば$R　ケンゴさんだったんだよな・・・」$W",
-  "en": ""
+  "en": "Boy: \"Until a while back, if you$Rasked who was No. 2 around$Rhere, it was Kengo...\"$W"
  },
  {
   "id": "ch12_035D6",
@@ -2187,7 +2187,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ダイブしてる人に話しかけても、$R　大したことはしゃべってくれないわよ。$W$P「バトルに集中してるから$R　それどころじゃないのよ」$W",
-  "en": ""
+  "en": "Girl: \"People in a Dive$Rwon't tell you much, even if you$Rtalk to them.$W$P\"They're so focused on their$Rbattles, they can't spare the$Rattention.\"$W"
  },
  {
   "id": "ch12_0366F",
@@ -2200,7 +2200,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「今日はぐあいが悪くて$R　やすんでるの・・・」$W",
-  "en": ""
+  "en": "Girl: \"I'm not feeling well, so I'm$Rtaking today off...\"$W"
  },
  {
   "id": "ch12_036BD",
@@ -2213,7 +2213,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「今日のオマエの訓練場は$R　こっちではない。$W",
-  "en": ""
+  "en": "Boy: \"Your training ground isn't$Rthis way today.\"$W"
  },
  {
   "id": "ch12_03718",
@@ -2226,7 +2226,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「訓練中のかってな出入りは$R　禁止されている」$W",
-  "en": ""
+  "en": "Boy: \"No one may come or go$Rwithout permission during$Rtraining.\"$W"
  },
  {
   "id": "ch12_0374D",
@@ -2239,7 +2239,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こら、$R　訓練中のかってな出入りは禁止だ！$W$R　もどれ！」$W",
-  "en": ""
+  "en": "Boy: \"Hey! No coming or going$Rwithout permission during$Rtraining!$W$P\"Get back there!\"$W"
  },
  {
   "id": "ch12_03799",
@@ -2252,7 +2252,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「訓練中のかってな出入りは禁止よ」$W",
-  "en": ""
+  "en": "Girl: \"No coming or going without$Rpermission during training.\"$W"
  },
  {
   "id": "ch12_037E1",
@@ -2265,7 +2265,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch12_0382A",
@@ -2278,7 +2278,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch12_0387B",
@@ -2291,7 +2291,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch12_038B6",
@@ -2304,7 +2304,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch12_0396B",
@@ -2317,7 +2317,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１０ａ］「タクマ塾２日目」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v10a] \"Takuma Academy:$RDay 2\" Want to hear it?$D"
  },
  {
   "id": "ch12_0399E",
@@ -2369,7 +2369,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、$R　さっそくようすを見にきてやったぜ。$R　がんばれよ。$W$P$F05「・・・ところで、　ちょっとききたいんだが、$R　さいきん、　この町に来た$R　女の子を知らないかな。$W$P「ユリエっていう$R　オテンバで、　ちょっとナマイキな$R　コマンダーなんだが・・・？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Yo! Came by to$Rsee how you're getting$Ron. Hang in there, kid.$W$P$F05\"...By the way, lemme ask you$Rsomething. Seen a girl who just$Rcame to this town?$W$P\"Name's Yurie. She's a$RCommander, a real wild one, and$Ra bit of a smart aleck...?\"$W"
  },
  {
   "id": "ch12_03B52",
@@ -2395,7 +2395,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「どうだ、　$A00、$R　キツかったか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Well, $A00?$RWas it tough?\"$W"
  },
  {
   "id": "ch12_03BBE",
@@ -2460,7 +2460,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「へへへ、　来たな。$R　ボクちゃん、$R　この５連バトルにたえられるかな？$W$P「人よんで$S05・・・$S99、$R　タクマ塾　“フィンガー・コマンダー５”　が$R　おあいてしよう。$W$P「さっそく行くぜ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"Heh heh heh, you made it.$RThink you can survive these five$Rbattles in a row, little man?$W$P\"They call us$S05...$S99 Takuma$RAcademy's 'Finger Commander$RFive'! And we're your opponents.$W$P\"Let's get right to it. Are you$Rready?\"$W"
  },
  {
   "id": "ch12_03D89",
@@ -2473,7 +2473,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ゆっくりとんでくる$R　ホーミングの強い弾は、$R　ズバリ、　こうやってよけるのだ。$W$P$C07「$C02ギリギリまでひきつけてから、$R　ジャンプして弾の上をとびこえる！$W$P$C07「$C02ジャンプのあとは、$R　着地のときにスキができるから$R　気をつけるんだぞ。$W$P$C07「・・・もういちど説明するか？」$W",
-  "en": ""
+  "en": "Boy: \"$C02When a slow shot with$Rstrong homing comes at you,$Rhere's exactly how you dodge it.$W$P$C07\"$C02Let it get as close as you dare,$Rthen jump right over the top of it!$W$P$C07\"$C02You're wide open when you land$Rafter the jump, though, so be$Rcareful.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch12_03EB2",
@@ -2499,7 +2499,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ビビッて急流〔きゅうりゅう〕に$R　のまれないようにね、　ウフフ。$W$P「さあ、　２戦目よ。　じゅんびはいい？」$W",
-  "en": ""
+  "en": "Girl: \"Don't get scared and fall$Rinto the rapids, now. Hee hee!$W$P\"Okay, battle number two. Are$Ryou ready?\"$W"
  },
  {
   "id": "ch12_03F6C",
@@ -2512,7 +2512,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02攻撃するときは$R　障害物〔しょうがいぶつ〕を$R　うまく使わなくちゃダメよ。$W$P$C07「$C02あいてに近づくばかりでなく、$R　かべのカゲからボムをうったり、$W$P$C07「$C02おなじく、　かべのカゲから、$R　小さくジャンプして$R　ガンをうったりするの。$W$P$C07「$C02そうすれば、　攻撃のあとも$R　自分はかくれたままだから、$R　スキをねらわれなくてすむでしょ。$W$P$C07「・・・もういちど説明しましょうか？」$W",
-  "en": ""
+  "en": "Girl: \"$C02When you attack, you have$Rto make good use of obstacles.$W$P$C07\"$C02Don't just charge at your$Ropponent. Try firing Bombs from$Rbehind a wall...$W$P$C07\"$C02Or stay behind that$Rsame wall, do a small$Rjump, and fire your Gun.$W$P$C07\"$C02That way you stay hidden after$Ryou attack, so no one can catch$Ryou off guard.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch12_04101",
@@ -2538,7 +2538,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「急流の音をききながらのバトルも$R　気もちいいものだろう、　わはは！$W$P「さあ、　３戦目だ。　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"Nothing beats a battle with$Rthe sound of the rapids in your$Rears! Wa ha ha!$W$P\"All right, battle number three!$RAre you ready?\"$W"
  },
  {
   "id": "ch12_041BF",
@@ -2551,7 +2551,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ガンの中には、$R　弾がおそいかわりに、　かくじつに$R　あいてをおいかけるタイプもあるんだ。$W$P$C07「$C02そういうガンと戦うときのために$R　オーバーロード・システムを$R　知っておいた方がいいぞ。$W$P$C07「$C02両方のロボがガンをうちあったとき、$R　その弾でどちらかがダウンすると、$R　ダウンしたロボの弾はきえてしまうんだ。$W$P$C07「$C02つまり、　おそい弾がとんできたら、$R　それより先にこっちの速い弾をあてて$R　ダウンさせれば、$W$P$C07「$C02あいての弾をまったくうけずにすむ。$R　これをオーバーロードというのだ。$W$P$C07「$C02だいじなことだからくりかえすけど、$R　ガンでダウンさせないと$R　オーバーロードにはならないぞ！$W$P$C07「わはは、　もういちど説明するか？」$W",
-  "en": ""
+  "en": "Boy: \"$C02Some Guns fire slow shots,$Rbut those shots will chase you$Rdown without fail.$W$P$C07\"$C02For fighting Guns like that, you'd$Rbetter learn about the Overload$RSystem.$W$P$C07\"$C02Say both Robos fire their Guns.$RIf one gets knocked Down by a$Rshot, its own shots vanish.$W$P$C07\"$C02So when a slow shot comes at$Ryou, hit your opponent first with a$Rfaster shot. Knock them Down...$W$P$C07\"$C02and their shots won't touch you$Rat all. That's what we call an$ROverload.$W$P$C07\"$C02This is important, so I'll say it$Ragain: it's only an Overload if$Ryour Gun knocks them Down!$W$P$C07\"Wa ha ha! Should I explain it$Ragain?\"$W"
  },
  {
   "id": "ch12_04460",
@@ -2577,7 +2577,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「どう？　キツイ？$R　みんなこれをやらされてきたのよ。$W$P「じゃ、　４戦目ね。　じゅんびはいい？」$W",
-  "en": ""
+  "en": "Girl: \"So? Pretty rough, huh?$RWe've all been through this.$W$P\"Okay, battle number four. Are$Ryou ready?\"$W"
  },
  {
   "id": "ch12_0450E",
@@ -2590,7 +2590,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$C02アタックはロボごとに$R　まったくちがうからちゅういするのよ。$W$P$C07「$C02アタックのしゅるいを$R　かんたんにわけると、$R　つぎの４つになるの。$W$P$C07「$C02攻撃系〔こうげきけい〕：$R　あいてにつっこんでいく。$W$P$C07「$C02対空系〔たいくうけい〕：$R　空中にとんでいく。$W$P$C07「$C02移動系〔いどうけい〕：$R　かべなどをのりこえる。$W$P$C07「$C02回避系〔かいひけい〕：$R　無敵で攻撃をかわす。$W$P$C07「・・・まあ、$R　これはさんこうにするくらいがいいわね。$W$P$C07「じっさいに使ってみて、$R　どんなときにやく立つか、$R　自分でかんがえてみるといいわよ。$W$P$C07「・・・もういちど説明しましょうか？」$W",
-  "en": ""
+  "en": "Girl: \"$C02Every Robo has a$Rcompletely different Attack, so be$Rcareful.$W$P$C07\"$C02Roughly speaking, Attacks come$Rin these four types.$W$P$C07\"$C02Assault type: Charges$Rstraight into the opponent.$W$P$C07\"$C02Anti-air type: Flies$Rup into the air.$W$P$C07\"$C02Movement type: Gets you over$Rwalls and such.$W$P$C07\"$C02Evasion type: Dodges attacks$Rwith invincibility.$W$P$C07\"...Well, just treat that as a rough$Rguide.$W$P$C07\"Try them out for yourself and$Rwork out when each one comes$Rin handy.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch12_0476F",
@@ -2616,7 +2616,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレがさいごの５人目だ！$W$P「オレをたおせば$R　なかまとしてみとめてやる！$W$R　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"I'm number$Rfive, the last one!$W$P\"Beat me, and we'll accept you$Ras one of us!$W$RWell, are you ready?\"$W"
  },
  {
   "id": "ch12_04829",
@@ -2629,7 +2629,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ボムとポッドの爆風について$R　ひととおりおしえてやるよ。$W$P$C07「$C02名前のさいごに#Gとか#Hなどの$R　マークがないのはノーマル型、$R　これが基本のタイプ。$W$P$C07「$C02爆風にあたると、$R　ななめ上にふきとばされるんだ。$W$P$C07「$C02名前のさいごに#Gがついてるのは$R　“ゲイザー型”、$R　あたると上にふきとばされる。$W$P$C07「$C02#Hは　“ホライゾン型”、$R　よこにひくく、　ゆっくりふきとばされる。$W$P$C07「$C02#Bは　“バースト型”、$R　よこにひくくふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Dは　“デストロイ型”、$R　ななめ上にふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Fは　“フリッパー型”、$R　よこにひくくふきとばされる。$W$P$C07「$C02#Pは　“ピラー型”、$R　上にふきとばされる。$R　爆風がしばらくのこるタイプ。$W$P$C07「$C02#Sは　“スタン型”、$R　いっしゅん、　そのばでうごけなくなる。$W$P$C07「$C02#Uは　“トラクション型”、$R　あたったあいては$R　自分の方向にふきとばされる。$W$P$C07「$C02#Cは　“サイクロン型”、$R　上にゆっくりふきとばされる。$W$P$C07「・・・といったところだね。$R　知っておくとコンボのくみ立てに$R　やく立つと思うよ。$W$P$C07「・・・もういちど説明するか？」$W",
-  "en": ""
+  "en": "Boy: \"$C02Let me run you through$RBomb and Pod blasts.$W$P$C07\"$C02If there's no mark like #G or #H at$Rthe end of the name, it's a Normal$Rtype. That's the basic one.$W$P$C07\"$C02Its blast knocks you diagonally$Rupward.$W$P$C07\"$C02#G at the end of the name means$R'Geyser' type. It knocks you$Rstraight up.$W$P$C07\"$C02#H is 'Horizon' type. It knocks$Ryou sideways, low and slow.$W$P$C07\"$C02#B is 'Burst' type. It knocks you$Rsideways and low, and the blast$Rlingers for a while.$W$P$C07\"$C02#D is 'Destroy' type. It knocks$Ryou diagonally up, and the blast$Rlingers for a while.$W$P$C07\"$C02#F is 'Flipper' type. It knocks you$Rsideways and low.$W$P$C07\"$C02#P is 'Pillar' type. It knocks you$Rstraight up, and the blast lingers$Rfor a while.$W$P$C07\"$C02#S is 'Stun' type. It freezes you$Ron the spot for an instant.$W$P$C07\"$C02#U is 'Traction' type. It knocks$Rwhoever it hits toward the one$Rwho fired it.$W$P$C07\"$C02#C is 'Cyclone' type. It knocks$Ryou slowly upward.$W$P$C07\"...And that's about it. It should$Rhelp you put combos together.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch12_04C9C",
@@ -3032,7 +3032,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「お、　オマエか、$R　ナナセさんに勝負をいどんだっていう$R　ウワサの男は？$W$P「なら、　ナナセさんのこと、$R　くわしく知りたいんじゃないか？」$W",
-  "en": ""
+  "en": "Boy: \"Hey, are you the guy$Reveryone's talking about? The$Rone who challenged Nanase?$W$P\"Then I bet you want to know$Rmore about her, huh?\"$W"
  },
  {
   "id": "ch12_05577",
@@ -3162,7 +3162,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch12_0582D",

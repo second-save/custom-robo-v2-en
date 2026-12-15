@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「いやあ、$R　すげえ戦いだったな！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Man, that was one heck$Rof a fight!\"$W"
  },
  {
   "id": "ch38_0007D",
@@ -23,7 +23,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あ、　いや、$R　この１戦だけは$R　見のがせないと思いまして・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Uh, well, we just figured$Rwe couldn't miss this one...\"$W"
  },
  {
   "id": "ch38_000CE",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へへ、　ナナセさん、$R　オレたち、　たしかに見ましたよ！$W$R　$A00のみごとな勝利を！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heh heh, we saw the$Rwhole thing, Nanase!$W$P\"$A00's awesome$Rvictory!\"$W"
  },
  {
   "id": "ch38_00133",
@@ -49,7 +49,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00、$R　ボク、　かんげきしたよぉ〜！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$A00, that was$Rsooo moving!\"$W"
  },
  {
   "id": "ch38_00179",
@@ -62,7 +62,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「まったく、$R　木からおりられなくなるなんて$R　マヌケな子ギツネだね。$W$P「早く母さんのところにかえりな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Honestly! What kind of$Rdopey fox cub gets itself stuck$Rup a tree?$W$P\"Hurry on home to your mom.\"$W"
  },
  {
   "id": "ch38_001F7",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「うん？$W$R　$A00・・・、　もう来てたのか。$W$P「今のは、　まよいギツネだね。$W$R　ほんとうはこの先の山に$R　すんでるれんちゅうだね。$W$P「おやもとをはなれて$R　場ちがいなところに来た$R　おきゃくさまってところだな$S09・・・$S99。$W$P「・・・さて、$R　もう１人のおきゃくさまも$R　かたづけるとするかね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hm?$W$R$A00... You're here$Ralready?$W$P\"That was a lost fox cub.$W$RThey normally live up in the$Rmountains past here.$W$P\"A little guest who wandered$Rfrom its parents and ended up$Rwhere it doesn't belong$S09...$S99$W$P\"...Well, then. Time I dealt with my$Rother little guest, too.\"$W"
  },
  {
   "id": "ch38_00332",
@@ -88,7 +88,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「こうえいに思いな。$W$R　入門してこんなすぐに、$R　このアタシと戦えるんだからね。$W$P$F01「さあ、　さっそく行くよ。$R　用意はいいね？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"You should be$Rhonored.$W$P\"You only just joined, and you$Ralready get to fight me.$W$P$F01\"Let's get right to it. You're$Rready, aren't you?\"$W$D"
  },
  {
   "id": "ch38_003D7",
@@ -101,7 +101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「行くよ、　用意はいいね？」$W$D",
-  "en": ""
+  "en": "$F01Nanase: \"Here I come. You're$Rready, aren't you?\"$W$D"
  },
  {
   "id": "ch38_00409",
@@ -114,7 +114,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アタシと戦いたくて$R　ここまで来たんじゃなかったのかい？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Didn't you come all this$Rway because you wanted to$Rfight me?\"$W"
  },
  {
   "id": "ch38_0045D",
@@ -127,7 +127,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Annie, it's time to$Rfight!\"$W"
  },
  {
   "id": "ch38_004A7",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「そのていどか？$R　修行をやりなおした方がよさげだね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"That's all you've got?$RLooks like you'd better start your$Rtraining over.\"$W"
  },
  {
   "id": "ch38_004FF",
@@ -153,7 +153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・アンタたち、$R　何でここにいるのよ？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...And what are you$Rtwo doing here?\"$W"
  },
  {
   "id": "ch38_0053A",
@@ -166,6 +166,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「しょうがないれんちゅうだね、$R　まったく」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Honestly, you lot are$Rhopeless.\"$W"
  }
 ]

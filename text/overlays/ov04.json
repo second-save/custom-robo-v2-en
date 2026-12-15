@@ -19,7 +19,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カギがかかっています",
-  "en": ""
+  "en": "It's locked."
  },
  {
   "id": "ov04_80178B3C",
@@ -173,7 +173,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ov04_80178C10",
@@ -195,7 +195,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ov04_80178E2C",
@@ -217,7 +217,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "ov04_80178E90",
@@ -3227,7 +3227,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ここまでのデータをセーブしますか？",
-  "en": ""
+  "en": "Save your progress so far?"
  },
  {
   "id": "ov04_80180034",
@@ -3249,7 +3249,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "            セーブ中です。",
-  "en": ""
+  "en": "            Saving..."
  },
  {
   "id": "ov04_80180084",
@@ -3271,7 +3271,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "セーブがおわりました",
-  "en": ""
+  "en": "Save complete."
  },
  {
   "id": "ov04_8018009C",
@@ -3293,7 +3293,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ＶＳ、２ｏｎ２、フリーバトルモードがふえました！",
-  "en": ""
+  "en": "VS, 2on2 and Free Battle unlocked!"
  },
  {
   "id": "ov04_801800D0",
@@ -3315,7 +3315,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゴールド・タワーが開きました！",
-  "en": ""
+  "en": "Gold Tower is now open!"
  },
  {
   "id": "ov04_801800F0",
@@ -3337,7 +3337,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "シルバー・タワーが開きました！",
-  "en": ""
+  "en": "Silver Tower is now open!"
  },
  {
   "id": "ov04_80180110",
@@ -3359,7 +3359,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ブロンズ・タワーが開きました！",
-  "en": ""
+  "en": "Bronze Tower is now open!"
  },
  {
   "id": "ov04_80180584",
@@ -3376,7 +3376,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "激闘編をあそぶ（いちどタイトルにもどります）",
-  "en": ""
+  "en": "Play The Grand Battle (via title screen)"
  },
  {
   "id": "ov04_801805B4",
@@ -3393,7 +3393,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "このパーツをもって旅立ち編を最初からあそぶ",
-  "en": ""
+  "en": "Replay A New Journey with my parts"
  },
  {
   "id": "ov04_801805F4",
@@ -3415,7 +3415,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "次は激闘編に挑戦だ！",
-  "en": ""
+  "en": "Next, take on The Grand Battle!"
  },
  {
   "id": "ov04_8018060C",
@@ -3437,7 +3437,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "Ｔｈａｎｋ ｙｏｕ ｆｏｒ ｙｏｕｒ ｐｌａｙｉｎｇ．",
-  "en": ""
+  "en": "Thank you for playing."
  },
  {
   "id": "ov04_80180674",
@@ -3459,7 +3459,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトル %d",
-  "en": ""
+  "en": "Battle %d"
  },
  {
   "id": "ov04_80180680",
@@ -3547,7 +3547,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ハイスコア",
-  "en": ""
+  "en": "High Score"
  },
  {
   "id": "ov04_801806C8",
@@ -3569,7 +3569,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov04_801806D8",
@@ -3591,7 +3591,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#k",
-  "en": ""
+  "en": "#k"
  },
  {
   "id": "ov04_801806E0",
@@ -3613,7 +3613,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#g",
-  "en": ""
+  "en": "#g"
  },
  {
   "id": "ov04_801806E8",
@@ -3635,7 +3635,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#d",
-  "en": ""
+  "en": "#d"
  },
  {
   "id": "ov04_801806F0",
@@ -3657,7 +3657,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "[ ノルマスコア ]",
-  "en": ""
+  "en": "[ Target Score ]"
  },
  {
   "id": "ov04_80180704",
@@ -3679,7 +3679,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "金のトロフィー",
-  "en": ""
+  "en": "Gold Trophy"
  },
  {
   "id": "ov04_80180714",
@@ -3701,7 +3701,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov04_8018071C",
@@ -3723,7 +3723,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銀のトロフィー",
-  "en": ""
+  "en": "Silver Trophy"
  },
  {
   "id": "ov04_8018072C",
@@ -3745,7 +3745,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov04_80180734",
@@ -3767,7 +3767,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銅のトロフィー",
-  "en": ""
+  "en": "Bronze Trophy"
  },
  {
   "id": "ov04_80180744",
@@ -3789,7 +3789,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov04_8018074C",
@@ -3811,7 +3811,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ハイスコア",
-  "en": ""
+  "en": "High Score"
  },
  {
   "id": "ov04_80180758",
@@ -3833,7 +3833,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "=%7d点",
-  "en": ""
+  "en": "=%7dpt"
  },
  {
   "id": "ov04_80180784",
@@ -3855,7 +3855,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "TRAINING",
-  "en": ""
+  "en": "TRAINING"
  },
  {
   "id": "ov04_801807A4",
@@ -3872,7 +3872,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ジャンプする",
-  "en": ""
+  "en": "Jump"
  },
  {
   "id": "ov04_801807B4",
@@ -3889,7 +3889,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "練習する",
-  "en": ""
+  "en": "Practice"
  },
  {
   "id": "ov04_801807C0",
@@ -3906,7 +3906,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "情報をみる",
-  "en": ""
+  "en": "View Info"
  },
  {
   "id": "ov04_801807CC",
@@ -3923,7 +3923,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "もどる",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "ov04_801807D4",
@@ -4011,7 +4011,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "JUMP",
-  "en": ""
+  "en": "JUMP"
  },
  {
   "id": "ov04_8018082C",
@@ -4033,7 +4033,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "どこにジャンプしますか",
-  "en": ""
+  "en": "Where do you want to jump?"
  },
  {
   "id": "ov04_80180868",
@@ -4121,7 +4121,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "JUMP",
-  "en": ""
+  "en": "JUMP"
  },
  {
   "id": "ov04_80180910",
@@ -4143,7 +4143,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトル %d",
-  "en": ""
+  "en": "Battle %d"
  },
  {
   "id": "ov04_8018091C",
@@ -4165,7 +4165,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "エネルギー",
-  "en": ""
+  "en": "Energy"
  },
  {
   "id": "ov04_80180928",
@@ -4187,7 +4187,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%3d.%1d％ = %7d点",
-  "en": ""
+  "en": "%3d.%1d％ = %7dpt"
  },
  {
   "id": "ov04_8018093C",
@@ -4209,7 +4209,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "タイム",
-  "en": ""
+  "en": "Time"
  },
  {
   "id": "ov04_80180944",
@@ -4231,7 +4231,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%3d.%1d秒 = %7d点",
-  "en": ""
+  "en": "%3d.%1d sec = %7dpt"
  },
  {
   "id": "ov04_80180958",
@@ -4253,7 +4253,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "パーフェクトボーナス",
-  "en": ""
+  "en": "Perfect Bonus"
  },
  {
   "id": "ov04_80180970",
@@ -4275,7 +4275,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": ": スコア ＋ ",
-  "en": ""
+  "en": ": Score + "
  },
  {
   "id": "ov04_80180980",
@@ -4297,7 +4297,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%d点",
-  "en": ""
+  "en": "%dpt"
  },
  {
   "id": "ov04_80180988",
@@ -4319,7 +4319,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "負け回数",
-  "en": ""
+  "en": "Losses"
  },
  {
   "id": "ov04_80180994",
@@ -4341,7 +4341,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%3d回",
-  "en": ""
+  "en": "%3d"
  },
  {
   "id": "ov04_8018099C",
@@ -4363,7 +4363,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": ": スコア × ",
-  "en": ""
+  "en": ": Score x "
  },
  {
   "id": "ov04_801809B4",
@@ -4385,7 +4385,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ハンディ",
-  "en": ""
+  "en": "Handicap"
  },
  {
   "id": "ov04_801809C0",
@@ -4407,7 +4407,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "ov04_801809C8",
@@ -4429,7 +4429,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "%2d％",
-  "en": ""
+  "en": "%2d％"
  },
  {
   "id": "ov04_801809D0",
@@ -4451,7 +4451,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": ": スコア × ",
-  "en": ""
+  "en": ": Score x "
  },
  {
   "id": "ov04_801809E8",
@@ -4473,7 +4473,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "違法パーツ",
-  "en": ""
+  "en": "Illegal Parts"
  },
  {
   "id": "ov04_801809F4",
@@ -4495,7 +4495,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "使用",
-  "en": ""
+  "en": "Used"
  },
  {
   "id": "ov04_801809FC",
@@ -4517,7 +4517,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "不使用",
-  "en": ""
+  "en": "Not Used"
  },
  {
   "id": "ov04_80180A04",
@@ -4539,7 +4539,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": ": スコア × ",
-  "en": ""
+  "en": ": Score x "
  },
  {
   "id": "ov04_80180A14",
@@ -4561,7 +4561,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": ": スコア × ",
-  "en": ""
+  "en": ": Score x "
  },
  {
   "id": "ov04_80180A2C",
@@ -4583,7 +4583,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "このバトルのスコア",
-  "en": ""
+  "en": "Score for This Battle"
  },
  {
   "id": "ov04_80180A40",
@@ -4605,7 +4605,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "= %7d点",
-  "en": ""
+  "en": "= %7dpt"
  },
  {
   "id": "ov04_80180A48",
@@ -4627,7 +4627,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "トータル・スコア",
-  "en": ""
+  "en": "Total Score"
  },
  {
   "id": "ov04_80180A5C",
@@ -4649,7 +4649,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "= %7d点",
-  "en": ""
+  "en": "= %7dpt"
  },
  {
   "id": "ov04_80180A64",
@@ -4671,7 +4671,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#a",
-  "en": ""
+  "en": "#a"
  },
  {
   "id": "ov04_80180A68",
@@ -4693,7 +4693,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "RESULT",
-  "en": ""
+  "en": "RESULT"
  },
  {
   "id": "ov04_80180AB4",
@@ -4715,7 +4715,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銅のトロフィー#dをかくとくしました！",
-  "en": ""
+  "en": "You won the Bronze Trophy #d!"
  },
  {
   "id": "ov04_80180ADC",
@@ -4737,7 +4737,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "銀のトロフィー#gをかくとくしました！",
-  "en": ""
+  "en": "You won the Silver Trophy #g!"
  },
  {
   "id": "ov04_80180B04",
@@ -4759,7 +4759,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "金のトロフィー#kをかくとくしました！",
-  "en": ""
+  "en": "You won the Gold Trophy #k!"
  },
  {
   "id": "ov04_80180B40",
@@ -4781,7 +4781,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "そうごうせいせき",
-  "en": ""
+  "en": "Overall Results"
  },
  {
   "id": "ov04_80180B54",
@@ -4803,7 +4803,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトル   のスコア",
-  "en": ""
+  "en": "Battle   Score"
  },
  {
   "id": "ov04_80180B6C",
@@ -4825,7 +4825,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "= %7d点",
-  "en": ""
+  "en": "= %7dpt"
  },
  {
   "id": "ov04_80180B74",
@@ -4847,7 +4847,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "トータル・スコア",
-  "en": ""
+  "en": "Total Score"
  },
  {
   "id": "ov04_80180B88",
@@ -4869,7 +4869,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "= %7d点",
-  "en": ""
+  "en": "= %7dpt"
  },
  {
   "id": "ov04_80180B90",
@@ -4891,7 +4891,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#a",
-  "en": ""
+  "en": "#a"
  },
  {
   "id": "ov04_80180B94",
@@ -4913,6 +4913,6 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "RESULT",
-  "en": ""
+  "en": "RESULT"
  }
 ]

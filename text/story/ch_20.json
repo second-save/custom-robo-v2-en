@@ -896,7 +896,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00・・・？$W$R　$A00・・・！$W　おきてるか！？$W$R　まどをあけてくれ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"$A00...?$W$R$A00...!$W You awake!?$W$ROpen the window!\"$W"
  },
  {
   "id": "ch20_006D5",
@@ -909,7 +909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タ、　タイヘイだ！$R　た、　たいへんが！$W$P「・・・じゃない、$R　たいへんだ、　タイヘイが・・・！$W$P「とと、　とにかく、$R　いっしょに来てくれ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"I-it's Taihei! He's a$Rt-terrible!$W$P\"...No, I mean, it's terrible!$RTaihei's...!$W$P\"A-anyway, just come with me!\"$W"
  },
  {
   "id": "ch20_00787",
@@ -922,7 +922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「み、　見ろ、　$A00！$R　タイヘイが山の方へあるいて行く！」$W",
-  "en": ""
+  "en": "$F05Genta: \"L-look, $A00!$RTaihei's walkin' off toward the$Rmountain!\"$W"
  },
  {
   "id": "ch20_007D0",
@@ -935,7 +935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「きょ、　今日、　アイツ、$R　オレの家にとまりに来てたんだよ。$W$P「それが、　夜中にとつぜん$R　おき出したかと思ったら、$R　外にとび出しちまって・・・。$W$P「さいしょは$R　ねぼけているかと思ったんだが、$R　どうもようすがおかしいんだ！$W$P「まるで・・・$W$R　何かにあやつられているような感じで・・・$W$P「すごい力でズンズン行っちゃって、$R　とてもとめることができないんだ！$W$P「$A00、　行こう！$R　おいかけるんだ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-he was sleepin' over$Rat my place tonight, see?$W$P\"Then he jumps up in the middle$Rof the night and runs right outta$Rthe house...$W$P\"At first I figured he was half$Rasleep, but there's somethin'$Rreally wrong with him!$W$P\"It's like...$W$RLike somethin's controllin' him...$W$P\"He just keeps marchin' on,$Rstrong as an ox! I can't stop him!$W$P\"C'mon, $A00! We gotta$Rgo after him!\"$W"
  },
  {
   "id": "ch20_0098C",
@@ -948,7 +948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイ、　タイヘイ、$R　どうしたんだ！？$W$R　オレたちがわからないのか！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Taihei! Taihei, what's the$Rmatter with ya!?$W$P\"Don't ya know who we are!?\"$W"
  },
  {
   "id": "ch20_009E9",
@@ -961,7 +961,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ロ、　ロボを出してきたぞ！！$W$R　オレたちと戦うつもりなのか！？$W$P「・・・し、　しかたねえ、$R　オレのパロットでとめてやる！」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-he pulled out his$RRobo!!$W$RIs he gonna fight us!?$W$P\"...F-fine, then! I'll stop him with$Rmy Parrot!\"$W"
  },
  {
   "id": "ch20_00A86",
@@ -974,7 +974,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「げっ！？　つ、　強え！$W$R　・・・コイツ、　こんなに強かったか！？$W$P$F05「オレじゃとめられねえ・・・！」$W",
-  "en": ""
+  "en": "$F02Genta: \"Yikes!? H-he's tough!$W$R...Was he always this strong!?$W$P$F05\"I can't stop him...!\"$W"
  },
  {
   "id": "ch20_00B06",
@@ -987,7 +987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　たのむ！」$W$D",
-  "en": ""
+  "en": "$F05Genta: \"$A00, please!\"$W$D"
  },
  {
   "id": "ch20_00B35",
@@ -1000,7 +1000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイが$R　こんなことになってるんだぜ！？$W$P「なやんでるばあいじゃないだろ！$R　たのむよ、　$A00！」$W$D",
-  "en": ""
+  "en": "$F05Genta: \"Can't ya see what's$Rhappenin' to Taihei!?$W$P\"This ain't the time to think it$Rover! Please, $A00!\"$W$D"
  },
  {
   "id": "ch20_00BAE",
@@ -1013,7 +1013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ありがとうよ！$R　タイヘイをたすけてやってくれ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Thanks, pal! Go save$RTaihei!\"$W"
  },
  {
   "id": "ch20_00BFF",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「ゲエェッ！？$W$R　$A00が・・・$R　タ、　タイヘイに負けた！？」$W",
-  "en": ""
+  "en": "$F02Genta: \"Whaaat!?$W$R$A00 lost... t-to Taihei!?\"$W"
  },
  {
   "id": "ch20_00C4C",
@@ -1039,7 +1039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おおっ、$R　しょうきにもどったか！？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Whoa! Are ya back to$Rnormal!?\"$W"
  },
  {
   "id": "ch20_00C81",
@@ -1052,7 +1052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05「しんぱいしたんだぞ、　タイヘイ〜、$R　オロロ〜ン、　オロロ〜ン！$W$P「オマエがいなくなっちまったら、$R　どうしようかと思ったぞ〜っ！$W$P「・・・グスッ、$W$R　いったい何をしてたんだか、$R　オレの方がききたいくらいだぜ」$W",
-  "en": ""
+  "en": "$F05\"You had us worried sick, Taihei!$RWaaaah! Waaaaaah!$W$P\"I dunno what I'd have done if$Ryou'd up and disappeared on me!$W$P\"...*Sniff*$W$RWhat the heck were ya doin'?$RThat's what I wanna know!\"$W"
  },
  {
   "id": "ch20_00D7F",
@@ -1065,7 +1065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「な、　何だ、　オマエら！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wh-who are you guys!?\"$W"
  },
  {
   "id": "ch20_00DAA",
@@ -1078,7 +1078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「いったい、　今のは$S09・・・$S99？」$W",
-  "en": ""
+  "en": "$F05Genta: \"What the heck was that$Rjust now$S09...$S99?\"$W"
  },
  {
   "id": "ch20_00DDD",
@@ -1091,7 +1091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「のんきなヤツだな！$W$R$F05　・・・しかし、$R　もう何ともないのか？」$W",
-  "en": ""
+  "en": "$F02Genta: \"How can ya be so$Rlaid-back!?$W$R$F05...So you're really all right now?\"$W"
  },
  {
   "id": "ch20_00E30",
@@ -1104,7 +1104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そりゃ、　いつものことだろ。$W$R$F05　しかし、　これは何だったんだ。$R　$S09・・・$S99$Wハッ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"You're always hungry!$W$R$F05But what was goin' on here?$R$S09...$S99$WHold on!\"$W"
  },
  {
   "id": "ch20_00E9F",
@@ -1117,7 +1117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「まさか$S09・・・$S99$W$P$F00「よし、　明日、$R　ロボ博士のところに行こう。$W$R　タイヘイのヘプタンをもってな」$W",
-  "en": ""
+  "en": "$F05Genta: \"It couldn't be$S09...$S99$W$P$F00\"Okay, tomorrow we're goin' to$Rsee the Robo Doctor.$W$P\"And we're bringin' Taihei's$RHeptane with us.\"$W"
  },
  {
   "id": "ch20_00F1C",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "タイヘイ「$S09・・・$S99」$W",
-  "en": ""
+  "en": "Taihei: \"$S09...$S99\"$W"
  },
  {
   "id": "ch20_00F65",
@@ -1143,7 +1143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ハッ！　こ、　ここはどこ？$W$R　ボクは$S09・・・$S99タイヘイ。$W$R　ボ、　ボク、　何してたの？？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh!? Wh-where am I?$W$RMy name's$S09...$S99 Taihei.$W$RWh-what was I doing??\"$W"
  },
  {
   "id": "ch20_00FD8",
@@ -1156,7 +1156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲンちゃん、　ボクねむい〜。$W$R　もうかえろうよぉ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Gen, I'm sleepy...$W$RLet's go home already.\"$W"
  },
  {
   "id": "ch20_0101D",
@@ -1169,7 +1169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「うん、$R　ちょっとおなかがへってるくらいかな」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Yeah. I'm just a little$Rhungry, I guess.\"$W"
  },
  {
   "id": "ch20_0105C",
@@ -1182,7 +1182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「どうしたの、　ゲンちゃん？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"What's wrong, Gen?\"$W"
  },
  {
   "id": "ch20_01089",
@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「へっ・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh...?\"$W"
  },
  {
   "id": "ch20_010AD",
@@ -1208,7 +1208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00老人「ぬぅ、　ジャマが入ったか！」$W",
-  "en": ""
+  "en": "$F00Old Man: \"Curses! We have been$Rinterrupted!\"$W"
  },
  {
   "id": "ch20_010D6",
@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00老人「かまうでない！　行くぞ！」$W",
-  "en": ""
+  "en": "$F00Old Man: \"Pay them no mind! We$Rare leaving!\"$W"
  },
  {
   "id": "ch20_0110A",
@@ -1234,7 +1234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「まあ、　１人くらいいいじゃん。$W$R　ほかにもいっぱいいるんだからさ」$W",
-  "en": ""
+  "en": "$F00Boy: \"Who cares if we lose one?$W$RWe've got plenty more!\"$W"
  },
  {
   "id": "ch20_0115B",
@@ -1247,7 +1247,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「へへ、　だれだっていいじゃん！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Heheh! Wouldn't you like$Rto know!\"$W"
  },
  {
   "id": "ch20_01188",
@@ -1260,7 +1260,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「チェッ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Tch!\"$W"
  },
  {
   "id": "ch20_01217",
@@ -1273,7 +1273,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch20_01271",
@@ -1286,7 +1286,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "マリンパーク・フェスティバルのトロフィー$R「　“海”　という字をごらんなさい。$W$R　そこには　“母”　がいるのです」$W",
-  "en": ""
+  "en": "Marine Park Festival Trophy$R\"Behold the character for 'sea.'$W$RWithin it dwells 'mother.'\"$W"
  },
  {
   "id": "ch20_0130A",
@@ -1299,7 +1299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１５］「タイヘイをすくえ！」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v15] \"Save Taihei!\"$RWant to hear it?$D"
  },
  {
   "id": "ch20_0133F",
@@ -1325,7 +1325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　たのむ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"$A00, please!\"$W"
  },
  {
   "id": "ch20_01399",
@@ -1338,7 +1338,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイが$R　こんなことになってるんだぜ！？$W$P「なやんでるばあいじゃないだろ！$R　たのむよ、　$A00！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Can't ya see what's$Rhappenin' to Taihei!?$W$P\"This ain't the time to think it$Rover! Please, $A00!\"$W"
  },
  {
   "id": "ch20_01410",

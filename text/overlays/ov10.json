@@ -715,7 +715,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻略アドバイス",
-  "en": "Battle Advice"
+  "en": "Strategy Tips"
  },
  {
   "id": "ov10_801B734C",
@@ -3057,7 +3057,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "    シークレット ＆ ランダムセレクトモード",
-  "en": ""
+  "en": "    Secret & Random Select Modes"
  },
  {
   "id": "ov10_801B7B9C",
@@ -3074,7 +3074,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "           ランダムセレクト{br}     #aを押すとランダムに選ばれます",
-  "en": ""
+  "en": "           Random Select{br}     Press #a to pick at random"
  },
  {
   "id": "ov10_801B7BE0",
@@ -3091,7 +3091,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "     シークレットセレクト(#iでオン/オフ){br}    #aを押すと決定、放すと先へ進みます",
-  "en": ""
+  "en": "     Secret Select (#i: On/Off){br}    Press #a to pick, release to go on"
  },
  {
   "id": "ov10_801B7C34",
@@ -3108,7 +3108,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "          操作方法{br} {br}   #aで決定{br}   #bで一つ前にもどる{br} {br}      ［シークレットセレクト］{br}#iを押すごとに切りかわります{br}相手に知られずにホロセウムや{br}カスタマイズが設定できます{br} {br}      ［ランダムセレクト］{br}#zを押しながら#aで、ホロセウムや{br}カスタマイズをランダムに設定できます{br} {br}",
-  "en": ""
+  "en": "          Controls{br} {br}   #a Select{br}   #b Go back one step{br} {br}      [Secret Select]{br}Press #i to turn it on or off.{br}Choose your Holosseum and parts{br}without showing your rival.{br} {br}      [Random Select]{br}Hold #z and press #a to get a random{br}Holosseum or customization."
  },
  {
   "id": "ov10_801B7D74",

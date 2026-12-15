@@ -80,7 +80,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "今までどおりの強さ",
-  "en": ""
+  "en": "Same strength as before"
  },
  {
   "id": "ov01_8012F904",
@@ -97,7 +97,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "エネルギー２５％減",
-  "en": ""
+  "en": "Enemy energy -25％"
  },
  {
   "id": "ov01_8012F918",
@@ -114,7 +114,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "エネルギー５０％減",
-  "en": ""
+  "en": "Enemy energy -50％"
  },
  {
   "id": "ov01_8012F92C",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "エネルギー７５％減",
-  "en": ""
+  "en": "Enemy energy -75％"
  },
  {
   "id": "ov01_8012F950",
@@ -148,7 +148,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "敵の強さが選べます！",
-  "en": ""
+  "en": "You can choose the enemy's strength!"
  },
  {
   "id": "ov01_8012F998",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "はやい",
-  "en": ""
+  "en": "Fast"
  },
  {
   "id": "ov01_8012F9A0",
@@ -192,7 +192,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "おそい",
-  "en": ""
+  "en": "Slow"
  },
  {
   "id": "ov01_8012FA00",
@@ -214,7 +214,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "やめると前にセーブした所からになります。よいですか",
-  "en": ""
+  "en": "Quit? You'll restart from your last save."
  },
  {
   "id": "ov01_8012FA48",
@@ -231,7 +231,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゲームにもどる",
-  "en": ""
+  "en": "Return to Game"
  },
  {
   "id": "ov01_8012FA58",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタマイズ",
-  "en": ""
+  "en": "Customize"
  },
  {
   "id": "ov01_8012FA68",
@@ -265,7 +265,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻略アドバイス",
-  "en": ""
+  "en": "Strategy Tips"
  },
  {
   "id": "ov01_8012FA78",
@@ -282,7 +282,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "用語解説",
-  "en": ""
+  "en": "Glossary"
  },
  {
   "id": "ov01_8012FA84",
@@ -299,7 +299,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "激闘編ルール",
-  "en": ""
+  "en": "The Grand Battle Rules"
  },
  {
   "id": "ov01_8012FA94",
@@ -316,7 +316,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "文字速度変更",
-  "en": ""
+  "en": "Text Speed"
  },
  {
   "id": "ov01_8012FAA4",
@@ -333,7 +333,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ジャンプ",
-  "en": ""
+  "en": "Jump"
  },
  {
   "id": "ov01_8012FAB0",
@@ -350,7 +350,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゲームをやめる",
-  "en": ""
+  "en": "Quit Game"
  },
  {
   "id": "ov01_8012FAC4",
@@ -372,7 +372,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "PAUSE",
-  "en": ""
+  "en": "PAUSE"
  },
  {
   "id": "ov01_8012FB20",
@@ -389,7 +389,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタマイズにもどる",
-  "en": ""
+  "en": "Return to Customize"
  },
  {
   "id": "ov01_8012FB38",
@@ -406,7 +406,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゲームにもどる",
-  "en": ""
+  "en": "Return to Game"
  },
  {
   "id": "ov01_8012FB48",
@@ -423,7 +423,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "試し撃ちにもどる",
-  "en": ""
+  "en": "Return to Test Range"
  },
  {
   "id": "ov01_8012FB5C",
@@ -440,7 +440,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "操作説明を見る",
-  "en": ""
+  "en": "View Controls"
  },
  {
   "id": "ov01_8012FB6C",
@@ -462,7 +462,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "PAUSE",
-  "en": ""
+  "en": "PAUSE"
  },
  {
   "id": "ov01_8012FB84",
@@ -484,7 +484,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "試し撃ち",
-  "en": ""
+  "en": "Test Range"
  },
  {
   "id": "ov01_8012FB90",
@@ -501,7 +501,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "アイ・コンタクト・レジスター",
-  "en": ""
+  "en": "Eye Contact Register"
  },
  {
   "id": "ov01_8012FBB0",
@@ -518,7 +518,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "違法パーツ",
-  "en": ""
+  "en": "Illegal Parts"
  },
  {
   "id": "ov01_8012FBBC",
@@ -535,7 +535,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタムロボ",
-  "en": ""
+  "en": "Custom Robo"
  },
  {
   "id": "ov01_8012FBCC",
@@ -552,7 +552,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "キャノボット",
-  "en": ""
+  "en": "Cannobot"
  },
  {
   "id": "ov01_8012FBDC",
@@ -569,7 +569,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "グレート・ロボカップ",
-  "en": ""
+  "en": "Great Robo Cup"
  },
  {
   "id": "ov01_8012FBF4",
@@ -586,7 +586,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "コマンダー",
-  "en": ""
+  "en": "Commander"
  },
  {
   "id": "ov01_8012FC00",
@@ -603,7 +603,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "コマンド",
-  "en": ""
+  "en": "Command"
  },
  {
   "id": "ov01_8012FC0C",
@@ -620,7 +620,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "さいみんチップ",
-  "en": ""
+  "en": "Hypno Chip"
  },
  {
   "id": "ov01_8012FC1C",
@@ -637,7 +637,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "サンデー・マッチ",
-  "en": ""
+  "en": "Sunday Match"
  },
  {
   "id": "ov01_8012FC30",
@@ -654,7 +654,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ステルスきのう",
-  "en": ""
+  "en": "Stealth Function"
  },
  {
   "id": "ov01_8012FC40",
@@ -671,7 +671,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ダイブ",
-  "en": ""
+  "en": "Dive"
  },
  {
   "id": "ov01_8012FC48",
@@ -688,7 +688,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "タクマ塾",
-  "en": ""
+  "en": "Takuma Academy"
  },
  {
   "id": "ov01_8012FC54",
@@ -705,7 +705,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "デュアル・ダイブ",
-  "en": ""
+  "en": "Dual Dive"
  },
  {
   "id": "ov01_8012FC68",
@@ -722,7 +722,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "パーツ",
-  "en": ""
+  "en": "Parts"
  },
  {
   "id": "ov01_8012FC70",
@@ -739,7 +739,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "パーツ・ジェネレータ",
-  "en": ""
+  "en": "Parts Generator"
  },
  {
   "id": "ov01_8012FC88",
@@ -756,7 +756,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ひみつけっしゃゴライアス",
-  "en": ""
+  "en": "Secret Society Goliath"
  },
  {
   "id": "ov01_8012FCA4",
@@ -773,7 +773,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "Ｖコマンダー",
-  "en": ""
+  "en": "V-Commander"
  },
  {
   "id": "ov01_8012FCB4",
@@ -790,7 +790,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ポータブル・ホロセウム",
-  "en": ""
+  "en": "Portable Holosseum"
  },
  {
   "id": "ov01_8012FCCC",
@@ -807,7 +807,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ポリス隊",
-  "en": ""
+  "en": "Robo Police"
  },
  {
   "id": "ov01_8012FCD8",
@@ -824,7 +824,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ホログラム",
-  "en": ""
+  "en": "Hologram"
  },
  {
   "id": "ov01_8012FCE4",
@@ -841,7 +841,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ホロセウム",
-  "en": ""
+  "en": "Holosseum"
  },
  {
   "id": "ov01_8012FCF0",
@@ -858,7 +858,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "マスコット人形",
-  "en": ""
+  "en": "Mascot Doll"
  },
  {
   "id": "ov01_8012FD00",
@@ -875,7 +875,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "マモル",
-  "en": ""
+  "en": "Mamoru"
  },
  {
   "id": "ov01_8012FD08",
@@ -892,7 +892,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "マリンパーク・フェスティバル",
-  "en": ""
+  "en": "Marine Park Festival"
  },
  {
   "id": "ov01_8012FD28",
@@ -909,7 +909,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "やみ戦士（やみコマンダー）",
-  "en": ""
+  "en": "Dark Commander"
  },
  {
   "id": "ov01_8012FD44",
@@ -926,7 +926,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "やみ組織ドレッド",
-  "en": ""
+  "en": "Dark Syndicate Dread"
  },
  {
   "id": "ov01_8012FD58",
@@ -943,7 +943,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "やみバトル",
-  "en": ""
+  "en": "Dark Battle"
  },
  {
   "id": "ov01_8012FD64",
@@ -960,7 +960,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ラムダ・コーポレーション",
-  "en": ""
+  "en": "Lambda Corp."
  },
  {
   "id": "ov01_8012FD88",
@@ -977,7 +977,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボキューブ",
-  "en": ""
+  "en": "Robo Cube"
  },
  {
   "id": "ov01_8012FD98",
@@ -994,7 +994,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボステーション",
-  "en": ""
+  "en": "Robo Station"
  },
  {
   "id": "ov01_8012FDAC",
@@ -1011,7 +1011,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボバトル",
-  "en": ""
+  "en": "Robo Battle"
  },
  {
   "id": "ov01_8012FDB8",
@@ -1028,7 +1028,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボ・リジェネレータ",
-  "en": ""
+  "en": "Robo Regenerator"
  },
  {
   "id": "ov01_8012FDD0",
@@ -1045,7 +1045,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタムロボは{col:M}さいしょに目を合わせた人間が{br}ただ１人のもちぬし{col:N}となり、　ほかの人間の{br}命令〔めいれい〕をうけつけなくなる。{br}この登録〔とうろく〕をアイ・コンタクト・{br}レジスターとよぶ。{br}ロボを手に入れたコマンダーがさいしょに行なう{br}ぎしきのようなものだ。",
-  "en": ""
+  "en": "A Custom Robo takes {col:M}the first person{br}it makes eye contact with as its one{br}and only owner{col:N}, and won't obey{br}anyone else's commands.{br}This registration is called the Eye{br}Contact Register.{br}It's a kind of ceremony, the first thing a{br}Commander does with a new Robo."
  },
  {
   "id": "ov01_8012FED4",
@@ -1062,7 +1062,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルに使うパーツにはレギュレーションが{br}もうけられている。　これに{col:M}いはんしたパーツでは{br}大会に出場できない{col:N}。{br}また、　きょうぎ用バトルのパーツには、{br}人をきずつけるほどの性能はない。{br}そのようなパーツをもつことがゆるされるのは{br}ポリス隊だけである。{br}みんかん人が人をきずつけられるパーツをもって{br}いたら、それは{col:M}違法〔いほう〕パーツ{col:N}とよばれる。",
-  "en": ""
+  "en": "Battle parts are subject to regulations.{br}{col:M}Parts that break them can't be used in{br}tournaments{col:N}.{br}Parts made for sport aren't powerful{br}enough to hurt people. Only the Robo{br}Police may own parts that are.{br}If a civilian has parts that can hurt{br}people, they are called {col:M}Illegal Parts{col:N}."
  },
  {
   "id": "ov01_80130038",
@@ -1079,7 +1079,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ロボットこうがくの技術をあつめてつくられた{br}{col:M}体高〔たいこう〕やく３０センチていどの小型ロボ{col:N}。{br}人間の精神力でそうさすることができる。",
-  "en": ""
+  "en": "{col:M}A small robot about 30 cm tall{col:N}, built{br}with the best of robotics technology.{br}It is controlled by human willpower."
  },
  {
   "id": "ov01_801300C4",
@@ -1096,7 +1096,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルのさいしょにロボキューブをホロセウムに{br}うち出す{col:M}ほうだいロボット{col:N}。",
-  "en": ""
+  "en": "{col:M}A cannon robot{col:N} that fires the Robo{br}Cubes into the Holosseum at the start{br}of a battle."
  },
  {
   "id": "ov01_80130114",
@@ -1113,7 +1113,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}すべてのコマンダーがさいしゅうもくひょうとする{col:N}、　{br}{col:M}もっともけんいあるレベルの高いロボバトルの大会{col:N}。{br}おととしまでマモルというコマンダーが３年連続{br}チャンピオンの座〔ざ〕にくんりんしていたが、{br}げんざいはべつのコマンダーがチャンピオンと{br}なっている。",
-  "en": ""
+  "en": "{col:M}The ultimate goal of every Commander{col:N}:{br}{col:M}the most prestigious Robo Battle{br}tournament, with the highest level of{br}play{col:N}.{br}Until two years ago, a Commander{br}named Mamoru reigned as Champion{br}for 3 years in a row. Another{br}Commander holds the title now."
  },
  {
   "id": "ov01_80130218",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}カスタムロボのそうじゅう者{col:N}のこと。",
-  "en": ""
+  "en": "{col:M}A person who controls a Custom{br}Robo{col:N}."
  },
  {
   "id": "ov01_80130240",
@@ -1147,7 +1147,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}カスタムロボをそうじゅう{col:N}すること。",
-  "en": ""
+  "en": "{col:M}To control a Custom Robo{col:N}."
  },
  {
   "id": "ov01_80130268",
@@ -1164,7 +1164,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "このチップがしかけられたロボにダイブすると、{br}しばらくしてからさいみんじょうたいにおちいり、{br}とくていの人間たちの{col:M}思うがままにあやつられて{br}しまう{col:N}ようになる。",
-  "en": ""
+  "en": "Anyone who Dives into a Robo fitted{br}with this chip soon falls under{br}hypnosis, and {col:M}certain people can then{br}control them at will{col:N}."
  },
  {
   "id": "ov01_8013030C",
@@ -1181,7 +1181,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}この町のロボ・ステーションで行われる小さな大会{col:N}。{br}日ようびにていきてきにかいさいされる{br}ところからこうよばれる。",
-  "en": ""
+  "en": "{col:M}A small tournament held at this town's{br}Robo Station{col:N}.{br}It gets its name from being held{br}regularly on Sundays."
  },
  {
   "id": "ov01_80130384",
@@ -1198,7 +1198,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ロボの中には、　空中ダッシュやアタック中に{br}{col:M}いちじてきにすがたをけす{col:N}きのうをもった{br}機体もある。　これをステルスきのうとよぶ。",
-  "en": ""
+  "en": "Some Robos have the power to {col:M}vanish{br}for a moment{col:N} during an air dash or an{br}attack.{br}This is called the Stealth Function."
  },
  {
   "id": "ov01_80130408",
@@ -1215,7 +1215,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "コマンダーがロボをコマンドするために{col:M}ロボと心を{br}一つにする{col:N}ことを、　ダイブするという。{br}長時間のダイブになるほど、　コマンダーにあたえる{br}精神てきふたんは大きくなる。",
-  "en": ""
+  "en": "To Dive is to {col:M}become one in mind with{br}a Robo{col:N} in order to command it.{br}The longer the Dive, the greater the{br}mental strain on the Commander."
  },
  {
   "id": "ov01_801304B4",
@@ -1232,7 +1232,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}タクマという男がリーダーをしている{col:N}、{br}{col:M}コマンダーの訓練施設〔くんれんしせつ〕{col:N}。{br}日夜、　きびしい訓練が行なわれているという。",
-  "en": ""
+  "en": "{col:M}A training facility for Commanders{col:N}, {col:M}led{br}by a man named Takuma{col:N}.{br}They say harsh training goes on there{br}day and night."
  },
  {
   "id": "ov01_8013053C",
@@ -1249,7 +1249,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}２人のコマンダーがどうじに１体のロボにダイブする{col:N}{br}こと。　いきを合わせることができれば、強い力を{br}はっきすることができるといわれている。",
-  "en": ""
+  "en": "{col:M}When 2 Commanders Dive into 1 Robo{br}at the same time{col:N}.{br}It's said that a pair in perfect sync can{br}unleash great power."
  },
  {
   "id": "ov01_801305CC",
@@ -1266,7 +1266,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタムロボのパーツは、　{col:M}ボディ{col:N}、　{col:M}右ウデ{col:N}、　{br}{col:M}左ウデ{col:N}、　{col:M}せなか{col:N}、　{col:M}両足の５部位〔ぶい〕{col:N}で{br}できている。{br}それぞれを自由にくみかえることによって、　{br}自分だけのカスタムロボをつくることができる。",
-  "en": ""
+  "en": "A Custom Robo is made of 5 parts:{br}the {col:M}body{col:N}, {col:M}right arm{col:N}, {col:M}left arm{col:N}, {col:M}back{col:N}{br}and {col:M}legs{col:N}.{br}You can swap each one freely to build{br}a Custom Robo all your own."
  },
  {
   "id": "ov01_801306A4",
@@ -1283,7 +1283,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}パーツデータを実体化する機械{col:N}。　いぜんは{br}たいへん高かったが、　さいきんねさがりした。",
-  "en": ""
+  "en": "{col:M}A machine that turns part data into{br}real parts{col:N}.{br}They used to be very expensive, but{br}the price has come down lately."
  },
  {
   "id": "ov01_80130700",
@@ -1300,7 +1300,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}カスタムロボを悪用して{col:N}、　{col:M}悪のかぎりをつくす{col:N}、{br}{col:M}なぞのひみつけっしゃ{col:N}。{br}すぐれたコマンダーをさいみんにかけてさらってきて、。{br}組織の団員〔だんいん〕としてはたらかせている{br}という。",
-  "en": ""
+  "en": "{col:M}A mysterious secret society{col:N} that{br}{col:M}abuses Custom Robos{col:N} to {col:M}commit every{br}evil imaginable{col:N}.{br}They are said to hypnotize and kidnap{br}skilled Commanders, then put them to{br}work as henchmen."
  },
  {
   "id": "ov01_801307C4",
@@ -1317,7 +1317,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}タクマ塾をそつぎょうしたものにあたえられる{col:N}と{br}いう称号〔しょうごう〕。",
-  "en": ""
+  "en": "A title {col:M}given to those who graduate{br}from Takuma Academy{col:N}."
  },
  {
   "id": "ov01_80130810",
@@ -1334,7 +1334,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}携帯〔けいたい〕用のホロセウム・デッキ{col:N}。{br}バトルの勝敗はんていきのう、　パーツ転送オン・{br}オフきりかえ、　ソフトのこうかんによるホロセウムの{br}へんこうもかのうなすぐれモノ。",
-  "en": ""
+  "en": "{col:M}A portable Holosseum deck{col:N}.{br}This superb device can judge the{br}winner of a battle, turn part transfer on{br}and off, and even change the{br}Holosseum by swapping software."
  },
  {
   "id": "ov01_801308C4",
@@ -1351,7 +1351,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}この世界のけいさつかん{col:N}。　身をまもったり、　{br}犯罪者〔はんざいしゃ〕と戦うため、　高性能な{br}カスタムロボを携帯〔けいたい〕している。",
-  "en": ""
+  "en": "{col:M}The police of this world{col:N}. They carry{br}high-performance Custom Robos to{br}protect themselves and fight criminals."
  },
  {
   "id": "ov01_80130950",
@@ -1368,7 +1368,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}立体映像〔りったいえいぞう〕{col:N}のこと。",
-  "en": ""
+  "en": "{col:M}A three-dimensional image{col:N}."
  },
  {
   "id": "ov01_8013097C",
@@ -1385,7 +1385,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "３．６×３．６メートル四方の{col:M}人工〔じんこう〕の{br}バトル空間{col:N}。{br}ホロセウムをつくり出す機械のことをホロセウム・{br}デッキとよぶ。",
-  "en": ""
+  "en": "{col:M}An artificial battle space{col:N} measuring 3.6{br}x 3.6 meters.{br}The machine that creates a Holosseum{br}is called a Holosseum deck."
  },
  {
   "id": "ov01_80130A00",
@@ -1402,7 +1402,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}こうふくをもたらすおまもりの人形{col:N}。　マスコット{br}人形をつくって友だちにくばるのがユリエのしゅみ。{br}みんなよろこんでうけとってくれているようだ。",
-  "en": ""
+  "en": "{col:M}A lucky doll that brings happiness{col:N}.{br}Yurie's hobby is making mascot dolls{br}and giving them to her friends.{br}Everyone seems happy to get one."
  },
  {
   "id": "ov01_80130A94",
@@ -1419,7 +1419,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}元グレートロボ・カップ３年れんぞくチャンピオン{col:N}。{br}伝説〔でんせつ〕の男とよばれていたが、　{br}げんざいは引退〔いんたい〕している。",
-  "en": ""
+  "en": "{col:M}Former Great Robo Cup Champion,{br}3 years in a row{col:N}.{br}He was called a man of legend, but he{br}is now retired."
  },
  {
   "id": "ov01_80130B1C",
@@ -1436,7 +1436,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "マリンパークとよばれる{col:M}水族館〔すいぞくかん〕で{br}行われる大会{col:N}。　ふだんは{col:M}りこうでかわいいイルカ{col:N}{br}たちのショーが行なわれていたりする。",
-  "en": ""
+  "en": "{col:M}A tournament held at the aquarium{col:N}{br}known as Marine Park.{br}At other times you can see shows{br}there, put on by {col:M}clever, cute dolphins{col:N}."
  },
  {
   "id": "ov01_80130BAC",
@@ -1453,7 +1453,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}悪のコマンダー{col:N}のこと。",
-  "en": ""
+  "en": "{col:M}An evil Commander{col:N}."
  },
  {
   "id": "ov01_80130BC8",
@@ -1470,7 +1470,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}１年前にかいめつした悪のひみつ組織〔そしき〕{col:N}。{br}ボスのシノノメやとうじの四天王などはみな{br}ポリス隊につかまってしまった。{br}幹部〔かんぶ〕クラスの団結〔だんけつ〕心が{br}弱かったことがかいめつのいちいんとも{br}いわれている。",
-  "en": ""
+  "en": "{col:M}An evil secret syndicate that was{br}destroyed a year ago{col:N}.{br}Its boss, Shinonome, and the Dread{br}Four of the time were all caught by the{br}Robo Police.{br}The weak unity among its top officers{br}is said to be one cause of its downfall."
  },
  {
   "id": "ov01_80130CA8",
@@ -1487,7 +1487,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "おもての世界に対する、　{col:M}うらの世界のバトル{col:N}が{br}“やみバトル”　。　そこでは、　バトルに対して{br}かんきゃくがお金をかけ、　コマンダーはロボが{br}こわれるまで戦いつづけるという。　しゅさい{br}していた組織がかいめつしたため、　げんざいは{br}かいさいされていないらしい。",
-  "en": ""
+  "en": "\"Dark Battles\" are {col:M}the battles of the{br}underworld{col:N}, hidden from everyday{br}society.{br}Spectators bet money on them, and the{br}Commanders fight on until a Robo is{br}destroyed.{br}The syndicate that ran them was wiped{br}out, so it seems they are no longer{br}held."
  },
  {
   "id": "ov01_80130DB0",
@@ -1504,7 +1504,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "もともとは大型の工業用ロボットかいはつをメイン{br}じぎょうとしていた会社だが、　小型ロボットの{br}しょうらいせいにいち早く目をつけ、　げんざいでは{br}{col:M}カスタムロボ・ビジネスにおいても{col:N}、　{col:M}もっとも{br}大きなメーカーとしてくんりん{col:N}している。",
-  "en": ""
+  "en": "This company's main business was{br}once large industrial robots, but it was{br}quick to see the future in small ones.{br}Now it {col:M}reigns as the biggest maker of{br}all{col:N} {col:M}in the Custom Robo business too{col:N}."
  },
  {
   "id": "ov01_80130EA0",
@@ -1521,7 +1521,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "キミにさいしょにあたえられたロボの名前。{br}{col:M}シャイニングファイター型、　スタイル：ジャンパー{col:N}。{br}能力バランスにすぐれた使いやすいロボ。",
-  "en": ""
+  "en": "The name of the first Robo you were{br}given.{br}{col:M}Type: Shining Fighter. Style: Jumper{col:N}.{br}An easy-to-use Robo with{br}well-balanced abilities."
  },
  {
   "id": "ov01_80130F2C",
@@ -1538,7 +1538,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタムロボは非バトル時、　もちはこびにべんりな{br}{col:M}サイコロじょうのすがた{col:N}をしている。これを{br}ロボキューブとよぶ。",
-  "en": ""
+  "en": "Outside of battle, a Custom Robo takes{br}{col:M}the shape of a die{col:N} that is easy to carry{br}around.{br}This is called a Robo Cube."
  },
  {
   "id": "ov01_80130FA4",
@@ -1555,7 +1555,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "パーツ・ジェネレータ、　対戦用のホロセウム・デッキ{br}などがそろった、　{col:M}コマンダーのつどう{br}施設〔しせつ〕{col:N}。　ここでコマンダーたちは{br}情報交換を行ない、ウデをみがいていくのだ。",
-  "en": ""
+  "en": "{col:M}A place where Commanders gather{col:N},{br}complete with a Parts Generator and{br}Holosseum decks for matches.{br}Commanders come here to swap{br}information and sharpen their skills."
  },
  {
   "id": "ov01_80131058",
@@ -1572,7 +1572,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "カスタムロボのバトルは、ホロセウムの中で{br}{col:M}一対一で行われる{col:N}。　勝敗がきまると、　負けた{br}方が使用していたパーツのデータが勝者のロボに{br}転送され、　きろくされる。{br}勝者はこれを{col:M}パーツ・ジェネレータ{col:N}にもって行く{br}ことで、　そのパーツを手に入れることができる。",
-  "en": ""
+  "en": "Custom Robo battles are {col:M}fought one on{br}one{col:N} in a Holosseum. When the battle is{br}decided, data on the loser's parts is{br}sent to the winner's Robo and{br}recorded.{br}The winner can take it to a {col:M}Parts{br}Generator{col:N} to get those parts."
  },
  {
   "id": "ov01_80131160",
@@ -1589,7 +1589,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}２体いじょうのロボを１体の強力なロボに{br}つくりかえるマシン{col:N}。　ここで生み出されたロボは{br}デュアル・ダイブによってもっともその能力を{br}はっきする。",
-  "en": ""
+  "en": "{col:M}A machine that rebuilds 2 or more{br}Robos into 1 powerful Robo{col:N}.{br}Robos made here show their full ability{br}in a Dual Dive."
  },
  {
   "id": "ov01_80131250",
@@ -1606,7 +1606,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ゲームルール",
-  "en": ""
+  "en": "Game Rules"
  },
  {
   "id": "ov01_80131260",
@@ -1623,7 +1623,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "そうさ方法",
-  "en": ""
+  "en": "Controls"
  },
  {
   "id": "ov01_8013126C",
@@ -1640,7 +1640,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "キューブのうち出し１",
-  "en": ""
+  "en": "Launching the Cube 1"
  },
  {
   "id": "ov01_80131284",
@@ -1657,7 +1657,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "キューブのうち出し２",
-  "en": ""
+  "en": "Launching the Cube 2"
  },
  {
   "id": "ov01_8013129C",
@@ -1674,7 +1674,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "パーツの実体化",
-  "en": ""
+  "en": "Materializing Parts"
  },
  {
   "id": "ov01_801312AC",
@@ -1691,7 +1691,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズへの心がまえ",
-  "en": ""
+  "en": "The Customizing Mindset"
  },
  {
   "id": "ov01_801312C8",
@@ -1708,7 +1708,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボのタイプについて",
-  "en": ""
+  "en": "About Robo Types"
  },
  {
   "id": "ov01_801312E0",
@@ -1725,7 +1725,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボのスタイルについて１",
-  "en": ""
+  "en": "About Robo Styles 1"
  },
  {
   "id": "ov01_801312FC",
@@ -1742,7 +1742,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ロボのスタイルについて２",
-  "en": ""
+  "en": "About Robo Styles 2"
  },
  {
   "id": "ov01_80131318",
@@ -1759,7 +1759,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について１",
-  "en": ""
+  "en": "About Part Info 1"
  },
  {
   "id": "ov01_8013133C",
@@ -1776,7 +1776,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について２",
-  "en": ""
+  "en": "About Part Info 2"
  },
  {
   "id": "ov01_80131360",
@@ -1793,7 +1793,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について３",
-  "en": ""
+  "en": "About Part Info 3"
  },
  {
   "id": "ov01_80131384",
@@ -1810,7 +1810,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について４",
-  "en": ""
+  "en": "About Part Info 4"
  },
  {
   "id": "ov01_801313A8",
@@ -1827,7 +1827,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について５",
-  "en": ""
+  "en": "About Part Info 5"
  },
  {
   "id": "ov01_801313CC",
@@ -1844,7 +1844,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "カスタマイズのパーツ説明について６",
-  "en": ""
+  "en": "About Part Info 6"
  },
  {
   "id": "ov01_801313F0",
@@ -1861,7 +1861,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ダウン・システム",
-  "en": ""
+  "en": "Down System"
  },
  {
   "id": "ov01_80131404",
@@ -1878,7 +1878,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ダウンから早くおき上がるワザ",
-  "en": ""
+  "en": "Getting Up Fast When Downed"
  },
  {
   "id": "ov01_80131424",
@@ -1895,7 +1895,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "はしりはじめの加速",
-  "en": ""
+  "en": "Picking Up Speed"
  },
  {
   "id": "ov01_80131438",
@@ -1912,7 +1912,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ガンのはっしゃあとにスキあり",
-  "en": ""
+  "en": "Guns Leave You Open"
  },
  {
   "id": "ov01_80131458",
@@ -1929,7 +1929,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "スライド・ショット",
-  "en": ""
+  "en": "Slide Shot"
  },
  {
   "id": "ov01_8013146C",
@@ -1946,7 +1946,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "かべ・障害物の使い方１",
-  "en": ""
+  "en": "Using Walls and Obstacles 1"
  },
  {
   "id": "ov01_80131484",
@@ -1963,7 +1963,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "かべ・障害物の使い方２",
-  "en": ""
+  "en": "Using Walls and Obstacles 2"
  },
  {
   "id": "ov01_8013149C",
@@ -1980,7 +1980,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "４すみ（コーナー）にちゅういせよ",
-  "en": ""
+  "en": "Beware the 4 Corners"
  },
  {
   "id": "ov01_801314C0",
@@ -1997,7 +1997,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ジャンプの高さのちょうせい",
-  "en": ""
+  "en": "Adjusting Jump Height"
  },
  {
   "id": "ov01_801314DC",
@@ -2014,7 +2014,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "高いジャンプはスキが大きい",
-  "en": ""
+  "en": "High Jumps Leave You Open"
  },
  {
   "id": "ov01_801314F8",
@@ -2031,7 +2031,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ポッドのはっしゃにスキなし",
-  "en": ""
+  "en": "Pods Don't Leave You Open"
  },
  {
   "id": "ov01_80131514",
@@ -2048,7 +2048,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ポッドがうち出される方向",
-  "en": ""
+  "en": "Which Way Pods Launch"
  },
  {
   "id": "ov01_80131530",
@@ -2065,7 +2065,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ポッドであいての道をふさげ",
-  "en": ""
+  "en": "Block Foes' Paths with Pods"
  },
  {
   "id": "ov01_8013154C",
@@ -2082,7 +2082,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "そのばにおくポッドの使い方",
-  "en": ""
+  "en": "Using Set-Type Pods"
  },
  {
   "id": "ov01_80131568",
@@ -2099,7 +2099,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ボムをおとすばしょのちょうせい",
-  "en": ""
+  "en": "Adjusting Where Bombs Land"
  },
  {
   "id": "ov01_80131588",
@@ -2116,7 +2116,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ボムを遠くへおとすワザ",
-  "en": ""
+  "en": "Making Bombs Fly Farther"
  },
  {
   "id": "ov01_801315A0",
@@ -2133,7 +2133,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ボムとポッドの爆風のしゅるい１",
-  "en": ""
+  "en": "Bomb and Pod Blast Types 1"
  },
  {
   "id": "ov01_801315C0",
@@ -2150,7 +2150,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ボムとポッドの爆風のしゅるい２",
-  "en": ""
+  "en": "Bomb and Pod Blast Types 2"
  },
  {
   "id": "ov01_801315E0",
@@ -2167,7 +2167,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "空中ダッシュの使い方いろいろ",
-  "en": ""
+  "en": "Many Uses for Air Dashes"
  },
  {
   "id": "ov01_80131600",
@@ -2184,7 +2184,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ていくうダッシュ",
-  "en": ""
+  "en": "Low Air Dash"
  },
  {
   "id": "ov01_80131614",
@@ -2201,7 +2201,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "アタックで赤いときは無敵",
-  "en": ""
+  "en": "Glowing Red Is Invincible"
  },
  {
   "id": "ov01_80131630",
@@ -2218,7 +2218,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "アタックはロボごとにことなる",
-  "en": ""
+  "en": "Each Robo Attacks Differently"
  },
  {
   "id": "ov01_80131650",
@@ -2235,7 +2235,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ガン、　ボム、　ポッドを合わせて使え１",
-  "en": ""
+  "en": "Combine Your Weapons 1"
  },
  {
   "id": "ov01_80131678",
@@ -2252,7 +2252,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ガン、　ボム、　ポッドを合わせて使え２",
-  "en": ""
+  "en": "Combine Your Weapons 2"
  },
  {
   "id": "ov01_801316A0",
@@ -2269,7 +2269,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "コンボのれい",
-  "en": ""
+  "en": "Combo Example"
  },
  {
   "id": "ov01_801316B0",
@@ -2286,7 +2286,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "オーバーロード・システム",
-  "en": ""
+  "en": "Overload System"
  },
  {
   "id": "ov01_801316CC",
@@ -2303,7 +2303,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "オーバーロードをねらえ",
-  "en": ""
+  "en": "Aim for an Overload"
  },
  {
   "id": "ov01_801316E4",
@@ -2320,7 +2320,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "空中で性能のかわる武器１",
-  "en": ""
+  "en": "Weapons That Vary in Air 1"
  },
  {
   "id": "ov01_80131700",
@@ -2337,7 +2337,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "空中で性能のかわる武器２",
-  "en": ""
+  "en": "Weapons That Vary in Air 2"
  },
  {
   "id": "ov01_8013171C",
@@ -2354,7 +2354,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "空中で性能のかわる武器３",
-  "en": ""
+  "en": "Weapons That Vary in Air 3"
  },
  {
   "id": "ov01_80131738",
@@ -2371,7 +2371,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "多段ジャンプで弾をよけるワザ",
-  "en": ""
+  "en": "Dodging with Air Jumps"
  },
  {
   "id": "ov01_80131758",
@@ -2388,7 +2388,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ホーミングの強い弾のよけ方",
-  "en": ""
+  "en": "Dodging High-Homing Shots"
  },
  {
   "id": "ov01_80131774",
@@ -2405,7 +2405,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "速い弾は円をえがいてよけろ",
-  "en": ""
+  "en": "Circle to Dodge Fast Shots"
  },
  {
   "id": "ov01_80131790",
@@ -2422,7 +2422,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "空中からあいてに近づくワザ",
-  "en": ""
+  "en": "Closing In from the Air"
  },
  {
   "id": "ov01_801317AC",
@@ -2439,7 +2439,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}ロボとロボの一対一のバトルだ{col:N}。{br}{col:M}あいてのエネルギーをゼロにせよ{col:N}！",
-  "en": ""
+  "en": "{col:M}It's a one-on-one battle of Robo{br}against Robo{col:N}.{br}{col:M}Bring your foe's energy down to zero{col:N}!"
  },
  {
   "id": "ov01_801317F8",
@@ -2456,7 +2456,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#tスティックで{col:M}移動{col:N}、　#aボタンで{col:M}ガン{col:N}攻撃。{br}#bボタンで{col:M}ボム{col:N}攻撃、　#zトリガーで{col:M}ポッド{col:N}攻撃。{br}#iトリガーは{col:M}ジャンプ{col:N}。{br}ジャンプ中さらに#iで２回まで{col:M}空中ダッシュ{col:N}。{br}（レイⅡのばあい）{br}#cボタンで{col:M}アタック（近せつ攻撃）{col:N}。{br}１発であいてをダウンさせることができる。{br}ただし、　{col:M}地上でしか出せないのでちゅうい{col:N}。{br}そうさ方法をわすれたら、　{col:M}バトル中に#sボタン{col:N}。",
-  "en": ""
+  "en": "#t {col:M}Move{col:N}   #a {col:M}Gun{col:N}   #b {col:M}Bomb{col:N}   #z {col:M}Pod{col:N}{br}#i {col:M}Jump{col:N}. Press #i again in midair to {col:M}air{br}dash{col:N} up to 2 times (with Ray Mk II).{br}#c {col:M}Attack (close-range hit){col:N}. 1 hit knocks{br}a foe down, but {col:M}it only works on the{br}ground{col:N}.{br}If you forget the controls, {col:M}press #s{br}during a battle{col:N}."
  },
  {
   "id": "ov01_8013197C",
@@ -2473,7 +2473,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルがはじまると、　さいしょにキューブ{br}うち出しロボ、　“キャノボット”　があらわれる。{br}左がわ、　{col:M}赤いウデからうち出されるのが{br}プレイヤーのロボキューブ{col:N}。{br}ロボキューブは地上をころがり、　とまったところで{br}ロボに変形する。{br}変形がおわったところで、　はじめて攻撃ができる{br}じょうたいになる。",
-  "en": ""
+  "en": "When a battle starts, the{br}cube-launching robot \"Cannobot\"{br}appears.{br}{col:M}The player's Robo Cube is fired from{br}the red arm on the left{col:N}.{br}The Robo Cube rolls along the ground{br}and transforms into a Robo where it{br}stops. You can't attack until it has{br}finished transforming."
  },
  {
   "id": "ov01_80131AA8",
@@ -2490,7 +2490,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "うち出しの方向は、　#t{col:M}スティックでかえられる{col:N}。{br}着地してとまったときにどの面が上になるかで{br}変形がおわるまでの時間がかわる。{br}あたまが上ならもっとも早く、　足はもっともおそい。{br}変形してる間、　#t{col:M}スティックをす早く左右に{br}たおすか{col:N}、　{col:M}ボタンをれんだすることで{col:N}、{br}早くおき上がることができる。{br}ボタン（トリガー）は#a　#b　#c　#z　#iどれでもＯＫ。",
-  "en": ""
+  "en": "Use #t to {col:M}change the launch direction{col:N}.{br}The side facing up when the cube stops{br}decides how long it takes to transform.{br}Head up is fastest, feet up is slowest.{br}While it transforms, flick #t {col:M}quickly left{br}and right{col:N} or {col:M}mash buttons{col:N} to get up{br}sooner.{br}Any of #a #b #c #z #i will do."
  },
  {
   "id": "ov01_80131C10",
@@ -2507,7 +2507,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "バトルに勝つと{col:M}あいてのパーツのデータ{col:N}を{br}手に入れることができる。{br}このデータは町のあちこちにはいちされた{br}{col:M}パーツ・ジェネレータ{col:N}で実体化することができる。{br}実体化したパーツは、　つぎのバトルからすぐに{br}使うことができるぞ。{br}メニューから{col:M}試し撃ち〔ためしうち〕{col:N}に入ることで{br}新しいパーツをためすこともできる。",
-  "en": ""
+  "en": "Win a battle and you get {col:M}data on your{br}foe's parts{col:N}.{br}You can turn that data into real parts{br}at the {col:M}Parts Generators{col:N} found around{br}town. They're ready to use from your{br}very next battle.{br}You can also try out new parts at the{br}{col:M}Test Range{col:N} in the menu."
  },
  {
   "id": "ov01_80131D50",
@@ -2524,7 +2524,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "新しいパーツを手に入れて、　それをそうびしたから{br}といって、　きゅうに自分が強くなるわけではない。{br}カスタムロボは、　{col:M}武器のくみ合わせ、　そして{br}対戦あいてや地形のことまでかんがえて戦う{br}戦略〔せんりゃく〕ゲーム{col:N}だ。{br}むやみにパーツをとりかえたりせずに、　これと{br}きめたパーツでしばらく戦いつづけるとよい。",
-  "en": ""
+  "en": "Getting and equipping new parts won't{br}make you stronger overnight.{br}Custom Robo is {col:M}a strategy game where{br}you must think about weapon{br}combinations, your opponent and even{br}the terrain{col:N}.{br}Don't keep swapping parts for no{br}reason. Pick a set and fight with it for a{br}while."
  },
  {
   "id": "ov01_80131E88",
@@ -2541,7 +2541,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "タイプとは、　シャイニングファイター型、　{br}エアリアルビューティ型など、　{col:M}ロボのしゅるいを{br}わける、　いちばん大きなくぎり{col:N}のこと。{br}タイプがちがえば、　性能もまったくことなる。{br}シャイニングファイターなら、　空中#iはダッシュ、{br}エアリアルビューティなら、　多段ジャンプになる{br}・・・などなど。　ほかにもいろいろなちがいがある。{br}よりくわしい説明は、　#sボタンでメニューをひらき、　{br}ロボをえらんで、　#cボタンをおしたままにする。",
-  "en": ""
+  "en": "Types, such as Shining Fighter and{br}Aerial Beauty, are {col:M}the broadest way of{br}grouping Robos{col:N}.{br}Each type performs differently. In{br}midair, #i makes a Shining Fighter dash{br}but an Aerial Beauty air jump, to name{br}just one difference.{br}For details, open the menu with #s,{br}choose a Robo and hold #c."
  },
  {
   "id": "ov01_8013203C",
@@ -2558,7 +2558,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "スタイルとは、　タイプの中のもっとこまかい{br}わけかた。{br}たとえば、　シャイニングファイター型の中にも{br}さらにいろんなロボがいるということだ。{br}スタイルはぜんぶで５しゅるい。{br}{col:K}ノーマル：　{col:N}全スタイルの基本になる。{br}　　　　　　　もっとも{col:M}バランスのとれた{col:N}スタイル。{br}{col:K}スピード：　{col:N}ノーマルより{col:M}移動力が高い{col:N}。{br}　　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。",
-  "en": ""
+  "en": "Styles are a finer grouping within each{br}type. There are many different Robos{br}even among Shining Fighters.{br}There are 5 styles in all.{br}{col:K}Normal: {col:N}The basis for all the others.{br}The most {col:M}well-balanced{col:N} style.{br}{col:K}Speed: {col:N}{col:M}Higher mobility{col:N} than Normal, but{br}{col:H}lower defense{col:N}."
  },
  {
   "id": "ov01_801321B4",
@@ -2575,7 +2575,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:K}アーマー：　{col:N}ノーマルより{col:M}防御力が高い{col:N}。{br}　　　　　　　そのかわり{col:H}移動力がひくく{col:N}なっている。{br}{col:K}ジャンパー：　{col:N}ノーマルより{col:M}通常〔つうじょう〕{br}　　　　　　　　　ジャンプが長く速い{col:N}。{br}　　　　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。{br}{col:K}パワー：　{col:N}そうびした{col:M}武器のパワーが上がる{col:N}。{br}　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。",
-  "en": ""
+  "en": "{col:K}Armor: {col:N}{col:M}Higher defense{col:N} than Normal, but{br}{col:H}lower mobility{col:N}.{br}{col:K}Jumper: {col:N}{col:M}Longer, faster normal jumps{col:N}{br}than Normal, but {col:H}lower defense{col:N}.{br}{col:K}Power: {col:N}{col:M}Boosts the power of equipped{br}weapons{col:N}, but has {col:H}lower defense{col:N}."
  },
  {
   "id": "ov01_80132320",
@@ -2592,7 +2592,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:I}ロボ{col:N}{br}{col:K}スタイル：　{col:N}タイプの中のもっとこまかいわけかた。{br}　　　　　　　{col:M}ロボのスタイルについて１{col:N}、　{col:M}２{col:N}を見てね。{br}{col:K}防御力：　{col:N}ロボがガンやボムにあたったときに{br}　　　　　どれだけダメージをふせげるかをあらわす。{br}　　　　　　グラフが長いほど{col:M}ダメージが少なくなる{col:N}。{br}{col:K}がまん：　{col:N}ロボがガンやボムにあたったときに{br}　　　　　　どのくらいダウンしにくいかをあらわす。{br}　　　　　　グラフが長いほど{col:M}ダウンしにくい{col:N}。",
-  "en": ""
+  "en": "{col:I}Robo{col:N}{br}{col:K}Style: {col:N}A finer grouping within each type.{br}See {col:M}About Robo Styles 1{col:N} and {col:M}2{col:N}.{br}{col:K}Defense: {col:N}How well it resists Gun and{br}Bomb damage. A longer bar means{br}{col:M}less damage{col:N}.{br}{col:K}Endure: {col:N}How hard it is for Guns and{br}Bombs to knock it down. A longer bar{br}means {col:M}fewer knockdowns{col:N}."
  },
  {
   "id": "ov01_801324D4",
@@ -2609,7 +2609,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:K}素早さ：　{col:N}ロボの足の速さをあらわす。{br}　　　　　　グラフが長いほど{col:M}足が速い{col:N}。{br}{col:K}空中能力：　{col:N}空中ダッシュ、　多段ジャンプ、{br}　　　　　　　ジャンプの高さ、　空中での小回りなど{br}　　　　　　　空中でのうごきのよさをあらわす。{br}　　　　　　　グラフが長いと{col:M}空中でのうごきがよい{col:N}。{br}{col:K}アタック：　{col:N}ロボのアタックのタイプの説明。{br}　　　　　　　{col:M}アタックはロボごとにことなる{col:N}を見てね。",
-  "en": ""
+  "en": "{col:K}Speed: {col:N}How fast the Robo runs. A{br}longer bar means {col:M}faster feet{col:N}.{br}{col:K}Air Skill: {col:N}How well it moves in the air:{br}air dashes, air jumps, jump height, tight{br}turns and so on. A longer bar means{br}{col:M}better movement in the air{col:N}.{br}{col:K}Attack: {col:N}The Robo's type of attack. See{br}{col:M}Each Robo Attacks Differently{col:N}."
  },
  {
   "id": "ov01_80132660",
@@ -2626,7 +2626,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:I}ガン{col:N}{br}{col:K}攻撃力：　{col:N}ロボにガンの弾をあてたときにどのくらい。{br}　　　　　　　ダメージをあたえられるかをあらわす。{br}　　　　　　　グラフが長いほど{col:M}ダメージが大きい{col:N}。{br}{col:K}弾速：　{col:N}ガンの弾がとんでいく速さをあらわす。{br}　　　　　グラフが長いほど{col:M}速くとんでいく{col:N}。{br}{col:K}ホーミング：　{col:N}ガンの弾があいてのロボをどのくらい{br}　　　　　　　　おいかける力があるかをあらわす。{br}　　　　　　　　グラフが長いほど{col:M}あいてのロボをおう{col:N}。",
-  "en": ""
+  "en": "{col:I}Gun{col:N}{br}{col:K}Power: {col:N}How much damage a hit does.{br}A longer bar means {col:M}more damage{col:N}.{br}{col:K}Shot Speed: {col:N}How fast the shots fly. A{br}longer bar means {col:M}faster shots{col:N}.{br}{col:K}Homing: {col:N}How well the shots chase a{br}foe. A longer bar means {col:M}they track{br}better{col:N}."
  },
  {
   "id": "ov01_80132810",
@@ -2643,7 +2643,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:K}連射：　{col:N}ガンの弾〔たま〕をスキなくつづけて{br}　　　　　うてるかをあらわす。{br}　　　　　グラフが長いほど{col:M}スキなくつづけてうてる{col:N}。{br}{col:K}ダウン力：　{col:N}ロボにガンの弾をあてたときに{br}　　　　　　　　ロボをダウンさせやすいかをあらわす。{br}　　　　　　グラフが長いとロボを{col:M}ダウンさせやすい{col:N}。{br}{col:K}有効射程：　{col:N}ガンの弾のとどくきょり。　または{col:M}一番{br}　　　　　　　　　そのガンがゆうこうに使えるきょり{col:N}。",
-  "en": ""
+  "en": "{col:K}Rapid: {col:N}How quickly you can keep firing.{br}A longer bar means {col:M}fewer openings{br}between shots{col:N}.{br}{col:K}Knockdown: {col:N}How easily a hit knocks a{br}Robo down. A longer bar means {col:M}easier{br}knockdowns{col:N}.{br}{col:K}Range: {col:N}How far the shots reach, or {col:M}the{br}distance where the Gun works best{col:N}."
  },
  {
   "id": "ov01_801329A4",
@@ -2660,7 +2660,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:I}ボム{col:N}{br}{col:K}攻撃力：　{col:N}ボムがあたったときにロボにあたえる{br}　　　　　　　{col:M}ダメージの高さ{col:N}をあらわす。{br}{col:K}弾数：　{col:N}ボムをうったときに出る{col:M}弾の数{col:N}をあらわす。{br}{col:K}スピード：　{col:N}あいてのロボにむかってとんでいく{br}　　　　　　　{col:M}ボムの速さ{col:N}をしめす。",
-  "en": ""
+  "en": "{col:I}Bomb{col:N}{br}{col:K}Power: {col:N}{col:M}How much damage{col:N} a hit does{br}to a Robo.{br}{col:K}Shots: {col:N}{col:M}How many shots{col:N} come out when{br}you fire a Bomb.{br}{col:K}Speed: {col:N}{col:M}How fast the Bomb flies{col:N} toward{br}a foe."
  },
  {
   "id": "ov01_80132AA4",
@@ -2677,7 +2677,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:I}ポッド{col:N}{br}{col:K}弾数：　{col:N}ポッドをがめん上に{col:M}何個おくことが{br}　　　　　できるか{col:N}をあらわす。{br}{col:K}スピード：　{col:N}ポッドが{col:M}とんでいく速さ{col:N}。{br}{col:K}ホーミング：　{col:N}ポッドがあいてのロボを{col:M}どのくらい{br}　　　　　　　　　おいかける力があるか{col:N}をあらわす。",
-  "en": ""
+  "en": "{col:I}Pod{col:N}{br}{col:K}Shots: {col:N}{col:M}How many Pods you can have{col:N}{br}on the field at once.{br}{col:K}Speed: {col:N}{col:M}How fast the Pod travels{col:N}.{br}{col:K}Homing: {col:N}{col:M}How well the Pod chases{col:N} a{br}foe."
  },
  {
   "id": "ov01_80132B9C",
@@ -2694,7 +2694,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:H}強い攻撃をうけたり、　みじかい時間で{br}れんぞくダメージをうけるとダウンする{col:N}。{br}ダウン中は何もできないかわりに、　{br}{col:M}おき上がったちょくごはしばらく無敵〔むてき〕{br}じょうたいになる{col:N}。",
-  "en": ""
+  "en": "{col:H}A strong attack, or a lot of damage in{br}a short time, will knock you down{col:N}.{br}You can't do anything while you're{br}down, but {col:M}you're invincible for a{br}moment right after you get up{col:N}."
  },
  {
   "id": "ov01_80132C58",
@@ -2711,7 +2711,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ダウン中にも、　{col:M}#tスティックをす早く左右に{br}たおすか{col:N}、　{col:M}ボタンをれんだすることで{col:N}、{br}早くおき上がることができる。",
-  "en": ""
+  "en": "Even when you're down, you can get{br}up sooner if you {col:M}flick #t quickly left and{br}right{col:N} or {col:M}mash buttons{col:N}."
  },
  {
   "id": "ov01_80132CD4",
@@ -2728,7 +2728,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ロボはいちどうごきをとめると、　{col:H}はしりはじめは{br}加速〔かそく〕に時間がかかる{col:N}。{br}うごきをとめるということは、　とてもあぶない{br}ことでもあるのだ。",
-  "en": ""
+  "en": "Once a Robo stops moving, {col:H}it takes{br}time to pick up speed again{col:N}.{br}That means standing still can be very{br}dangerous."
  },
  {
   "id": "ov01_80132D6C",
@@ -2745,7 +2745,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}あいてがガンをうったちょくごのスキをねらう{col:N}ことは{br}バトルの基本〔きほん〕だ。{br}ぎゃくにいえば、　自分がガンをうったあとも{br}ねらわれやすいぞ。",
-  "en": ""
+  "en": "{col:M}Striking at the opening right after a foe{br}fires a Gun{col:N} is a battle basic.{br}On the other hand, you're an easy{br}target right after you fire, too."
  },
  {
   "id": "ov01_80132E00",
@@ -2762,7 +2762,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ガンをうったあとには、　大きなスキができる。{br}それをカバーするのが{col:M}スライド・ショット{col:N}だ。{br}{col:M}移動しながら#aボタンをおす{col:N}と、　その方向に{br}すべりながらガンをうてる。{br}これを使えば、　{col:M}うちながらかべにかくれる{col:N}ような{br}こともできる。",
-  "en": ""
+  "en": "Firing a Gun leaves a big opening. You{br}can cover for it with a {col:M}Slide Shot{col:N}.{br}{col:M}Press #a while moving{col:N} to slide in that{br}direction as you fire.{br}You can even {col:M}hide behind a wall while{br}shooting{col:N}."
  },
  {
   "id": "ov01_80132EF0",
@@ -2779,7 +2779,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "かんがえなしに、　ひろいところにとび出してはダメ。{br}{col:M}かべのうしろにかくれて、　弾をよけたり{col:N}、　{col:M}{br}あいてのスキをうかがうクセをつけよう{col:N}。",
-  "en": ""
+  "en": "Don't rush out into the open without{br}thinking.{br}Get into the habit of {col:M}hiding behind walls{br}to dodge shots{col:N} and {col:M}watching for your{br}foe's openings{col:N}."
  },
  {
   "id": "ov01_80132F80",
@@ -2796,7 +2796,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "攻撃するときは障害物〔しょうがいぶつ〕を{br}うまく使おう。{br}あいてに近づくばかりでなく、　{col:M}かべのカゲから{br}ボムをうったり、　おなじく、　かべのカゲから、　{br}小さくジャンプしてガンをうったりする{col:N}のだ。{br}そうすれば、　攻撃のあとも自分はかくれたまま{br}だから、　スキをねらわれなくてすむというわけだ。",
-  "en": ""
+  "en": "Use obstacles well when you attack.{br}Don't just charge at your foe. {col:M}Throw{br}Bombs from behind a wall, or fire your{br}Gun with a small jump from behind a{br}wall{col:N}.{br}You'll still be hidden after the attack, so{br}your foe can't catch you at an opening."
  },
  {
   "id": "ov01_801330AC",
@@ -2813,7 +2813,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}ホロセウムの４すみ（コーナー）にはちゅういが{br}ひつよう{col:N}だ。{br}りょうがわからポッドをながされて、　そこへ{br}ボムでもうたれたら、　もうにげばがなくなるぞ。",
-  "en": ""
+  "en": "{col:M}Be careful in the 4 corners of the{br}Holosseum{col:N}.{br}If Pods come at you from both sides{br}and a Bomb drops in on top, you'll{br}have nowhere left to run."
  },
  {
   "id": "ov01_80133148",
@@ -2830,7 +2830,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}#iトリガーをおす長さでジャンプの高さがかわる{col:N}。{br}#iをチョコンとおして小ジャンプも{br}ためしてみよう",
-  "en": ""
+  "en": "{col:M}How long you hold #i changes the{br}height of your jump{col:N}.{br}Try tapping #i for a small jump, too."
  },
  {
   "id": "ov01_801331B0",
@@ -2847,7 +2847,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "高いジャンプほど、　着地したときの{col:H}スキも{br}大きくなる{col:N}。{br}おなじ高さでも、　空中ダッシュからの着地は{br}{col:H}さらにスキが大きくなる{col:N}。{br}着地のときは、　スキをねらわれないように、　{br}{col:M}かべのうしろにおりるなどするといい{col:N}ぞ。",
-  "en": ""
+  "en": "The higher you jump, {col:H}the bigger the{br}opening{col:N} when you land.{br}Even from the same height, landing{br}from an air dash {col:H}leaves an even bigger{br}one{col:N}.{br}{col:M}Try landing behind a wall{col:N} so your foe{br}can't take advantage."
  },
  {
   "id": "ov01_80133290",
@@ -2864,7 +2864,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッドは、　ガンやボムとちがって、　{col:M}うってもスキが{br}できない{col:N}。{br}だから、　いつでもどんどん使った方がいいぞ。{br}ただ、　爆風に自分からつっこんだりしないように{br}気をつけよう。",
-  "en": ""
+  "en": "Unlike Guns and Bombs, {col:M}firing a Pod{br}leaves no opening{col:N}.{br}So feel free to use them all the time.{br}Just be careful not to run into the blast{br}yourself."
  },
  {
   "id": "ov01_80133344",
@@ -2881,7 +2881,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッドをうち出す方向は、　自分できめられる。{br}{col:M}うち出したい方向に#tスティックをたおしながら{br}#zトリガーだ{col:N}。{br}スティックをたおさずにうつと、　{br}自動的〔じどうてき〕にあいての方向へ{br}はっしゃされる。",
-  "en": ""
+  "en": "You can choose which way to launch a{br}Pod.{br}{col:M}Hold #t in the direction you want and{br}press #z{col:N}.{br}If you fire without tilting the stick, the{br}Pod launches toward your foe{br}automatically."
  },
  {
   "id": "ov01_80133410",
@@ -2898,7 +2898,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッドをうつときは、　{col:M}はっしゃ方向をかんがえよう{col:N}。{br}{col:M}ポッドを先回りさせて{col:N}、　{col:M}あいてのすすむ道を{br}ふさいだり{col:N}、　いろいろな使い方ができるぞ。{br}とくに{col:M}ホロセウムの４すみ（コーナー）においこむ{col:N}{br}ようにするといいぞ。",
-  "en": ""
+  "en": "{col:M}Think about direction{col:N} when you fire{br}Pods.{br}You can {col:M}send Pods on ahead{col:N}, {col:M}block{br}your foe's path{col:N} and much more.{br}It works especially well to {col:M}drive your{br}foe into one of the 4 corners of the{br}Holosseum{col:N}."
  },
  {
   "id": "ov01_801334F4",
@@ -2915,7 +2915,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "そのばにおくタイプのポッドは三角〔さんかく〕{br}フォーメーションが基本だ。{br}{col:M}あいてがとおりそうなところに{col:N}、　{col:M}少しずつ間を{br}あけて３こ{col:N}、　{col:M}おく{col:N}。{br}おなじところに３つともおいたり、　ぎゃくに、　{br}はなしすぎてもダメだ。{br}うまくきまれば、　あいてはすごくうごきづらくなる。{br}{col:K}れい:　{col:N}スパイダーポッド、　ヤジューポッドなど。",
-  "en": ""
+  "en": "For set-type Pods, the triangle{br}formation is the basic tactic.{br}{col:M}Place{col:N} {col:M}3 of them, a little apart{col:N}, {col:M}where{br}your foe is likely to pass{col:N}.{br}Don't put all 3 in the same spot or too{br}far apart. Do it right and your foe will{br}find it very hard to move.{br}{col:K}Examples: {col:N}Spider Pod, Beast Pod"
  },
  {
   "id": "ov01_80133640",
@@ -2932,7 +2932,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#bボタンをおしたままにして#tスティックを{br}うごかすと、　{col:M}ボムをおとすばしょがかえられる{col:N}。{br}おとすばしょをかえて、　あいての道をふさぐのに{br}使うとよいボムもある。",
-  "en": ""
+  "en": "Hold #b and move #t to {col:M}change where{br}the Bomb lands{col:N}.{br}Some Bombs are good for blocking{br}your foe's path this way."
  },
  {
   "id": "ov01_801336E8",
@@ -2949,7 +2949,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#tスティックをあいての方向へたおしながら{br}#bボタンをおすと、　{col:M}その分ボムが遠くまでとぶ{col:N}。{br}そのとき、　#bボタンを少し長めにおすのがコツだ。",
-  "en": ""
+  "en": "Tilt #t toward your foe as you press #b{br}and {col:M}the Bomb flies that much farther{col:N}.{br}The trick is to hold #b a little longer."
  },
  {
   "id": "ov01_80133778",
@@ -2966,7 +2966,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "名前のさいごに何もマークがないのはノーマル型。{br}爆風にあたると、　{col:M}ななめ上にふきとばされる{col:N}。{br}{col:K}#Gゲイザー型:　{col:M}あたると上にふきとばされる{col:N}。{br}{col:K}#Hホライゾン型:　{col:M}よこにひくくゆっくり{br}　　　　　　　　　　　　　ふきとばされる{col:N}。{br}{col:K}#Bバースト型:　{col:M}よこにひくくふきとばされる{col:N}。{br}　　　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。{br}{col:K}#Dデストロイ型:　{col:M}ななめ上にふきとばされる{col:N}。{br}　　　　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。",
-  "en": ""
+  "en": "No mark after the name means a{br}normal blast: {col:M}knocks foes diagonally{br}up{col:N}.{br}{col:K}#G Geyser: {col:M}Knocks foes upward{col:N}.{br}{col:K}#H Horizon: {col:M}Low and slowly sideways{col:N}.{br}{col:K}#B Burst: {col:M}Low and sideways{col:N}.{br}{col:M}The blast lingers{col:N}.{br}{col:K}#D Destroy: {col:M}Diagonally up{col:N}.{br}{col:M}The blast lingers{col:N}."
  },
  {
   "id": "ov01_80133944",
@@ -2983,7 +2983,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:K}#Sスタン型:　{col:M}いっしゅんそのばでうごけなくなる{col:N}。{br}{col:K}#Pピラー型:　{col:M}上にふきとばされる{col:N}。{br}　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。{br}{col:K}#Fフリッパー型:　{col:M}よこにひくくふきとばされる{col:N}。{br}{col:K}#Cサイクロン型:　{col:M}上にゆっくりふきとばされる{col:N}。{br}{col:K}#Uトラクション型:　{col:M}あたったあいては自分の{br}　　　　　　　　　　　　　　方向にふきとばされる{col:N}。{br}知っておくとコンボのくみ立てにやく立つぞ。",
-  "en": ""
+  "en": "{col:K}#S Stun: {col:M}Freezes foes for a moment{col:N}.{br}{col:K}#P Pillar: {col:M}Knocks foes upward{col:N}.{br}{col:M}The blast lingers{col:N}.{br}{col:K}#F Flipper: {col:M}Low and sideways{col:N}.{br}{col:K}#C Cyclone: {col:M}Slowly upward{col:N}.{br}{col:K}#U Traction: {col:M}Knocks foes toward you{col:N}.{br}Learn these and they'll help you put{br}combos together."
  },
  {
   "id": "ov01_80133AD8",
@@ -3000,7 +3000,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "空中ダッシュには、　いろいろな使い方がある。{br}{col:M}着地すると見せかけてフェイントでダッシュ{col:N}、　{br}{col:M}遠くからあいてへの急接近〔きゅうせっきん〕{col:N}{br}などなど・・・。{br}弾よけに使うのもよいが、　{col:H}スキが大きい{col:N}ので{br}気をつけよう。",
-  "en": ""
+  "en": "Air dashes have many uses.{br}{col:M}Pretend to land, then dash as a feint{col:N},{br}{col:M}close in on a foe from far away{col:N} and so{br}on.{br}They're good for dodging shots too, but{br}{col:H}leave a big opening{col:N}, so be careful."
  },
  {
   "id": "ov01_80133BBC",
@@ -3017,7 +3017,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}地上で#iトリガーをす早くれんぞくでおす{col:N}と、　{br}ていくうダッシュができる。{br}かべからかべへ弾をよけながら移動できるぞ。",
-  "en": ""
+  "en": "{col:M}Tap #i in quick succession on{br}the ground{col:N} to do a low air dash.{br}You can move from wall to wall while{br}dodging shots."
  },
  {
   "id": "ov01_80133C38",
@@ -3034,7 +3034,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "#cボタン・アタックで、　{col:M}赤くひかってる間は{br}無敵〔むてき〕{col:N}だ。{br}これをうまく使えば相手の攻撃をすりぬけて{br}近づくこともできるぞ。{br}ただし、　その{col:H}前後に大きなスキがある{col:N}ので、　{br}きけんも大きい。ちゅういせよ。",
-  "en": ""
+  "en": "Your #c attack makes you {col:M}invincible{br}while you glow red{col:N}.{br}Used well, it lets you slip through a{br}foe's attack and get close.{br}But there's {col:H}a big opening before and{br}after{col:N}, so it's risky. Be careful."
  },
  {
   "id": "ov01_80133D10",
@@ -3051,7 +3051,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "アタックはロボごとにまったくちがうぞ。{br}大きくわけるとつぎの４つ。{br}{col:K}攻撃系〔こうげきけい〕：　{col:M}あいてにつっこんでいく{col:N}。{br}{col:K}対空系〔たいくうけい〕：　{col:M}空中にとんでいく{col:N}。{br}{col:K}移動系〔いどうけい〕：　{col:M}かべなどをのりこえる{col:N}。{br}{col:K}回避系〔かいひけい〕：　{col:M}無敵で攻撃をかわす{col:N}。{br}いろいろためしてみて、　どう使えばやく立つか、　{br}自分でかんがえてみよう。",
-  "en": ""
+  "en": "Every Robo's attack is completely{br}different. They fall into 4 main groups.{br}{col:K}Assault: {col:M}Charges at the foe{col:N}.{br}{col:K}Anti-Air: {col:M}Flies up into the air{col:N}.{br}{col:K}Movement: {col:M}Clears walls and so on{col:N}.{br}{col:K}Evasion: {col:M}Invincible dodge{col:N}.{br}Try them out and work out for yourself{br}how best to use them."
  },
  {
   "id": "ov01_80133E78",
@@ -3068,7 +3068,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ガン、　ボム、　ポッドは、　{col:H}１こずつバラバラに{br}使ってもいみがない{col:N}。{br}あいてだってうごいているのだから、　それは{br}よけられてあたり前。{br}いかにして{col:M}あいての道をふさいだり{col:N}、　{col:M}足どめ{br}したりして{col:N}、　{col:M}攻撃があたるばめんをつくり出す{col:N}か？{br}それがカスタムロボのごくいである。",
-  "en": ""
+  "en": "{col:H}Using your Gun, Bomb and Pod one at{br}a time is pointless{col:N}.{br}Your foe is moving too, so of course{br}they'll dodge.{br}How can you {col:M}block their path{col:N}, {col:M}pin them{br}down{col:N} and {col:M}create a moment when your{br}attack will hit{col:N}?{br}That is the secret of Custom Robo."
  },
  {
   "id": "ov01_80133F94",
@@ -3085,7 +3085,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "まずあいてを{col:M}はさみこむように２つのポッド{col:N}をうつ。{br}そうしてあいてのにげ道をふさいでおいて、　{br}{col:M}ボムでおいうち{col:N}をかける。{br}そこで、　おびき出されたり、　爆発にまきこまれた{br}あいてに、　{col:M}とどめのガン{col:N}をうちこむ。{br}・・・というのが、　もっとも基本的な戦法だ。{br}武器のしゅるいによってはこのかぎりではないが、　{br}それらもすべてこれのおうようである。",
-  "en": ""
+  "en": "First, fire {col:M}2 Pods to trap your foe{br}between them{col:N}.{br}With the escape routes blocked, {col:M}follow{br}up with a Bomb{col:N}.{br}When your foe is lured out or caught in{br}the blast, {col:M}finish with your Gun{col:N}.{br}...That's the most basic tactic. Some{br}weapons work differently, but it's all a{br}variation on this."
  },
  {
   "id": "ov01_801340F8",
@@ -3102,7 +3102,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ポッドやボムであいてをうかせておき、　ガンなどで{br}とどめをさす。このれんぞく攻撃を{col:M}コンボ{col:N}とよぶ。{br}{col:K}れい：　{col:N}ジャンピングポッド#Bがあいてのあたまの{br}上で爆発したら、　ストレートボム#Gをあてる。{br}上にふきとんだあいてはあたまの上の爆風に{br}あたり、　地面にたたきつけられる。そこに{br}バーティカルガンでおいうちをかける！{br}（{col:M}ヘッドクラッシャー・コンボ{col:N}）",
-  "en": ""
+  "en": "Lift a foe with Pods or Bombs, then{br}finish with a Gun. This is called a{br}{col:M}combo{col:N}.{br}{col:K}Example: {col:N}When Jumping Pod#B blows{br}up overhead, hit with Straight Bomb#G.{br}The foe flies up into the blast above{br}and is slammed to the ground. Follow{br}up with the Vertical Gun!{br}({col:M}Head Crusher Combo{col:N})"
  },
  {
   "id": "ov01_80134260",
@@ -3119,7 +3119,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "両方のロボがガンをうちあったとき、　その弾で{br}どちらかがダウンすると、　ダウンしたロボの弾は{br}きえてしまう。{br}つまり、　{col:M}おそい弾がとんできたら{col:N}、　{col:M}それより先に{br}こちらの速い弾をあててダウンさせれば{col:N}、　{br}{col:M}あいての弾をまったくうけずにすむ{col:N}。{br}これを{col:M}オーバーロード{col:N}とよぶ。",
-  "en": ""
+  "en": "When 2 Robos fire their Guns at each{br}other and one is knocked down, that{br}Robo's shots vanish.{br}So {col:M}if a slow shot is coming{col:N}, {col:M}hit first{br}with a faster one and knock your foe{br}down{col:N}, and {col:M}you won't take any damage{br}from it{col:N}.{br}This is called an {col:M}Overload{col:N}."
  },
  {
   "id": "ov01_8013437C",
@@ -3136,7 +3136,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "あいてのロボが、　弾がすぐにむかって{br}来ないガンを使ってるときは、　{col:M}思いきってあいてに{br}近づいてオーバーロードをねらってみる{col:N}のもいいぞ。{br}たとえば、　ホーネットガン、　レイフォールガン、　{br}バブルガンなどをあいてにするときは{br}ねらいやすいぞ。",
-  "en": ""
+  "en": "When a foe uses a Gun whose shots{br}don't come straight at you, {col:M}be bold: get{br}close and aim for an Overload{col:N}.{br}It's easiest against the likes of the{br}Hornet Gun, Rayfall Gun and Bubble{br}Gun."
  },
  {
   "id": "ov01_80134474",
@@ -3153,7 +3153,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ガンやボムの中には、　{col:M}ジャンプしながらうつと{br}性能がかわる{col:N}ものがある。{br}レイフォールガンなどは、　そのだいひょうれい。{br}地上と空中とでは、　弾があいてにとどくまでの{br}時間がまったくかわる。{br}こういう武器は、　{col:M}地上と空中をうまく{br}使いわける{col:N}と攻撃パターンがひろがる。{br}{col:M}空中と地上でれんぞくしてうつ{col:N}ことでワナを{br}はったり、　コンボをしかけることもできる。",
-  "en": ""
+  "en": "Some Guns and Bombs {col:M}change when{br}you fire them while jumping{col:N}. The Rayfall{br}Gun is a prime example: its shots take{br}a very different time to reach a foe.{br}With these, {col:M}mix ground and air fire{col:N} to{br}widen your attack patterns.{br}{col:M}Fire in the air, then on the ground{col:N}, to{br}set traps or start combos."
  },
  {
   "id": "ov01_801345E0",
@@ -3170,7 +3170,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "空中用の攻撃を出したいとき、　{col:M}#iをチョコンとおす{br}小ジャンプとくみ合わせるとよい{col:N}。{br}これを使えば、　いっしゅんで地上と空中の攻撃を{br}うちわけることができるぞ。",
-  "en": ""
+  "en": "When you want to use an air attack, try{br}{col:M}pairing it with a small jump by tapping{br}#i{col:N}.{br}This lets you switch between ground{br}and air attacks in an instant."
  },
  {
   "id": "ov01_80134684",
@@ -3187,7 +3187,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "空中用の攻撃を出したいが、　高いジャンプは{br}したくない。　そんなときは、　{col:M}#iトリガーと{br}#aボタンをどうじにおしてみよう{col:N}。{br}{col:M}ほとんどジャンプせずに空中ショットをうつことが{br}できる{col:N}ぞ。",
-  "en": ""
+  "en": "Want to use an air attack without a{br}high jump? {col:M}Try pressing #i and #a at the{br}same time{col:N}.{br}{col:M}You can fire an air shot while barely{br}leaving the ground{col:N}."
  },
  {
   "id": "ov01_80134744",
@@ -3204,7 +3204,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "多段ジャンプ系のロボを使った、　弾のよけ方。{br}{col:M}空中では{col:N}、　{col:M}弾をうんとひきつけてタイミングよく{br}#iトリガーをおしてよける{col:N}。{br}#iトリガーをやたらにれんだすると、　着地のスキを{br}ねらわれるのでそんだ。",
-  "en": ""
+  "en": "How to dodge shots with an air-jump{br}Robo:{br}{col:M}In midair{col:N}, {col:M}let the shot get very close,{br}then press #i with good timing{col:N}.{br}Don't just mash #i. Your foe will aim for{br}the opening when you land."
  },
  {
   "id": "ov01_80134810",
@@ -3221,7 +3221,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ゆっくりとんで来るホーミングの強い弾は、　{br}こうやってよけよう。{br}{col:M}ギリギリまでひきつけてから{col:N}、　{col:M}ジャンプして弾の{br}上をとびこえる{col:N}。{br}ジャンプのあとは、　着地のときにスキができる{br}から気をつけること。",
-  "en": ""
+  "en": "Here's how to dodge slow shots with{br}high homing.{br}{col:M}Wait until the last moment{col:N}, then {col:M}jump{br}over the shot{col:N}.{br}Be careful after the jump, because{br}landing leaves an opening."
  },
  {
   "id": "ov01_801348E0",
@@ -3238,7 +3238,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ガトリングガンのような、　たくさん速い弾が{br}はっしゃされる武器は、　こうやってよける。{br}{col:M}あいてを中心に、　大きく円をえがくように{br}回りこんでかわす{col:N}。{br}れんしゃ系の弾はホーミング力が弱いため、　{br}こうすると、　おって来られないのだ。",
-  "en": ""
+  "en": "Here's how to dodge weapons that fire{br}lots of fast shots, like the Gatling Gun.{br}{col:M}Move around your foe in a big circle{col:N}.{br}Rapid-fire shots have low homing, so{br}they can't follow you."
  },
  {
   "id": "ov01_801349CC",
@@ -3255,7 +3255,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "空中ダッシュや多段ジャンプであいてに近づく{br}ときは、　まっすぐつっこむばかりじゃダメだ。{br}{col:M}あいてを中心に大きく円をえがくように移動{br}すれば、　弾をよけながらあいてに近づける{col:N}ぞ。",
-  "en": ""
+  "en": "When you close in on a foe with air{br}dashes or air jumps, don't always fly{br}straight in.{br}{col:M}Move around your foe in a big circle{br}and you can get close while dodging{br}shots{col:N}."
  },
  {
   "id": "ov01_80134AE0",
@@ -3272,7 +3272,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "激闘編について",
-  "en": ""
+  "en": "About The Grand Battle"
  },
  {
   "id": "ov01_80134AF0",
@@ -3289,7 +3289,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "旅立ち編とのかんけい",
-  "en": ""
+  "en": "Links to A New Journey"
  },
  {
   "id": "ov01_80134B08",
@@ -3306,7 +3306,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ノンリミット・バトル",
-  "en": ""
+  "en": "No-Limit Battle"
  },
  {
   "id": "ov01_80134B20",
@@ -3323,7 +3323,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "パーツとりあげバトル",
-  "en": ""
+  "en": "Parts Forfeit Battle"
  },
  {
   "id": "ov01_80134B38",
@@ -3340,7 +3340,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "パーツレンタル・バトル",
-  "en": ""
+  "en": "Parts Rental Battle"
  },
  {
   "id": "ov01_80134B50",
@@ -3357,7 +3357,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "スコア・システム",
-  "en": ""
+  "en": "Score System"
  },
  {
   "id": "ov01_80134B64",
@@ -3374,7 +3374,7 @@
   "sync_group": "ov1_topics",
   "dev_only": false,
   "jp": "ノルマスコア",
-  "en": ""
+  "en": "Target Score"
  },
  {
   "id": "ov01_80134B74",
@@ -3391,7 +3391,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "激闘編とは、　旅立ち編をクリアしたキミにおくる{br}さらにあつい{col:M}シナリオモード第二部{col:N}だ。{br}たてもの１つを１セットとしてバトルが用意されてる。{br}さいしょはたてもの一つにしか入れないが、{br}{col:M}たてものをクリアするごとに{col:N}、　{col:M}べつのたてものに{br}入れるようになる{col:N}ぞ。",
-  "en": ""
+  "en": "The Grand Battle is {col:M}part 2 of Story{br}Mode{col:N}, an even hotter challenge for{br}those who have cleared A New{br}Journey.{br}Each building holds one set of battles.{br}At first you can only enter one building,{br}but {col:M}every building you clear{col:N} {col:M}opens up{br}another{col:N}."
  },
  {
   "id": "ov01_80134C7C",
@@ -3408,7 +3408,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}激闘編であつめたロボやパーツは{col:N}、　{col:M}旅立ち編でも{br}使うことができる{col:N}ぞ。{br}さいしょに旅立ち編をあそんだときには{br}もってなかったパーツで、　もういちどチャレンジ{br}してみよう。",
-  "en": ""
+  "en": "{col:M}Robos and parts you collect in The{br}Grand Battle{col:N} {col:M}can also be used in A{br}New Journey{col:N}.{br}Try it again with parts you didn't have{br}the first time you played."
  },
  {
   "id": "ov01_80134D30",
@@ -3425,7 +3425,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}手もちのロボ{col:N}、　{col:M}パーツはすべて自由に{br}使うことができる{col:N}。　むせいげんバトル。",
-  "en": ""
+  "en": "{col:M}All the Robos{col:N} {col:M}and parts you own can{br}be used freely{col:N}. It's a battle with no{br}restrictions."
  },
  {
   "id": "ov01_80134D88",
@@ -3442,7 +3442,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "ロボもパーツも{col:M}１回ずつしか使うことができない{col:N}。{br}つまり、　{col:M}勝ちすすむごとに使えるロボやパーツが{br}どんどんへっていく{col:N}というルール。{br}ただし、　キミが{col:M}負けたバトルで使っていたものは{br}へらない{col:N}ぞ。　勝ったときに使っていたものだけが{br}そのあと使えなくなるのだ。{br}なお、　{col:M}レッグだけは例外で{col:N}、　{col:M}何回でも自由に{br}使うことができる{col:N}。",
-  "en": ""
+  "en": "{col:M}Each Robo and part can be used only{br}once{col:N}. {col:M}With every win, you have fewer{br}Robos and parts left to use{col:N}.{br}But {col:M}you don't lose what you used in a{br}battle you lost{col:N}. Only what you used in a{br}win becomes unavailable.{br}{col:M}Legs are the exception{col:N}: {col:M}use them as{br}many times as you like{col:N}."
  },
  {
   "id": "ov01_80134EDC",
@@ -3459,7 +3459,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}ガイドの用意したロボやパーツを使ってバトルする{col:N}。{br}指示されたパーツいがいは“パーツとりあげバトル”{br}のルールになる。{br}たとえば、　“ガンがレンタル”のばあい、　ロボ、　{br}ボム、　ポッドについては、　自分のもちものを{br}使うことができる。　ただし、使って勝つごとに{br}へっていくのだ。{br}（{col:M}レッグは例外で何回でも使える{col:N}）",
-  "en": ""
+  "en": "{col:M}You battle with Robos and parts{br}chosen by the guide{col:N}. All other parts{br}follow the \"Parts Forfeit Battle\" rules.{br}For example, if the Gun is a rental, you{br}can use your own Robos, Bombs and{br}Pods, but you lose them each time you{br}win with them.{br}({col:M}Legs are the exception: use them as{br}many times as you like{col:N})"
  },
  {
   "id": "ov01_80135020",
@@ -3476,7 +3476,7 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:K}エネルギー：　　　{col:N}１％につき３００点{br}{col:K}　　タイム　：　　　{col:N}１秒につき１００点{br}{col:K}　負け回数：　　　{col:N}１回につきスコア１０％ダウン{br}{col:K}　　ハンディ：　{col:N}２５％につきスコア２５％ダウン{br}{col:K}違法パーツ：　　{col:N}使用するとスコア５０％ダウン",
-  "en": ""
+  "en": "{col:K}Energy: {col:N}300 points per 1％{br}{col:K}Time: {col:N}100 points per second{br}{col:K}Losses: {col:N}Score -10％ (per loss){br}{col:K}Handicap: {col:N}Score -25％ (per 25％){br}{col:K}Illegal Parts: {col:N}Score -50％ (if used)"
  },
  {
   "id": "ov01_80135110",
@@ -3493,6 +3493,6 @@
   "sync_group": "",
   "dev_only": false,
   "jp": "{col:M}３だんかいにせっていされたもくひょうのスコア{col:N}。{br}スコアはたてものごとにちがうぞ。{br}これをこえると{col:M}金・銀・銅のトロフィーがもらえる{col:N}。{br}トロフィーをあつめるといいことあるよ。",
-  "en": ""
+  "en": "{col:M}Target scores set at 3 levels{col:N}. They're{br}different for each building.{br}Beat them to {col:M}win a Gold, Silver or{br}Bronze Trophy{col:N}.{br}Something good will happen if you{br}collect trophies."
  }
 ]

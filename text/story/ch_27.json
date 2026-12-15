@@ -1000,7 +1000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あっ！　$A00、　見ろよ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hey! $A00, look!\"$W"
  },
  {
   "id": "ch27_00830",
@@ -1013,7 +1013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　だいじょうぶッスよ、$R　タクマさん！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, we're A-OK,$RTakuma!\"$W"
  },
  {
   "id": "ch27_0086D",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ナナセさんのことも$R　しんぱいッスね」$W",
-  "en": ""
+  "en": "$F05Genta: \"I'm worried about$RNanase too.\"$W"
  },
  {
   "id": "ch27_008A2",
@@ -1039,7 +1039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よっしゃ、$R　オレたちも先にすすもうぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Alright! Let's$Rget movin' too!\"$W"
  },
  {
   "id": "ch27_008F5",
@@ -1052,7 +1052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「うわっ！　敵のロボか！？」$W",
-  "en": ""
+  "en": "$F02Genta: \"Whoa! Is that an enemy$RRobo!?\"$W"
  },
  {
   "id": "ch27_0091E",
@@ -1065,7 +1065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05「・・・あ・・・$Wあれれ！？$W$R　これはユリエのロボの$R　プラネッタじゃないか！？」$W",
-  "en": ""
+  "en": "$F05\"...Uh...$W Huh!?$W$RHold on, ain't this Planetta,$RYurie's Robo!?\"$W"
  },
  {
   "id": "ch27_00979",
@@ -1078,7 +1078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ユリエ！？$W$R　オ、　オマエ、　どこにいるんだ。$R　どこでダイブしてるんだ！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yurie!?$W$RWh-where are ya? Where'd ya$RDive from!?\"$W"
  },
  {
   "id": "ch27_009D8",
@@ -1091,7 +1091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイも！？$W$R　それでオマエらぶじなのか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Taihei too!?$W$RSo are you two okay?\"$W"
  },
  {
   "id": "ch27_00A17",
@@ -1104,7 +1104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「それで、$R　こんなところまで来たのか。$W$P「ロボを遠くからコマンドするのは$R　すごい精神力がいるのに・・・、$R　なんてヤツだ。$W$P$F00「さすが、　ふだんから$R　ナマイキいうだけあるな・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"And ya came all the$Rway out here?$W$P\"Commandin' a Robo from far$Roff takes crazy willpower...$RYou're unreal.$W$P$F00\"Guess ya got the goods to back$Rup that sassy mouth...\"$W"
  },
  {
   "id": "ch27_00AE4",
@@ -1117,7 +1117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ほめてるんじゃねえかよ。$W$R　ま〜ったく、　そういうとこが$R　ナマイキだってんだよ」$W",
-  "en": ""
+  "en": "$F05Genta: \"That was a compliment!$W$RSheesh, see, that's what I mean$Rby sassy!\"$W"
  },
  {
   "id": "ch27_00B47",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「かわいくねえ女！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Man, you$Rain't cute at all!\"$W"
  },
  {
   "id": "ch27_00B68",
@@ -1143,7 +1143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ど、　どうした？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wh-what's wrong?\"$W"
  },
  {
   "id": "ch27_00B89",
@@ -1156,7 +1156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「わかった、　ケンカはあとだ。$R　とにかく急ごう。$W$R　プラネッタはオレが運んでやるよ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Okay, okay, we'll fight$Rlater. Right now we gotta hurry.$W$RI'll carry Planetta for ya.\"$W"
  },
  {
   "id": "ch27_00BEE",
@@ -1169,7 +1169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「変なところって$S09・・・$S99、$R$F02　ロボじゃねえか！！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Whaddya mean,$R'anywhere weird'$S09...$S99? $F02You're a$RRobo!!\"$W"
  },
  {
   "id": "ch27_00C37",
@@ -1182,7 +1182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あーうるせー。$R　じゃ、　ズボンの中につっこんでおくぞ。$W$R$F00　おしりのところにな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Aw, pipe down! Fine, I'm$Rstuffin' ya in my pants.$W$R$F00Right by my butt.\"$W"
  },
  {
   "id": "ch27_00C9C",
@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よし、　$A00、$R　行くぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Okay,$R$A00, let's roll!\"$W"
  },
  {
   "id": "ch27_00CD6",
@@ -1208,7 +1208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「くっ！　また敵か！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Tch! More bad guys!\"$W"
  },
  {
   "id": "ch27_00CF9",
@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「けっ！　何いってやがる！$W$R$F01　$A00、　けちらしちまえ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hah! Says you!$W$R$F01Knock 'em flat, $A00!\"$W"
  },
  {
   "id": "ch27_00D70",
@@ -1248,7 +1248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02ホロセウムの$R　４すみ（コーナー）には$R　ちゅういがひつようだぞ。$W$P$C07「$C02りょうがわからポッドをながされて、$R　そこへボムでもうたれたら、$R　もうにげばがないからな。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Watch yourself in the$Rfour corners of the Holosseum.$W$P$C07\"$C02If Pods come at ya from both$Rsides and then a Bomb drops in,$Rthere's nowhere to run!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch27_00E91",
@@ -1261,7 +1261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、　がんばってくれ！$R　オマエだけがたよりなんだ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hang in there,$R$A00! You're the only one$Rwe can count on!\"$W"
  },
  {
   "id": "ch27_00EF4",
@@ -1274,7 +1274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「うっ！　この部屋は２人か！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Ugh! There's two of 'em$Rin this room!?\"$W"
  },
  {
   "id": "ch27_00F21",
@@ -1287,7 +1287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、$R　まいどまいどだが、　たのんだぜ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"$A00, I$Rknow I say this every$Rtime, but it's all you!\"$W"
  },
  {
   "id": "ch27_00F5C",
@@ -1300,7 +1300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あ$S05・・・$S99ありゃりゃ？$R　な、　何がどうしたんだ？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Uh$S05...$S99 huh? Wh-what the$Rheck just happened?\"$W"
  },
  {
   "id": "ch27_00FEF",
@@ -1327,7 +1327,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02多段ジャンプ系のロボを使った$R　うまい弾のよけ方をおしえてやるぜ。$W$P$C07「$C02空中では、　弾をうんとひきつけて、$R　タイミングよく#iトリガーをおして$R　よけるんだ。$W$P$C07「$C02#iトリガーをやたらにれんだすると、$R　着地のスキをねらわれるのでそんだぞ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Got a Robo that can$Rjump over and over in midair?$RHere's how to dodge with it.$W$P$C07\"$C02In the air, wait till the shot's$Rnice and close, then hit the #i$Rtrigger just in time!$W$P$C07\"$C02Don't go mashin' the #i$Rtrigger, though, or they'll$Rnail ya when ya land.$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch27_0117D",
@@ -1354,7 +1354,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02空中ダッシュや$R　多段ジャンプであいてに近づくときは、$R　まっすぐつっこむばかりじゃダメだぞ。$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように移動すれば、$R　弾をよけながらあいてに近づけるぜ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02When ya close in with$Rair dashes or extra jumps, don't$Rjust barrel straight in.$W$P$C07\"$C02Move in a big circle around$Ryour foe, and you'll get close$Rwhile dodgin' their shots!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch27_012D3",
@@ -1367,7 +1367,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「わっ！　ビックリさせるなよ。$R　急にしゃべるからおどろいたぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yikes! Don't scare me$Rlike that! Ya can't just start$Rtalkin' all of a sudden!\"$W"
  },
  {
   "id": "ch27_01320",
@@ -1380,7 +1380,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ホントかい！？」$W",
-  "en": ""
+  "en": "$F00Genta: \"For real!?\"$W"
  },
  {
   "id": "ch27_0133F",
@@ -1393,7 +1393,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00がいるから$R　しんぱい無用よ。$W$R　たよりにしてるぜ、　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F00Genta: \"We got $A00$Rhere, so no worries!$W$RWe're countin' on ya, nyaha!\"$W"
  },
  {
   "id": "ch27_013BF",
@@ -1406,7 +1406,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「タイヘイ〜ッ！！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Taiheiiii!!\"$W"
  },
  {
   "id": "ch27_013E0",
@@ -1419,7 +1419,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、　まかせたぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00, it's all$Ryours!\"$W"
  },
  {
   "id": "ch27_01433",
@@ -1446,7 +1446,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02そのばにおくタイプのポッドは$R　三角〔さんかく〕フォーメーションが$R　基本だ！$W$P$C07「$C02あいてがとおりそうなところに、$R　少しずつ間をあけて３こ、　おくんだ。$W$P$C07「$C02おなじところに３つともおいたり、$R　ぎゃくに、　はなしすぎてもダメだぞ。$W$P$C07「$C02うまくきまれば、$R　あいてはすごくうごきづらくなるぜ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02For Pods that stay$Rwhere ya drop 'em, the triangle$Rformation is the way to go!$W$P$C07\"$C02Place three of 'em, a little apart,$Rwhere your foe's likely to pass.$W$P$C07\"$C02All three in one spot's$Rno good, and neither is$Rspreadin' 'em too far.$W$P$C07\"$C02Do it right, and your foe'll have$Ra real tough time movin'!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch27_015C7",
@@ -1459,7 +1459,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「早いところ脱出しちまおうぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Let's hurry up and bust$Routta here!\"$W"
  },
  {
   "id": "ch27_015F4",
@@ -1472,7 +1472,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「三人衆の１人、　コテングか！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Kotengu! One of the Top$RThree!\"$W"
  },
  {
   "id": "ch27_01653",
@@ -1499,7 +1499,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02地上と空中で$R　性能がかわる武器にかんする$R　テクニックをおしえてやるぜ。$W$P$C07「$C02空中用の攻撃を出したいけど、$R　高くジャンプしたくないときってあるだろ。$W$P$C07「$C02そんなときのワザがこれだ！$R　#iトリガーと#aボタンを$R　同時におしてみろ。$W$P$C07「$C02ほとんどジャンプせずに$R　空中ショットをうつことができるぞ！$W$P$C07「・・・もう１回説明するかい？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"$C02Here's a trick for$Rweapons that act different on$Rthe ground and in the air.$W$P$C07\"$C02Ya know how sometimes ya$Rwant the air attack without$Rjumpin' way up high?$W$P$C07\"$C02That's when ya bust out this$Rmove! Press the #i trigger and #a$Rat the same time.$W$P$C07\"$C02Now ya can fire an air shot$Rwhile barely leavin' the ground!$W$P$C07\"...Want me to go over it again?\"$W$D"
  },
  {
   "id": "ch27_017EB",
@@ -1512,7 +1512,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「またにげたぜ、　あのヤロウ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"That creep got away$Ragain...\"$W"
  },
  {
   "id": "ch27_0181C",
@@ -1525,7 +1525,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「わかった、　わかった、$R　うるせえヤツだなぁ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Okay, okay, I got it! Man,$Ryou're loud.\"$W"
  },
  {
   "id": "ch27_01875",
@@ -1538,7 +1538,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ああそうかい、$R　オレはついでかよ、　へっ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Oh, I see how it is. I'm$Rjust an afterthought, huh?$RHmph.\"$W"
  },
  {
   "id": "ch27_018B0",
@@ -1551,7 +1551,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「この部屋にいる、$R　オレたち以外の人間となると・・・？」$W",
-  "en": ""
+  "en": "$F05Genta: \"So if there's somebody$Rin this room besides us...?\"$W"
  },
  {
   "id": "ch27_018F7",
@@ -1564,7 +1564,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・しかし、$R　さっき$A00にアドバイスを$R　してくれたんだぜ。$W$P「信用〔しんよう〕しても$R　いいんじゃねえか・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"...Yeah, but that's$Rwho gave $A00$Radvice back there.$W$P\"Maybe it's okay to trust the$Rguy...\"$W"
  },
  {
   "id": "ch27_01987",
@@ -1577,7 +1577,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$S09・・・$S99ゲッ！！$W$R　ア、　アンタは・・・、$W　ケンゴさん！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"$S09...$S99Whoa!!$W$RY-you're...$W Kengo!?\"$W"
  },
  {
   "id": "ch27_019DC",
@@ -1590,7 +1590,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「しかし・・・、$W$R　服もうすよごれてるし、$R　ずいぶんやつれているような・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"But...$W$RYour clothes are filthy, and ya$Rlook awful worn out...\"$W"
  },
  {
   "id": "ch27_01A3B",
@@ -1603,7 +1603,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オマエ、$R　ほんとうにヒネてるな。$W$R　そこまでいうかい」$W",
-  "en": ""
+  "en": "$F05Genta: \"Man, you sure are$Rcynical.$W$RDo ya gotta go that far?\"$W"
  },
  {
   "id": "ch27_01A84",
@@ -1616,7 +1616,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「今、　この基地の中には$R　ヤイバも来てるぜ。$W$P「ナナセさんやほかのつかまった$R　コマンダーたちを$R　いっしょにさがしに来てるんだ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yaiba's here in the base$Rright now too.$W$P\"He came with us to look for$RNanase and the other captured$RCommanders.\"$W"
  },
  {
   "id": "ch27_01B17",
@@ -1629,7 +1629,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「どういうことだい？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Whaddya mean?\"$W"
  },
  {
   "id": "ch27_01B3A",
@@ -1642,7 +1642,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ハ・・・？　で、　でも・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Huh...? B-but...\"$W"
  },
  {
   "id": "ch27_01B70",
@@ -1655,7 +1655,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「す、　すげえ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-holy smokes...\"$W"
  },
  {
   "id": "ch27_01B93",
@@ -1668,7 +1668,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あ、　ケンゴさん、$R　ここを上がってすぐのところに、$W$P「バリアが張られてて$R　すすめないとびらがあるんだよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh, hey, Kengo! Right up$Rthe stairs from here...$W$P\"There's a door we can't get$Rthrough 'cause it's got a barrier$Ron it.\"$W"
  },
  {
   "id": "ch27_01C10",
@@ -1681,7 +1681,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さて、　オレたちも行くか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Well, guess we better get$Rgoin' too.\"$W"
  },
  {
   "id": "ch27_01C39",
@@ -1694,7 +1694,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「　“カマトト女”　って$R　こういうのをいうんだよな・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"So that's what they$Rmean by 'playin' the innocent$Rlittle lady'...\"$W"
  },
  {
   "id": "ch27_01C82",
@@ -1707,7 +1707,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「いいえ、　なんにも」$W",
-  "en": ""
+  "en": "$F00Genta: \"Nope, not a thing.\"$W"
  },
  {
   "id": "ch27_01CA5",
@@ -1720,7 +1720,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ありがてえ！$R　イカしてるぜ、　リーダー！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Thanks a million! You're$Rthe coolest, Leader!\"$W"
  },
  {
   "id": "ch27_01CE0",
@@ -1733,7 +1733,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「うええん、$R　ゲンちゃんたすけて〜！！」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Waaah! Gen, help$Rmeee!!\"$W"
  },
  {
   "id": "ch27_01D19",
@@ -1746,7 +1746,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「い、　いつの間に$R　そんなところに・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"H-how long have you$Rbeen standing there...?\"$W"
  },
  {
   "id": "ch27_01D54",
@@ -1759,7 +1759,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「はぁ〜〜、　よかったぁ。$W$R　もう一生出られないかと思って$R　なみだがとまらなかったよぉ」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Phewww, thank$Rgoodness!$W$P\"I thought I'd be stuck in here$Rforever... I couldn't stop crying!\"$W"
  },
  {
   "id": "ch27_01DBF",
@@ -1772,7 +1772,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「それより、　さっきバトル前に$R　だれかが$A00に$R　声をかけたよね？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"More importantly, didn't$Rsomeone call out to $A00$Rjust before the battle?\"$W"
  },
  {
   "id": "ch27_01E14",
@@ -1785,7 +1785,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ！！$R　ツルギ君とヤイバ君のお兄さんの！？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Whaaat!? You mean$RTsurugi and Yaiba's big$Rbrother!?\"$W"
  },
  {
   "id": "ch27_01E55",
@@ -1798,7 +1798,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「さっきにげたヤツらが$R　連絡したんだ〜〜！」$W",
-  "en": ""
+  "en": "$F02Taihei: \"The ones who ran off$Rmust've reported us!\"$W"
  },
  {
   "id": "ch27_01E92",
@@ -1811,7 +1811,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やっぱりケンゴさんは$R　ボクらの味方なんだ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I knew it! Kengo really is$Ron our side!\"$W"
  },
  {
   "id": "ch27_01ED1",
@@ -1824,7 +1824,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オマエら、　ぶじか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"You kids all right?\"$W"
  },
  {
   "id": "ch27_01EF6",
@@ -1837,7 +1837,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「みんなバラバラに$R　わかれちまったようだな・・・」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Looks like we all got$Rsplit up...\"$W"
  },
  {
   "id": "ch27_01F37",
@@ -1850,7 +1850,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・$W　じゃオレは行くぞ。$R　$A00がいれば$R　そっちはしんぱいないな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...$W I'm going on$Rahead. With $A00$Rthere, you'll be fine.\"$W"
  },
  {
   "id": "ch27_01F8E",
@@ -1863,7 +1863,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ケンゴ！？」$W",
-  "en": ""
+  "en": "???: \"Kengo!?\"$W"
  },
  {
   "id": "ch27_01FA5",
@@ -1876,7 +1876,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ずいぶんやつれたようじゃないか。$R　どういうことだ？$W$P「ゴライアスの幹部として$R　りっぱにごかつやく中かと$R　思っていたがな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"You look like a wreck.$RWhat's the meaning of this?$W$P\"And here I figured you were off$Rplaying the fine Goliath officer.\"$W"
  },
  {
   "id": "ch27_02034",
@@ -1889,7 +1889,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・ケンゴ、　オマエ、$R　弟のツルギがゴライアスに$R　入団したのは知ってるのか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...Kengo. Do you know$Ryour brother Tsurugi joined$RGoliath?\"$W"
  },
  {
   "id": "ch27_02097",
@@ -1902,7 +1902,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「知らなかったのか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"You didn't know?\"$W"
  },
  {
   "id": "ch27_020BA",
@@ -1915,7 +1915,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「行けよ、　ケンゴ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Go, Kengo.\"$W"
  },
  {
   "id": "ch27_020DB",
@@ -1928,7 +1928,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「あれは人をダマしてるヤツの$R　バトルじゃねえよ。$W$P「ユリエ、　それがわからないようじゃ、$R　伝説のチャンピオンの妹の名がなくぜ。$W$P「ロボはコマンダー自身の姿をうつす鏡だ。$R　おぼえておけ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"A man who's$Rdeceiving people doesn't battle$Rlike that.$W$P\"Yurie, if you can't see that,$Ryou'll shame your name as the$Rlegendary Champion's sister.$W$P\"A Robo is a mirror. It reflects$Rthe Commander's true self.$RRemember that.\"$W"
  },
  {
   "id": "ch27_021AA",
@@ -1941,7 +1941,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「じゃ、　ゲンタとタイヘイは$R　オレがめんどう見てやる。$R　いっしょに来い」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Genta and$RTaihei, I'll look after you$Rtwo. Come with me.\"$W"
  },
  {
   "id": "ch27_0220A",
@@ -1954,7 +1954,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「$A00！　ここよ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"$A00! Over here!\"$W"
  },
  {
   "id": "ch27_02229",
@@ -1967,7 +1967,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「やったわ、$R　さすが$A00！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"You did it! That's our$R$A00!\"$W"
  },
  {
   "id": "ch27_02254",
@@ -1980,7 +1980,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・まさか、$R　プラネッタのことも・・・？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...Wait, you don't mean...$RPlanetta, too...?\"$W"
  },
  {
   "id": "ch27_02291",
@@ -1993,7 +1993,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「そんなことどうでもいいから、$R　早くワタシたちを出してよう！」$V60　$W",
-  "en": ""
+  "en": "$F05Yurie: \"Oh, who cares about$Rthat? Just hurry and let us out!\"$V60 $W"
  },
  {
   "id": "ch27_022E4",
@@ -2006,7 +2006,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ありがとう、　$A00。$W$R　ついでにゲンタもね」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Thank you, $A00.$W$RAnd I suppose you too, Genta.\"$W"
  },
  {
   "id": "ch27_02321",
@@ -2019,7 +2019,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ウフフ、　ウソウソ。$R　カンシャしてるよ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Hehe, just teasing. I'm$Rgrateful, really.\"$W"
  },
  {
   "id": "ch27_0235A",
@@ -2032,7 +2032,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「$S09・・・$S99ゲンタ、　あぶないわ。$R　また敵のワナかもしれない！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"$S09...$S99Genta, be careful. It$Rcould be another enemy trap!\"$W"
  },
  {
   "id": "ch27_023AD",
@@ -2045,7 +2045,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「みんなあぶないわ！$R　気をつけて！$W$P「この人はタクマ塾の訓練だけじゃ$R　あきたらず、$R　悪に身をおとしたコマンダーよ！$W$P「さっきのコテングとおなじね。$W$R　ろうやの中でワタシたちのなかまが$R　集まるのをまってたのよ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Everyone, look out! Stay$Ron your guard!$W$P\"Takuma Academy wasn't$Renough for this man. He's a$RCommander who turned to evil!$W$P\"He's just like$RKotengu back there.$W$P\"He was sitting in this$Rcell, waiting for our$Rfriends to gather!\"$W"
  },
  {
   "id": "ch27_02498",
@@ -2058,7 +2058,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「タクマさん・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Takuma...\"$W"
  },
  {
   "id": "ch27_024B9",
@@ -2071,7 +2071,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ふうん、$W$R　でもこれもワタシたちをダマすための$R　演技かもしれないよね」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Hmm...$W$RBut this could all be an act to$Rfool us, too.\"$W"
  },
  {
   "id": "ch27_02512",
@@ -2084,7 +2084,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「アナタなんかに$R　ワタシの気もちはわからないわ！$W$P$F02「ワタシはね、　悪いヤツらにつかまって$R　すごくこわい目にあったことが$R　あるんだから！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Someone like you could$Rnever understand how I feel!$W$P$F02\"I was once captured by bad$Rpeople, you know! It was$Rabsolutely terrifying!\"$W"
  },
  {
   "id": "ch27_025B3",
@@ -2097,7 +2097,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「信じろっていうの？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"You're telling me to$Rbelieve you?\"$W"
  },
  {
   "id": "ch27_025D6",
@@ -2110,7 +2110,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・こ、　こんなことで$R　ワタシは信用しないわ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...Th-this isn't enough to$Rmake me trust you.\"$W"
  },
  {
   "id": "ch27_02617",
@@ -2123,7 +2123,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「タッ、　タクマさん！？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"T-Takuma!?\"$W"
  },
  {
   "id": "ch27_0263E",
@@ -2136,7 +2136,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...\"$W"
  },
  {
   "id": "ch27_02655",
@@ -2149,7 +2149,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ワタシはもうバトルできないし、$R　$A00君と$R　いっしょに行動したいな。$W$P「ね、　$A00、$R　ユリエのこと守ってくれるよね、$R　ね、　ね。$W$P「いいでしょ、　ワタシ、　こわいのぉ〜、$W$R　おねがぁ〜い」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"I can't battle anymore, so$RI'd like to stay with $A00.$W$P\"Say, $A00, you'll protect$Rlittle old Yurie, won't you? Pretty$Rplease?$W$P\"Come on, I'm so scaaared!$W$RPleeease?\"$W$D"
  },
  {
   "id": "ch27_0273A",
@@ -2162,7 +2162,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「そんな・・・$R　ワタシといっしょに冒険するのがイヤ？$W$P$F00「ウソでしょ。$R　ユリエを守ってくれるっていって！」$W$D",
-  "en": ""
+  "en": "$F02Yurie: \"Oh no... Don't you want$Rto go on an adventure with me?$W$P$F00\"You're joking, right? Say you'll$Rprotect me!\"$W$D"
  },
  {
   "id": "ch27_027BB",
@@ -2175,7 +2175,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「わーい、　$A00、$R　たのもしいからダーイスキ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Yay! You're so$Rdependable, $A00! I just$Radore you!\"$W"
  },
  {
   "id": "ch27_027FA",
@@ -2188,7 +2188,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「何かいった？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Did you say something?\"$W"
  },
  {
   "id": "ch27_02817",
@@ -2201,7 +2201,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「さあ、　ワタシたちも行こう！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Well then,$Rlet's get going too!\"$W"
  },
  {
   "id": "ch27_0285B",
@@ -2214,7 +2214,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ひゃっひゃっひゃ、$R　やくに立たないヤツでこまっちゃうねえ」$W",
-  "en": ""
+  "en": "???: \"Hyah-hyah-hyah! Man, what$Ra useless bunch!\"$W"
  },
  {
   "id": "ch27_028AB",
@@ -2227,7 +2227,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「バァッ！$W$R　えへへ、　おどろいた！？$R　おどろいた！？」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"BOO!$W$RHeheh! Scared ya,$Rhuh? Scared ya!?\"$W"
  },
  {
   "id": "ch27_028F6",
@@ -2240,7 +2240,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「きっとだれかが$R　オマエらのことたすけに来ると思って、$R　ずっとここでまってたのさ！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"I figured somebody'd$Rshow up to save you guys, so$RI've been waiting here all along!\"$W"
  },
  {
   "id": "ch27_0295D",
@@ -2253,7 +2253,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「もちろーん、$R　わざとにがしてやったのさ。$W$P「魚をつかまえるとき、$R　海にエサをまくのとおんなじさ、$R　えへへ。$W$P「さーて、　これからが本番だね。$W$P$F01「$A00っていったな。$R　オイラがやっつけてやるよ。$R　さあ、　勝負しな！」$W$D",
-  "en": ""
+  "en": "$F00Kotengu: \"Well, duuuh! I let it get$Raway on purpose!$W$P\"When ya wanna catch fish, ya$Rtoss some bait in the sea, right?$RSame thing! Heheheh!$W$P\"Okaaay, now for the main$Revent!$W$P$F01\"You're $A00,$Rhuh? I'm gonna cream$Rya! C'mon, fight me!\"$W$D"
  },
  {
   "id": "ch27_02A61",
@@ -2266,7 +2266,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "コテング「オイラと勝負する？」$W$D",
-  "en": ""
+  "en": "Kotengu: \"Wanna fight me?\"$W$D"
  },
  {
   "id": "ch27_02A84",
@@ -2279,7 +2279,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「何だよう、　にげんのかよう？$R　バーカバーカ」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"What, you're running$Raway? Dummy, dummy!\"$W"
  },
  {
   "id": "ch27_02AC3",
@@ -2292,7 +2292,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「メッタメタにやっつけちゃうよ！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"I'm gonna$Rpound ya to bits!\"$W"
  },
  {
   "id": "ch27_02B19",
@@ -2305,7 +2305,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「こんどはオマエらが$R　ろうやに入るばんだ〜い！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"Now it's your turn to$Rgo in the slammer! Nyah!\"$W"
  },
  {
   "id": "ch27_02B5A",
@@ -2318,7 +2318,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「・・・なんだい、　バーカ！$R　ホントはオイラの方が強いんだからな！」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"...Hmph! Dummy! I'm$Rstill way stronger than you,$Ry'know!\"$W"
  },
  {
   "id": "ch27_02BB4",
@@ -2331,7 +2331,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「コテングのルークは足が速い！$R　かき回されないよう気をつけろ！」$W",
-  "en": ""
+  "en": "???: \"Kotengu's Luke is fast on its$Rfeet! Don't let it run circles$Raround you!\"$W"
  },
  {
   "id": "ch27_02BFF",
@@ -2344,7 +2344,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00男「・・・ここをあけてくれ」$W",
-  "en": ""
+  "en": "$F00Man: \"...Open this door.\"$W"
  },
  {
   "id": "ch27_02C22",
@@ -2357,7 +2357,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「・・・オレは・・・」$W",
-  "en": ""
+  "en": "$F00Kengo: \"...I...\"$W"
  },
  {
   "id": "ch27_02C45",
@@ -2370,7 +2370,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「$S09・・・$S99オレは、$R　オレはだれよりも強くなりたかった。$W$P「そのために家もタクマ塾も捨てて$R　ここへやってきた。$W$P「だが、　来てしばらくして気がついた。$R　オレの求めていたのは$R　こんなことじゃない、　と。$W$P「強くなるということは、$R　自分の心を育てることであるはずだ。$W$P「だが、　ヤツらが強くなろうとする$R　もくてきはじゃ悪だ。$R　悪の心が精神を支配している。$W$P「オレはにげようとした。$R　だがそれはゆるされなかった。$W$P「組織のひみつをいろいろ$R　知ってしまったオレは、$R　ここにとじこめられてしまったのだ」$W",
-  "en": ""
+  "en": "$F00Kengo: \"$S09...$S99I wanted to be$Rstronger than anyone.$W$P\"For that, I threw away both my$Rhome and Takuma Academy,$Rand came here.$W$P\"But before long, I$Rrealized that this wasn't$Rwhat I'd been looking for.$W$P\"Becoming strong should mean$Rtraining your own heart.$W$P\"But these people seek strength$Rfor wicked ends. Evil rules their$Rvery minds.$W$P\"I tried to escape. But they$Rwould never allow it.$W$P\"I had learned too many of the$Rsyndicate's secrets, so they$Rlocked me in here.\"$W"
  },
  {
   "id": "ch27_02E62",
@@ -2383,7 +2383,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「何！？　ツルギが・・・！？」$W",
-  "en": ""
+  "en": "$F00Kengo: \"What!? Tsurugi did...!?\"$W"
  },
  {
   "id": "ch27_02E8D",
@@ -2396,7 +2396,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「ああ、　オレは$R　ここにとじこめられてから$R　もう長いからな」$W",
-  "en": ""
+  "en": "$F00Kengo: \"That's right. I've been$Rlocked up in here for a long time$Rnow.\"$W"
  },
  {
   "id": "ch27_02EDA",
@@ -2409,7 +2409,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「・・・！$W$R　今、　あの二人が出会うと$R　きけんかもしれん・・・」$W",
-  "en": ""
+  "en": "$F00Kengo: \"...!$W$RIt could be dangerous if those$Rtwo meet now...\"$W"
  },
  {
   "id": "ch27_02F2B",
@@ -2422,7 +2422,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「い、　いや$S09・・・$S99$R　とにかくオレも$R　ここから脱出させてくれ！」$W",
-  "en": ""
+  "en": "$F00Kengo: \"N-never mind$S09...$S99 Just help$Rme get out of here too!\"$W"
  },
  {
   "id": "ch27_02F82",
@@ -2435,7 +2435,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「弟たちがしんぱいなんだ！」$W",
-  "en": ""
+  "en": "$F00Kengo: \"I'm worried about my$Rbrothers!\"$W"
  },
  {
   "id": "ch27_02FB4",
@@ -2448,7 +2448,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「おい、　そこのデッパ。$R　そこのケースにオレのロボ$R　“ジャベリン”　が入ってるはずだ。$W$P「それをオレによこせ！」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Hey, Buckteeth. My$RRobo, Javelin, should be in that$Rcase over there.$W$P\"Hand it over!\"$W"
  },
  {
   "id": "ch27_03037",
@@ -2461,7 +2461,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「いいからよこせ！$R　かんがえてるばあいか！」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Just give it to me! This$Ris no time to stop and think!\"$W"
  },
  {
   "id": "ch27_03086",
@@ -2474,7 +2474,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「ありがとう、　タクマ・・・」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Thank you, Takuma...\"$W"
  },
  {
   "id": "ch27_030B1",
@@ -2487,7 +2487,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「オレがコード・ナンバーを知ってる。$R　あけておいてやろう」$W",
-  "en": ""
+  "en": "$F00Kengo: \"I know the code number.$RI'll get it open for you.\"$W"
  },
  {
   "id": "ch27_03112",
@@ -2500,7 +2500,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00プラネッタ「ワ、　ワタシよ、　ユリエよ・・・」$W",
-  "en": ""
+  "en": "$F00Planetta: \"I-it's me, Yurie...\"$W"
  },
  {
   "id": "ch27_03147",
@@ -2513,7 +2513,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ろうやの中よ。$R　基地のどの辺かはわからないわ。$W$R　タイヘイ君もいっしょなの」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I'm in a prison$Rcell. I don't know which$Rpart of the base it's in.$W$P\"Taihei's here with me.\"$W"
  },
  {
   "id": "ch27_031A6",
@@ -2526,7 +2526,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「うん、　２人とも平気よ。$R　さっき、　たくさんの敵にかこまれて、$R　つかまってしまったの。$W$P「ワタシにもうバトルするだけの$R　パワーがなくて・・・。$W$P「タイヘイ君もがんばってくれたんだけど、$R　どうしようもなかったわ・・・。$W$P「つかまる直前にだれかに$R　連絡だけは取ろうと思って、$R　ダイブしてプラネッタをにがしたの」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Yes, we're both fine.$RBut we were surrounded by a$Rcrowd of enemies and captured.$W$P\"I just didn't have enough$Rstrength left to battle...$W$P\"Taihei did his best too, but there$Rwas nothing we could do...$W$P\"I wanted to at least get word to$Rsomeone. So just before they$Rcaught us, I Dived...$W$P\"And helped Planetta escape.\"$W"
  },
  {
   "id": "ch27_032F9",
@@ -2539,7 +2539,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ナマイキって何よ？$W$R　こんな美少女つかまえて$R　しつれいしちゃうわね！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Sassy? Excuse me?$W$RThat's no way to speak to a$Rbeautiful young lady!\"$W"
  },
  {
   "id": "ch27_03352",
@@ -2552,7 +2552,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「いーだ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Bleeeh!\"$W"
  },
  {
   "id": "ch27_0336B",
@@ -2565,7 +2565,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「あ$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Ah$S09...$S99\"$W"
  },
  {
   "id": "ch27_0338C",
@@ -2578,7 +2578,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ちょっと気分が・・・。$W$R　遠きょりダイブで力を$R　使いすぎたみたい・・・」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I feel a little faint...$W$RI think I overdid it with this$Rlong-distance Dive...\"$W"
  },
  {
   "id": "ch27_033E7",
@@ -2591,7 +2591,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「変なところ、　さわらないでよね」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Don't you dare touch me$Ranywhere weird.\"$W"
  },
  {
   "id": "ch27_03416",
@@ -2604,7 +2604,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ロボでもワタシと一心同体だもん」$W",
-  "en": ""
+  "en": "$F00Yurie: \"It may be a Robo, but it$Rand I are one, body and soul!\"$W"
  },
  {
   "id": "ch27_03445",
@@ -2617,7 +2617,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「あ！　あ！$W$R　あとでおぼえてなさい！！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Ah! Aaah!$W$RYou are going to pay for this$Rlater!!\"$W"
  },
  {
   "id": "ch27_0347E",
@@ -2630,7 +2630,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「近いわ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"We're close!\"$W"
  },
  {
   "id": "ch27_03497",
@@ -2643,7 +2643,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「感じる、　とっても感じるの。$W$R　今、　ワタシとプラネッタは$R　かなり近いところにいるわ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I can feel it. I can really$Rfeel it!$W$P\"Planetta and I are very close to$Reach other now.\"$W"
  },
  {
   "id": "ch27_03500",
@@ -2656,7 +2656,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ええ、　さっきよりずっと$R　近くへもどってきたわ。$R　気をつけてそのまますすんで」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Yes, you're much closer$Rnow than you were before. Keep$Rgoing, and be careful.\"$W"
  },
  {
   "id": "ch27_0356C",
@@ -2669,7 +2669,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふふふ、　キサマら、$R　ほんとうになかまを$R　たすけ出せるとでも思ってるのか？$W$P「われらがゴライアスの$R　そこのふかさを$R　まったくわかってないようだな」$W",
-  "en": ""
+  "en": "Dark Commander: \"Heh-heh-heh.$RDo you fools actually think you$Rcan rescue your friends?$W$P\"You clearly have no idea just$Rhow deep our Goliath runs!\"$W"
  },
  {
   "id": "ch27_0361C",
@@ -2682,7 +2682,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オレと戦いたければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "Dark Commander: \"If you want to$Rfight me, stand at the deck!\"$W"
  },
  {
   "id": "ch27_03653",
@@ -2695,7 +2695,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「戦う気か？$R　いいだろう。　行くぞ！」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"You want to$Rfight? Very well. Here I come!\"$W$D"
  },
  {
   "id": "ch27_03688",
@@ -2708,7 +2708,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ゴライアスの$R　ほんとうのおそろしさを知る前に$R　こうふくするがよい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You'd better$Rsurrender before you learn the$Rtrue terror of Goliath!\"$W"
  },
  {
   "id": "ch27_036DD",
@@ -2721,7 +2721,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「キサマらのためにも$R　ここでおわりにしてやるわ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"For your own$Rsakes, I'll put an end to this right$Rhere!\"$W"
  },
  {
   "id": "ch27_0371C",
@@ -2734,7 +2734,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふはは、　それでよい！$R　キサマらもろうにブチこんでくれるわ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Fwahaha,$Rthat's better! I'll toss you in a cell$Rwith the others!\"$W"
  },
  {
   "id": "ch27_03769",
@@ -2747,7 +2747,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ぐっ$S09・・・$S99、$R　オレはやぶれたが、　三人衆が・・・$R　オマエなどひねりつぶしてくれるわ。$W$P「中でもコテングさまの$R　スピード・バトルにはついて$S09・・・$S99$R　いけまい、　ふふふ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Ngh$S09...$S99 You$Rbeat me, but the Top Three... will$Rcrush the likes of you.$W$P\"You'll never keep up$S09...$S99 with$RKotengu's speed battles.$RHeh-heh-heh...\"$W"
  },
  {
   "id": "ch27_03841",
@@ -2760,7 +2760,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch27_0386D",
@@ -2773,7 +2773,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「フン、　コイツら、$R　精神力が弱くて使いものに$R　ならなかったわね！$W$P「戦う前からさいみんチップ$R　のパワーに負けてしまうとは！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hmph. These$Rtwo were so weak-willed, they$Rwere no use at all!$W$P\"The power of the Hypno Chip$Rbroke them before they could$Reven fight!\"$W"
  },
  {
   "id": "ch27_038FE",
@@ -2786,7 +2786,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「さあ、$R　こんなヘボどものかわりに$R　アタシたちが戦うわよ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Well then!$RWe'll take you on instead of$Rthese losers!\"$W"
  },
  {
   "id": "ch27_03949",
@@ -2799,7 +2799,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「戦いたければ$R　デッキの前に立ちなさい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"If you want a$Rfight, stand at the deck!\"$W"
  },
  {
   "id": "ch27_03980",
@@ -2812,7 +2812,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ホホホ、　行くわよ！」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"Let's go!\"$W$D"
  },
  {
   "id": "ch27_039A5",
@@ -2825,7 +2825,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「あらあら、$R　アナタもカスなのぉ！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Oh my, don't$Rtell me you're trash too!?\"$W"
  },
  {
   "id": "ch27_039D8",
@@ -2838,7 +2838,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ゴライアスとアナタたちの$R　ちがいを見せてやるわ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Let me show$Ryou the difference between you$Rand Goliath!\"$W"
  },
  {
   "id": "ch27_03A26",
@@ -2851,7 +2851,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ほおら、$R　ちがいがわかったでしょ？　ホホホッ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Theeere, see$Rthe difference now? Ohohoho!\"$W"
  },
  {
   "id": "ch27_03A65",
@@ -2864,7 +2864,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ひぃ・・・、$R　や、　やるわね、　アンタ・・・。$W$P「でも、　三人衆のロウガさまが$S09・・・$S99$R　きっと$S09・・・$S99アンタをたおすわ。$W$P「あのかたのバトルは$S09・・・$S99おそろしい・・・。$R　攻撃が見えないの・・・。$W$P「何もわからないうちに・・・$R　体力をけずられて$S09・・・$S99$R　負けていくのよ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Eek... Y-you're$Rnot bad...$W$P\"But Roga of the Top Three$S09...$S99 will$Rsurely$S09...$S99 take you down.$W$P\"His battles are$S09...$S99 terrifying... You$Rcan't even see his attacks...$W$P\"Before you know it... your$Renergy is whittled away$S09...$S99 and$Ryou've lost...\"$W"
  },
  {
   "id": "ch27_03BAC",
@@ -2877,7 +2877,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「たしか、$R　ヒロシとヨシオとかいったかね。$W$P「町からさらってきたヤツの中には$R　カスも多いわね、　ホホホ」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hiroshi and$RYoshio, I think their names were.$W$P\"Plenty of the ones we snatch$Rfrom town turn out to be trash,$Rohoho!\"$W"
  },
  {
   "id": "ch27_03C25",
@@ -2890,7 +2890,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ひぃ・・・、$R　や、　やるわね、　アンタ・・・。$W$P「でも、　三人衆の$S09・・・$S99$R　ボロンジさまには$S09・・・$S99$R　きっとかなわない・・・。$W$P「あのかたの$S09・・・$S99$R　じゅくせいされたバトルには$S09・・・$S99$R　だれもが一目おいてるわ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Eek... Y-you're$Rnot bad...$W$P\"But Borongi$S09...$S99 of the Top Three$S09...$S99$RYou'll never beat him...$W$P\"His seasoned$S09...$S99 style of battle$S09...$S99$Rcommands everyone's respect...\"$W"
  },
  {
   "id": "ch27_03D30",
@@ -2903,7 +2903,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「キサマら、　何をしてる！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hey! What do$Ryou think you're doing!?\"$W"
  },
  {
   "id": "ch27_03D59",
@@ -2916,7 +2916,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「なかまがたすけに来た$R　というわけか。$R　いっしょにろうやにぶちこんでくれるわ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"So your$Rfriends came to rescue you, eh?$W$P\"Then I'll throw you all in a cell$Rtogether!\"$W"
  },
  {
   "id": "ch27_03DB8",
@@ -2929,7 +2929,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オマエがあいてか！？」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"It's you!?\"$W$D"
  },
  {
   "id": "ch27_03DDD",
@@ -2942,7 +2942,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふふ、　かくごができたか？」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"Ready?\"$W$D"
  },
  {
   "id": "ch27_03E08",
@@ -2955,7 +2955,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ろうやの中の$R　なかまをおいてにげる気か！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"You'd leave$Ryour friends in their cell and$Rrun!?\"$W"
  },
  {
   "id": "ch27_03E43",
@@ -2968,7 +2968,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「冷たいろうやの中で$R　しかばねになるがいい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You can rot$Raway to a corpse in a cold$Rprison cell!\"$W"
  },
  {
   "id": "ch27_03E8D",
@@ -2981,7 +2981,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふはは、$R　キサマもろうごく行きだ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Fwahaha! It's$Roff to the dungeon with you!\"$W"
  },
  {
   "id": "ch27_03EC0",
@@ -2994,7 +2994,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ひぃっ$S09・・・$S99、　つ、　強えぇ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"Eep$S09...$S99 S-so$Rstrong...\"$W"
  },
  {
   "id": "ch27_03F00",
@@ -3007,7 +3007,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「そこまでだ！」$W",
-  "en": ""
+  "en": "???: \"That's enough!\"$W"
  },
  {
   "id": "ch27_03F31",
@@ -3020,7 +3020,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「・・・オレと戦え」$W",
-  "en": ""
+  "en": "Dark Commander: \"...Fight me.\"$W"
  },
  {
   "id": "ch27_03F50",
@@ -3033,7 +3033,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「・・・う、　ううん・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"...Nn, nngh...\"$W"
  },
  {
   "id": "ch27_03F82",
@@ -3046,7 +3046,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「・・・う、　うぐぐ・・・」$W",
-  "en": ""
+  "en": "Dark Commander: \"...Nn, nghh...\"$W"
  },
  {
   "id": "ch27_04067",
@@ -3059,7 +3059,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch27_040B0",
@@ -3072,7 +3072,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch27_04101",
@@ -3085,7 +3085,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch27_0413C",
@@ -3098,7 +3098,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch27_041FD",
@@ -3111,7 +3111,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「うん？　何だ、　オマエら？$W$R　またさいみんにかけられたコマンダーか？$W$P「まったく、　さいきん$R　やたらとコマンダーをつれてくるから$R　基地の中がさわがしくてこまる。$W$P「こんなねぼけたように$R　フラフラしてるれんちゅうが$R　やくに立つのか・・・？」$W",
-  "en": ""
+  "en": "Henchman: \"Hm? Who are you$Rlot?$W$RMore hypnotized Commanders?$W$P\"Honestly, they've been hauling in$Rso many Commanders lately, this$Rbase is getting too noisy.$W$P\"Are these half-asleep zombies$Rwobbling around actually any$Ruse...?\"$W"
  },
  {
   "id": "ch27_04307",
@@ -3124,7 +3124,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「はいはい、$R　わかったから早く$R　自分のもちばへもどるんだな」$W",
-  "en": ""
+  "en": "Henchman: \"Yeah, yeah, I get it.$RNow hurry back to your post.\"$W"
  },
  {
   "id": "ch27_04359",
@@ -3137,7 +3137,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「ふふふ、　下の研究ルームで$R　何を作っているか知りたいか？」$W$D",
-  "en": ""
+  "en": "Henchman: \"Heh-heh-heh. Want$Rto know what they're making in$Rthe lab downstairs?\"$W$D"
  },
  {
   "id": "ch27_043A0",
@@ -3150,7 +3150,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「バカめ、　トップ・シークレットに$R　きまっているだろう。$W$P「オマエらみたいな$R　かおもわからん下っぱにおしえるか、$R　ははは。$W$P「まあ$S09・・・$S99ついに悪魔〔あくま〕の研究が$R　かんせいしたとだけいっておこう。$W$P「ゴライアスがどくじに生み出したあれと・・・$R　ドレッドから来た男のかいはつしたあれ。$W$R　２つのしんはつめいがあって・・・$W$P「これであとは$R　あのおかたさえかえってくれば、$R　われらがゴライアスは$S09・・・$S99ふふふ」$W",
-  "en": ""
+  "en": "Henchman: \"Fool! It's top secret,$Rof course!$W$P\"Like I'd tell some nobody grunts$Rwhose faces I don't even know!$RHahaha!$W$P\"Well$S09...$S99 Let's just say a certain$Rfiendish project is finally$Rcomplete.$W$P\"There's the one Goliath came up$Rwith on its own... And the one$Rbuilt by that man from Dread.$W$P\"Two new inventions...$W$P\"Now, once that certain someone$Rfinally comes back, our mighty$RGoliath will$S09...$S99 Heh-heh-heh.\"$W"
  },
  {
   "id": "ch27_04563",
@@ -3163,7 +3163,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「何だよ、　もっとききたがれよ」$W",
-  "en": ""
+  "en": "Henchman: \"Aw, come on! Act a$Rlittle more curious!\"$W"
  },
  {
   "id": "ch27_04595",
@@ -3176,7 +3176,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「基地にもぐりこんだ$R　敵がいるという話だが、　オマエら$S09・・・$S99$W$P「いや、　オマエらはちがうな。$W$R　こんなマヌケそうなかおした$R　子どもたちのわけがない」$W",
-  "en": ""
+  "en": "Henchman: \"They say enemies$Rhave snuck into the base. You$Rwouldn't happen to be$S09...$S99$W$P\"Nah, couldn't be you.$W$RNot a bunch of goofy-looking kids$Rlike this.\"$W"
  },
  {
   "id": "ch27_04695",
@@ -3189,7 +3189,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ワ、　ワタシは・・・$R　もうだいじょうぶ・・・。$R　自力で何とかするわ・・・」$W",
-  "en": ""
+  "en": "Girl: \"I-I'm... all right now... I'll$Rmanage on my own...\"$W"
  },
  {
   "id": "ch27_04711",
@@ -3202,7 +3202,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレなら・・・$R　自力で何とかできる・・・。$R　先へ行って・・・くれ・・・」$W",
-  "en": ""
+  "en": "Boy: \"I can... manage on my$Rown... Please... go on ahead...\"$W"
  },
  {
   "id": "ch27_047C3",
@@ -3215,7 +3215,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ２２］「基地Ｂ２」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v22] \"Base B2\"$RListen?$D"
  },
  {
   "id": "ch27_047EE",
@@ -3241,7 +3241,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02ホロセウムの$R　４すみ（コーナー）には$R　ちゅういがひつようだぞ。$W$P$C07「$C02りょうがわからポッドをながされて、$R　そこへボムでもうたれたら、$R　もうにげばがないからな。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Watch yourself in the$Rfour corners of the Holosseum.$W$P$C07\"$C02If Pods come at ya from both$Rsides and then a Bomb drops in,$Rthere's nowhere to run!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch27_04904",
@@ -3254,7 +3254,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02多段ジャンプ系のロボを使った$R　うまい弾のよけ方をおしえてやるぜ。$W$P$C07「$C02空中では、　弾をうんとひきつけて、$R　タイミングよく#iトリガーをおして$R　よけるんだ。$W$P$C07「$C02#iトリガーをやたらにれんだすると、$R　着地のスキをねらわれるのでそんだぞ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Got a Robo that can$Rjump over and over in midair?$RHere's how to dodge with it.$W$P$C07\"$C02In the air, wait till the shot's$Rnice and close, then hit the #i$Rtrigger just in time!$W$P$C07\"$C02Don't go mashin' the #i$Rtrigger, though, or they'll$Rnail ya when ya land.$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch27_04A3D",
@@ -3267,7 +3267,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02空中ダッシュや$R　多段ジャンプであいてに近づくときは、$R　まっすぐつっこむばかりじゃダメだぞ。$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように移動すれば、$R　弾をよけながらあいてに近づけるぜ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02When ya close in with$Rair dashes or extra jumps, don't$Rjust barrel straight in.$W$P$C07\"$C02Move in a big circle around$Ryour foe, and you'll get close$Rwhile dodgin' their shots!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch27_04B40",
@@ -3280,7 +3280,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02そのばにおくタイプのポッドは$R　三角〔さんかく〕フォーメーションが$R　基本だ！$W$P$C07「$C02あいてがとおりそうなところに、$R　少しずつ間をあけて３こ、　おくんだ。$W$P$C07「$C02おなじところに３つともおいたり、$R　ぎゃくに、　はなしすぎてもダメだぞ。$W$P$C07「$C02うまくきまれば、$R　あいてはすごくうごきづらくなるぜ。$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02For Pods that stay$Rwhere ya drop 'em, the triangle$Rformation is the way to go!$W$P$C07\"$C02Place three of 'em, a little apart,$Rwhere your foe's likely to pass.$W$P$C07\"$C02All three in one spot's$Rno good, and neither is$Rspreadin' 'em too far.$W$P$C07\"$C02Do it right, and your foe'll have$Ra real tough time movin'!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch27_04CB7",
@@ -3293,7 +3293,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$C02地上と空中で$R　性能がかわる武器にかんする$R　テクニックをおしえてやるぜ。$W$P$C07「$C02空中用の攻撃を出したいけど、$R　高くジャンプしたくないときってあるだろ。$W$P$C07「$C02そんなときのワザがこれだ！$R　#iトリガーと#aボタンを$R　同時におしてみろ。$W$P$C07「$C02ほとんどジャンプせずに$R　空中ショットをうつことができるぞ！$W$P$C07「・・・もう１回説明するかい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"$C02Here's a trick for$Rweapons that act different on$Rthe ground and in the air.$W$P$C07\"$C02Ya know how sometimes ya$Rwant the air attack without$Rjumpin' way up high?$W$P$C07\"$C02That's when ya bust out this$Rmove! Press the #i trigger and #a$Rat the same time.$W$P$C07\"$C02Now ya can fire an air shot$Rwhile barely leavin' the ground!$W$P$C07\"...Want me to go over it again?\"$W"
  },
  {
   "id": "ch27_04E34",
@@ -3345,7 +3345,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ワタシはもうバトルできないし、$R　$A00君と$R　いっしょに行動したいな。$W$P「ね、　$A00、$R　ユリエのこと守ってくれるよね、$R　ね、　ね。$W$P「いいでしょ、　ワタシ、　こわいのぉ〜、$W$R　おねがぁ〜い」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I can't battle anymore, so$RI'd like to stay with $A00.$W$P\"Say, $A00, you'll protect$Rlittle old Yurie, won't you? Pretty$Rplease?$W$P\"Come on, I'm so scaaared!$W$RPleeease?\"$W"
  },
  {
   "id": "ch27_04F9C",
@@ -3358,7 +3358,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「そんな・・・$R　ワタシといっしょに冒険するのがイヤ？$W$P$F00「ウソでしょ。$R　ユリエを守ってくれるっていって！」$W",
-  "en": ""
+  "en": "$F02Yurie: \"Oh no... Don't you want$Rto go on an adventure with me?$W$P$F00\"You're joking, right? Say you'll$Rprotect me!\"$W"
  },
  {
   "id": "ch27_0501B",
@@ -3384,7 +3384,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「もちろーん、$R　わざとにがしてやったのさ。$W$P「魚をつかまえるとき、$R　海にエサをまくのとおんなじさ、$R　えへへ。$W$P「さーて、　これからが本番だね。$W$P$F01「$A00っていったな。$R　オイラがやっつけてやるよ。$R　さあ、　勝負しな！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Well, duuuh! I let it get$Raway on purpose!$W$P\"When ya wanna catch fish, ya$Rtoss some bait in the sea, right?$RSame thing! Heheheh!$W$P\"Okaaay, now for the main$Revent!$W$P$F01\"You're $A00,$Rhuh? I'm gonna cream$Rya! C'mon, fight me!\"$W"
  },
  {
   "id": "ch27_05147",
@@ -3397,7 +3397,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "コテング「オイラと勝負する？」$W",
-  "en": ""
+  "en": "Kotengu: \"Wanna fight me?\"$W"
  },
  {
   "id": "ch27_05168",
@@ -3449,7 +3449,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「戦う気か？$R　いいだろう。　行くぞ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You want to$Rfight? Very well. Here I come!\"$W"
  },
  {
   "id": "ch27_0523A",
@@ -3475,7 +3475,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ホホホ、　行くわよ！」$W",
-  "en": ""
+  "en": "Dark Commander:$R\"Ohoho, let's go!\"$W"
  },
  {
   "id": "ch27_0529A",
@@ -3514,7 +3514,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オマエがあいてか！？」$W",
-  "en": ""
+  "en": "Dark Commander: \"It's you!?\"$W"
  },
  {
   "id": "ch27_05335",
@@ -3527,7 +3527,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふふ、　かくごができたか？」$W",
-  "en": ""
+  "en": "Dark Commander: \"Heh-heh.$RHave you steeled yourself?\"$W"
  },
  {
   "id": "ch27_0535E",
@@ -3618,7 +3618,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch27_05539",
@@ -3696,7 +3696,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "団員「ふふふ、　下の研究ルームで$R　何を作っているか知りたいか？」$W",
-  "en": ""
+  "en": "Henchman: \"Heh-heh-heh. Want$Rto know what they're making in$Rthe lab downstairs?\"$W"
  },
  {
   "id": "ch27_05729",

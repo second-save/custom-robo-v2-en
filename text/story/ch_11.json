@@ -726,7 +726,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ムシャムシャ、$W$R　やっぱり和食〔わしょく〕の$R　朝ごはんっていいですねー」$W",
-  "en": ""
+  "en": "$F00Genta: \"Chomp, munch...$W$RYa just can't beat a Japanese$Rbreakfast!\"$W"
  },
  {
   "id": "ch11_00640",
@@ -739,7 +739,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あ、　ホイ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh, here ya go.\"$W"
  },
  {
   "id": "ch11_0065B",
@@ -752,7 +752,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ほれ、$R　オレのいったとおりだろ？」$W",
-  "en": ""
+  "en": "$F00Genta: \"See? What'd I tell ya?\"$W"
  },
  {
   "id": "ch11_00693",
@@ -765,7 +765,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ゲンタ「おう、　$A00$R　おはよう！$W$R　さっそく行くか！$W$P$F05「おら、　タイヘイ、$R　いつまで食ってんだ！」$W",
-  "en": ""
+  "en": "Genta: \"Yo, $A00! Mornin'!$W$RLet's get goin'!$W$P$F05\"Hey, Taihei, how long ya gonna$Rkeep stuffin' your face!?\"$W"
  },
  {
   "id": "ch11_00704",
@@ -778,7 +778,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ええ、$R　ヤツらをギャフンといわせてきやすよ。$W$R　じゃ、　行ってきま〜す！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yep! We're gonna make$Rthose guys eat their words!$W$RWell, we're off!\"$W"
  },
  {
   "id": "ch11_0077D",
@@ -791,7 +791,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へへ、　ありがとさん」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heheh, thanks a bunch!\"$W"
  },
  {
   "id": "ch11_007A2",
@@ -804,7 +804,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「いやいや、　すまんスね」$W",
-  "en": ""
+  "en": "$F00Genta: \"Aw, sorry 'bout that.\"$W"
  },
  {
   "id": "ch11_007C9",
@@ -817,7 +817,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「イヤだなあ、$R　おどかさないでくれよ、　ジロウさん」$W",
-  "en": ""
+  "en": "$F00Genta: \"Aw, c'mon, Jiro, don't$Rscare us like that!\"$W"
  },
  {
   "id": "ch11_0080C",
@@ -830,7 +830,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ここがタクマ塾$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F05Genta: \"So this is Takuma$RAcademy$S09...$S99\"$W"
  },
  {
   "id": "ch11_00840",
@@ -843,7 +843,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おう、　ナナセさんよ！$W$R　あのときのけっちゃくを$R　つけさせてもらいに来たぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, Nanase!$W$RWe came to settle the score$Rfrom last time!\"$W"
  },
  {
   "id": "ch11_008A8",
@@ -856,7 +856,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「お$S06・・・$S99おいおい、$R　やっぱりナナセさんとは$R　戦わせてくれないのかよ！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"H$S06...$S99hey, wait! So we still$Rdon't get to fight Nanase!?\"$W"
  },
  {
   "id": "ch11_00931",
@@ -869,7 +869,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、$R　オマエなら行けるぜ。$R　れんちゅうをおどろかせてやりな！」$W",
-  "en": ""
+  "en": "$F00Genta: \"You can do$Rthis, $A00!$RKnock their socks off!\"$W"
  },
  {
   "id": "ch11_00984",
@@ -882,7 +882,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「やった！$R　$A00が４勝したぞ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Alright! That's four wins$Rfor $A00!\"$W"
  },
  {
   "id": "ch11_009B3",
@@ -895,7 +895,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「な、　何だよ、　そりゃ・・・？$W$R　ナナセさんと戦うための$R　テストじゃなかったのかよ？」$W",
-  "en": ""
+  "en": "$F05Genta: \"H-hey, what gives...?$W$RI thought this was a test to fight$RNanase!\"$W"
  },
  {
   "id": "ch11_00A1C",
@@ -908,7 +908,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「はっ・・・！$W$R　ジロウさん、　アンタ、$R　はじめからそのつもりで・・・！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Wha...!$W$RJiro, you were plannin' this from$Rthe very start...!?\"$W"
  },
  {
   "id": "ch11_00A79",
@@ -921,7 +921,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「しばらくって・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"For a while...?\"$W"
  },
  {
   "id": "ch11_00A9C",
@@ -934,7 +934,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ま〜ったく、$R　かってなこといいやがって！$W$P「$S09　・　・　・　$S99$R$F00　よし、　いいだろう。$W$R　ただし、　じょうけんがある」$W",
-  "en": ""
+  "en": "$F05Genta: \"Sheesh! Ya can't just go$Rdecidin' stuff like that!$W$P\"$S09...$S99 $F00Okay, fine.$W$RBut there's one condition!\"$W"
  },
  {
   "id": "ch11_00B2F",
@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「オレとタイヘイも$R　いっしょに入門をみとめてくれ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Ya gotta let me and$RTaihei join up too!\"$W"
  },
  {
   "id": "ch11_00B72",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00を$R　ここまでそだてたのはオレたちだ！$W$R　ずっと見まもってやりてえんだ。$W$P$F05「ダメだってんなら、$R　$A00をつれて$R　かえらせてもらう！」$W",
-  "en": ""
+  "en": "$F00Genta: \"We're the ones who$Rtrained $A00 up this far!$W$P\"I wanna be there to see him$Rthrough!$W$P$F05\"If the answer's no, then we're$Rtakin' $A00 and goin'$Rhome!\"$W"
  },
  {
   "id": "ch11_00C13",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ホ、　ホントかい！？」$W",
-  "en": ""
+  "en": "$F00Genta: \"F-for real!?\"$W"
  },
  {
   "id": "ch11_00C38",
@@ -986,7 +986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うしゃーっ！$R　タクちゃん、　サンキューだぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Woo-hoo! Tak, buddy,$Ryou're the best!\"$W"
  },
  {
   "id": "ch11_00C77",
@@ -999,7 +999,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「こんなたいけんは$R　そうそうできないって。$W$R　やってやろうぜ、　タイヘイ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Ya don't get a chance$Rlike this every day.$W$RLet's do it, Taihei!\"$W"
  },
  {
   "id": "ch11_00CD4",
@@ -1012,7 +1012,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ねんをおさせてもらうが、$R　いつかは$A00と$R　戦ってくれるんだな？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Just to be clear, you are$Rgonna fight $A00$Rsomeday, right?\"$W"
  },
  {
   "id": "ch11_00D27",
@@ -1025,7 +1025,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そのときっていつだよ？」$W",
-  "en": ""
+  "en": "$F05Genta: \"And when's$Rthat gonna be?\"$W"
  },
  {
   "id": "ch11_00D4E",
@@ -1038,7 +1038,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「訓練場？$W$R　この広場で練習するんじゃないのかい？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Trainin' grounds?$W$RYa mean we don't practice out in$Rthis yard?\"$W"
  },
  {
   "id": "ch11_00D98",
@@ -1051,7 +1051,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「しかし、　タクマ塾ってのも、$R　ウワサほどこわいところでも$R　ないッスね。$W$P「たしかに、　気合いの入ったヤツは$R　多いけど、　トラジさんたち$R　幹部〔かんぶ〕もくだけてるし」$W",
-  "en": ""
+  "en": "$F00Genta: \"Y'know,$RTakuma Academy ain't$Ras scary as they say.$W$P\"Sure, there's a lotta real$Rhardcore types, but officers like$Ryou are pretty laid-back, Toraji.\"$W"
  },
  {
   "id": "ch11_00E57",
@@ -1064,7 +1064,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「なりゆきなんかじゃないぞ。$W$R　自分たちの意志〔いし〕で$R　この道をえらんだんじゃねえか！」$W",
-  "en": ""
+  "en": "$F05Genta: \"We didn't$Rjust end up here!$W$P\"We chose this path of our own$Rfree will!\"$W"
  },
  {
   "id": "ch11_00EC2",
@@ -1077,7 +1077,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「なぁ、　$A00だって$R　ここに来てよかったって思ってるだろ？」$W$D",
-  "en": ""
+  "en": "$F00Genta: \"Hey, $A00, you're$Rglad we came here too, right?\"$W$D"
  },
  {
   "id": "ch11_00F1B",
@@ -1090,7 +1090,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そうだろ、　そうだろ。$W$R　オレのやることは、$R　いつだって正しいんだよ、　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F00Genta: \"See? See?$W$RWhatever I do is always the$Rright call! Heh-heh-heh!\"$W"
  },
  {
   "id": "ch11_00F87",
@@ -1103,7 +1103,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あ・・・、$R　ちょっとごういんにつれてこられて、$R　ムッとしてるな、　へへ？$W$P$F00「でもな、　ここでの訓練は、$R　きっとオマエのためになると$R　思うんだよ、　な！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Uh-oh... You're sore$R'cause I dragged ya here, huh?$RHeheh.$W$P$F00\"But hey, I bet the trainin' here's$Rgonna do ya a world of good,$Ry'know?\"$W"
  },
  {
   "id": "ch11_0103C",
@@ -1116,7 +1116,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「タイヘイ、$R　とうぜん、　このチャンスに$R　オレたちもウデを上げるんだよ！$W$P「町でぬるま湯につかってるれんちゅうに$R　差をつけてやるんだ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Of course we're gonna$Ruse this chance to get better too,$RTaihei!$W$P\"We'll leave all those softies$Rback in town in the dust!\"$W"
  },
  {
   "id": "ch11_010D9",
@@ -1129,7 +1129,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ま、　なるようになるさ、$R　うしゃしゃ。$W$R　さあ、　明日にそなえてねようぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Eh, it'll all work out$Rsomehow! Heh-heh-heh!$W$P\"C'mon, let's get some shut-eye$Rfor tomorrow.\"$W"
  },
  {
   "id": "ch11_01136",
@@ -1142,7 +1142,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このへんがあいてるようだな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Looks like these ones$Rare free.\"$W"
  },
  {
   "id": "ch11_01168",
@@ -1155,7 +1155,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ツルギ！　さっそく会えたか！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Tsurugi! Didn't think we'd$Rfind ya this quick!\"$W"
  },
  {
   "id": "ch11_01195",
@@ -1168,7 +1168,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そんないい方ねえだろ。$W$R　オヤジさん、　しんぱいしてたぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Don't be like that!$W$RYour old man was$Rworried about ya.\"$W"
  },
  {
   "id": "ch11_011E0",
@@ -1181,7 +1181,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「この間、$R　サンデー・マッチに来てた$R　ナナセさんともめごとおこしてたな。$W$P「それだって、$R　オマエをしんぱいしてのことなんだぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"He got into a scrap with$RNanase at the Sunday Match$Rthe other day.$W$P\"He only did it 'cause he's$Rworried about ya, too!\"$W"
  },
  {
   "id": "ch11_01273",
@@ -1194,7 +1194,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オマエなぁ、$R　バカってこたぁねえだろう」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hey, ya don't gotta call$Rhim an idiot.\"$W"
  },
  {
   "id": "ch11_012AC",
@@ -1207,7 +1207,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あぁ、　そうさ。$R　ナナセだってタクマだって、$R　そのうちたおしてやるぜ、　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F00Genta: \"That's right! And$Rsomeday we're gonna beat$RNanase and Takuma too!$W$P\"Heh-heh-heh!\"$W"
  },
  {
   "id": "ch11_01313",
@@ -1220,7 +1220,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「ぐっ・・・、$W$R$F00　オレはともかく、$R　$A00をなめない方がいいぜ！$W$P「コイツはきっとすごいコマンダーになる。$R　オマエもウカウカしてられないぜ」$W",
-  "en": ""
+  "en": "$F02Genta: \"Urk...$W$R$F00Never mind me, but don't ya go$Runderestimatin' $A00!$W$P\"He's gonna be one heck of a$RCommander. You'd better watch$Ryour back!\"$W"
  },
  {
   "id": "ch11_013B6",
@@ -1233,7 +1233,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あぁ、　そうしよう。$W$R$F05　ツルギ・・・、$R　たまには家にかえってやれよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, good idea.$W$R$F05Tsurugi... Go home and visit$Revery once in a while, will ya?\"$W"
  },
  {
   "id": "ch11_0141E",
@@ -1246,7 +1246,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ママさん$R　やっぱり、　れいぞうこにありましたよ、$R　ひきわりなっとう」$W",
-  "en": ""
+  "en": "$F00Taihei: \"It was in the fridge after$Rall, Mom! The chopped natto!\"$W"
  },
  {
   "id": "ch11_01477",
@@ -1259,7 +1259,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ボク、　なっとうは$R　ひきわりじゃないとダメなんだ、$R　へへ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I only like natto if it's the$Rchopped kind. Hehe.\"$W"
  },
  {
   "id": "ch11_014C6",
@@ -1272,7 +1272,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「おジャマしま〜す」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Sorry to intrude...\"$W"
  },
  {
   "id": "ch11_014E9",
@@ -1285,7 +1285,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ついに来ちゃったね〜」$W",
-  "en": ""
+  "en": "$F05Taihei: \"We're finally here...\"$W"
  },
  {
   "id": "ch11_01510",
@@ -1298,7 +1298,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ビッシリとりかこまれて$S09・・・$S99$W$R$F02　こわいよぉ・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"We're completely$Rsurrounded$S09...$S99$W$R$F02I'm scared...\"$W"
  },
  {
   "id": "ch11_01561",
@@ -1311,7 +1311,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「にゅ・・・入門〜〜？？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"J-join...the Academy!?\"$W"
  },
  {
   "id": "ch11_0158A",
@@ -1324,7 +1324,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲーーーーンちゃん！！$R　ななな何をいってるのぉ！？」$V60　$W",
-  "en": ""
+  "en": "$F05Taihei: \"Geeeeeen!! Wh-wh-what$Rare you saying!?\"$V60 $W"
  },
  {
   "id": "ch11_015D7",
@@ -1337,7 +1337,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲ〜〜〜ンちゃん！！$R　本気かい〜〜！？」$V60　$W",
-  "en": ""
+  "en": "$F05Taihei: \"Geeeeeen!! Are you$Rserious!?\"$V60 $W"
  },
  {
   "id": "ch11_01618",
@@ -1350,7 +1350,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「もうイヤ・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"I can't take any more...\"$W"
  },
  {
   "id": "ch11_01639",
@@ -1363,7 +1363,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「・・・っていわれてもなぁ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"...That's easy$Rfor you to say.\"$W"
  },
  {
   "id": "ch11_01664",
@@ -1376,7 +1376,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ここが宿舎$S03・・・$S99。$W$R　ずいぶんと、　その$S03・・・$S99」$W",
-  "en": ""
+  "en": "$F05Taihei: \"So this is the dorm$S03...$S99$W$RIt's awfully, um$S03...$S99\"$W"
  },
  {
   "id": "ch11_016B7",
@@ -1389,7 +1389,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「い、　いえ、　そんな・・・、$W$R　ただ・・・、$R　何もないところだなと・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"N-no, I didn't mean that...$W$RIt's just...there's nothing in$Rhere...\"$W"
  },
  {
   "id": "ch11_01716",
@@ -1402,7 +1402,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「なりゆきとはいえ、$R　とんでもないことになっちゃったね」$W",
-  "en": ""
+  "en": "$F05Taihei: \"We just sort of ended up$Rhere, but we're in way over our$Rheads.\"$W"
  },
  {
   "id": "ch11_0175F",
@@ -1415,7 +1415,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「そりゃ、　ゲンちゃんは$R　そうかもしれないけど・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Well, maybe you did,$RGen, but...\"$W"
  },
  {
   "id": "ch11_017A6",
@@ -1428,7 +1428,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ホント、　ちょうしいいなぁ、$R　ゲンちゃん」$W",
-  "en": ""
+  "en": "$F00Taihei: \"You're so full of$Ryourself, Gen!\"$W"
  },
  {
   "id": "ch11_017E3",
@@ -1441,7 +1441,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「そういうことも$R　かんがえてたのね・・・。$W$R$F05　そんなにうまく行くかなぁ・・・」$W",
-  "en": ""
+  "en": "$F00Taihei: \"So you really did think$Rthis through...$W$P$F05\"But will it really go that$Rsmoothly?\"$W"
  },
  {
   "id": "ch11_01848",
@@ -1454,7 +1454,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「かたいベッドだなぁ、$R　クスン・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"This bed's so hard...$RSniff...\"$W"
  },
  {
   "id": "ch11_0187F",
@@ -1467,7 +1467,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ボクたちね、$R　キミのお父さんとやくそくしてきたんだ。$W$P「ツルギ君がタクマ塾で$R　元気にしてるかどうか見に行くって」$W",
-  "en": ""
+  "en": "$F00Taihei: \"We made a promise to$Ryour dad.$W$P\"We said we'd go see if you$Rwere doing all right at Takuma$RAcademy, Tsurugi.\"$W"
  },
  {
   "id": "ch11_01906",
@@ -1480,7 +1480,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「まぁまぁ、$S09　　　$S99$R　今日はもうねようよ、　ねっ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Now, now...$S09   $S99$RLet's just go to sleep for today,$Rokay?\"$W"
  },
  {
   "id": "ch11_01951",
@@ -1493,7 +1493,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「おそいぞ！　何やってたんだ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"You're late! What took$Ryou?\"$W"
  },
  {
   "id": "ch11_0197C",
@@ -1506,7 +1506,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「いいか、　先にいっておくが、$R　きりつにきびしいところだからな。$W$P「とくにゲンタ、$R　オマエは気をつけろよ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Listen, I'll tell you this up$Rfront. They're strict about the$Rrules here.$W$P\"That goes double for you,$RGenta.\"$W"
  },
  {
   "id": "ch11_019F9",
@@ -1519,7 +1519,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「今にわかる」$W",
-  "en": ""
+  "en": "$F05Jiro: \"You'll find out soon$Renough.\"$W"
  },
  {
   "id": "ch11_01A14",
@@ -1532,7 +1532,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オレだ、　ジロウだ！$R　あけてくれ！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"It's me, Jiro! Open up!\"$W"
  },
  {
   "id": "ch11_01A5A",
@@ -1545,7 +1545,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「行くぞ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Let's go.\"$W"
  },
  {
   "id": "ch11_01A71",
@@ -1558,7 +1558,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、$R　ひさしぶりだな、　タクマ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Hey, Takuma. It's been a$Rwhile.\"$W"
  },
  {
   "id": "ch11_01AA4",
@@ -1571,7 +1571,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ふふ、$R　ここも活気づいてるみたいじゃないか」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Heh. Looks like things are$Rlively around here as well.\"$W"
  },
  {
   "id": "ch11_01AE1",
@@ -1584,7 +1584,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「あぁ、　ここにいる、$R　$A00ってヤツだ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Yeah, he's right here. This$Ris $A00.\"$W"
  },
  {
   "id": "ch11_01B18",
@@ -1597,7 +1597,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ナナセよ、　コマンダーの中には、$R　みじかい間におどろくほど$R　せいちょうをとげるヤツもいる。$W$P「オレは、　そういうヤツを$R　何人も見てきている。$W$R　あまく見ない方がいいぜ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Listen, Nanase. Some$RCommanders grow so fast it'll$Rmake your head spin.$W$P\"I've seen it happen plenty of$Rtimes.$W$RYou'd better not take him lightly.\"$W"
  },
  {
   "id": "ch11_01BD9",
@@ -1610,7 +1610,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「$A00、　ゆだんするな。$R　タクマ塾はせいえいぞろいだぜ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Don't let your guard down,$R$A00. Takuma$RAcademy's full of aces.\"$W"
  },
  {
   "id": "ch11_01C20",
@@ -1623,7 +1623,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ふふ、$R　タクマ、　どうだ、　オマエの見立ては？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Heh. Well, Takuma?$RWhat's your verdict?\"$W"
  },
  {
   "id": "ch11_01C61",
@@ -1636,7 +1636,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「あぁ、$R　タクマにはさいしょから$R　入門試験ということで話をしておいた。$W$P「・・・$A00、$R　しばらくここで訓練をつづけてみろ。$W$P「オマエならきっと$R　何かをつかむことができる。$W$R　オレが保証〔ほしょう〕する」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Yeah. I told Takuma from$Rthe start that this would be an$Rentrance exam.$W$P\"...$A00, why don't you$Rstay and train here for a while?$W$P\"I know you'll come away with$Rsomething.$W$RYou've got my word on that.\"$W"
  },
  {
   "id": "ch11_01D46",
@@ -1649,7 +1649,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「$A00の家には$R　オレとロボ博士から$R　ことわっておいてやる」$W",
-  "en": ""
+  "en": "$F00Jiro: \"The Robo Doctor and I will$Rsquare things with your family,$R$A00.\"$W"
  },
  {
   "id": "ch11_01D91",
@@ -1662,7 +1662,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「じょうけん？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"A condition?\"$W"
  },
  {
   "id": "ch11_01DAE",
@@ -1675,7 +1675,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「オ$S03・・・$S99オマエなぁ・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Y$S03...$S99you little...\"$W"
  },
  {
   "id": "ch11_01DDF",
@@ -1688,7 +1688,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「じゃ、　オマエらのことも$R　おやにつたえておくよ。$R　家のれんらく先をおしえておいてくれ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Well, I'll let your families$Rknow too, then. Tell me how to$Rreach them.\"$W"
  },
  {
   "id": "ch11_01E48",
@@ -1701,7 +1701,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ときどきようすを見にきてやるよ、$R　ふふ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"I'll drop in now and then to$Rsee how you're doing. Heh.\"$W"
  },
  {
   "id": "ch11_01E81",
@@ -1714,7 +1714,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ジロウか。$W$R　あいかわらず、　あちこち回って$R　修行してるそうだな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Jiro.$W$RI hear you still wander from$Rplace to place, training.\"$W"
  },
  {
   "id": "ch11_01ED6",
@@ -1727,7 +1727,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「まあな。$W$R　それで、　見どころのある$R　コマンダーってのは？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"More or less.$W$RSo, where is this promising$RCommander?\"$W"
  },
  {
   "id": "ch11_01F25",
@@ -1740,7 +1740,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「そうか、$R　$A00君といったか。$W$R　悪いことをしたな。$W$P「ナナセが短気〔たんき〕をおこすと、$R　オレたちでも手にあまるくらいだからな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"I see. $A00, is$Rit?$W$RMy apologies for before.$W$P\"When Nanase loses her$Rtemper, even we have$Rtrouble handling her.\"$W"
  },
  {
   "id": "ch11_01FBC",
@@ -1753,7 +1753,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「いや、$R　ジロウがそこまでいうなら・・・$W$R　いいだろう、　ためしてやる」$W",
-  "en": ""
+  "en": "$F00Takuma: \"No. If Jiro speaks that$Rhighly of you...$W$RVery well. You will be tested.\"$W"
  },
  {
   "id": "ch11_02015",
@@ -1766,7 +1766,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「よーし、$R　広場にいるものはぜんいん、$R　練習を中止してあつまれ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Attention! Everyone in$Rthe yard, stop your practice and$Rgather here!\"$W"
  },
  {
   "id": "ch11_02068",
@@ -1779,7 +1779,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「うちで少しは$R　けいけんをつんでいるメンバーを$R　４人えらんだ。$W$P「この４人をあいてに$R　どれだけの戦いができるか$R　見せてもらおう」$W",
-  "en": ""
+  "en": "$F00Takuma: \"I have chosen four$Rmembers who've built up some$Rexperience here.$W$P\"Show me how well you can$Rfight against these four.\"$W"
  },
  {
   "id": "ch11_020FF",
@@ -1792,7 +1792,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ものにはじゅんじょがある。$W$R　オレじしんが見きわめた上で$R　かんがえてやる。$W$P「さあ、　心のじゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Takuma: \"All things have their$Rorder.$W$P\"I will judge you with my own$Reyes first, then consider it.$W$P\"Now, if your mind is ready, step$Rup to the deck.\"$W"
  },
  {
   "id": "ch11_02196",
@@ -1805,7 +1805,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「４勝してみろ。　話はそれからだ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Win all$Rfour. Then we talk.\"$W"
  },
  {
   "id": "ch11_021C5",
@@ -1818,7 +1818,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ふむ、　悪くないな。$W$R　よし、　$A00、$R　入門をみとめよう！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Hmm. Not bad.$W$RVery well. $A00, you may$Renter the Academy!\"$W"
  },
  {
   "id": "ch11_02214",
@@ -1831,7 +1831,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ナナセと戦いたいなら、$R　もう少しウデを上げてからだな。$W$P「そのときが来たら$R　バトルの場を用意してやる」$W",
-  "en": ""
+  "en": "$F00Takuma: \"If you wish to fight$RNanase, you must improve a$Rlittle more.$W$P\"When the time comes, I'll$Rarrange the battle.\"$W"
  },
  {
   "id": "ch11_0228F",
@@ -1844,7 +1844,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ジロウのたのみだ。$R　とくべつに短期間〔たんきかん〕の$R　入門をみとめてやる。$W$P「しんぱいするな。$W$R　てきとうなところで家にかえしてやるよ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"It's Jiro's request. I'll$Rmake an exception and take you$Rin for a short while.$W$P\"Don't worry.$W$RI'll send you home when the time$Ris right.\"$W"
  },
  {
   "id": "ch11_0232E",
@@ -1857,7 +1857,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...\"$W"
  },
  {
   "id": "ch11_02345",
@@ -1870,7 +1870,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・いいだろう。　みとめよう」$W",
-  "en": ""
+  "en": "$F00Takuma: \"...Very well.$RPermission granted.\"$W"
  },
  {
   "id": "ch11_02374",
@@ -1883,7 +1883,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「なきごとをいうようなら$R　すぐにおい出すからな」$W",
-  "en": ""
+  "en": "$F00Takuma: \"If you start whining, I'll$Rthrow you out at once.\"$W"
  },
  {
   "id": "ch11_023B3",
@@ -1896,7 +1896,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「あらためて$R　あいさつだけしておこう。$W$R　オレはタクマ、　この塾のリーダーだ。$W$P「わきにいるのがナナセとトラジ、$R　サブリーダーの２人だ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Allow me a proper$Rintroduction.$W$P\"I am Takuma, leader of this$RAcademy.$W$P\"At my side are Nanase and$RToraji, our two sub-leaders.\"$W"
  },
  {
   "id": "ch11_02450",
@@ -1909,7 +1909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「もうそのへんにしておけ。$R　今日はもうおそい。$W$P「トラジ、$R　宿舎〔しゅくしゃ〕へあんないしてやれ。$W$R　訓練は明日からだ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"That's$Renough. It's late.$W$P\"Toraji, show them to the dorm.$W$RTraining starts tomorrow.\"$W"
  },
  {
   "id": "ch11_024DD",
@@ -1922,7 +1922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「何だい。$R　この前のサンデー・マッチのときの$R　子じゃないか？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"What's this? Aren't$Ryou the kid from that Sunday$RMatch?\"$W"
  },
  {
   "id": "ch11_0252C",
@@ -1935,7 +1935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「あのていどのウデで、$R　わざわざここまで来たのかい。$W$R　おめでたいれんちゅうだね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"You came all this way$Rwith skills like that?$W$RYou're a pretty clueless bunch.\"$W"
  },
  {
   "id": "ch11_0258F",
@@ -1948,7 +1948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「トラジ！$R　アンタ、　ひとこと多いよ！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Toraji! You talk too$Rmuch!\"$W"
  },
  {
   "id": "ch11_025C6",
@@ -1961,7 +1961,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「タクマ、　アンタまで、　もう！」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Takuma! Not you too!\"$W"
  },
  {
   "id": "ch11_025F5",
@@ -1974,7 +1974,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「この子がそうだというのかい？$W$R　ふん、　どうだか」$W",
-  "en": ""
+  "en": "$F00Nanase: \"And you think this kid's$Rone of them?$W$RHmph. I doubt it.\"$W"
  },
  {
   "id": "ch11_02638",
@@ -1987,7 +1987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ちょっと、　タクマ？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Wait a minute,$RTakuma?\"$W"
  },
  {
   "id": "ch11_0265D",
@@ -2000,7 +2000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「ふん、$R　タクマもものずきだねぇ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Hmph. You've got$Rsome odd tastes, Takuma.\"$W"
  },
  {
   "id": "ch11_0268E",
@@ -2013,7 +2013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「タクマ$S04・・・$S99、$R　いいのかい、　こんなヤツら？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Takuma$S04...$S99 Are you$Rsure about this bunch?\"$W"
  },
  {
   "id": "ch11_026D5",
@@ -2026,7 +2026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・うちはきびしいよ。$R　せいぜいかくごしな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...We're tough here.$RYou'd better be ready for it.\"$W"
  },
  {
   "id": "ch11_02714",
@@ -2039,7 +2039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「そのときが来たらね」$W",
-  "en": ""
+  "en": "$F00Nanase: \"When the time comes.\"$W"
  },
  {
   "id": "ch11_0273E",
@@ -2052,7 +2052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00男「・・・あぁ、　ナナセ君が$R　決勝をきけんしたって話だな。$W$P「キミたち、$R　おこった彼女はこわかったろう？」$W",
-  "en": ""
+  "en": "$F00Man: \"...Oh yeah, that's the one$Rwhere Nanase dropped out of$Rthe finals, right?$W$P\"Pretty scary when she's mad,$Risn't she, guys?\"$W"
  },
  {
   "id": "ch11_027B5",
@@ -2065,7 +2065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「うひゃ、　すまん、　すまん、$R　ははは」$W",
-  "en": ""
+  "en": "$F02Toraji: \"Whoops! Sorry, sorry!$RHahaha!\"$W"
  },
  {
   "id": "ch11_027EC",
@@ -2078,7 +2078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ふふふ、$R　これは見ものだね、　がんばって」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Heheh, now this I've$Rgotta see. Good luck!\"$W"
  },
  {
   "id": "ch11_02827",
@@ -2091,7 +2091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「よろしく」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Nice to meet you.\"$W"
  },
  {
   "id": "ch11_02840",
@@ -2104,7 +2104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「はい」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Sure thing.\"$W"
  },
  {
   "id": "ch11_02855",
@@ -2117,7 +2117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ここがオマエらの宿舎だ。$W$R　ここから毎日、$R　訓練場へむかってもらう」$W",
-  "en": ""
+  "en": "$F00Toraji: \"This is your dorm.$W$RYou'll head out to the training$Rgrounds from here every day.\"$W"
  },
  {
   "id": "ch11_028AC",
@@ -2130,7 +2130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ここも使うが、$R　訓練場はここだけじゃない。$W$R　まぁ、　明日になればわかることだ。$W$P「さあ、　中をあんないしよう」$W",
-  "en": ""
+  "en": "$F00Toraji: \"We use this$Ryard too, but it's not$Rthe only place we train.$W$P\"Eh, you'll see tomorrow.$W$P\"Come on, I'll show you around$Rinside.\"$W"
  },
  {
   "id": "ch11_02931",
@@ -2143,7 +2143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「それじゃ、$R　おくのあいてるベッドを使ってくれ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Okay, take any of the$Rempty beds in the back.\"$W"
  },
  {
   "id": "ch11_02970",
@@ -2156,7 +2156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「オンボロ$S03・・・$S99か？$S09　　　$S99$R　ははは」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Run-down$S03...$S99is that it?$S09   $S99$RHahaha!\"$W"
  },
  {
   "id": "ch11_029B3",
@@ -2169,7 +2169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ここは、　ねておきるだけの$R　ばしょだからな。$R　何もいらんのだよ」$W",
-  "en": ""
+  "en": "$F00Toraji: \"All we do here is sleep$Rand get up again. You don't need$Ranything else.\"$W"
  },
  {
   "id": "ch11_02A06",
@@ -2182,7 +2182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「ふふ、　そうかい。$W$R　じゃ、　明日からよろしくな」$W",
-  "en": ""
+  "en": "$F00Toraji: \"Heheh, is that right?$W$RWell, see you tomorrow!\"$W"
  },
  {
   "id": "ch11_02A49",
@@ -2195,7 +2195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ん？」$W",
-  "en": ""
+  "en": "???: \"Hm?\"$W"
  },
  {
   "id": "ch11_02A62",
@@ -2208,7 +2208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「オマエら、　何でここに・・・？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"What are you doing$Rhere...?\"$W"
  },
  {
   "id": "ch11_02A91",
@@ -2221,7 +2221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「・・・何だ、　そりゃ。$W$R　そんなことのために、$R　わざわざここまで来たのか？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"...What?$W$RYou came all the way out here$Rfor something like that?\"$W"
  },
  {
   "id": "ch11_02AF0",
@@ -2234,7 +2234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$S04・・・$S99ヤイバはどうしてる？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"$S04...$S99How is Yaiba?\"$W"
  },
  {
   "id": "ch11_02B23",
@@ -2247,7 +2247,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、　あのバカが。$W$R　オレのことを$R　しんぱいしてるばあいかよ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph. That idiot.$W$RHe's in no position to be$Rworrying about me.\"$W"
  },
  {
   "id": "ch11_02B76",
@@ -2260,7 +2260,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、$W$R　・・・で、　何だ、　オマエら、$R　ここの塾生になったのか？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph.$W$R...And? Don't tell me you've$Ractually become students here.\"$W"
  },
  {
   "id": "ch11_02BCD",
@@ -2273,7 +2273,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「おめでたいヤツらだな。$W$R　オレだって、　ナナセさんたちには$R　まだとても勝てない。$W$P「オマエらには一生かかってもムリだよ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"What a bunch of$Rdreamers.$W$P\"Even I'm nowhere near beating$RNanase and the others.$W$P\"You couldn't do it if you spent$Ryour whole lives trying.\"$W"
  },
  {
   "id": "ch11_02C5A",
@@ -2286,7 +2286,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、$R　デカい口をたたくだけならタダだな」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph. Talk is cheap.\"$W"
  },
  {
   "id": "ch11_02C95",
@@ -2299,7 +2299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、　オレのかってだろう」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph. That's my$Rbusiness.\"$W"
  },
  {
   "id": "ch11_02CC0",
@@ -2312,7 +2312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ゲンちゃん、$R　そこのおショウユとってくだしゃいな」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Gen, can you pass the$Rsoy sauce, pretty please?\"$W"
  },
  {
   "id": "ch11_02D03",
@@ -2325,7 +2325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「はい、　おちゃ入れたわよ。$W$P「うちのパパが$R　たんしんふにん先からおくってくれた、$R　おいしいおちゃよ」$W",
-  "en": ""
+  "en": "$F00Mom: \"Here you go,$RI made some tea.$W$P\"It's really good tea. Your dad$Rsent it from the city where he's$Rworking.\"$W"
  },
  {
   "id": "ch11_02D7A",
@@ -2338,7 +2338,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「この前はタクマ塾、$R　おいかえされちゃったんだって？$W$R　今日こそがんばってきてね〜」$W",
-  "en": ""
+  "en": "$F00Mom: \"I heard Takuma Academy$Rturned you away the other day.$W$RGo get them this time!\"$W"
  },
  {
   "id": "ch11_02DEA",
@@ -2351,7 +2351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「むっ、　オマエらか。$W$R　話はきいている、　とおっていいぞ」$W",
-  "en": ""
+  "en": "Boy: \"Hm, it's you lot.$W$RWe've been told about you. You$Rmay pass.\"$W"
  },
  {
   "id": "ch11_02E3A",
@@ -2364,7 +2364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「訓練中のかってな出入りは$R　禁止されている」$W",
-  "en": ""
+  "en": "Boy: \"No one may come or go$Rwithout permission during$Rtraining.\"$W"
  },
  {
   "id": "ch11_02E6F",
@@ -2377,7 +2377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こら、$R　訓練中のかってな出入りは禁止だ！$W$R　もどれ！」$W",
-  "en": ""
+  "en": "Boy: \"Hey! No coming or going$Rwithout permission during$Rtraining!$W$P\"Get back there!\"$W"
  },
  {
   "id": "ch11_02EBD",
@@ -2390,7 +2390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「バトルの前には$R　パーツの実体化をわすれるな」$W",
-  "en": ""
+  "en": "Boy: \"Don't forget to materialize$Ryour parts before a battle.\"$W"
  },
  {
   "id": "ch11_02EFF",
@@ -2403,7 +2403,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふふ、　また新人のかんげい会か。$W$R　オマエ、　ビビッてにげるなよ」$W",
-  "en": ""
+  "en": "Boy: \"Heh, time to welcome$Ranother newcomer, huh?$W$P\"Don't go getting scared and$Rrunning away!\"$W"
  },
  {
   "id": "ch11_02F57",
@@ -2416,7 +2416,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ちょっとはおもしろい戦いを$R　見せてくれよな」$W",
-  "en": ""
+  "en": "Boy: \"Put on a halfway decent$Rfight for us, will you?\"$W"
  },
  {
   "id": "ch11_02F99",
@@ -2429,7 +2429,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「また入門きぼう者か？$W$R　ふん、　どうせまたすぐ$R　にげかえるのがオチだろう」$W",
-  "en": ""
+  "en": "Boy: \"Another one$Rwho wants to join?$W$P\"Hmph. You'll just go running$Rback home in no time.\"$W"
  },
  {
   "id": "ch11_02FFB",
@@ -2442,7 +2442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「実力がすべてだ。$R　けっかを出してみろ！」$W",
-  "en": ""
+  "en": "Boy: \"Strength is everything.$RShow us results!\"$W"
  },
  {
   "id": "ch11_03039",
@@ -2455,7 +2455,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「悪いことはいわない。$R　早くかえった方が身のためだぜ」$W",
-  "en": ""
+  "en": "Boy: \"I'm telling you for$Ryour own good. Go home$Rwhile you still can.\"$W"
  },
  {
   "id": "ch11_03083",
@@ -2468,7 +2468,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よう、　オレのこと、$R　おぼえてるか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Hey! Do you$Rremember me?\"$W$D"
  },
  {
   "id": "ch11_030B6",
@@ -2481,7 +2481,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ほら、　サンデー・マッチの$R　準決勝で戦ったじゃないか？$R　思い出したか？」$W",
-  "en": ""
+  "en": "Boy: \"We fought in the semifinals$Rof the Sunday Match, remember?$RIs it coming back to you now?\"$W"
  },
  {
   "id": "ch11_0310B",
@@ -2494,7 +2494,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あのときはくやしかったけど、$R　いい練習になったよ」$W",
-  "en": ""
+  "en": "Boy: \"I was really frustrated at$Rthe time, but it was good$Rpractice.\"$W"
  },
  {
   "id": "ch11_0315C",
@@ -2507,7 +2507,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$S09・・・$S99$W$R　はっ！　立ったままねてた・・・」$W",
-  "en": ""
+  "en": "Boy: \"$S09...$S99$W$RAh! I fell asleep standing up...\"$W"
  },
  {
   "id": "ch11_03199",
@@ -2520,7 +2520,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「練習のしすぎでつかれてるんだ・・・」$W",
-  "en": ""
+  "en": "Boy: \"I've been practicing so$Rhard, I'm worn out...\"$W"
  },
  {
   "id": "ch11_031D3",
@@ -2533,7 +2533,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「早くおわらせろよな。$R　こっちも練習にもどりたいんだ」$W",
-  "en": ""
+  "en": "Boy: \"Make this quick,$Rwill you? We want to get$Rback to practice, too.\"$W"
  },
  {
   "id": "ch11_03226",
@@ -2546,7 +2546,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「う、　うぅ・・・ん、$W$R　だ、　だいじょうぶです。$W$R　オレ、　まだやれます・・・」$W",
-  "en": ""
+  "en": "Boy: \"Ugh... Nngh...$W$RI-I'm all right.$W$RI can still keep going...\"$W"
  },
  {
   "id": "ch11_03283",
@@ -2559,7 +2559,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「う、　うぅ・・・ん・・・」$W",
-  "en": ""
+  "en": "Boy: \"Ugh... Nngh...\"$W"
  },
  {
   "id": "ch11_032D2",
@@ -2572,7 +2572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「まだオレのじゅんばんではない！」$W",
-  "en": ""
+  "en": "Boy: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch11_032FB",
@@ -2585,7 +2585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さあ、　デッキの前に立て！」$W",
-  "en": ""
+  "en": "Boy: \"Now, step up to the deck!\"$W"
  },
  {
   "id": "ch11_03330",
@@ -2598,7 +2598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "Boy: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch11_03361",
@@ -2611,7 +2611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「なるほど、$R　オマエのバトルはじっくりと$R　かんさつさせてもらった。$W$P「オマエの進撃〔しんげき〕も$R　もはやここまでだ。$W$R　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"I see. I've had a nice long$Rlook at how you battle.$W$P\"Your winning streak ends here.$W$RAre you ready?\"$W$D"
  },
  {
   "id": "ch11_03400",
@@ -2624,7 +2624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おちついてカスタマイズでも$R　かんがえたいか、　ふふふ？」$W",
-  "en": ""
+  "en": "Boy: \"Need to calm down and$Rrethink your customization?$RHeheheh.\"$W"
  },
  {
   "id": "ch11_03443",
@@ -2637,7 +2637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99トリャーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"It's an honor to face you!$W$R$S09...$S99TORYAAAH!\"$V60 $W"
  },
  {
   "id": "ch11_034A3",
@@ -2650,7 +2650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・戦法をオレに見せすぎたのが$R　敗因〔はいいん〕だな、　ふふふ」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...You lost because you showed$Rme too much of your strategy.$W$P\"Heheheh.\"$W"
  },
  {
   "id": "ch11_0350E",
@@ -2663,7 +2663,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・うぬっ、　オレの戦法をよまれたか！」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Grr, so you saw through my$Rstrategy!\"$W"
  },
  {
   "id": "ch11_0356A",
@@ -2676,7 +2676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふふ、$R　ちょっとは楽しませてくれそうだな。$W$R　さっそく行くぜ？」$W$D",
-  "en": ""
+  "en": "Boy: \"Heh, looks like you might$Rbe a little fun.$W$RShall we get right to it?\"$W$D"
  },
  {
   "id": "ch11_035B9",
@@ -2689,7 +2689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「このていどの連戦〔れんせん〕で$R　つかれたか？$W$R　たんれんがたりないな」$W",
-  "en": ""
+  "en": "Boy: \"Worn out after just a few$Rbattles in a row?$W$RYou need more training.\"$W"
  },
  {
   "id": "ch11_0360C",
@@ -2702,7 +2702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99テリャーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"It's an honor to face you!$W$R$S09...$S99TERYAAAH!\"$V60 $W"
  },
  {
   "id": "ch11_03662",
@@ -2715,7 +2715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・ふっ、　もういきぎれか」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Heh, out of breath already?\"$W"
  },
  {
   "id": "ch11_036A7",
@@ -2728,7 +2728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・うむ、　大した集中力だな」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Hmm, your focus is impressive.\"$W"
  },
  {
   "id": "ch11_036EE",
@@ -2741,7 +2741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うむ、　大した集中力だな」$W",
-  "en": ""
+  "en": "Boy: \"Hmm, your focus is$Rimpressive.\"$W"
  },
  {
   "id": "ch11_0371E",
@@ -2754,7 +2754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレたちの練習を$R　中断〔ちゅうだん〕させておいて、$R　ヘボだったらただじゃおかないぞ。$W$P「さっそく行くぜ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"You interrupted our$Rpractice, so you'd better not turn$Rout to be a hack.$W$P\"I'm coming right at you. Are you$Rready?\"$W$D"
  },
  {
   "id": "ch11_037AD",
@@ -2767,7 +2767,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここまで来ておじけづいたか？」$W",
-  "en": ""
+  "en": "Boy: \"You came this far just to$Rget cold feet?\"$W"
  },
  {
   "id": "ch11_037D4",
@@ -2780,7 +2780,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よろしくおねがいします！$W$R　$S09・・・$S99ウリャーーッ！」$V60　$W",
-  "en": ""
+  "en": "Boy: \"It's an honor to face you!$W$R$S09...$S99URYAAAH!\"$V60 $W"
  },
  {
   "id": "ch11_0382A",
@@ -2793,7 +2793,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・チッ、　ムダな時間を$R　使わせやがって！」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Tch, what a waste of my time!\"$W"
  },
  {
   "id": "ch11_03881",
@@ -2806,7 +2806,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ありがとうございました！$W$R　・・・まぁ、　いい練習にはなったぜ」$W",
-  "en": ""
+  "en": "Boy: \"Thank you for the match!$W$R...Well, it was good practice, at$Rleast.\"$W"
  },
  {
   "id": "ch11_038CC",
@@ -2819,7 +2819,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「・・・まぁ、$R　いい練習にはなったぜ」$W",
-  "en": ""
+  "en": "Boy: \"...Well, it was good$Rpractice, at least.\"$W"
  },
  {
   "id": "ch11_03908",
@@ -2832,7 +2832,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「せいぜい、　けんとうをいのるわ」$W",
-  "en": ""
+  "en": "Girl: \"Well, good$Rluck. You'll need it.\"$W"
  },
  {
   "id": "ch11_03931",
@@ -2845,7 +2845,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「訓練中のかってな出入りは禁止よ」$W",
-  "en": ""
+  "en": "Girl: \"No coming or going without$Rpermission during training.\"$W"
  },
  {
   "id": "ch11_03965",
@@ -2858,7 +2858,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あら、　アンタ、$R　サンデー・マッチに出てた子ね」$W",
-  "en": ""
+  "en": "Girl: \"Oh, you're that kid from the$RSunday Match.\"$W"
  },
  {
   "id": "ch11_039AB",
@@ -2871,7 +2871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「これだけズラッとならばれて$R　プレッシャーでしょ？$R　ワタシもそうだったわ」$W",
-  "en": ""
+  "en": "Girl: \"Having everyone lined up$Rlike this is a lot of pressure, isn't$Rit? It was for me, too.\"$W"
  },
  {
   "id": "ch11_03A0B",
@@ -2884,7 +2884,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「何よ？$W$R　気やすく話しかけないでよね」$W",
-  "en": ""
+  "en": "Girl: \"What do you want?$W$RDon't talk to me like we're$Rfriends.\"$W"
  },
  {
   "id": "ch11_03A47",
@@ -2897,7 +2897,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「町のようすはどう？$W$R　ワタシずっと山からおりてないの」$W",
-  "en": ""
+  "en": "Girl: \"How are things in town?$W$RI haven't come down from the$Rmountain in ages.\"$W"
  },
  {
   "id": "ch11_03A93",
@@ -2910,7 +2910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「今日、　アタシ、$R　しょくじとうばんなのよねぇ。$W$P「何、　作ろうかしら？$W$R　・・・カレーしか作れないけどさ」$W",
-  "en": ""
+  "en": "Girl: \"It's my turn to cook today.$W$P\"What should I make, I wonder?$W$R...Not that I can make anything but$Rcurry.\"$W"
  },
  {
   "id": "ch11_03B0C",
@@ -2923,7 +2923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「まだワタシのじゅんばんじゃないよ！」$W",
-  "en": ""
+  "en": "Girl: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch11_03B39",
@@ -2936,7 +2936,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「さあ、　デッキの前に立ちなさい！」$W",
-  "en": ""
+  "en": "Girl: \"Now, step up to the deck!\"$W"
  },
  {
   "id": "ch11_03B64",
@@ -2949,7 +2949,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「じゅんびがよければ$R　デッキの前に立ちなさい」$W",
-  "en": ""
+  "en": "Girl: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch11_03B9B",
@@ -2962,7 +2962,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「このタクマ塾にのりこんできて、$R　いきなりナナセさんと戦いたいとは$R　いいどきょうね。$W$P「その思いあがり、$R　うちくだいてあげるよ。$W$R　さあ、　じゅんびはいいかい？」$W$D",
-  "en": ""
+  "en": "Girl: \"You barge into Takuma$RAcademy and ask for Nanase$Rright off the bat? You've got guts.$W$P\"I'm going to smash that big head$Rof yours!$W$RNow, are you ready?\"$W$D"
  },
  {
   "id": "ch11_03C50",
@@ -2975,7 +2975,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「戦いにまったをかけるとは$R　あまいわね」$W",
-  "en": ""
+  "en": "Girl: \"Asking for a time-out in$Rbattle? How soft.\"$W"
  },
  {
   "id": "ch11_03C81",
@@ -2988,7 +2988,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「よろしくおねがいします！$W$R　$S09・・・$S99オリャーーッ！」$V60　$W",
-  "en": ""
+  "en": "Girl: \"It's an honor to face you!$W$R$S09...$S99ORYAAAH!\"$V60 $W"
  },
  {
   "id": "ch11_03CD7",
@@ -3001,7 +3001,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・自分の思いあがりに気がついた？」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...So, has your head shrunk back$Rto size?\"$W"
  },
  {
   "id": "ch11_03D24",
@@ -3014,7 +3014,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ありがとうございました！$W$R　・・・ふん、　少しはやるようね」$W",
-  "en": ""
+  "en": "Girl: \"Thank you for the match!$W$R...Hmph. I guess$Ryou're not half bad.\"$W"
  },
  {
   "id": "ch11_03D6B",
@@ -3027,7 +3027,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「・・・ふん、　少しはやるようね」$W",
-  "en": ""
+  "en": "Girl: \"...Hmph. I guess you're not$Rhalf bad.\"$W"
  },
  {
   "id": "ch11_03DF9",
@@ -3040,7 +3040,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch11_03E6E",
@@ -3053,7 +3053,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch11_03EB7",
@@ -3066,7 +3066,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch11_03F08",
@@ -3079,7 +3079,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch11_03F43",
@@ -3092,7 +3092,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch11_03FD7",
@@ -3105,7 +3105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ０９］「入門試験」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v09] \"The Entrance Exam\"$RListen?$D"
  },
  {
   "id": "ch11_04002",
@@ -3131,7 +3131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「なぁ、　$A00だって$R　ここに来てよかったって思ってるだろ？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hey, $A00, you're$Rglad we came here too, right?\"$W"
  },
  {
   "id": "ch11_0407C",
@@ -3352,7 +3352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よう、　オレのこと、$R　おぼえてるか？」$W",
-  "en": ""
+  "en": "Boy: \"Hey! Do you$Rremember me?\"$W"
  },
  {
   "id": "ch11_04417",
@@ -3417,7 +3417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「なるほど、$R　オマエのバトルはじっくりと$R　かんさつさせてもらった。$W$P「オマエの進撃〔しんげき〕も$R　もはやここまでだ。$W$R　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"I see. I've had a nice long$Rlook at how you battle.$W$P\"Your winning streak ends here.$W$RAre you ready?\"$W"
  },
  {
   "id": "ch11_045A8",
@@ -3443,7 +3443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふふ、$R　ちょっとは楽しませてくれそうだな。$W$R　さっそく行くぜ？」$W",
-  "en": ""
+  "en": "Boy: \"Heh, looks like you might$Rbe a little fun.$W$RShall we get right to it?\"$W"
  },
  {
   "id": "ch11_04632",
@@ -3469,7 +3469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレたちの練習を$R　中断〔ちゅうだん〕させておいて、$R　ヘボだったらただじゃおかないぞ。$W$P「さっそく行くぜ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"You interrupted our$Rpractice, so you'd better not turn$Rout to be a hack.$W$P\"I'm coming right at you. Are you$Rready?\"$W"
  },
  {
   "id": "ch11_046FC",
@@ -3573,7 +3573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「このタクマ塾にのりこんできて、$R　いきなりナナセさんと戦いたいとは$R　いいどきょうね。$W$P「その思いあがり、$R　うちくだいてあげるよ。$W$R　さあ、　じゅんびはいいかい？」$W",
-  "en": ""
+  "en": "Girl: \"You barge into Takuma$RAcademy and ask for Nanase$Rright off the bat? You've got guts.$W$P\"I'm going to smash that big head$Rof yours!$W$RNow, are you ready?\"$W"
  },
  {
   "id": "ch11_04968",
@@ -3625,7 +3625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch11_04AAC",

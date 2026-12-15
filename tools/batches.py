@@ -331,7 +331,9 @@ def check_entry(
         errs.append("tab or \\uXXXX escape in English")
     if HEX_BRACKET_RE.search(en):
         errs.append("raw [XX] hex bracket token forbidden in English")
-    if JP_CHAR_RE.search(en):
+    if "%" in en and "%" not in jp:
+        errs.append("ASCII % outside a printf string (write ％, as the Japanese does)")
+    if JP_CHAR_RE.search(en.replace("％", "")):
         errs.append("untranslated Japanese or fullwidth character in English")
     if ORDINAL_VAR_RE.search(en):
         errs.append("ordinal suffix attached to variable (write No. $A00)")
@@ -417,6 +419,17 @@ def group_of(e: dict) -> str:
     return e["id"]
 
 
+def _balanced(text: str, max_px: int, metrics) -> list[str]:
+    """Same number of lines as greedy wrapping, with the narrowest box that still gives it (no one-word last line)."""
+    best = _greedy(text, max_px, metrics)
+    for px in range(max_px - 4, max_px // 2, -4):
+        rows = _greedy(text, px, metrics)
+        if len(rows) > len(best) or any(fit.measure_line_px(r, metrics) > px for r in rows):
+            break
+        best = rows
+    return best
+
+
 def _greedy(text: str, max_px: int, metrics) -> list[str]:
     lines = [""]
     for word in text.split():
@@ -432,10 +445,19 @@ def wrap_text(en: str, *, richtext: bool, max_px: int, max_lines: int, metrics) 
     """Reflow only the pages that overflow. A break after $W, or after a name-only header line, is kept."""
     br = "{br}" if richtext else "$R"
     out: list[str] = []
+    px = lambda s: fit.measure_line_px(s, metrics)
     for pi, page in enumerate([en] if richtext else en.split("$P")):
+        if pi:  # the portrait code comes before the opening quote
+            page = re.sub(r'^"((?:\$F\w\w)+)"?', r'\1"', page)
         lines = page.split(br)
-        fits = all(fit.measure_line_px(ln, metrics) <= max_px for ln in lines)
-        if fits and len(lines) <= max_lines:
+        fits = all(px(ln) <= max_px for ln in lines)
+        ragged = not richtext and any(  # a stub line whose next word would have fitted, or a stub last line
+            not a.endswith("$W") and not (pi == 0 and a is lines[0] and '"' not in a and b.startswith('"'))
+            and ((px(a) < .4 * max_px and a[-1:] not in '.!?"-,~' and px(f"{a} {b.split(' ')[0]}") <= max_px)
+                 or (b is lines[-1] and px(b) < 34 and px(a) > .5 * max_px))
+            for a, b in zip(lines, lines[1:])
+        )
+        if fits and len(lines) <= max_lines and not ragged:
             out.append(page)
             continue
         if richtext:
@@ -449,12 +471,13 @@ def wrap_text(en: str, *, richtext: bool, max_px: int, max_lines: int, metrics) 
                 segs.append(ln)
             else:
                 segs[-1] += " " + ln
-        rows = [r for s in segs for r in _greedy(s, max_px, metrics)]
+        rows = [r for s in segs for r in _balanced(s, max_px, metrics)]
         quoted = '"' in en
         while rows:
             k = min(max_lines, len(rows))
             if len(rows) > max_lines:
-                k = next((n for n in range(max_lines, 1, -1) if re.search(r'[.!?]"?(?:\$W)*$', rows[n - 1])), max_lines)
+                k = next((n for n in range(max_lines, 1, -1) if re.search(r'[.!?]"?(?:\$W)*$', rows[n - 1])),
+                         2 if len(rows) == 4 else max_lines)
             chunk, rows = br.join(rows[:k]), rows[k:]
             if rows:
                 chunk += "" if chunk.endswith("$W") else "$W"
@@ -467,6 +490,14 @@ def wrap_text(en: str, *, richtext: bool, max_px: int, max_lines: int, metrics) 
     return "$P".join(out)
 
 
+def wrap_entry(e: dict, en: str, boxes: dict, metrics) -> str:
+    if is_dev_stamp(e) or e.get("chapter") in (1, 2) or not (e["richtext"] or e["box"].startswith("story_dialogue")):
+        return en
+    spec = boxes[e["box"]]
+    return wrap_text(en, richtext=e["richtext"], max_px=spec["max_px"],
+                     max_lines=e["max_lines"] or spec["max_lines"], metrics=metrics)
+
+
 def cmd_wrap(entries: list[dict], batch_names: list[str]) -> int:
     by_id = {e["id"]: e for e in entries}
     boxes, metrics = fit.load_boxes(), crv2_text.get_tuned_metrics()
@@ -476,10 +507,8 @@ def cmd_wrap(entries: list[dict], batch_names: list[str]) -> int:
         for line in p.read_text(encoding="utf-8").splitlines():
             rid, tab, en = line.partition("\t")
             e = by_id.get(rid)
-            if e and (e["richtext"] or e["box"].startswith("story_dialogue")) and not is_dev_stamp(e):
-                spec = boxes[e["box"]]
-                new = wrap_text(en, richtext=e["richtext"], max_px=spec["max_px"],
-                                max_lines=e["max_lines"] or spec["max_lines"], metrics=metrics)
+            if e:
+                new = wrap_entry(e, en, boxes, metrics)
                 changed += new != en
                 en = new
             rows.append(rid + tab + en)
@@ -685,6 +714,8 @@ def cmd_fix(entries: list[dict], path: Path, dry: bool) -> int:
         if not line.strip():
             continue
         rid, _, en = line.partition("\t")
+        if rid in by_id:
+            en = wrap_entry(by_id[rid], en, boxes, metrics)
         found = ["unknown id"] if rid not in by_id else check_entry(by_id[rid], en, terms, boxes, metrics, en_tbl)
         if rid in fixes:
             found.append("duplicate id")
@@ -720,6 +751,10 @@ def apply_map(entries: list[dict], merged_map: dict[str, str], overwrite: bool) 
         if new_en is None:
             new_en = sync_en.get(group_of(e))
         if new_en is None:
+            continue
+        if rid not in merged_map and e["en"].strip() and not overwrite:
+            if e["en"] != new_en:
+                print(f"note: {rid} keeps {e['en']!r}; its twin now says {new_en!r}")
             continue
         if e["en"].strip() and not overwrite and e["en"] != new_en:
             raise ValueError(f"Refusing to overwrite {rid} without --overwrite")

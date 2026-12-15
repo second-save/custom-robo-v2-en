@@ -946,7 +946,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「うむ、　あやしいな」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Yeah, that's fishy, all$Rright.\"$W"
  },
  {
   "id": "ch25_006E8",
@@ -959,7 +959,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「おいかけるぞ！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"After them!\"$W"
  },
  {
   "id": "ch25_00707",
@@ -972,7 +972,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「いや、　どうくつがある」$W",
-  "en": ""
+  "en": "$F00Takuma: \"No. There's a cave.\"$W"
  },
  {
   "id": "ch25_0072E",
@@ -985,7 +985,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「キサマら・・・！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"You scum...!\"$W"
  },
  {
   "id": "ch25_0074F",
@@ -998,7 +998,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ありゃ、　行きどまりだな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Aw, man. Dead end.\"$W"
  },
  {
   "id": "ch25_00778",
@@ -1011,7 +1011,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「お、　おとしあなっ！！」$W",
-  "en": ""
+  "en": "$F02Genta: \"A p-p-pitfall!!\"$W"
  },
  {
   "id": "ch25_0079F",
@@ -1024,7 +1024,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「うひゃあぁぁぁ・・・！！」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Uwaaaaaah...!!\"$W"
  },
  {
   "id": "ch25_007CA",
@@ -1037,7 +1037,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ま、　まちなさい！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"H-hold it right there!\"$W"
  },
  {
   "id": "ch25_007F6",
@@ -1050,7 +1050,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「やはりここまで$R　たどりついてしまったか・・・」$W",
-  "en": ""
+  "en": "$F00Borongi: \"So, you have found$Ryour way here after all...\"$W"
  },
  {
   "id": "ch25_00844",
@@ -1063,7 +1063,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「オマエら、　いたい目見ないと$R　わからないみたいだねぇ、$R　ひゃっひゃっひゃ！」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Guess you dopes$Rwon't get it till we make it hurt!$RHyah-hyah-hyah!\"$W"
  },
  {
   "id": "ch25_008D2",
@@ -1076,7 +1076,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ２０］「わなに落ちる」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v20] \"Walking into a Trap\"$RListen?$D"
  },
  {
   "id": "ch25_00901",

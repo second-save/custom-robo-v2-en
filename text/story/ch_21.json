@@ -894,7 +894,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「たいへんなことになってきたな。$R　こんなおおごとになってくるとは・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"This is gettin' serious. I$Rnever thought it'd turn into$Rsomethin' this big...\"$W"
  },
  {
   "id": "ch21_006F4",
@@ -907,7 +907,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、　$A00、$R　さっそく博士のところへ行くぞ！$W$P「タイヘイのロボを$R　しらべてもらったけっかが$R　出ているはずだ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! C'mon,$Rlet's go see the Professor!$W$P\"He should have the results from$Rcheckin' out Taihei's Robo!\"$W"
  },
  {
   "id": "ch21_0077B",
@@ -920,7 +920,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「それどころじゃねえだろ！」$W",
-  "en": ""
+  "en": "$F02Genta: \"There ain't$Rno time for that!\"$W"
  },
  {
   "id": "ch21_007B3",
@@ -933,7 +933,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、　博士、　どうだった？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, Doc! How'd it go?\"$W"
  },
  {
   "id": "ch21_007E5",
@@ -946,7 +946,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「やっぱり・・・！」$W",
-  "en": ""
+  "en": "$F05Genta: \"I knew it...!\"$W"
  },
  {
   "id": "ch21_00806",
@@ -959,7 +959,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「それって$S09・・・$S99$R　コマンダーがロボをあやつるときと$R　はんたいじゃねえか！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hang on$S09...$S99 That's the$Rexact opposite of a Commander$Rcontrollin' a Robo!\"$W"
  },
  {
   "id": "ch21_0086B",
@@ -972,7 +972,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そして、　そのコマンダーたちは$R　みんなどこかへきえてしまった・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"And then those$RCommanders all vanished$Rsomewhere...\"$W"
  },
  {
   "id": "ch21_008C0",
@@ -985,7 +985,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ああ、$R　さいきんできた、　あのロボ・ショップが$R　ぜったいにあやしいぜ。$W$P「あそこでロボをチューンナップして$R　もらったとたんだからな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yeah. It's gotta be that$Rnew Robo Shop. That place is$Rshady.$W$P\"This happened right after Taihei$Rgot his Robo tuned up there.\"$W"
  },
  {
   "id": "ch21_0095B",
@@ -998,7 +998,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　タイヘイとじゅんばんに$R　チューンナップしようって$R　話にしてたからな。$W$P「まずタイヘイのロボのようすを見てから、$R　つぎにオレがやるつもりだったんだ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, me and Taihei$Rwere gonna take turns gettin' our$RRobos tuned.$W$P\"I was gonna see how his turned$Rout first, then do mine.\"$W"
  },
  {
   "id": "ch21_00A1E",
@@ -1011,7 +1011,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「でも・・・、$R　いったいだれのしわざなんだ？」$W",
-  "en": ""
+  "en": "$F05Genta: \"But... who the heck's$Rbehind all this?\"$W"
  },
  {
   "id": "ch21_00A6D",
@@ -1024,7 +1024,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「まぁた出たな、$R　この出たがりむすめ・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh boy, there she is$Ragain. She just can't stay outta$Rthe spotlight...\"$W"
  },
  {
   "id": "ch21_00AA8",
@@ -1037,7 +1037,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・タクマ塾のある$R　山の方がくだ」$W",
-  "en": ""
+  "en": "$F05Genta: \"...Toward the mountain,$Rwhere Takuma Academy is.\"$W"
  },
  {
   "id": "ch21_00ADD",
@@ -1050,7 +1050,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「オレたちが修行してる間だって、$R　それらしいことは何もなかったぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"We never saw anythin'$Rlike that while we were trainin'$Rthere.\"$W"
  },
  {
   "id": "ch21_00B2E",
@@ -1063,7 +1063,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ちょっと、　ちょっと！$W$R　２人でにらみあってないでさ！$W$P「・・・オレ、　思ったんだけど、$R　みんなでタクマ塾へ行ってみねえかい？$W$P「タクマさんたちとちょくせつ話せば、$R　何かつかめるかもしれねえぜ。$W$P「・・・オレはタクマ塾が$R　あくじに手をかしてるとは$R　思ってねえけどさ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Whoa, whoa!$W$RQuit glarin' at each$Rother, you two!$W$P\"...Y'know, I was thinkin'. Why$Rdon't we all go to Takuma$RAcademy?$W$P\"If we talk to Takuma and the$Rothers face-to-face, we might$Rlearn somethin'.$W$P\"...Not that I think Takuma$RAcademy's helpin' any bad$Rguys...\"$W"
  },
  {
   "id": "ch21_00C6F",
@@ -1076,7 +1076,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ヤイバ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yaiba...\"$W"
  },
  {
   "id": "ch21_00C8C",
@@ -1089,7 +1089,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「わかってるって、　博士！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, yeah,$Rwe know, Doc!\"$W"
  },
  {
   "id": "ch21_00CB5",
@@ -1102,7 +1102,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ボクもあやうく$R　いなくなるところだったんだね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"So I almost went missing$Rtoo...\"$W"
  },
  {
   "id": "ch21_00CFC",
@@ -1115,7 +1115,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲンちゃん、$R　まだ食後のティータイムが・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Gen, I haven't had my$Rafter-dinner tea yet...\"$W"
  },
  {
   "id": "ch21_00D3D",
@@ -1128,7 +1128,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「そ・・・それって、$R　テレビでもさわぎになってる・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Is... is that what$Reverybody's talking about on$RTV...?\"$W"
  },
  {
   "id": "ch21_00D88",
@@ -1141,7 +1141,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「でも、　ボクはすぐに$R　しょうきにもどれたよね？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"But I snapped out of it$Rright away, didn't I?\"$W"
  },
  {
   "id": "ch21_00DCB",
@@ -1154,7 +1154,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲンちゃん・・・、$R　このチップってやっぱり・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Gen... do you think this$Rchip is from...?\"$W"
  },
  {
   "id": "ch21_00E12",
@@ -1167,7 +1167,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「それに・・・、$W$R　きえたコマンダーたちは$R　どこに行っちゃったの・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"And besides...$W$RWhere did all the missing$RCommanders go...?\"$W"
  },
  {
   "id": "ch21_00E6F",
@@ -1180,7 +1180,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh...?\"$W"
  },
  {
   "id": "ch21_00E8E",
@@ -1193,7 +1193,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「うえ〜ん、$R　ボクもしんぱいですぅ〜」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Waaah! I'm worried$Rabout me too!\"$W"
  },
  {
   "id": "ch21_00ECF",
@@ -1206,7 +1206,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「おう、　今行くぞ。　まっとれ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Aye, I'm coming!$RHold your horses!\"$W"
  },
  {
   "id": "ch21_00EFA",
@@ -1219,7 +1219,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「うむ、　やはりタイヘイのロボにも$R　れいのチップがくみこまれていたぞ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Hmm. Just as I$Rthought, one of those chips was$Rbuilt into Taihei's Robo too!\"$W"
  },
  {
   "id": "ch21_00F4F",
@@ -1232,7 +1232,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「そうだ。$W$R　この$C06さいみんチップ$C07をくみこんだロボに$R　ダイブしたコマンダーは、$W$P「しばらくすると、$R　さいみんじゅつであやつられたような$R　じょうたいになるのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Indeed.$W$RIt's a $C06Hypno Chip$C07.$W$P\"When a Commander Dives into$Ra Robo fitted with one...$W$P\"Before long, he falls into a kind$Rof trance, as if controlled by$Rhypnotism.\"$W"
  },
  {
   "id": "ch21_01008",
@@ -1258,7 +1258,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「うむ、　まさにそのとおりだ。$W$P「ふだんなら、　しれいをつたえる$R　でんきしんごうはコマンダーからロボへと$R　ながれるわけだ。$W$P「それが、　ぎゃくりゅうしてる$R　ようなものだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Aye, that's it$Rexactly.$W$P\"Normally, the electric signals$Rthat carry commands flow from$RCommander to Robo, you see.$W$P\"With this chip, it's as if they$Rflow backward.\"$W"
  },
  {
   "id": "ch21_010D6",
@@ -1271,7 +1271,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「タイヘイは、$R　チップのえいきょうがまだあさいうちに、$R　すぐにバトルをしただろう。$W$P「そのショックで$R　目をさますことができたのだと思う」$W",
-  "en": ""
+  "en": "$F00Professor: \"Taihei battled right$Raway, while the chip's influence$Rwas still weak, eh?$W$P\"I believe the shock of that battle$Ris what woke him up.\"$W"
  },
  {
   "id": "ch21_01171",
@@ -1284,7 +1284,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ゲンタはだいじょうぶだったのか？」$W",
-  "en": ""
+  "en": "$F00Professor: \"And you, Genta?$RWere you all right, my boy?\"$W"
  },
  {
   "id": "ch21_011A0",
@@ -1297,7 +1297,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「ポリス隊が$R　うごきはじめたという話だからな。$W$R　それをきいてひきあげたか」$W",
-  "en": ""
+  "en": "$F05Professor: \"They say the Robo$RPolice have started to move,$Ryou see.$W$P\"The culprits must have heard$Rthat and cleared out.\"$W"
  },
  {
   "id": "ch21_011FB",
@@ -1310,7 +1310,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「・・・これだけの実力者が$R　そろって行くならワシはとめんが・・・$W$P「みんな気をつけていくんじゃぞ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"...If folks as strong$Ras you are all going together, I$Rwon't stop you, but...$W$P\"Be careful out there, all of you!\"$W"
  },
  {
   "id": "ch21_0126E",
@@ -1323,7 +1323,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「オマエとタイヘイが$R　いちばんしんぱいなんだがな・・・」$W",
-  "en": ""
+  "en": "$F00Professor: \"You and Taihei are$Rthe ones who worry me most,$Rmy boy...\"$W"
  },
  {
   "id": "ch21_012B3",
@@ -1336,7 +1336,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よう、　今もどったぜ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Hey there. I'm back.\"$W"
  },
  {
   "id": "ch21_012D8",
@@ -1349,7 +1349,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「そのロボショップに$R　行ってみたがな・・・$W$R　すでに店はもぬけのからだったよ」$W",
-  "en": ""
+  "en": "$F05Jiro: \"I swung by that Robo$RShop, but...$W$P\"They'd already cleared the$Rplace out.\"$W"
  },
  {
   "id": "ch21_01337",
@@ -1362,7 +1362,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「何がいいたい？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"What are you getting at?\"$W"
  },
  {
   "id": "ch21_01356",
@@ -1375,7 +1375,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「こんきょのないことを！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"You've got$Rno proof of that!\"$W"
  },
  {
   "id": "ch21_0137D",
@@ -1388,7 +1388,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ユリエ、　オマエ、$R　すいりが大げさだ！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Yurie, that theory of yours$Ris way over the top!\"$W"
  },
  {
   "id": "ch21_013B6",
@@ -1401,7 +1401,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「新しくできたロボ・ショップの$R　チップのせいだって、$R　今きいただろう？」$W",
-  "en": ""
+  "en": "$F05Jiro: \"You just heard it yourself.$RIt was a chip from that new$RRobo Shop, remember?\"$W"
  },
  {
   "id": "ch21_0140F",
@@ -1414,7 +1414,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「タクマはそんなことを$R　するようなヤツじゃない！$R　オレがだんげんする！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Takuma's not$Rthe kind of man who'd$Rdo that! I guarantee it!\"$W"
  },
  {
   "id": "ch21_01468",
@@ -1427,7 +1427,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「・・・！$W$R　ユリエ、　オマエ、$R　ひねくれすぎだぞ！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"...!$W$RYurie, you've got one twisted$Rmind!\"$W"
  },
  {
   "id": "ch21_014AF",
@@ -1440,7 +1440,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「ぬぅっ・・・！」$W",
-  "en": ""
+  "en": "$F05Jiro: \"Grr...!\"$W"
  },
  {
   "id": "ch21_014CE",
@@ -1453,7 +1453,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「$S09・・・$S99いいだろう。$W$R　それほどいうのなら$R　なっとくの行くまでしらべるがいい」$W",
-  "en": ""
+  "en": "$F05Jiro: \"$S09...$S99All right, fine.$W$P\"If you're that sure, go ahead$Rand dig till you're satisfied.\"$W"
  },
  {
   "id": "ch21_01535",
@@ -1466,7 +1466,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「そんなことはいってない」$W",
-  "en": ""
+  "en": "$F05Jiro: \"I never said that.\"$W"
  },
  {
   "id": "ch21_0155C",
@@ -1479,7 +1479,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「それはワタシがこたえてあげるわ」$W",
-  "en": ""
+  "en": "???: \"Allow me to answer that.\"$W"
  },
  {
   "id": "ch21_01587",
@@ -1492,7 +1492,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「これはタクマ塾のしわざよ。$W$P「コマンダーをあやつって、$R　海外の戦場におくり出してるに$R　ちがいないわ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"This is Takuma$RAcademy's doing.$W$P\"They must be controlling$RCommanders and shipping them$Roff to battlefields overseas!\"$W"
  },
  {
   "id": "ch21_01602",
@@ -1505,7 +1505,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「タイヘイ君、$R　アナタ、　いしきをなくしたとき、$R　どこにむかおうとしたって？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Taihei, when you lost$Rconsciousness, which way were$Ryou trying to go?\"$W"
  },
  {
   "id": "ch21_01661",
@@ -1518,7 +1518,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「これってどういうことかしらね？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"And what do you$Rsuppose that means?\"$W"
  },
  {
   "id": "ch21_01690",
@@ -1531,7 +1531,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「いいえ、$R　タイヘイ君だけじゃないわ。$W$P「そのほかにも、　ゆくえふめいになる前に$R　あの山へむかったのを$R　もくげきされてる人もいるわ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"No, it's not just Taihei.$W$P\"Others were seen heading for$Rthat mountain too, right before$Rthey went missing.\"$W"
  },
  {
   "id": "ch21_01729",
@@ -1544,7 +1544,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「そりゃ、　タクマ塾ぜんいんが$R　グルってことはないでしょうからね。$W$P「新入りのアナタたちに$R　かんたんにシッポは$R　つかませないでしょう。$W$P「ワタシ、　しらべたの。$W$R　タクマ塾のそつぎょう生も、$R　何人もゆくえふめいになってるのよ。$W$P「修行中のコマンダーばかり$R　ゆくえふめいになると$R　あやしまれるから、$W$P「そつぎょうしてから$R　何らかのコンタクトをとって$R　さらってるのね」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Well, I don't suppose$Reveryone at Takuma Academy$Ris in on it.$W$P\"And they'd hardly let$Rnewcomers like you catch them$Rin the act.$W$P\"I looked into it.$W$P\"Several Takuma$RAcademy graduates$Rhave gone missing too.$W$P\"If only Commanders in training$Rwent missing, it would look$Rsuspicious.$W$P\"So they must wait until they$Rgraduate, make contact$Rsomehow, and snatch them.\"$W"
  },
  {
   "id": "ch21_018BC",
@@ -1557,7 +1557,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「あら、　タクマ塾だけが$R　悪の組織だなんていってないわ。$W$P「そのロボ・ショップも$R　ウラでつながってたんでしょう、$R　きっと」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Oh, I never said$RTakuma Academy was$Rthe only villain here.$W$P\"That Robo Shop must have$Rbeen in league with them, I'm$Rsure of it.\"$W"
  },
  {
   "id": "ch21_0194B",
@@ -1570,7 +1570,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ジロウさんだって$R　しょっちゅうタクマさんと$R　会ってたわけじゃないでしょう？$W$P「タクマさんにだって$R　じじょうがあったのかもしれないよ。$W$P「たとえば、　塾のうんえいのために$R　たくさんのお金がひつようだったとか・・・。$W$P「それに、　たしかにタクマさんが$R　悪いことしてるとはかぎらないかもね。$W$P「たとえば$S09・・・$S99、$W$R　ナナセさんとか$S09・・・$S99、$W$R　あんがいトラジさんとかね」$W",
-  "en": ""
+  "en": "$F05Yurie: \"It's not as if you$Rsaw Takuma all that$Roften either, is it, Jiro?$W$P\"Maybe Takuma had his own$Rreasons.$W$P\"Say he needed a lot of money$Rto keep the academy running...$W$P\"And true, it may not be Takuma$Rhimself who's doing wrong.$W$P\"It could be$S09...$S99 Nanase, say...$W$ROr$S09...$S99 even Toraji, for all we$Rknow.\"$W"
  },
  {
   "id": "ch21_01AE8",
@@ -1583,7 +1583,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ジロウさんが$R　人をしんじすぎなのよ！$R　たんじゅんバカー！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"You're too trusting, Jiro!$RYou big, gullible dummy!\"$W"
  },
  {
   "id": "ch21_01B35",
@@ -1596,7 +1596,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ふーんだ！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Hmph!\"$W"
  },
  {
   "id": "ch21_01B50",
@@ -1609,7 +1609,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「それがいいわね。$W$R　そろそろハッキリと$R　かれらにきいてみるべきだと思うわ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"That's a good idea.$W$RIt's high time we asked them$Rpoint-blank.\"$W"
  },
  {
   "id": "ch21_01BAD",
@@ -1622,7 +1622,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「いいえ、　かのうせいはあるわ。$W$R$F05　どこにいるかはしらないけどね」$W",
-  "en": ""
+  "en": "$F00Yurie: \"No, it is possible.$W$R$F05I have no idea where he might$Rbe, though.\"$W"
  },
  {
   "id": "ch21_01C02",
@@ -1635,7 +1635,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「オレも行くぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"I'm goin' too!\"$W"
  },
  {
   "id": "ch21_01C29",
@@ -1648,7 +1648,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ケンゴアニキが$R　生きてるかもしれない・・・。$W$R　そういうことなのか！？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"My big bro Kengo might$Rbe alive...$W$RIs that what you're sayin'!?\"$W"
  },
  {
   "id": "ch21_01C84",
@@ -1661,7 +1661,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ツルギのことも$S09・・・$S99しんぱいだ。$R　オレもどうこうさせてもらおう！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"I'm$S09...$S99 worried about$RTsurugi too. I'm comin' with ya!\"$W"
  },
  {
   "id": "ch21_01CFC",
@@ -1674,7 +1674,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ニュースのお姉さん、$R　何かいってましゅ。$W$R　カスタムロボがどうしたんでしゅか？」$W",
-  "en": ""
+  "en": "$F00Futaba: \"The lady on the news is$Rsaying something.$W$P\"Did something happen with$RCustom Robo?\"$W"
  },
  {
   "id": "ch21_01D5F",
@@ -1687,7 +1687,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ママ「コマンダーの子たちがいなくなる$R　じけんがつづいているから、$W$P「しばらくの間、$R　カスタムロボをやっちゃいけないって$R　いってるのよ」$W",
-  "en": ""
+  "en": "$F05Mom: \"Young Commanders keep$Rdisappearing, you see.$W$P\"So they're telling everyone not$Rto play Custom Robo for a$Rwhile.\"$W"
  },
  {
   "id": "ch21_01E02",
@@ -1700,7 +1700,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00キャスター「・・・けいさつは、$R　このところあいつぐ$R　少年少女しっそうじけんが・・・$W$P「カスタムロボに$R　何らかのかんけいがあるとの$R　けんかいをしめしており・・・$W$P「コマンダーのみなさんにとうめん、$R　ダイブをひかえるよう、$R　けいこくを出しました」$W",
-  "en": ""
+  "en": "$F00Newscaster: \"...Regarding the$Rrecent string of missing children,$Rthe police...$W$P\"...have stated that the cases$Rmay be connected to Custom$RRobo in some way...$W$P\"They have issued a warning$Rasking all Commanders not to$RDive for the time being.\"$W"
  },
  {
   "id": "ch21_01F70",
@@ -1713,7 +1713,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch21_01FD1",
@@ -1726,7 +1726,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "マリンパーク・フェスティバルのトロフィー$R「　“海”　という字をごらんなさい。$W$R　そこには　“母”　がいるのです」$W",
-  "en": ""
+  "en": "Marine Park Festival Trophy$R\"Behold the character for 'sea.'$W$RWithin it dwells 'mother.'\"$W"
  },
  {
   "id": "ch21_0206C",
@@ -1739,7 +1739,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch21_020C1",
@@ -1752,7 +1752,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch21_02112",
@@ -1765,7 +1765,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch21_0214D",
@@ -1778,7 +1778,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch21_021DF",
@@ -1791,7 +1791,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１６］「きょうふのさいみんチップ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v16] \"The Terrifying$RHypno Chip\"$RWant to hear it?$D"
  },
  {
   "id": "ch21_0221A",
@@ -1986,7 +1986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch21_02699",

@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch75_0014C",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch75_001C4",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch75_001EA",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch75_0051A",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「戦うかくごができたなら$R　デッキの前に立つのじゃ」$W",
-  "en": ""
+  "en": "$F00Rokudo: \"When you are$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch75_0055D",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「ふふふ、　$A00君、$R　また会ってしまったな・・・。$W$P「ワシも足をあらうつもりが、$R　また総統などに$R　まつりあげられてしまってのぅ。$W$P$F02「悪の巣の中でしか生きられない$R　どく虫のような人間が$R　たくさんいるということじゃな。$W$P$F01「では、　戦いのじゅんびはいいかな？」$W$D",
-  "en": ""
+  "en": "$F00Rokudo: \"Heh heh heh.$R$A00, we meet again$Rafter all...$W$P\"I meant to wash my hands of all$Rthis, yet they've gone and made$Rme Supreme Commander again.$W$P$F02\"It seems there are a great many$Rpeople who are like poisonous$Rinsects...$W$P\"They can only survive inside a$Rnest of evil.$W$P$F01\"Now then, are you ready to$Rfight?\"$W$D"
  },
  {
   "id": "ch75_00690",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロクドウ「行け、　ジェイムスン！$R　そのパワーですべてをやきつくすのだ！」$W",
-  "en": ""
+  "en": "$F01Rokudo: \"Go, Jameson! Burn$Reverything to ashes with your$Rpower!\"$W"
  },
  {
   "id": "ch75_006EB",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「ワシの勝ちじゃ。$W$R　じゃが、　何か$S09・・・$S99$R　何かむなしい$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F00Rokudo: \"The victory is mine.$W$RAnd yet, somehow$S09...$S99 somehow, it$Rfeels so hollow$S09...$S99\"$W"
  },
  {
   "id": "ch75_0075B",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ロクドウ「ナナセ$S09・・・$S99$R　オ、　オマエのいないゴライアスなど・・・。$W$P「だから、　ワシは$R　ふっかつなどにははんたいだったのじゃ。$W$R　もうワシは年をとりすぎた・・・」$W",
-  "en": ""
+  "en": "$F02Rokudo: \"Nanase$S09...$S99 Wh-what is$RGoliath without you...?$W$P\"This is why I was against$Rreviving it.$W$RI've grown far too old for this...\"$W"
  },
  {
   "id": "ch75_00831",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"If you're$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch75_0086E",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「アタシをたおさないと$R　先へはすすめないよ」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"You're not$Rgoing any farther until you$Rdefeat me.\"$W"
  },
  {
   "id": "ch75_008B8",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいわよ！$W$R　だってアナタみたいな$R　かわいい子をいじめてもいいんだも〜ん！$W$P$F01「さあ、　行くわよ！$R　ハミハミハミーッ！」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"I mean, I get to pick on cute little$Rkids like you!$W$P$F01\"All right, here I come!$RHami-hami-hamiii!\"$W$D"
  },
  {
   "id": "ch75_00951",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01やみ戦士「ゴライアスにえいこうあれ！」$W",
-  "en": ""
+  "en": "$F01Dark Commander: \"Glory to$RGoliath!\"$W"
  },
  {
   "id": "ch75_0097E",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「ホーッホッホッホ！$R　ゴライアスはふめつよ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Hoh hoh hoh$Rhoh! Goliath is immortal!\"$W"
  },
  {
   "id": "ch75_009BD",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02やみ戦士「う$S09・・・$S99うぐぐ$S09・・・$S99、$R　またアンタに$R　メチャメチャにされるのか・・・」$W",
-  "en": ""
+  "en": "$F02Dark Commander: \"Ugh$S09...$S99 Grrgh$S09...$S99$RAre you going to wreck$Reverything for us again...?\"$W"
  },
  {
   "id": "ch75_00A3A",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "　（気をうしなってるみたいだ）$W",
-  "en": ""
+  "en": "(Out cold, by the look of it.)$W"
  },
  {
   "id": "ch75_00A66",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「オレをたおさないと$R　先へはすすめないぜ」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"You$Rwon't get any farther$Runtil you defeat me.\"$W"
  },
  {
   "id": "ch75_00AA1",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいぞ！$W$R　違法パーツであいてのロボを$R　ズタズタにしてもいいんだからな！$W$P$F01「さあ、　行くぞ！$R　メルメルメルーッ！」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"You can shred the other guy's$RRobo with Illegal Parts, and$Rthat's okay!$W$P$F01\"All right, here I come!$RMeru-meru-meruuu!\"$W$D"
  },
  {
   "id": "ch75_00B36",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「わーっはっはっはっは！$R　ゴライアスはふめつだ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander:$R\"Wah-hahahaha! Goliath is$Rimmortal!\"$W"
  },
  {
   "id": "ch75_00B79",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02やみ戦士「ゴ$S09・・・$S99ゴライアスは、$R　ぜったいに$S09・・・$S99ほろびん$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Dark Commander: \"Go$S09...$S99 Goliath$Rwill never$S09...$S99 ever fall$S09...$S99\"$W"
  },
  {
   "id": "ch75_00BDC",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいぞ！$W$R　だって悪いことだけ$R　していればいいんだからな！$W$P「悪いことしてるって$R　自分でわかってるから、$R　オレたちはえらいのだ！$W$P$F01「さあ、　行くぞ！$R　チャブチャブチャブチャーッ！」$W$D",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"I mean, all we ever have to do$Ris bad stuff!$W$P\"And we KNOW that what we're$Rdoing is bad. That's what makes$Rus so awesome!$W$P$F01\"All right, here I come!$RChabu-chabu-chabuchaaa!\"$W$D"
  },
  {
   "id": "ch75_00CCF",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「戦うかくごができたなら$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F01Homura: \"Once you're prepared$Rto fight, kindly step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch75_00D10",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ボクをたおさなければ$R　先へはすすめないぞ」$W",
-  "en": ""
+  "en": "$F01Homura: \"You won't$Rbe going any farther$Runless you defeat me.\"$W"
  },
  {
   "id": "ch75_00D4B",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ホムラ「やあ、　$A00君、$R　ゴライアスふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「じつはボクも$R　ダイブの練習をつづけていてね。$W$P「けいけんぶそくをおぎなうのは$R　たいへんだったよ。$W$P「いろいろしらべたけっか、$R　ダイブよいのクスリを$R　のむといいということがわかった。$W$P「ほら、　ここにもってきてるぞ。$W$R$F05　ええと、　ん？$W$R　“シーザー用”　$S09・・・$S99？$W$P$F00「びょういんから$R　くすねてきたヤツだからな。$R　まあ、　もんだいはないだろう。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W$D",
-  "en": ""
+  "en": "$F00Homura: \"Hello, $A00.$RCome to celebrate Goliath's$Rrevival, have you?$W$P\"As it happens, I've been$Rkeeping up my Dive practice, too.$W$P\"Making up for my lack$Rof experience was$Rhard work, I tell you.$W$P\"After some research, I learned$Rthat it helps to take medicine for$RDive sickness.$W$P\"See? I have some right here.$W$R$F05Let's see... Hm?$W$R'For Caesar'$S09...$S99?$W$P$F00\"Well, I did swipe it from a$Rhospital. I'm sure it'll be fine.$W$P$F01\"Now then, are we all ready?\"$W$D"
  },
  {
   "id": "ch75_00F5E",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ムーブ・オン！$R　スティンガーヘッド！」$W",
-  "en": ""
+  "en": "$F01Homura: \"Move on! Stinger$RHead!\"$W"
  },
  {
   "id": "ch75_00F95",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ホムラ「ボクはダイブしても$R　パーフェクト・コマンダーなのさ、$R　あーっはははははっ！」$W",
-  "en": ""
+  "en": "$F01Homura: \"Even when I Dive, I'm$Rthe perfect Commander!$RAaah-hahahahaha!\"$W"
  },
  {
   "id": "ch75_00FF4",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04ホムラ「きょ、　$S06今日は$S09・・・$S99$W$R　$S06クスリのききが$S09・・・$S99$R　$S06悪いな$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F04Homura: \"Th-the $S06medicine$S09...$S99$W$R$S06isn't working well$S09...$S99$R$S06today$S09...$S99\"$W"
  },
  {
   "id": "ch75_01070",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「戦うかくごができたなら$R　デッキの前に立てよー」$W",
-  "en": ""
+  "en": "$F00Kotengu: \"Once you're ready to$Rfight, get in front of the deck$Ralready!\"$W"
  },
  {
   "id": "ch75_010B1",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「オイラをたおさないと$R　先へはすすめないぜー」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"You ain't goin' any$Rfarther till you beat me!\"$W"
  },
  {
   "id": "ch75_010F0",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「やい、　イモ$A00！$W$R　こんどのこんどこそ、$R　オイラはすげえぜ！$W$P$F00「カスタマイズからホロセウムから$R　ねりにねらせてもらったからな！$W$P$F01「びっくらこいて$R　ダイブしながらチビッても知らないぜ！$W$P「オイラだって、　いじがあるんだ！$R　ゆずれないぜ！$W$R　行くぞ！　勝負だ」$W$D",
-  "en": ""
+  "en": "$F02Kotengu: \"Hey, $A00 the$Rbumpkin!$W$P\"This time, for real, I'm gonna be$Rawesome!$W$P$F00\"I got to plan everything out,$Rfrom my customization to the$RHolosseum!$W$P$F01\"Don't blame me if you get so$Rscared you wet yourself$Rmid-Dive!$W$P\"I've got my pride, too! I ain't$Rbacking down!$W$RHere I come! Let's fight!\"$W$D"
  },
  {
   "id": "ch75_0121F",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「こんどこそ$R　だれにもやぶれないコテング殺法だ！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"This time, it's the$RKotengu Killer Technique that$Rnobody can beat!\"$W"
  },
  {
   "id": "ch75_01262",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01コテング「やーい、$R　おとぼけ$A00ざえもん！$R　おしり$A00のすけ！」$W",
-  "en": ""
+  "en": "$F01Kotengu: \"Nyah nyah! Dopey ol'$R$A00-pants! Stinky-butt$R$A00!\"$W"
  },
  {
   "id": "ch75_012AD",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「ま、　また負けた$S09・・・$S99。$W$R　チキショー！$R　天才児のオイラが何でどうしてぇ！？」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"I-I lost again$S09...$S99$W$RDang it! I'm a child prodigy!$RHow!? Why!?\"$W"
  },
  {
   "id": "ch75_01321",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「戦うかくごができたなら$R　デッキの前に立つのじゃ」$W",
-  "en": ""
+  "en": "$F00Borongi: \"Once you are$Rprepared to fight, step up to the$Rdeck.\"$W"
  },
  {
   "id": "ch75_01364",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「ワシをたおさなければ$R　先へはすすめないぞ」$W",
-  "en": ""
+  "en": "$F00Borongi: \"You shall go no$Rfarther unless you defeat me.\"$W"
  },
  {
   "id": "ch75_013A1",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「まったく、$R　オヌシのしつこさにもあきれるのぅ。$W$P「だが、　しかし$S09・・・$S99$W$R　オヌシのその目・・・ふふふ、$R　すずしい目がひかっておるわ。$W$P「正義と悪との立場のちがいはあるが、$R　オヌシのバトル、$R　ワシはきらいではないぞ。$W$P「ふっ、　たわごとがすぎたかの。$W$R$F01　では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W$D",
-  "en": ""
+  "en": "$F00Borongi: \"Good grief. Your$Rpersistence never ceases to$Ramaze me.$W$P\"And yet$S09...$S99$W$RThose eyes of yours... Heh heh$Rheh. Such a cool, clear gleam.$W$P\"Good and evil may divide us,$Rbut I do not dislike the way you$Rbattle.$W$P\"Hah, I've prattled on too long.$W$R$F01Now, this old geezer shall be$Ryour opponent. Are you ready?\"$W$D"
  },
  {
   "id": "ch75_01508",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ボロンジ「こえはしわがれ、$R　かみは白くなろうとも、$R　まだまだわかい者に負けはせん！」$W",
-  "en": ""
+  "en": "$F01Borongi: \"My voice may be$Rhoarse and my hair gone white...$W$P\"But I'll not lose to a youngster$Rjust yet!\"$W"
  },
  {
   "id": "ch75_01567",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ボロンジ「みじゅく者よ！$R　このジジイに勝てぬようでは$R　話にならんわ！」$W",
-  "en": ""
+  "en": "$F01Borongi: \"Greenhorn! If you can't$Rbeat this old geezer, you're not$Rworth my breath!\"$W"
  },
  {
   "id": "ch75_015B8",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ボロンジ「くっ$S09・・・$S99$R　みごとじゃ$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Borongi: \"Urgh$S09...$S99 Splendidly$Rdone$S09...$S99\"$W"
  },
  {
   "id": "ch75_0160D",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ようこそ、　ゴライアスのやかたへ。$W$R　ここのルールは$R　“ノンリミット・バトル”　だ！$W$P「そして、　ここでは$R　違法パーツの転送もオンにしてやろう。$W$P「どうせここで出てくるパーツは$R　ほとんどがドレッドから$R　いただいてきたものだからな。$W$P「われわれはいたくもかゆくもないのだよ。$W$P「では、　オレも上の階でまたせてもらう！$R　ふははははっ！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Welcome to Goliath$RMansion.$W$RThe rule here is 'No-Limit Battle'!$W$P\"What's more, I'll even turn on$RIllegal Parts transfers for you.$W$P\"Most of the parts you'll see$Rhere were taken from Dread$Ranyway.$W$P\"It's no skin off our backs.$W$P\"Now, I'll be waiting on an upper$Rfloor! Fwahahahaha!\"$W"
  },
  {
   "id": "ch75_0177C",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「戦うかくごができたなら$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Roga: \"Once you're prepared to$Rfight, stand before the deck!\"$W"
  },
  {
   "id": "ch75_017B9",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「オレをたおさなければ$R　先へはすすめないぞ」$W",
-  "en": ""
+  "en": "$F00Roga: \"You'll go no farther$Runless you defeat me.\"$W"
  },
  {
   "id": "ch75_017F4",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ひさしぶりだな、$R　$A00。$W$P「キサマには$R　いたい目に合わされてるからな。$R　けっしてゆだんする気はない！$W$P$F01「今こそこのロウガの$R　完ぺきな戦いを見せてやる！$R　はじめるぞ！　かくごはいいな！」$W$D",
-  "en": ""
+  "en": "$F00Roga: \"It's been a while,$R$A00.$W$P\"You've made me suffer before. I$Rhave no intention of letting my$Rguard down!$W$P$F01\"Now you'll see how I, Roga,$Rfight at my absolute best! Let's$Rbegin! Brace yourself!\"$W$D"
  },
  {
   "id": "ch75_018CF",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロウガ「$A00よ、　勝負だ！」$W",
-  "en": ""
+  "en": "$F01Roga: \"$A00! Fight me!\"$W"
  },
  {
   "id": "ch75_018F2",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロウガ「わがウルフェンに死角なし！$R　力なき者はさるがよい！」$W",
-  "en": ""
+  "en": "$F01Roga: \"My Wolfen has no blind$Rspots! Begone, weakling!\"$W"
  },
  {
   "id": "ch75_01937",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ロウガ「や、　やはり$S09・・・$S99$W$R　ナナセさまを$S09・・・$S99まつりあげねば$S09・・・$S99$W$R　ゴライアスに未来はないのか$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Roga: \"S-so it's true$S09...$S99$W$RWithout Lady$RNanase$S09...$S99 to lead us$S09...$S99$W$P\"Goliath has no future$S09...$S99\"$W"
  },
  {
   "id": "ch75_019F9",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ３２］「ゴライアスのやかた」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u32] \"Goliath Mansion\"$RWant to hear it?$D"
  },
  {
   "id": "ch75_01A2E",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch75_01A90",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch75_01AFD",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch75_01B18",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch75_01B7B",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「ふふふ、　$A00君、$R　また会ってしまったな・・・。$W$P「ワシも足をあらうつもりが、$R　また総統などに$R　まつりあげられてしまってのぅ。$W$P$F02「悪の巣の中でしか生きられない$R　どく虫のような人間が$R　たくさんいるということじゃな。$W$P$F01「では、　戦いのじゅんびはいいかな？」$W",
-  "en": ""
+  "en": "$F00Rokudo: \"Heh heh heh.$R$A00, we meet again$Rafter all...$W$P\"I meant to wash my hands of all$Rthis, yet they've gone and made$Rme Supreme Commander again.$W$P$F02\"It seems there are a great many$Rpeople who are like poisonous$Rinsects...$W$P\"They can only survive inside a$Rnest of evil.$W$P$F01\"Now then, are you ready to$Rfight?\"$W"
  },
  {
   "id": "ch75_01CD7",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいわよ！$W$R　だってアナタみたいな$R　かわいい子をいじめてもいいんだも〜ん！$W$P$F01「さあ、　行くわよ！$R　ハミハミハミーッ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"I mean, I get to pick on cute little$Rkids like you!$W$P$F01\"All right, here I come!$RHami-hami-hamiii!\"$W"
  },
  {
   "id": "ch75_01DB3",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいぞ！$W$R　違法パーツであいてのロボを$R　ズタズタにしてもいいんだからな！$W$P$F01「さあ、　行くぞ！$R　メルメルメルーッ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"You can shred the other guy's$RRobo with Illegal Parts, and$Rthat's okay!$W$P$F01\"All right, here I come!$RMeru-meru-meruuu!\"$W"
  },
  {
   "id": "ch75_01E8B",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00やみ戦士「悪はいいぞ！$W$R　だって悪いことだけ$R　していればいいんだからな！$W$P「悪いことしてるって$R　自分でわかってるから、$R　オレたちはえらいのだ！$W$P$F01「さあ、　行くぞ！$R　チャブチャブチャブチャーッ！」$W",
-  "en": ""
+  "en": "$F00Dark Commander: \"Evil is great!$W$P\"I mean, all we ever have to do$Ris bad stuff!$W$P\"And we KNOW that what we're$Rdoing is bad. That's what makes$Rus so awesome!$W$P$F01\"All right, here I come!$RChabu-chabu-chabuchaaa!\"$W"
  },
  {
   "id": "ch75_01FAB",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ホムラ「やあ、　$A00君、$R　ゴライアスふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「じつはボクも$R　ダイブの練習をつづけていてね。$W$P「けいけんぶそくをおぎなうのは$R　たいへんだったよ。$W$P「いろいろしらべたけっか、$R　ダイブよいのクスリを$R　のむといいということがわかった。$W$P「ほら、　ここにもってきてるぞ。$W$R$F05　ええと、　ん？$W$R　“シーザー用”　$S09・・・$S99？$W$P$F00「びょういんから$R　くすねてきたヤツだからな。$R　まあ、　もんだいはないだろう。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W",
-  "en": ""
+  "en": "$F00Homura: \"Hello, $A00.$RCome to celebrate Goliath's$Rrevival, have you?$W$P\"As it happens, I've been$Rkeeping up my Dive practice, too.$W$P\"Making up for my lack$Rof experience was$Rhard work, I tell you.$W$P\"After some research, I learned$Rthat it helps to take medicine for$RDive sickness.$W$P\"See? I have some right here.$W$R$F05Let's see... Hm?$W$R'For Caesar'$S09...$S99?$W$P$F00\"Well, I did swipe it from a$Rhospital. I'm sure it'll be fine.$W$P$F01\"Now then, are we all ready?\"$W"
  },
  {
   "id": "ch75_02201",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02コテング「やい、　イモ$A00！$W$R　こんどのこんどこそ、$R　オイラはすげえぜ！$W$P$F00「カスタマイズからホロセウムから$R　ねりにねらせてもらったからな！$W$P$F01「びっくらこいて$R　ダイブしながらチビッても知らないぜ！$W$P「オイラだって、　いじがあるんだ！$R　ゆずれないぜ！$W$R　行くぞ！　勝負だ」$W",
-  "en": ""
+  "en": "$F02Kotengu: \"Hey, $A00 the$Rbumpkin!$W$P\"This time, for real, I'm gonna be$Rawesome!$W$P$F00\"I got to plan everything out,$Rfrom my customization to the$RHolosseum!$W$P$F01\"Don't blame me if you get so$Rscared you wet yourself$Rmid-Dive!$W$P\"I've got my pride, too! I ain't$Rbacking down!$W$RHere I come! Let's fight!\"$W"
  },
  {
   "id": "ch75_02373",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ボロンジ「まったく、$R　オヌシのしつこさにもあきれるのぅ。$W$P「だが、　しかし$S09・・・$S99$W$R　オヌシのその目・・・ふふふ、$R　すずしい目がひかっておるわ。$W$P「正義と悪との立場のちがいはあるが、$R　オヌシのバトル、$R　ワシはきらいではないぞ。$W$P「ふっ、　たわごとがすぎたかの。$W$R$F01　では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W",
-  "en": ""
+  "en": "$F00Borongi: \"Good grief. Your$Rpersistence never ceases to$Ramaze me.$W$P\"And yet$S09...$S99$W$RThose eyes of yours... Heh heh$Rheh. Such a cool, clear gleam.$W$P\"Good and evil may divide us,$Rbut I do not dislike the way you$Rbattle.$W$P\"Hah, I've prattled on too long.$W$R$F01Now, this old geezer shall be$Ryour opponent. Are you ready?\"$W"
  },
  {
   "id": "ch75_0251D",
@@ -898,6 +898,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロウガ「ひさしぶりだな、$R　$A00。$W$P「キサマには$R　いたい目に合わされてるからな。$R　けっしてゆだんする気はない！$W$P$F01「今こそこのロウガの$R　完ぺきな戦いを見せてやる！$R　はじめるぞ！　かくごはいいな！」$W",
-  "en": ""
+  "en": "$F00Roga: \"It's been a while,$R$A00.$W$P\"You've made me suffer before. I$Rhave no intention of letting my$Rguard down!$W$P$F01\"Now you'll see how I, Roga,$Rfight at my absolute best! Let's$Rbegin! Brace yourself!\"$W"
  }
 ]

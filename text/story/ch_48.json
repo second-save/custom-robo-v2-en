@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch48_00123",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch48_0019B",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch48_001C8",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch48_003BB",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W$D",
-  "en": ""
+  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W$D"
  },
  {
   "id": "ch48_0061E",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「じゃ、　さっそく行くよ！」$W",
-  "en": ""
+  "en": "$F01Karin: \"Okay, let's get right to it!\"$W"
  },
  {
   "id": "ch48_0066D",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「アタシのじゅんばんはまだよ」$W",
-  "en": ""
+  "en": "$F05Karin: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch48_006BA",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F00Karin: \"If you're ready, step up to$Rthe deck!\"$W"
  },
  {
   "id": "ch48_006F5",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヘヘ〜、$R　かわいいラストボス登場〜！$W$R$F04　・・・って自分でいうなって？$W$P$F00「はつちょうせんのドリルガンで$R　ツンツン行っちゃうよ！$W$P$F01「じゃ、　バトルしよっか？」$W$D",
-  "en": ""
+  "en": "$F00Karin: \"Heheh! The adorable final$Rboss has arrived!$W$P$F04\"...What? I shouldn't say that$Rabout myself?$W$P$F00\"It's my first time using the Drill$RGun, so get ready for a good$Rpoking!$W$P$F01\"So, wanna battle?\"$W$D"
  },
  {
   "id": "ch48_007CB",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
-  "en": ""
+  "en": "$F01Karin: \"Win or lose, no hard$Rfeelings, okay!?\"$W"
  },
  {
   "id": "ch48_0080C",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「フレアっていいロボでしょ？$R　アタシはこの子ひとすじよ！」$W",
-  "en": ""
+  "en": "$F00Karin: \"Isn't Flare a great Robo?$RShe's the only one for me!\"$W"
  },
  {
   "id": "ch48_00862",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「うーん、$R　もうひといきだったのにな！$W$R$F00　アンタのバトルってテンポがいいね。$W$P「近きょりカスタマイズあいてのバトル、$R　どうだった？$W$R　おもしろかったでしょ？$W$P「つぎはとなりのたてものに行ってごらん。$W$R　“リヒトのちょうせん”　って$R　かんばんが出てるはずよ。$W$P「リヒトって$R　ちょっとひねくれてるヤツだから、$R　へんなルールでしかけてくると思うよ。$W$P「けんとうをいのるよ！　じゃあね！」$W",
-  "en": ""
+  "en": "$F05Karin: \"Awww, and I was so$Rclose, too!$W$P$F00\"You've got a great rhythm when$Ryou battle.$W$P\"So, how was it, battling against$Rclose-combat customizations?$W$RPretty fun, huh?$W$P\"Next, try the building next door.$W$RIt should have a sign that says$R'Licht's Challenge.'$W$P\"Licht's kind of a twisted guy, so$Rhe'll probably hit you with some$Rweird rule.$W$P\"I'm rooting for you! See ya!\"$W"
  },
  {
   "id": "ch48_00A10",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ほらほら、$R　そんなところでおしゃべりしてないで$R　早くバトルよ、　バトル！」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hey, no standing around$Rchatting! Time to battle! Battle!\"$W"
  },
  {
   "id": "ch48_00A7F",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, go ahead$Rand step up to the deck.\"$W"
  },
  {
   "id": "ch48_00ABA",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"The Custom Robo World$Rruns deep.$W$P\"Some Commanders have$Rawesome customizations and$Rtactics you've never seen.$W$P\"And I'm about to show you one!$W$RSo, are you ready?\"$W$D"
  },
  {
   "id": "ch48_00B8B",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「行くぞ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Here I come!\"$W"
  },
  {
   "id": "ch48_00BA2",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「カスタムロボのおくのふかさ、$R　あらためてわかってくれたかな」$W",
-  "en": ""
+  "en": "$F00Boy: \"Now do you see just how$Rdeep Custom Robo can be?\"$W"
  },
  {
   "id": "ch48_00BED",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「キミならカスタムロボを$R　きわめることができるかもしれないね」$W",
-  "en": ""
+  "en": "$F02Boy: \"You just might be the one$Rto truly master Custom Robo.\"$W"
  },
  {
   "id": "ch48_00C3F",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"I've been on a roll lately. I$Rthink we can have a good battle.$W$RSo, are you ready?\"$W$D"
  },
  {
   "id": "ch48_00CAE",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「勝負だ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"Let's do this!\"$W"
  },
  {
   "id": "ch48_00CC5",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「よーし、$R　今日はちょうしがいいぞぉ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"All right! I'm on a roll$Rtoday!\"$W"
  },
  {
   "id": "ch48_00CFA",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「うーむ、$R　ちょうしはよかったんだけど・・・」$W",
-  "en": ""
+  "en": "$F02Boy: \"Hmmm, and I was on such$Ra roll, too...\"$W"
  },
  {
   "id": "ch48_00D45",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"If you're ready, step$Rup to the deck, my boy!\"$W"
  },
  {
   "id": "ch48_00D7E",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An $C04old bird$C07 like me flying a$R$C04Hawk$C07... Get it?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W$D"
  },
  {
   "id": "ch48_00F75",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
-  "en": ""
+  "en": "$F01Professor: \"Now you'll see Prof.$RKusama get serious!$W$R$S09...$S99Muhah!\"$W"
  },
  {
   "id": "ch48_00FD2",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ワシのような$R　オヤジに勝てないのか？$R　だらしないのぉ、　ムハハ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Can't even beat an$Rold codger like me? How pitiful!$RMuhaha!\"$W"
  },
  {
   "id": "ch48_01023",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02博士「ムフ〜ッ、　やるのお！$W$R　じつはけっこう気合を入れて$R　のぞんだのだが・・・。$W$P$F05「・・・$A00君、$R　新たなライバルというものは、$R　いつ何どきあらわれるかわからんぞ。$W$P$F00「これからも気をぬくことなく$R　がんばるのじゃぞ！」$W",
-  "en": ""
+  "en": "$F02Professor: \"Mmmph!$RNot bad at all!$W$P\"To tell you the truth, I went in$Rthere rather fired up...$W$P$F05\"...You know, $A00,$Rthere's no telling when a new$Rrival may turn up.$W$P$F00\"So don't let your guard down,$Rand keep at it, my boy!\"$W"
  },
  {
   "id": "ch48_01121",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「よし、　あまいかんがえはすてて$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "$F00Boy: \"Okay, no more going soft.$RIt's training, training, and more$Rtraining!$W$P\"So, are you ready?\"$W$D"
  },
  {
   "id": "ch48_01188",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「にがい敗北をあじわわせてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Boy: \"I'll give you a taste of$Rbitter defeat!\"$W"
  },
  {
   "id": "ch48_011B7",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「あまい、　あますぎる！$W$R　まるでココアにさとう３ばいだ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Too soft!$RYou're way too soft!$W$P\"Sweeter than cocoa with triple$Rsugar!\"$W"
  },
  {
   "id": "ch48_01200",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「負けのあじはしょっぱいんだねえ・・・」$W",
-  "en": ""
+  "en": "$F02Boy: \"So losing has a salty$Rtaste, huh...\"$W"
  },
  {
   "id": "ch48_0123C",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「じゅんびがよければ$R　デッキの前に立ってね」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"If you're ready, step up$Rto the deck.\"$W"
  },
  {
   "id": "ch48_01279",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04シンイチ「$A00君、$R　もしかしてボクのことを・・・$W$P$F05「　“りくつはいうけど実力はイマイチの$R　メガネくんタイプ”　だとか$R　思ってるでしょ？$W$P$F00「ふふふ・・・$W$R　じつはそのとおりなんだけどね。$W$P「でも、　かんたんには負けないよ。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "$F04Shinichi: \"$A00, let me$Rguess...$W$P$F05\"You think I'm 'one of those$Rglasses kids who talks theory$Rbut can't really fight.' Don't you?$W$P$F00\"Heheheh...$W$RWell, that's actually true.$W$P\"But I won't go down easily.$W$R$F01So, are you ready?\"$W$D"
  },
  {
   "id": "ch48_01398",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01シンイチ「ボクの理論派バトル、$R　見せてあげるよ！」$W",
-  "en": ""
+  "en": "$F01Shinichi: \"Let me show you how$Ra theorist battles!\"$W"
  },
  {
   "id": "ch48_013D3",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「回りにスーパー・コマンダーが$R　多いと、$R　自分もきたえられていくものだね」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Being surrounded by$Rsuper Commanders really$Rtoughens you up, huh?\"$W"
  },
  {
   "id": "ch48_01430",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02シンイチ「バトル中に$R　メガネがおちかけて$S09・・・$S99$R　それが気になって$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F02Shinichi: \"My glasses were$Rslipping off during the battle$S09...$S99 I$Rcouldn't stop thinking about it$S09...$S99\"$W"
  },
  {
   "id": "ch48_014B9",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ０５］「カリンのコテージ」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u05] \"Karin's Cottage\"$RWant to hear it?$D"
  },
  {
   "id": "ch48_014EC",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch48_0154C",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch48_015B9",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch48_015D4",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch48_01637",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W",
-  "en": ""
+  "en": "$F00Karin: \"Yo, we meet again! It's$RKarin, the Commander girl with$Rpep to spare!$W$P\"I hear you know Yurie, too.$RShe's told me all about you!$W$P\"...So, the rule in this cottage is$R'Parts Forfeit Battle.'$W$P\"You don't need the long$Rexplanation anymore, right?$RYou've done it plenty of times!$W$P\"Oh, and everybody you'll face$Rhere is 'customized for close$Rcombat.'$W$P\"Every last one of them is$Rdecked out with stuff like$RShotguns and Drill Guns.$W$P\"So study how they customize,$Rand learn close combat inside$Rand out!$W$P\"...Want me to explain again?\"$W"
  },
  {
   "id": "ch48_018D3",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヘヘ〜、$R　かわいいラストボス登場〜！$W$R$F04　・・・って自分でいうなって？$W$P$F00「はつちょうせんのドリルガンで$R　ツンツン行っちゃうよ！$W$P$F01「じゃ、　バトルしよっか？」$W",
-  "en": ""
+  "en": "$F00Karin: \"Heheh! The adorable final$Rboss has arrived!$W$P$F04\"...What? I shouldn't say that$Rabout myself?$W$P$F00\"It's my first time using the Drill$RGun, so get ready for a good$Rpoking!$W$P$F01\"So, wanna battle?\"$W"
  },
  {
   "id": "ch48_01992",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F01Boy: \"The Custom Robo World$Rruns deep.$W$P\"Some Commanders have$Rawesome customizations and$Rtactics you've never seen.$W$P\"And I'm about to show you one!$W$RSo, are you ready?\"$W"
  },
  {
   "id": "ch48_01AA4",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F01Boy: \"I've been on a roll lately. I$Rthink we can have a good battle.$W$RSo, are you ready?\"$W"
  },
  {
   "id": "ch48_01B54",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Professor: \"It's been quite a$Rwhile, $A00!$W$P\"I hear you were the star of the$Rshow in that Goliath affair!$W$P\"Oh, I've heard, I've heard.$W$RAnd now you've even got your$Rown impostor, eh?$W$P\"That just goes to show how$Rfamous you've become! Muhaha!$W$P\"Well now, shall we get down to$Rbattling?$W$P\"My Robo is Hawkman,$Rsame as ever.$W$P\"An $C04old bird$C07 like me flying a$R$C04Hawk$C07... Get it?$W$P$F02\"$S09...$S99What, you're sick of that$Rjoke...?$W$P$F01\"Now then, are you ready?\"$W"
  },
  {
   "id": "ch48_01D8C",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「よし、　あまいかんがえはすてて$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Okay, no more going soft.$RIt's training, training, and more$Rtraining!$W$P\"So, are you ready?\"$W"
  },
  {
   "id": "ch48_01E34",
@@ -729,6 +729,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04シンイチ「$A00君、$R　もしかしてボクのことを・・・$W$P$F05「　“りくつはいうけど実力はイマイチの$R　メガネくんタイプ”　だとか$R　思ってるでしょ？$W$P$F00「ふふふ・・・$W$R　じつはそのとおりなんだけどね。$W$P「でも、　かんたんには負けないよ。$W$R$F01　さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "$F04Shinichi: \"$A00, let me$Rguess...$W$P$F05\"You think I'm 'one of those$Rglasses kids who talks theory$Rbut can't really fight.' Don't you?$W$P$F00\"Heheheh...$W$RWell, that's actually true.$W$P\"But I won't go down easily.$W$R$F01So, are you ready?\"$W"
  }
 ]

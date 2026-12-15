@@ -468,7 +468,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、　来たかい」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, ya made it!\"$W"
  },
  {
   "id": "ch04_004D0",
@@ -481,7 +481,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へへ、　ちょっとブキミなところで$R　ビックリしたろう、　$A00？$W$P「ここはむかし、$R　$C06やみバトル$C07の会場〔かいじょう〕に$R　使われていたばしょなんだ。$W$P「今はこうして$R　あれほうだいなんだけど、$W$P「でんきだけはつうじてるんで、$R　みんなで使わせてもらってるってわけさ。$W$P「・・・もちろん、$R　大人たちにはないしょだけどな、　へへ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heh, kinda creepy, right?$RBet it gave ya a scare,$R$A00!$W$P\"Way back when, they used this$Rplace as a $C06Dark Battle$C07 arena.$W$P\"It's a total wreck now, as ya$Rcan see.$W$P\"But the power still works, so we$Rall come here to use it.$W$P\"...'Course, we keep it secret$Rfrom the grown-ups. Heh-heh!\"$W"
  },
  {
   "id": "ch04_00635",
@@ -507,7 +507,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　バッチリだ。$W$R　見ろよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yep, all set.$W$RCheck it out.\"$W"
  },
  {
   "id": "ch04_00671",
@@ -520,7 +520,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ここはちょっとクセものの$R　コマンダーが多いから気をつけな。$W$P「じゃ、　今日もバンバン戦って$R　ウデを上げてこいや！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Watch yourself. Lots of$Rthe Commanders here are kinda$Rshifty.$W$P\"Now get out there, battle like$Rcrazy, and sharpen those skills!\"$W"
  },
  {
   "id": "ch04_0070C",
@@ -533,7 +533,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「今日もバンバン戦って$R　ウデを上げてこいや！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Battle like crazy again$Rtoday and sharpen those skills!\"$W"
  },
  {
   "id": "ch04_00749",
@@ -546,7 +546,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「しかし、$R　ここをしきってるボスがいるなんて$R　はじめてきいたぜ。$W$P「この情報通〔じょうほうつう〕の$R　オレの知らないことがあるなんて・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Man, I never heard$Rabout any boss runnin' this joint.$W$P\"How could there be somethin' I$Rdon't know? I'm Mr. Inside Info!\"$W"
  },
  {
   "id": "ch04_007E8",
@@ -559,7 +559,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そうか。$R　アンタ、　この町のコマンダーじゃないな？$W$P「さいきん、　ここに$R　あらわれるようになったんだな」$W",
-  "en": ""
+  "en": "$F00Genta: \"I get it. You$Rain't a Commander$Rfrom this town, are ya?$W$P\"So that's it. Ya only started$Rshowin' up here lately.\"$W"
  },
  {
   "id": "ch04_00865",
@@ -572,7 +572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おもしれえ。　$A00、$R　むねをかりるつもりで$R　戦ってみろよ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Now this is gettin' good.$R$A00, go see how ya$Rstack up against a champ!\"$W"
  },
  {
   "id": "ch04_008B4",
@@ -585,7 +585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「サル・・・？」$W",
-  "en": ""
+  "en": "$F00Genta: \"A monkey...?\"$W"
  },
  {
   "id": "ch04_008DF",
@@ -598,7 +598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「サルとバトル、$R　りゃくして　“サルトル”　・・・、$W$R　何かあたまよさそうだな」$W",
-  "en": ""
+  "en": "$F00Genta: \"A skirmish with a$Rchimp... a 'Chimpsky,' for short...$W$RHuh. Sounds kinda brainy.\"$W"
  },
  {
   "id": "ch04_00940",
@@ -611,7 +611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うん、$R　一戦ごとに実力がついてるな、$R　$A00！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yep, you're gettin' better$Rwith every battle, $A00!\"$W"
  },
  {
   "id": "ch04_00981",
@@ -624,7 +624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そもそも、　あのフカシってヤツ、$R　ホントに強いのか・・・？$W$P「何だか、　うさんくさい感じの$R　コマンダーだったなぁ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Is that Fukashi guy even$Rany good...?$W$P\"Somethin' about that$RCommander smells$Rreal fishy to me...\"$W"
  },
  {
   "id": "ch04_00A15",
@@ -637,7 +637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ん？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Huh?\"$W"
  },
  {
   "id": "ch04_00A2B",
@@ -650,7 +650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「オメエは$S09・・・$S99ヤイバ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hey, you're$S09...$S99 Yaiba!\"$W"
  },
  {
   "id": "ch04_00A58",
@@ -663,7 +663,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ヤイバ・・・気もちはわかるが、$R　もうオマエのアニキは・・・。$W$P「それに、　オマエだって今は・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yaiba... I know how ya$Rfeel, but your big bro's already...$W$P\"And besides, these days even$Ryou...\"$W"
  },
  {
   "id": "ch04_00ACD",
@@ -676,7 +676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ヤイバ、　やめろって！$R　ムチャすんな！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yaiba, cut it out! Don't$Rpush yourself!\"$W"
  },
  {
   "id": "ch04_00B06",
@@ -689,7 +689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ヤ、　ヤイバ、　だいじょうぶか！？$R　だからいったのによ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Y-Yaiba, ya okay!? I told$Rya not to!\"$W"
  },
  {
   "id": "ch04_00B4F",
@@ -702,7 +702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あのバカ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"That idiot...\"$W"
  },
  {
   "id": "ch04_00B6E",
@@ -715,7 +715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ああ・・・。$W$R　と、　そういや、　$A00は$R　ヤイバのこと知らなかったよな。$W$P「ウワサはきいてるかもしれないけど、$R　ヤイバは、　この町でゆうめいな$R　コマンダー３兄弟の１人なんだ。$W$P「とくに長男のケンゴさんってのが$R　すごかったんだけど・・・、$W$R　事故〔じこ〕でなくなったんだ・・・。$W$P「下の２人はふたごでな、$R　そのうちの１人がさっきのヤイバだ。$W$P「かわいそうに、　ヤイバのヤツ、$R　アニキが死んだショックで、$R　ダイブできなくなっちゃったんだよ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Yeah...$W$ROh, right. $A00, ya don't$Rknow about Yaiba.$W$P\"Maybe ya heard the rumors.$RYaiba's one of this town's three$Rfamous Commander brothers.$W$P\"The eldest, Kengo, was$Rsomethin' else...$W$RBut he died in an accident...$W$P\"The younger two are twins.$RThat was one of 'em just now,$RYaiba.$W$P\"Poor guy. His big bro's death hit$Rhim so hard, he can't Dive$Ranymore.\"$W"
  },
  {
   "id": "ch04_00D4B",
@@ -728,7 +728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「うむ、　まあ$R　どうしてるかウワサくらいは$R　きいてるけどな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Well, I've heard a rumor$Ror two about what he's up to.\"$W"
  },
  {
   "id": "ch04_00D98",
@@ -741,7 +741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そうだな。$W$R　ま、　そのうちおしえてやるよ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hmm, yeah...$W$REh, I'll tell ya one of these days.\"$W"
  },
  {
   "id": "ch04_00DD5",
@@ -754,7 +754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「その話はまたこんどだ。$W$R$F00　今日はまた博士のところへ$R　行くやくそくだろ」$W",
-  "en": ""
+  "en": "$F05Genta: \"That's a story for$Ranother time.$W$P$F00\"We promised Doc we'd stop by$Ragain today, remember?\"$W"
  },
  {
   "id": "ch04_00E41",
@@ -767,7 +767,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「何だか、　へんなのが多いなぁ。$R　こんどはオッサンのコマンダーか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Man, what a bunch of$Rweirdos. Now it's some old$Rgeezer Commander?\"$W"
  },
  {
   "id": "ch04_00E9D",
@@ -780,7 +780,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「気がついてると思うけど、$R　この部屋にもパーツ・ジェネレータは$R　あるんだぜ。$W$P「ロボやパーツを実体化したくなったら、$R　いつでも行くといいぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Ya probably noticed, but$Rthere's a Parts Generator in this$Rroom, too.$W$P\"Use it any time ya wanna$Rmaterialize a Robo or some$Rparts!\"$W"
  },
  {
   "id": "ch04_00F3E",
@@ -793,7 +793,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ファニーオールドマン型か。$R　またユニークなロボをもらったな」$W",
-  "en": ""
+  "en": "$F00Genta: \"A Funny Old Man, huh?$RYa got yourself another real$Rcharacter!\"$W"
  },
  {
   "id": "ch04_00F8B",
@@ -806,7 +806,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　この人、$R　テレビで見たことあるよ。$W$R　金もちのおじょうさまコマンダーだな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh, hey,$RI've seen her on TV!$W$P\"She's that Commander who's a$Rrich little princess.\"$W"
  },
  {
   "id": "ch04_00FFB",
@@ -819,7 +819,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そうぞうしい女だったな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Man, was she loud.\"$W"
  },
  {
   "id": "ch04_01022",
@@ -832,7 +832,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おっ、　外国人のコマンダーか？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Whoa, a Commander$Rfrom overseas?\"$W"
  },
  {
   "id": "ch04_0105C",
@@ -845,7 +845,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へぇ、　コイツ、$R　男なのに女性型ロボを使うのか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Huh. This guy uses a$Rfemale Robo, even though he's a$Rdude?\"$W"
  },
  {
   "id": "ch04_0109D",
@@ -858,7 +858,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「そういうもんだいか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Is that how it works?\"$W"
  },
  {
   "id": "ch04_010C2",
@@ -871,7 +871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「何だい、　おもしろかったのに、$R　もうおわりかい。$R　ざんねんだなぁ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Aw, what? Over$Ralready? And it was just gettin'$Rgood! What a bummer.\"$W"
  },
  {
   "id": "ch04_01117",
@@ -884,7 +884,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　それだよ、$R　$A00！$R　力だめしにもってこいの場じゃねえか！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, that's it,$R$A00! It's the perfect$Rplace to test your skills!\"$W"
  },
  {
   "id": "ch04_0116C",
@@ -897,7 +897,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「きぼは小さいが、$R　ウデに自信のあるコマンダーが$R　けっこうあつまってくるぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"It's a small one, but$Rplenty of Commanders with real$Rskill show up.\"$W"
  },
  {
   "id": "ch04_01211",
@@ -910,7 +910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さあ、$R　せっかくロボを手に入れたんだ。$W$R　わすれずに実体化しようぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"C'mon, ya just got$Ryourself a new Robo!$W$RDon't forget to materialize it!\"$W"
  },
  {
   "id": "ch04_01297",
@@ -923,7 +923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「おいおーい、$R　どこに行くんだよ？$R　ロボを実体化したくないのかい？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hey, hey! Where ya$Rgoin'? Don'tcha wanna$Rmaterialize your Robo?\"$W"
  },
  {
   "id": "ch04_012EC",
@@ -936,7 +936,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さあ、　ロボの実体化だ。$R　マシンの前で#aボタンだぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Time to materialize that$RRobo! Press #a at the machine!\"$W"
  },
  {
   "id": "ch04_01333",
@@ -949,7 +949,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「実体化完了だな！$R　これで$A00は$R　ロボを７体手に入れたってことか！$W$P「これだけロボがありゃ、$R　サンデー・マッチでも$R　おもしろい戦いができそうだな！」$W",
-  "en": ""
+  "en": "$F05Genta: \"All materialized! So that$Rmakes seven Robos for$R$A00 now!$W$P\"With that many Robos, you'll$Rhave some great battles at the$RSunday Match!\"$W"
  },
  {
   "id": "ch04_013F0",
@@ -962,7 +962,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00君、　おはよう！$W$R　$A00君のママとフーちゃんも$R　おはようございます」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Good morning,$R$A00!$W$P\"And good morning$Rto $A00's$Rmom and Fufu, too!\"$W"
  },
  {
   "id": "ch04_0144D",
@@ -975,7 +975,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「さあ、　ゲンちゃんが$R　むこうでまってるんだ。$R　早く行こう！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Come on, Gen's waiting$Rfor us over there. Let's hurry!\"$W"
  },
  {
   "id": "ch04_014A3",
@@ -988,7 +988,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ゴメンなさーい。$R　今日はゲンちゃんがまってるんで、$R　いそがないといけないんですー」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I'm really sorry, ma'am.$RGen's waiting for us today, so$Rwe have to hurry.\"$W"
  },
  {
   "id": "ch04_0150A",
@@ -1001,7 +1001,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、　いってきまーす」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Okay, we're off!\"$W"
  },
  {
   "id": "ch04_0153C",
@@ -1014,7 +1014,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「今日、　行くところは、$R　古い工場〔こうじょう〕あとの$R　地下なんだよ。$W$P$F05「なんだかあやしいところなんだけど・・・、$R　まあ、　行けば$R　ふんいきはわかるよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"The place we're going$Rtoday is underneath an old$Rfactory.$W$P$F05\"It's sort of shady... Well, you'll$Rsee what I mean when we get$Rthere.\"$W"
  },
  {
   "id": "ch04_015F1",
@@ -1027,7 +1027,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ここだよ・・・。$W$R　うーん、　気がすすまないけど$S09・・・$S99、$R　行くよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"This is it...$W$RUmm, I really don't want to$S09...$S99 but$Rlet's go.\"$W"
  },
  {
   "id": "ch04_01657",
@@ -1040,7 +1040,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$S09...$S99\"$W"
  },
  {
   "id": "ch04_01678",
@@ -1053,7 +1053,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、$R　やっぱり先に行ってくれない・・・？$W$P「地下へおりるかいだんは$R　このおくにあるから、　おねがい」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$A00, um... could$Ryou go first after all...?$W$P\"The stairs to the basement are$Rin the back here. Please?\"$W"
  },
  {
   "id": "ch04_01709",
@@ -1066,7 +1066,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、　どこ行くの？$W$R　地下でゲンちゃんがまってるんだよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Where are you going,$R$A00?$W$P\"Gen's waiting for us in the$Rbasement!\"$W"
  },
  {
   "id": "ch04_01758",
@@ -1079,7 +1079,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「な、　何、　キミ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Wh-what? Who are$Ryou?\"$W"
  },
  {
   "id": "ch04_0177D",
@@ -1092,7 +1092,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「こ、　ここ、$R　そんなきまり、　あったっけ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Um, s-since when was$Rthat a rule here?\"$W"
  },
  {
   "id": "ch04_017BC",
@@ -1105,7 +1105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「で、　でも、$R　ここにはホロセウム・デッキもないし・・・。$W$P「ホロセウムを使わないバトルは、$R　あぶないから$R　禁止〔きんし〕されてるんだよ・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"B-but there isn't even a$RHolosseum deck here...$W$P\"Battling without a Holosseum is$Rdangerous! It's against the$Rrules...\"$W"
  },
  {
   "id": "ch04_01863",
@@ -1118,7 +1118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「あ、　そうなの$S09・・・$S99。$R　用意がいいね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Oh, I see$S09...$S99 You sure$Rcame prepared...\"$W"
  },
  {
   "id": "ch04_018E9",
@@ -1145,7 +1145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#iトリガーをおす$R　時間の長さで$R　ジャンプの高さがかわるんだよ。$W$P$C07「$C02#iをチョコンとおして小ジャンプ。$R　・・・そんなうごきも$R　ためしてみるといいよ！$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02How long you press$Rthe #i trigger changes how$Rhigh you jump.$W$P$C07\"$C02Give #i a quick tap for$Ra little hop. You should$Rtry using that, too!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_01A20",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「あ、　ゲンちゃんだ！$W$R　おーい、　ゲンちゃん！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Oh, it's Gen!$W$RHeeey, Gen!\"$W"
  },
  {
   "id": "ch04_01A63",
@@ -1171,7 +1171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「それで、　どう？$W$R　$A00君の対戦あいては$R　見つかりそう？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"So, how does it look?$W$RThink we'll find $A00$Rsome opponents?\"$W"
  },
  {
   "id": "ch04_01AB2",
@@ -1184,7 +1184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00君、$R　今日もボクがアドバイスしてあげるよ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I'll give you more advice$Rtoday, too, $A00!\"$W"
  },
  {
   "id": "ch04_01B2B",
@@ -1197,7 +1197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、　どこ行くの？$W$R　今日はここでバトルするんだろ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Where are you going,$R$A00?$W$P\"We're battling here today,$Rremember?\"$W"
  },
  {
   "id": "ch04_01B81",
@@ -1224,7 +1224,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ポッドは、$R　ガンやボムとちがって、$R　うってもスキができないんだ。$W$P$C07「$C02だから、　いつでも$R　どんどん使った方がいいよ。$W$P$C07「$C02ただ、　爆風に自分から$R　つっこんだりしないように気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Unlike your Gun and$RBomb, firing a Pod never leaves$Ryou open.$W$P$C07\"$C02So you should fire them off as$Roften as you like!$W$P$C07\"$C02Just be careful not to run into$Rthe blast yourself.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_01CB8",
@@ -1251,7 +1251,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02高いジャンプほど、$R　着地したときのスキも大きくなるんだ。$W$P$C07「$C02おなじ高さでも、$R　空中ダッシュからの着地は$R　さらにスキが大きくなるよ。$W$P$C07「$C02着地のときは、$R　スキをねらわれないように、$R　かべのうしろにおりたりするといいよ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02The higher you$Rjump, the longer you're$Ropen when you land.$W$P$C07\"$C02Even from the same height,$Rlanding from an air dash is$Rworse.$W$P$C07\"$C02So try landing behind a wall,$Rwhere they can't catch you off$Rguard.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_01E13",
@@ -1278,7 +1278,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ポッドをうつときは$R　はっしゃ方向をかんがえてみてね。$W$P$C07「$C02ポッドを先回りさせて、$R　あいてのすすむ道をふさいだり、$R　いろいろな使い方ができるよ。$W$P$C07「$C02とくにホロセウムの４すみ（コーナー）に$R　おいこむようにするといいよ！$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02When you fire a Pod,$Rthink about which way you$Rlaunch it.$W$P$C07\"$C02You can send it ahead$Rto cut off your opponent,$Rand lots more.$W$P$C07\"$C02It works best if you drive them$Rinto a corner of the Holosseum!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_01F61",
@@ -1291,7 +1291,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「にげられそうな$R　ふんいきじゃないね・・・。$W$P「かくごをきめて行くしかなさそうだね、$R　$A00君」$W",
-  "en": ""
+  "en": "$F05Taihei: \"It doesn't look like we$Rcan get out of this one...$W$P\"I guess we'll just have to brace$Rourselves and go, $A00.\"$W"
  },
  {
   "id": "ch04_01FD4",
@@ -1304,7 +1304,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「あ・・・、　この人、$R　博士のところのホログラムで$R　出てきた人じゃない！？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Oh...! Isn't he one of the$Rholograms we saw at the$RProfessor's lab!?\"$W"
  },
  {
   "id": "ch04_02062",
@@ -1331,7 +1331,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02空中ダッシュには、$R　いろんなおもしろい使い方があるんだよ。$W$P$C07「$C02着地すると見せかけて$R　フェイントでダッシュ、$W$P$C07「$C02遠くからあいてへの$R　急接近〔きゅうせっきん〕などなど・・・。$W$P$C07「$C02弾よけに使うのもいいけど、$R　スキが大きいから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Air dashes have all$Rkinds of fun uses.$W$P$C07\"$C02Pretend you're about to land,$Rthen fake them out with a dash...$W$P$C07\"$C02Or close in fast on an$Ropponent who's far$Raway... Things like that!$W$P$C07\"$C02They're good for dodging shots,$Rbut they leave you wide open, so$Rbe careful.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_021D8",
@@ -1344,7 +1344,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「やった！$R　$A00君の勝ちだ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Yay! $A00 wins!\"$W"
  },
  {
   "id": "ch04_02207",
@@ -1357,7 +1357,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「な・・・何だったんだろうね、$R　今の・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Wh-what was THAT all$Rabout...?\"$W"
  },
  {
   "id": "ch04_02244",
@@ -1370,7 +1370,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「この前、　近くに$R　こしてきたばかりなんだよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"He just moved in nearby$Rthe other day.\"$W"
  },
  {
   "id": "ch04_02283",
@@ -1383,7 +1383,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ヤイバ君、$R　やっぱり今も$R　ダイブできないんだね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"So Yaiba still can't Dive,$Reven now...\"$W"
  },
  {
   "id": "ch04_022CE",
@@ -1396,7 +1396,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ふたごのもう１人の$R　ツルギ君もさいきん見ないよね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"We haven't seen the$Rother twin lately, either. Tsurugi, I$Rmean...\"$W"
  },
  {
   "id": "ch04_02319",
@@ -1409,7 +1409,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ？　どうしてるの？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh? What's he doing$Rnow?\"$W"
  },
  {
   "id": "ch04_02342",
@@ -1422,7 +1422,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えーっ、　ずるいよ、$R　ボクにもおしえてよぉ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Aww, no$Rfair! Tell me, too!\"$W"
  },
  {
   "id": "ch04_02381",
@@ -1435,7 +1435,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ちぇ、$R　ゲンちゃん、　すぐもったいぶるんだから」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Aw, Gen! You always$Rkeep us hanging.\"$W"
  },
  {
   "id": "ch04_023C4",
@@ -1448,7 +1448,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00君、$R　またボクがアドバイスしてあげるよ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I'll give you some more$Radvice, $A00!\"$W"
  },
  {
   "id": "ch04_0241C",
@@ -1461,7 +1461,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、$R　博士の部屋でバトルのさいちゅうだろ？$R　とおくに行くのはよそうよ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$A00, we're still$Rbattling in the Professor's room!$W$P\"Let's not wander off.\"$W"
  },
  {
   "id": "ch04_02488",
@@ -1488,7 +1488,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#cボタン・アタックで、$R　赤く光ってる間は$R　無敵〔むてき〕なんだよ。$W$P$C07「$C02これをうまく使えば$R　あいての攻撃をすりぬけて近づくことも$R　できるんだ。$W$P$C07「$C02ただし、　その前後に$R　大きなスキがあるから、$R　きけんも大きいんだけどね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02When you do a #c button$Rattack, you're invincible while$Rglowing red.$W$P$C07\"$C02Use it well, and you can slip$Rright through enemy fire to get$Rclose!$W$P$C07\"$C02But you're wide open just$Rbefore and after, so it's also a$Rbig risk.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_025DC",
@@ -1501,7 +1501,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「うまい人は$R　ずーっと空中から攻撃しつづけるよね。$W$P「空中戦がしやすいカスタマイズが$R　このロボの基本〔きほん〕だね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Good players just keep$Ron attacking from the air.$W$P\"With this Robo, the basic idea$Ris to customize for air battles.\"$W"
  },
  {
   "id": "ch04_02681",
@@ -1528,7 +1528,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#bボタンをおしたままにして$R　#tスティックをうごかすと、$R　ボムをおとすばしょがかえられるよ。$W$P$C07「$C02おとすばしょをかえて、$R　あいての道をふさぐのに使うと$R　べんりなボムもあるんだ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Hold #b and move the #t$RStick to change where your$RBomb lands.$W$P$C07\"$C02Some Bombs are great for$Rblocking your opponent's path$Rthat way.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_027A1",
@@ -1541,7 +1541,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「これで２体めの$R　女性型ロボが手に入ったね、$R　$A00君！$W$P「どんどん使ってみてよね。$W$R　ボクも見てみたいし、　てへへ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Now you've got your$Rsecond female Robo,$R$A00!$W$P\"Make sure you use her lots,$Rokay?$W$RI, um, kinda wanna see.$W$P\"Eheheh...\"$W"
  },
  {
   "id": "ch04_02848",
@@ -1568,7 +1568,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#tスティックをあいての方向へ$R　たおしながら#bボタンをおすと、$R　その分ボムが遠くまでとぶんだよ。$W$P$C07「$C02そのとき、　#bボタンを$R　少し長めにおすのがコツだよ！$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Tilt the #t Stick toward$Ryour opponent as you press #b$Rto throw Bombs farther.$W$P$C07\"$C02The trick is to hold #b down just$Ra little longer!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch04_02948",
@@ -1581,7 +1581,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「さすが、$R　アメリカ人のコマンダーはすすんでるね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Wow, American$RCommanders are so ahead of$Rthe times!\"$W"
  },
  {
   "id": "ch04_0298B",
@@ -1594,7 +1594,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「いいね、　$A00君、$R　いっしょに出ようよ。$W$P「サンデー・マッチっていうのは、$R　このステーションでひらかれる$R　大会なんだよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Great idea! Let's enter it$Rtogether, $A00.$W$P\"The Sunday Match is a$Rtournament they hold right here$Rat the Station.\"$W"
  },
  {
   "id": "ch04_02A1C",
@@ -1607,7 +1607,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「いいなあ、　$A00君。$R　ロボをたくさん使えば$R　じょうたつも早いよ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Lucky you, $A00!$RYou'll improve even faster using$Rlots of Robos!\"$W"
  },
  {
   "id": "ch04_02A73",
@@ -1620,7 +1620,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「楽しみだね、　へへ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I can't wait! Eheh.\"$W"
  },
  {
   "id": "ch04_02A98",
@@ -1633,7 +1633,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「ママ〜、$R　そうやってチヤホヤしちゃ$R　いけないんでしゅよー。$W$P「本人の前では、$R　もっときびしくいわなきゃダメでしゅ」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Mom!You can't go$Rand spoil him like that!$W$P\"You gotta be way stricter when$Rhe's right there listening!\"$W"
  },
  {
   "id": "ch04_02B21",
@@ -1646,7 +1646,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「$A00、　おはよう。$W$R　今日もまたカスタムロボやりに$R　行くんでしょ？$W$P「どう、　すこしはじょうたつしたの？」$W$D",
-  "en": ""
+  "en": "$F00Mom: \"Good morning,$R$A00.$W$P\"Off to play Custom Robo again$Rtoday?$W$P\"So, are you getting any better?\"$W$D"
  },
  {
   "id": "ch04_02BAC",
@@ -1659,7 +1659,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「ウフフ、　すごい自信〔じしん〕ね。$W$R　フタバもいってたわよ。$R　『お兄ちゃんはすごいんでしゅ』　って」$W",
-  "en": ""
+  "en": "$F00Mom: \"Hehe! My, aren't you sure$Rof yourself!$W$P\"Futaba said so, too. 'My Big$RBro's amazing!'\"$W"
  },
  {
   "id": "ch04_02C26",
@@ -1672,7 +1672,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「あらあら、　ごけんそんね。$W$R　フタバがいってたわよ。$R　『お兄ちゃんはすごいんでしゅ』　って」$W",
-  "en": ""
+  "en": "$F00Mom: \"Oh my, so modest!$W$RFutaba told me all about it. 'My$RBig Bro's amazing!'\"$W"
  },
  {
   "id": "ch04_02C93",
@@ -1685,7 +1685,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「タイヘイ君、$R　おかし、　たべていかない？」$W",
-  "en": ""
+  "en": "$F00Mom: \"Taihei, would you like to$Rstay for a snack?\"$W"
  },
  {
   "id": "ch04_02CCC",
@@ -1698,7 +1698,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「そう、$R　またこんどいっしょにあそびに来てね〜」$W",
-  "en": ""
+  "en": "$F00Mom: \"Oh, I see. Come over and$Rplay again sometime, okay?\"$W"
  },
  {
   "id": "ch04_02D12",
@@ -1711,7 +1711,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「おう、　ちゃんとまた来てくれたな。$R　さあ、　こっちへ来てくれ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Ah, so you did come$Rback! Now then, over here, if you$Rplease.\"$W"
  },
  {
   "id": "ch04_02D5F",
@@ -1724,7 +1724,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「今日もユニークなコマンダーを$R　そろえてみたぞ。$R　ぜひ、　ちょうせんしてみてくれ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"I've lined up more$Runique Commanders today. By$Rall means, challenge them!\"$W"
  },
  {
   "id": "ch04_02DC2",
@@ -1737,7 +1737,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「じゅんびができたら$R　デッキの前に立ちたまえ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"When you're ready,$Rstep up to the deck!\"$W"
  },
  {
   "id": "ch04_02E0C",
@@ -1750,7 +1750,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「さあ、　デッキの前に立ちたまえ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Come now, step up$Rto the deck!\"$W"
  },
  {
   "id": "ch04_02E3B",
@@ -1763,7 +1763,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ここはワシからも$R　アドバイスしてやろう。$W$P「ファニーオールドマンとの$R　戦い方についてだ。$W$P「さっききいたとおり、$R　ファニーオールドマンは$R　とにかく空中戦に強い。$W$P「だから、　ヤツが空中にいるときは$R　ムリに攻撃しようとせず、$R　にげて回るのだ。$W$P「ダッシュをおえて地上におりたとき、$R　わずかなスキができる。$R　そこをねらえ！$W$P「それと、$R　ヤツのうごきのおそさもねらい目だ。$W$P「３ウェイガンやバーティカルガンなど、$R　攻撃はんいのひろいガンに弱いぞ。$W$P「・・・もういちど指南するか？」$W$D",
-  "en": ""
+  "en": "$F00Professor: \"Allow me to offer$Rsome advice of my own here.$W$P\"It concerns how to fight a$RFunny Old Man, you see.$W$P\"As you just heard, a Funny Old$RMan is a terror in the air.$W$P\"So when he's airborne, don't$Rforce an attack. Run for it!$W$P\"When his dash ends and he$Rlands, there's a slight opening.$RStrike then!$W$P\"His slow movement is another$Rweakness to exploit.$W$P\"He's weak to Guns with a wide$Rspread, like the 3-Way Gun or$RVertical Gun.$W$P\"...Shall I instruct$Ryou once more, eh?\"$W$D"
  },
  {
   "id": "ch04_03068",
@@ -1776,7 +1776,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ファニーオールドマンとの$R　戦い方についてアドバイスしてやろう。$W$P「ファニーオールドマンは$R　とにかく空中戦に強い。$W$P「だから、　ヤツが空中にいるときは$R　ムリに攻撃しようとせず、$R　にげて回るのだ。$W$P「ダッシュをおえて地上におりたとき、$R　わずかなスキができる。$R　そこをねらえ！$W$P「それと、$R　ヤツのうごきのおそさもねらい目だ。$W$P「３ウェイガンやバーティカルガンなど、$R　攻撃はんいのひろいガンに弱いぞ。$W$P「・・・もういちど指南するか？」$W$D",
-  "en": ""
+  "en": "$F00Professor: \"Let me advise you$Ron how to fight a Funny Old Man.$W$P\"A Funny Old Man is a terror in$Rthe air, you see.$W$P\"So when he's airborne, don't$Rforce an attack. Run for it!$W$P\"When his dash ends and he$Rlands, there's a slight opening.$RStrike then!$W$P\"His slow movement is another$Rweakness to exploit.$W$P\"He's weak to Guns with a wide$Rspread, like the 3-Way Gun or$RVertical Gun.$W$P\"...Shall I instruct$Ryou once more, eh?\"$W$D"
  },
  {
   "id": "ch04_0323D",
@@ -1789,7 +1789,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「長所・短所がはっきりしたロボだ。$W$R　カスタマイズをきちんとかんがえないと$R　勝てないぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"This Robo's$Rstrengths and weaknesses are$Rquite plain.$W$P\"You won't win unless you$Rcustomize wisely, my boy!\"$W"
  },
  {
   "id": "ch04_032A4",
@@ -1802,7 +1802,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「さあ、　$A00君、$R　つぎの対戦に行くぞ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Come, $A00,$Ron to your next match!\"$W"
  },
  {
   "id": "ch04_032DB",
@@ -1815,7 +1815,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「では、　$A00君、$R　つぎが本日のラストバトルだ！」$W",
-  "en": ""
+  "en": "$F00Professor: \"Now then,$R$A00, next is today's final$Rbattle!\"$W"
  },
  {
   "id": "ch04_0331A",
@@ -1828,7 +1828,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ムハハ、$R　今日もおもしろいバトルを$R　見せてもらったぞ。$W$P「$A00君、　２日間、$R　どうもありがとう。$R　きょうみぶかいデータがとれたよ。$W$P「データあつめは$R　今日でいったんおやすみにしよう。$R　また訓練をつづけてくれ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Muhaha! You've$Rshown me some fascinating$Rbattles again today!$W$P\"Thank you for these two days,$R$A00. I've gathered some$Rmost intriguing data!$W$P\"We'll take a break from data$Rcollecting for now. Do keep up$Ryour training!\"$W"
  },
  {
   "id": "ch04_03407",
@@ -1841,7 +1841,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「いや、　すまない。$R　ほかにもおきゃくのよていがあってな。$W$P「そのかわりといっては何だが、$R　オマエら、　つぎのサンデー・マッチに$R　出場してみないか？$W$P「手つづきはワシの方で$R　やっておいてやるぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Ah, my$Rapologies. I have other$Rguests coming, you see.$W$P\"But to make it up to you lot,$Rhow about entering the next$RSunday Match?$W$P\"I'll take care of the paperwork$Rmyself.\"$W"
  },
  {
   "id": "ch04_034E0",
@@ -1854,7 +1854,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「よし、　きまった。$R　つぎの日ようびだ。$R　ちこくせずに来るのだぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Good, it's settled! It's$Rthis coming Sunday. Don't you$Rdare be late!\"$W"
  },
  {
   "id": "ch04_03540",
@@ -1867,7 +1867,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「今日はもうおわりだ。$R　またこえをかけるぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"That's all for today.$RI'll call on you again, my boy.\"$W"
  },
  {
   "id": "ch04_03579",
@@ -1880,7 +1880,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ふふふ、$R　キサマ、　なかなかやるではないか」$W",
-  "en": ""
+  "en": "???: \"Heh-heh-heh... You're not$Rhalf bad, knave!\"$W"
  },
  {
   "id": "ch04_035B2",
@@ -1893,7 +1893,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「オレさまの名はフカシ。$W$R　ここのクラブのボスなのだ。$W$P「ずいぶん、　うちのメンバーが$R　せわになったようだな$W$R　・・・ウキャ。$W$P「キサマのような、　ムキームキー、$W$R　いせいのいい、　ウキャキャ、$W$R　コマンダーを見るとウデがなるぜ。$W$P$F04「・・・シーザー、$R　ちょっとオマエはだまってるのだ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"I am the mighty Fukashi!$W$RThe boss of this club!$W$P\"I hear you've been taking good$Rcare of my members...$W$R...Ook-eek!$W$P\"When I see a lively,$Rooky-ooky...$W$R...spirited, ook-eek-eek...$W$P\"...Commander like$Ryou, I itch to fight!$W$P$F04\"...Caesar! Do be quiet for a$Rmoment!\"$W"
  },
  {
   "id": "ch04_036F1",
@@ -1906,7 +1906,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「うむ、　わかればよろしいのだ。$W$R$F03　ういヤツよのう、　ガハハ」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Yes, so long as you$Runderstand!$W$R$F03Such a darling little fellow!$W$P\"Gahaha!\"$W"
  },
  {
   "id": "ch04_03742",
@@ -1919,7 +1919,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フカシ「さあ、　そこのコマンダーよ、$R　ここに来て勝負するのだ！」$W",
-  "en": ""
+  "en": "$F01Fukashi: \"Now, Commander!$RCome over here and face me!\"$W"
  },
  {
   "id": "ch04_0378B",
@@ -1932,7 +1932,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「ほう、　オレさまも$R　かなりのゆうめい人らしいな。$W$R$F03　まあ、　とうぜんだろうな、　ガハハ」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Oho, so even here the$Rmighty Fukashi is quite the$Rcelebrity!$W$P$F03\"But of course! Gahaha!\"$W"
  },
  {
   "id": "ch04_037FA",
@@ -1945,7 +1945,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「そういうことだ。$R　自分の町ではもう、$R　あいてがいないのでな。$W$P「こうしてほかの町まで$R　はるばるやってきているわけなのだ、$R　ガハハ」$W",
-  "en": ""
+  "en": "$F03Fukashi: \"Precisely! In my own$Rtown, there's no one left who$Rcan challenge me!$W$P\"And so I come all the way to$Rother towns! Gahaha!\"$W"
  },
  {
   "id": "ch04_03895",
@@ -1958,7 +1958,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「おおっと、　オレさまのような$R　やんごとなきコマンダーが、$R　ちょくせつ戦うとでも思っていたか？$W$P$F04「わがしもべ、　シーザーよ、$R　行くのだ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Oho! Did you really$Rthink so exalted a Commander$Ras I would fight you in person?$W$P$F04\"Go forth, Caesar, my faithful$Rservant!\"$W"
  },
  {
   "id": "ch04_03938",
@@ -1971,7 +1971,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「このシーザーは$R　オレさまのちゅうじつなしもべなのだ。$W$P「コイツがオレさまのかわりに戦うのだ。$R　サルだと思って$R　あまく見ない方がいいぞ。$W$P$F04「シーザーはあたまがいいのだ。$R　トランプのしんけいすいじゃくも$R　オレさまよりうまいのだ！$W$P$F01「さあ、　$A00といったな。$R　デッキの前に立つのだ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"This is Caesar, the$Rmighty Fukashi's loyal servant!$W$P\"He shall fight in my place!$RUnderestimate him as a mere$Rmonkey at your peril!$W$P$F04\"Caesar is brilliant! He even$Rbeats me at the card game$RMemory!$W$P$F01\"Now, $A00, was it? Step$Rup to the deck!\"$W"
  },
  {
   "id": "ch04_03A80",
@@ -1984,7 +1984,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「オレさまと戦いたいというセリフは$R　シーザーに勝ってからいうのだ！」$W",
-  "en": ""
+  "en": "$F03Fukashi: \"If you wish to$Rfight the mighty Fukashi,$Rbeat Caesar first!\"$W"
  },
  {
   "id": "ch04_03AD3",
@@ -1997,7 +1997,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「ガハハッ！$R　われわれがこわいのか？$R　にげるのか？」$W",
-  "en": ""
+  "en": "$F03Fukashi: \"Gahaha! Do we$Rfrighten you? Are you running$Raway?\"$W"
  },
  {
   "id": "ch04_03B18",
@@ -2010,7 +2010,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「$S09ぬ・ぬ・ぬ、$S99$R　負けてしまうとは何ごとであるか！$W$P$F00「シーザー、　よくもこのフカシさまの$R　かおにドロをぬったのだ！」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"$S09Nng-ng-ngh...$S99$RYou LOST!? What is$Rthe meaning of this!?$W$P$F00\"Caesar! How dare you drag the$Rmighty Fukashi's name through$Rthe mud!\"$W"
  },
  {
   "id": "ch04_03BA9",
@@ -2023,7 +2023,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「このバカバカ、$R　アンポンタンなのだ！$W$R　オマエの母ちゃん、　しりまっ赤なのだ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"You dummy! You$Rdummy dum-dum nincompoop!$W$P\"And your mom's$Rbutt is bright red!\"$W"
  },
  {
   "id": "ch04_03C0C",
@@ -2036,7 +2036,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04フカシ「はっ・・・、　シ、　シーザー！？$W$R　なぜ、　はぐきを$R　むき出しにしているのだ！？$W$P$F00「そ、　そのかおはとてもこわいのだ！$W$R　わらって、　シーザーなのだ！$W$R　そんなおかおはサヨナラね、　なのだ！」$W",
-  "en": ""
+  "en": "$F04Fukashi: \"Eep... C-Caesar!?$W$RWhy are you baring your gums$Rat me!?$W$P$F00\"Th-that face is very scary!$W$RSmile, Caesar!$W$P\"Turn that frown upside down, I$Rbeg you!\"$W"
  },
  {
   "id": "ch04_03CE9",
@@ -2049,7 +2049,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「ダアァーーーッ！$R　シーザーが野生のケモノに$R　もどったのだあぁっ！！」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"Waaaaaah! Caesar$Rhas reverted to a wild beast!!\"$W"
  },
  {
   "id": "ch04_03D40",
@@ -2062,7 +2062,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「シーザー、$R　ゆるしてくれなのだ〜〜っ！！」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"Caesar, forgive$Rmeeeee!!\"$W"
  },
  {
   "id": "ch04_03D7B",
@@ -2075,7 +2075,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サルのシーザー$R「ウキーウキー、　ムキャーナ」$W",
-  "en": ""
+  "en": "Caesar the Monkey$R\"Ooky-ooky! Mukyaana!\"$W"
  },
  {
   "id": "ch04_03DAC",
@@ -2088,7 +2088,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ラキャーッ！」$W",
-  "en": ""
+  "en": "Caesar: \"Rakyaaa!\"$W"
  },
  {
   "id": "ch04_03DD7",
@@ -2101,7 +2101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウッキニー！$W$R　（デッキの前に立て）」$W",
-  "en": ""
+  "en": "Caesar: \"Ooky-nii!$W$R(Step up to the deck.)\"$W"
  },
  {
   "id": "ch04_03E0C",
@@ -2114,7 +2114,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキャ！？$W$R　（戦うか！？）」$W$D",
-  "en": ""
+  "en": "Caesar: \"Ook-kyah!?$W$R(Will you fight!?)\"$W$D"
  },
  {
   "id": "ch04_03E3B",
@@ -2127,7 +2127,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウヒャヒーヒ$W$R　（シッポをまいてかえるがいい。$R　おっとそのシッポがないのか、　ははは）」$W",
-  "en": ""
+  "en": "Caesar: \"Oohyah-hee-hee!$W$R(Go home, tail between your legs.$W$P\"Oh wait, you don't have one! Ha$Rha ha!)\"$W"
  },
  {
   "id": "ch04_03EA4",
@@ -2140,7 +2140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「キシャーッ！$W$R　（野生の血がさわぐぜ！）」$W",
-  "en": ""
+  "en": "Caesar: \"Kshaaah!$W$R(The blood of the$Rwild stirs in me!)\"$W"
  },
  {
   "id": "ch04_03EE7",
@@ -2153,7 +2153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ホホホフワ〜ヒャ$W$R　（ノミとりの方がまだ$R　たいくつしのぎになるぜ）」$W",
-  "en": ""
+  "en": "Caesar: \"Ho-ho-ho-fwaaah-hya!$W$R(Picking fleas is less boring than$Rthis.)\"$W"
  },
  {
   "id": "ch04_03F3C",
@@ -2166,7 +2166,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ムギャーナ$W$R　（ボクの負けだ。$R　サルも木からおちたようだな、　ははは）」$W",
-  "en": ""
+  "en": "Caesar: \"Mugyaana...$W$R(I lose. I guess even monkeys fall$Rfrom trees. Ha ha ha.)\"$W"
  },
  {
   "id": "ch04_03F95",
@@ -2179,7 +2179,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキャ・・・、　ウキャーナ・・・」$W",
-  "en": ""
+  "en": "Caesar: \"Ook-kyah...$ROok-kyaana...\"$W"
  },
  {
   "id": "ch04_03FC4",
@@ -2192,7 +2192,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「$S09　・　・　・　$S99ムギーーッ！」$W",
-  "en": ""
+  "en": "Caesar: \"$S09...$S99Mukiiiii!\"$W"
  },
  {
   "id": "ch04_03FF5",
@@ -2205,7 +2205,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「キシャーーーーーーッ！！」$W",
-  "en": ""
+  "en": "Caesar: \"KSHAAAAAAAAH!!\"$W"
  },
  {
   "id": "ch04_04028",
@@ -2218,7 +2218,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「うるせえ、$R　オレに気やすく話しかけるんじゃねえよ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Shut up! Don't talk to me$Rlike we're buddies!\"$W"
  },
  {
   "id": "ch04_0406B",
@@ -2231,7 +2231,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ふん、　あんなインチキ$R　ヤロウがはばをきかせるとは、$R　この町のレベルもおちたもんだぜ」$W",
-  "en": ""
+  "en": "???: \"Hmph! If a phony punk like$Rthat can strut around, this town's$Rreally gone downhill.\"$W"
  },
  {
   "id": "ch04_040D8",
@@ -2244,7 +2244,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「そっちのヤツは$R　$A00とかよばれていたな。$W$R　見ないかおだが、　よそものか？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"You there. $A00,$Rwas it?$W$P\"Never seen your face. You an$Routsider?\"$W"
  },
  {
   "id": "ch04_04137",
@@ -2257,7 +2257,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「バトルは見てたぜ。$W$R　あのていどのウデで$R　さわいでんじゃねえよ！$W$P「いいか、　この町で一番強いのは$R　オレたち３兄弟なんだ！$R　デカいかおするんじゃねえ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"I saw your battle.$W$RQuit making such a fuss when$Rthat's all you've got!$W$P\"Listen up! We three brothers$Rare the strongest in this town!$RSo don't act like a big shot!\"$W"
  },
  {
   "id": "ch04_041E8",
@@ -2270,7 +2270,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「　『オマエだって』　・・・何だ！？$W$R　た、　戦ってやろうじゃねえか！$W$P$F01「$A00！　オレと戦え！！」$W$D",
-  "en": ""
+  "en": "$F05Yaiba: \"Even me... WHAT!?$W$RF-fine, I'll fight! You asked for it!$W$P$F01\"$A00! Fight me!!\"$W$D"
  },
  {
   "id": "ch04_04261",
@@ -2283,7 +2283,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ふざけるな！$W$R　サルとは戦えても、$R　オレとは戦えねえっていうのか！？$W$P$F01「さあ、　オレと戦え！！」$W$D",
-  "en": ""
+  "en": "$F05Yaiba: \"Don't screw with me!$W$RYou'll fight a monkey, but you$Rwon't fight me!?$W$P$F01\"Come on! Fight me!!\"$W$D"
  },
  {
   "id": "ch04_042DC",
@@ -2296,7 +2296,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「この町のほんとうのレベルを$R　見せてやるぜ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"I'm gonna show you$Rwhat this town's really made of!\"$W"
  },
  {
   "id": "ch04_04324",
@@ -2309,7 +2309,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「ぐっ！　うっぷ！！$W$R　・・・はぁっ！　はぁっ！」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"Guh! Urgh!!$W$R...Haah! Haah!\"$W"
  },
  {
   "id": "ch04_0436E",
@@ -2322,7 +2322,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「はぁはぁ・・・、$W$R　う、　うるさい！$R　オレにかまうな！」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"Haah, haah...$W$RSh-shut up! Leave me alone!\"$W"
  },
  {
   "id": "ch04_04420",
@@ -2335,7 +2335,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00オヤジ「・・・ヌハハハハ、$R　ワシの名は人よんでロボキチ！$R　いご、　お見知りおきを！$W$P「ワシが使うロボは、$R　ファニーオールドマン型の$R　“独眼爺〔どくがんじい〕”。$W$P「空中戦では$R　あっとうてきな強さをはっきする、$R　キュートなじいさんロボじゃぞ。$W$P「空中ダッシュは、$R　速度こそおそいものの、$R　何と６回までれんぞくでできるのじゃ。$W$P「だが、　ざんねんながら$R　地上での移動はきわめておそい。$W$P「つねに空をとんでいるくらいの$R　つもりでコマンドするのがコツじゃ。$W$P「・・・今いちどの$R　指南〔しなん〕がひつようか？」$W$D",
-  "en": ""
+  "en": "$F00Old Man: \"...Nuhahahaha! People$Rcall me Robokichi! I bid thee$Rremember it!$W$P\"My Robo is Dokuganjii, a Funny$ROld Man type.$W$P\"He's an adorable old codger of$Ra Robo with overwhelming might$Rin the air!$W$P\"His air dash may be slow, but$Rhe can do it six times in a row, if$Ryou please!$W$P\"Alas, on the ground he is$Rdreadfully slow, I'm afraid.$W$P\"The trick is to command him as$Rthough he were always in flight.$W$P\"...Dost thou require my guidance$Ronce more?\"$W$D"
  },
  {
   "id": "ch04_0464D",
@@ -2348,7 +2348,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ワシが使うロボは、$R　ファニーオールドマン型の$R　“独眼爺〔どくがんじい〕”。$W$P「空中戦では$R　あっとうてきな強さをはっきする、$R　キュートなじいさんロボじゃぞ。$W$P「空中ダッシュは、$R　速度こそおそいものの、$R　何と６回までれんぞくでできるのじゃ。$W$P「だが、　ざんねんながら$R　地上での移動はきわめておそい。$W$P「つねに空をとんでいるくらいの$R　つもりでコマンドするのがコツじゃ。$W$P「・・・今いちどの$R　指南〔しなん〕がひつようか？」$W$D",
-  "en": ""
+  "en": "$F00Robokichi: \"My Robo$Ris Dokuganjii, a$RFunny Old Man type.$W$P\"He's an adorable old codger of$Ra Robo with overwhelming might$Rin the air!$W$P\"His air dash may be slow, but$Rhe can do it six times in a row, if$Ryou please!$W$P\"Alas, on the ground he is$Rdreadfully slow, I'm afraid.$W$P\"The trick is to command him as$Rthough he were always in flight.$W$P\"...Dost thou require my guidance$Ronce more?\"$W$D"
  },
  {
   "id": "ch04_0481A",
@@ -2361,7 +2361,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「では、$R　ゆうがにバトルとまいろうか？」$W$D",
-  "en": ""
+  "en": "$F00Robokichi: \"Then, shall we enjoy$Ran elegant duel?\"$W$D"
  },
  {
   "id": "ch04_04855",
@@ -2374,7 +2374,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「おじけづいたか！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"Lost thy nerve, eh!?\"$W"
  },
  {
   "id": "ch04_04878",
@@ -2387,7 +2387,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
-  "en": ""
+  "en": "$F01Robokichi: \"Come, show me thy$RCommander's spirit!\"$W"
  },
  {
   "id": "ch04_048D4",
@@ -2400,7 +2400,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ヌハハハハ、　そんなものか！$W$R　もっと強い子どもと戦いたいものだのぉ」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Nuhahahaha!$RIs that all?$W$P\"I should like to battle a stronger$Rchild.\"$W"
  },
  {
   "id": "ch04_0492D",
@@ -2413,7 +2413,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ふふふ、$R　オヌシやるではないか！$W$P「だが、　カスタムロボ道〔どう〕は、$R　マリアナ海こうより$R　ふかきふかき道じゃ！$W$P「さらなるしょうじんをせい！$W$R　では、　さらばじゃ！」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Heh-heh-heh! Thou$Rart quite good!$W$P\"But the way of the Custom$RRobo runs deep, deeper than the$RMariana Trench!$W$P\"Devote thyself to thy training!$W$RAnd now, farewell!\"$W"
  },
  {
   "id": "ch04_049FB",
@@ -2426,7 +2426,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「オーッホッホッホ！$R　ワタクシの名前はカトレア。$W$P「ラン科〔か〕で$R　もっとも大きくうつくしい花・・・、$W$R　それがカトレアですわ。$W$P「ああ、　人々のしせんがいたい・・・。$W$R　でも、　うつくしい花は$R　見られるために生まれてきたのですわ」$W",
-  "en": ""
+  "en": "$F00Girl: \"Ohhh-hohoho! My name is$RCattleya!$W$P\"The largest and loveliest flower$Rin all the orchid family...$W$RThat is the cattleya!$W$P\"Ah, how their stares do sting...$W$P\"But then, a beautiful flower is$Rborn to be gazed upon.\"$W"
  },
  {
   "id": "ch04_04AFC",
@@ -2439,7 +2439,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ワタクシのロボは、$R　リトルスプリンター型の$R　“ベル”。$W$P「地上での移動が速く、$R　とくにはしりはじめの加速〔かそく〕$R　性能はさいこうですわ。$W$P「空中#iトリガーは$R　多段〔ただん〕ジャンプになりますことよ。$W$P「防御力のひくさがたまにきずですが、$R　そこをカバーする戦いができてこその$R　リトルスプリンター使いですわ。$W$P「・・・もういちど$R　ご説明してあげてもよろしくってよ？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"My Robo is Belle, a$RLittle Sprinter type.$W$P\"She is swift on the ground, and$Rher acceleration from a$Rstandstill is simply supreme.$W$P\"The #i trigger in midair$Rgives her an air jump,$RI'll have you know.$W$P\"Her low defense is a small flaw,$Rbut a true Little Sprinter user can$Rmake up for it.$W$P\"...I might be persuaded to$Rexplain it once more, if you like?\"$W$D"
  },
  {
   "id": "ch04_04C93",
@@ -2452,7 +2452,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「では、$R　バトルのじゅんびはよろしくって？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"Well then, are you$Rquite prepared for battle?\"$W$D"
  },
  {
   "id": "ch04_04CD2",
@@ -2465,7 +2465,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「ワタクシをまたせるなんて$R　おそれ多いことですわ。$W$R　わかってらっしゃるの？」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"To keep ME waiting!$RWhat impertinence!$W$RHave you any idea who I am?\"$W"
  },
  {
   "id": "ch04_04D33",
@@ -2478,7 +2478,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞〔まい〕を$R　とくとごらんあれ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"Feast your eyes on$Rthe splendid dance of Belle, the$RFairy of the Holosseum!\"$W"
  },
  {
   "id": "ch04_04DAB",
@@ -2491,7 +2491,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「すべてのコマンダーは$R　ワタクシの前にひれふすのですわ。$R　オーッホッホッホ！」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"All Commanders shall$Rbow down before me!$ROhhh-hohoho!\"$W"
  },
  {
   "id": "ch04_04E0C",
@@ -2504,7 +2504,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「まあ、　すこしはやりますわね。$R　楽しいバトルでしたわ、$R　オホホホホホホ・・・」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"My, you do have$Rsome skill. That was a most$Renjoyable battle. Ohohohoho...\"$W"
  },
  {
   "id": "ch04_04E78",
@@ -2517,7 +2517,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ハーイ、　ボクはジェイク！$R　アメリカからやってきまシータ！」$W",
-  "en": ""
+  "en": "$F00Boy: \"Hiii, I'm Jake! I came all$Rthe way from America!\"$W"
  },
  {
   "id": "ch04_04EC3",
@@ -2530,7 +2530,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "Ｙｅｓ",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ch04_04ECA",
@@ -2543,7 +2543,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "Ｎｏ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ch04_04ECF",
@@ -2556,7 +2556,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「ボクのロボはァ、$R　セクシースタンナー型の$R　“ジェーン”　デース！$W$P「全ロボ中、　さいだいのジャンプ力と、$R　短い４れんぞく空中ダッシュが$R　とくちょうデース！$W$P「高いところからの$R　攻撃をうまく使えば、$R　とっても強いロボデース！$W$P「・・・もういちど説明$R　テルユーしマスカァ？」$W$D",
-  "en": ""
+  "en": "$F00Jake: \"My Robo is the$Rfabulous Jane, a Sexy$RStunner type! Oh yeah!$W$P\"She's got the biggest jump of$RALL the Robos, plus four quick$Rair dashes in a row!$W$P\"Attack from way up high, and$Rshe's one super-strong Robo!$W$P\"...So, you want me to tell you$Rone more time, okaaay?\"$W$D"
  },
  {
   "id": "ch04_05004",
@@ -2569,7 +2569,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「さあ、　ボクとバトル、　ＯＫネ？」$W$D",
-  "en": ""
+  "en": "$F00Jake: \"Alrighty then! Battle with$Rme, okay?\"$W$D"
  },
  {
   "id": "ch04_05039",
@@ -2582,7 +2582,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジェイク「ハハ、　ユー、　“チキン”　ね。$W$R　チキン、　“おくびょうもの”$R　といういみネ！」$W",
-  "en": ""
+  "en": "$F05Jake: \"Haha! You chicken, huh?$W$RChicken, it means scaredy-cat,$Rokay?\"$W"
  },
  {
   "id": "ch04_050A0",
@@ -2595,7 +2595,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ジェイク「ヘイ、　レッツバトルネ！」$W",
-  "en": ""
+  "en": "$F01Jake: \"Hey hey! Let's battle!\"$W"
  },
  {
   "id": "ch04_050E2",
@@ -2608,7 +2608,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「ニッポンのコマンダーのレベル、$R　そんなものデスカァ？$W$P「それではアメリカのチャレンジャーたちに$R　ぬかれる日も近そうデスネ、$R　ハッハッハ」$W",
-  "en": ""
+  "en": "$F00Jake: \"So THIS is the level of the$RCommanders in Japan?$W$P\"Then one day soon, American$Rchallengers gonna pass you$Rright by! Ha ha ha!\"$W"
  },
  {
   "id": "ch04_05183",
@@ -2621,7 +2621,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「オー！$R　ユー、　ナイス・コマンダーネ！$W$P「そのちょうしでゴーゴー！$R　がんばるネ！」$W",
-  "en": ""
+  "en": "$F00Jake: \"Ohhh! You're one nice$RCommander!$W$P\"Keep it up and go, go, GO! You$Rdo your best, okay?\"$W"
  },
  {
   "id": "ch04_05205",
@@ -2634,7 +2634,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「いて！$W$R　何ぶつかってきてんだよ！？」$W",
-  "en": ""
+  "en": "Boy: \"Ow!$W$RHey, watch where you're going!\"$W"
  },
  {
   "id": "ch04_05236",
@@ -2647,7 +2647,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おい、　ちょっとまてよ！」$W",
-  "en": ""
+  "en": "Boy: \"Hey, hold it right there!\"$W"
  },
  {
   "id": "ch04_05259",
@@ -2660,7 +2660,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「地下におりたいなら$R　オレと勝負していけよ！」$W",
-  "en": ""
+  "en": "Boy: \"If you wanna go$Rdown to the basement,$Ryou gotta beat me first!\"$W"
  },
  {
   "id": "ch04_05290",
@@ -2673,7 +2673,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「今、　オレがきめたんだよ！」$W",
-  "en": ""
+  "en": "Boy: \"It's a rule 'cause I just$Rmade it one!\"$W"
  },
  {
   "id": "ch04_052B5",
@@ -2686,7 +2686,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふん、　オレが$R　$C06ポータブル・ホロセウム$C07をもってるぜ。$W$R　それならもんくはないだろう」$W",
-  "en": ""
+  "en": "Boy: \"Hah! I've got a $C06Portable$RHolosseum$C07 right here.$W$RGot any complaints now?\"$W"
  },
  {
   "id": "ch04_0531E",
@@ -2712,7 +2712,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "たたかう",
-  "en": ""
+  "en": "Fight"
  },
  {
   "id": "ch04_05347",
@@ -2725,7 +2725,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "にげかえる",
-  "en": ""
+  "en": "Run home"
  },
  {
   "id": "ch04_05352",
@@ -2738,7 +2738,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「どうなんだ？$R　戦うのか？　にげかえるのか？」$W$D",
-  "en": ""
+  "en": "Boy: \"So what'll it be? You gonna$Rfight, or run on home?\"$W$D"
  },
  {
   "id": "ch04_0538B",
@@ -2751,7 +2751,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あっそ。$R　じゃ、　さよならバイバイ」$W",
-  "en": ""
+  "en": "Boy: \"Suit yourself. See ya,$Rbye-bye!\"$W"
  },
  {
   "id": "ch04_053BA",
@@ -2764,7 +2764,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエの力、$R　ためさせてもらうぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Let's see what you've got!\"$W"
  },
  {
   "id": "ch04_053F6",
@@ -2777,7 +2777,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「わはは、$R　それじゃここはとおせないな」$W",
-  "en": ""
+  "en": "Boy: \"Wahaha! Guess I can't let$Ryou through, then.\"$W"
  },
  {
   "id": "ch04_05427",
@@ -2790,7 +2790,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「くっ・・・、$W$R　まあいいだろう。$R　やくそくだ、　行け。$W$P「でも、　オレをたおしたくらいで$R　いい気になるなよ。$W$P「オマエなんか、$R　オレたちのリーダーの敵じゃねえよ！」$W",
-  "en": ""
+  "en": "Boy: \"Urgh...$W$RFine. A deal's a deal. Go on.$W$P\"But don't get cocky just 'cause$Ryou beat me.$W$P\"You're no match for our leader!\"$W"
  },
  {
   "id": "ch04_054E5",
@@ -2803,7 +2803,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエなんか、$R　オレたちのリーダーの敵じゃねえよ！」$W",
-  "en": ""
+  "en": "Boy: \"You're no match for our$Rleader!\"$W"
  },
  {
   "id": "ch04_0552D",
@@ -2816,7 +2816,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「戦う気ならデッキの前に立てよ」$W",
-  "en": ""
+  "en": "Boy: \"If you wanna fight, stand in$Rfront of the deck.\"$W"
  },
  {
   "id": "ch04_05554",
@@ -2829,7 +2829,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おぼっちゃん、$R　オレと戦う気かい？」$W$D",
-  "en": ""
+  "en": "Boy: \"Hey, rich kid, you planning$Rto fight me?\"$W$D"
  },
  {
   "id": "ch04_05585",
@@ -2842,7 +2842,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「何だ、　やらないのか？」$W",
-  "en": ""
+  "en": "Boy: \"What, you're not gonna$Rfight?\"$W"
  },
  {
   "id": "ch04_055A6",
@@ -2855,7 +2855,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おぼっちゃんバトルと$R　おなじだと思うなよ！」$W",
-  "en": ""
+  "en": "Boy: \"This ain't gonna be some$Rprissy little rich kid's battle!\"$W"
  },
  {
   "id": "ch04_055EA",
@@ -2868,7 +2868,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おぼっちゃんのバトルじゃ$R　勝てないっていったろ、　ははは」$W",
-  "en": ""
+  "en": "Boy: \"Told you a rich kid's$Rbattling wouldn't cut it! Ha ha ha!\"$W"
  },
  {
   "id": "ch04_0562F",
@@ -2881,7 +2881,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「くっ、$R　ただのおぼっちゃんかと思ったんだが・・・、$W$R　やるな！$W$P「だが、　オレたちのボスにはかなうまい！$R　かくごしておけ！」$W",
-  "en": ""
+  "en": "Boy: \"Urgh! And I figured$Ryou were just some$Rpampered rich kid...$W$P\"Not bad!$W$P\"But you'll never beat our boss!$RYou'd better be ready!\"$W"
  },
  {
   "id": "ch04_056BC",
@@ -2894,7 +2894,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレたちのボスにはかなうまい！$R　かくごしておけ！」$W",
-  "en": ""
+  "en": "Boy: \"You'll never beat our boss!$RYou'd better be ready!\"$W"
  },
  {
   "id": "ch04_05702",
@@ -2907,7 +2907,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「こんじょう見せたきゃ$R　デッキの前に立ちなよ」$W",
-  "en": ""
+  "en": "Girl: \"If you wanna show me$Rsome guts, stand in front of the$Rdeck!\"$W"
  },
  {
   "id": "ch04_05739",
@@ -2920,7 +2920,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「やっぱ男はこんじょうよ、　こんじょう。$W$R　アタイと戦いたいの？」$W$D",
-  "en": ""
+  "en": "Girl: \"What a guy really needs is$Rguts. GUTS!$W$RSo, wanna fight me?\"$W$D"
  },
  {
   "id": "ch04_05786",
@@ -2933,7 +2933,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「フン、　こんじょうないわねえ」$W",
-  "en": ""
+  "en": "Girl: \"Hmph. No guts at all.\"$W"
  },
  {
   "id": "ch04_057AD",
@@ -2946,7 +2946,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「アンタのこんじょう、$R　ためしてやるよ！」$W",
-  "en": ""
+  "en": "Girl: \"Let's find out how much$Rguts you've got!\"$W"
  },
  {
   "id": "ch04_057E0",
@@ -2959,7 +2959,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「アンタにはこんじょうがたりないわ！」$W",
-  "en": ""
+  "en": "Girl: \"You just don't have enough$Rguts!\"$W"
  },
  {
   "id": "ch04_0580D",
@@ -2972,7 +2972,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ふう・・・、$W$R　アンタ、　けっこう$R　こんじょう入ってるじゃない。$W$P「でも、　このクラブの支配者〔しはいしゃ〕の$R　あのかたにはかなわないよ！$W$P「何たって、$R　さくねんどグレート・ロボカップの$R　出場者なんだから！$W$P「・・・かおはちょっとおもしろいけどね」$W",
-  "en": ""
+  "en": "Girl: \"Phew...$W$RWell, whaddaya know? You've$Rgot some real guts!$W$P\"But you can't beat the one who$Rrules this club!$W$P\"I mean, he fought in last year's$RGreat Robo Cup!$W$P\"...He's kinda funny-looking,$Rthough.\"$W"
  },
  {
   "id": "ch04_0591E",
@@ -2985,7 +2985,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「アンタ、　けっこう$R　こんじょう入ってるじゃない」$W",
-  "en": ""
+  "en": "Girl: \"Whaddaya know? You've$Rgot some real guts!\"$W"
  },
  {
   "id": "ch04_05959",
@@ -2998,7 +2998,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「戦う気ならデッキの前に立ってよ」$W",
-  "en": ""
+  "en": "Boy: \"Come stand in front of the$Rdeck if you wanna fight.\"$W"
  },
  {
   "id": "ch04_05982",
@@ -3011,7 +3011,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここは先生やおやの目が$R　とどかないから大すきさ。$W$R　さて、　オレと戦う？」$W$D",
-  "en": ""
+  "en": "Boy: \"I love this place. No$Rteachers or parents to keep an$Reye on us!$W$P\"So, wanna fight me?\"$W$D"
  },
  {
   "id": "ch04_059DB",
@@ -3024,7 +3024,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ハメをはずして戦おうぜ？」$W",
-  "en": ""
+  "en": "Boy: \"Aw, let's cut loose and$Rfight!\"$W"
  },
  {
   "id": "ch04_059FE",
@@ -3037,7 +3037,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うしっ！　思いっきり戦うぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Alright! No holding back!\"$W"
  },
  {
   "id": "ch04_05A32",
@@ -3050,7 +3050,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「キミのバトルには$R　思いきりがたりないな」$W",
-  "en": ""
+  "en": "Boy: \"You hold back way too$Rmuch when you battle.\"$W"
  },
  {
   "id": "ch04_05A65",
@@ -3063,7 +3063,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「なかなか思いきりのいい$R　戦いだったね。$R　まんまとしてやられたよ」$W",
-  "en": ""
+  "en": "Boy: \"You really went for it in$Rthat battle! You got me good.\"$W"
  },
  {
   "id": "ch04_05AC6",
@@ -3090,7 +3090,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02新しいパーツを手に入れて、$R　それをそうびしたからといって、$R　きゅうに自分が強くなるわけじゃないぜ。$W$P$C07「$C02カスタムロボは、　武器のくみ合わせ、$R　そして対戦あいてや地形のことまで$R　かんがえる戦略〔せんりゃく〕ゲームだ。$W$P$C07「$C02むやみにパーツをとりかえたりせずに、$R　これときめたパーツで$R　しばらく戦いつづけるといいぜ。$W$P$C07「$C02自分なりのカスタマイズをさがすのは、$R　そのあとでも十分間に合うからよ$C07」$W",
-  "en": ""
+  "en": "Boy: \"$C02Getting a new part and$Rsticking it on won't make you$Rstronger all of a sudden.$W$P$C07\"$C02Custom Robo is a strategy$Rgame. You gotta weigh your$Rweapons, foe, and terrain.$W$P$C07\"$C02Don't keep swapping parts at$Rrandom. Settle on a set and fight$Rwith it for a while.$W$P$C07\"$C02You can look for your own$Rcustom style after that. There's$Rplenty of time.$C07\"$W"
  },
  {
   "id": "ch04_05CA3",
@@ -3104,7 +3104,7 @@
   "sync_group": "",
   "shared_with_internal": true,
   "jp": "タイプ",
-  "en": ""
+  "en": "Types"
  },
  {
   "id": "ch04_05CAA",
@@ -3118,7 +3118,7 @@
   "sync_group": "",
   "shared_with_internal": true,
   "jp": "スタイル",
-  "en": ""
+  "en": "Styles"
  },
  {
   "id": "ch04_05CB3",
@@ -3132,7 +3132,7 @@
   "sync_group": "",
   "shared_with_internal": true,
   "jp": "ことわる",
-  "en": ""
+  "en": "No thanks"
  },
  {
   "id": "ch04_05CBC",
@@ -3145,7 +3145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ロボの$R　“タイプ”　と　“スタイル”　について$R　おしえてやろうか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Want me to tell you about$RRobo Types and Styles?\"$W$D"
  },
  {
   "id": "ch04_05D23",
@@ -3172,7 +3172,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02　“タイプ”　というのは$R　“シャイニングファイター型”　とか$R　“エアリアルビューティ型”　とか・・・$W$P$C07「$C02ロボのしゅるいをわける、$R　いちばん大きなくぎりのことだ。$W$P$C07「$C02キミのもってるロボでいえば、$R　シャイニングファイター型は$R　“レイⅡ”　で、$W$P$C07「$C02エアリアルビューティ型は$R　“フレア”　だ。$W$P$C07「$C02タイプがちがうと、$R　性能もまったくかわってくるんだ。$W$P$C07「$C02たとえば、　シャイニングファイター型は、$R　空中で#iをおすとダッシュになるけど、$W$P$C07「$C02エアリアルビューティ型のばあいは、$R　多段〔ただん〕ジャンプになるんだ。$W$P$C07「$C02ほかにも、　リトルレイダー型や$R　リトルスプリンター型は$R　足がすごく速いとか、$W$P$C07「$C02ファッティバイス型や$R　メタルグラップラー型は体力があって$R　なかなかダウンしないとか、$W$P$C07「$C02ほかにもいろいろなちがいがあるんだ。$W$P$C07「$C02ロボのくわしい説明を見たければ、$R　#sボタンでメニューをひらいてごらん。$W$P$C07「$C02　“カスタマイズ”　でロボをえらんで、$R　#cボタンをおしっぱなしにすると$R　見られるぞ$C07」$W",
-  "en": ""
+  "en": "Boy: \"$C02Types are things like$RShining Fighter or Aerial Beauty.$W$P$C07\"$C02They're the broadest way of$Rsorting out the kinds of Robos.$W$P$C07\"$C02Take the Robos you've got. The$RShining Fighter is Ray Mk II...$W$P$C07\"$C02...and the Aerial Beauty is Flare.$W$P$C07\"$C02Different Types perform in$Rtotally different ways.$W$P$C07\"$C02For example, a Shining Fighter$Rdashes when you press #i in$Rmidair.$W$P$C07\"$C02But an Aerial Beauty will$Rdo an air jump instead.$W$P$C07\"$C02Then there are Little Raiders$Rand Little Sprinters, who're super$Rfast on foot.$W$P$C07\"$C02Fatty Vices and Metal Grapplers$Rare tough and hard to knock$Rdown.$W$P$C07\"$C02And there are lots of other$Rdifferences, too.$W$P$C07\"$C02For detailed info on a Robo,$Ropen the menu with the #s button.$W$P$C07\"$C02Go to 'Customize,' pick a Robo,$Rand hold down #c to see it.$C07\"$W"
  },
  {
   "id": "ch04_06139",
@@ -3212,7 +3212,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02　“スタイル”　というのは$R　“タイプ”　の中の、$R　もっとこまかいわけ方なんだ。$W$P$C07「$C02つまり、$R　シャイニングファイター型の中にも$R　さらにいろんなロボがいるというわけさ。$W$P$C07「$C02スタイルはぜんぶで５しゅるい。$R　“ノーマル”　“スピード”　“アーマー”$R　“ジャンパー”　“パワー”。$W$P$C07「$C02それぞれについて、$R　かんたんに説明してあげるよ。$W$P$C07「$C02ノーマル：　全スタイルの$R　基本〔きほん〕になる。$R　もっともバランスのとれたスタイル。$W$P$C07「$C02スピード：　ノーマルより移動力が高い。$R　そのかわり防御力がひくくなってる。$W$P$C07「$C02アーマー：　ノーマルより$R　防御力が高い。$R　そのかわり移動力がひくくなってる。$W$P$C07「$C02ジャンパー：　ノーマルより$R　通常ジャンプが長く速い。$R　そのかわり防御力がひくくなってる。$W$P$C07「$C02パワー：　そうびした武器の$R　パワーが上がる。$R　そのかわり防御力がひくくなってる。$W$P$C07「・・・ザッとこんなところかな。$W$R　まあ、　どれをえらぶかは$R　自分の戦い方できめるんだね。$W$P$C07「$C02あと、　#cボタン　“アタック”　も$R　ロボごとにちがうから、$R　それと合わせてかんがえるといいぞ！$C07」$W",
-  "en": ""
+  "en": "Boy: \"$C02Styles are a finer way of$Rsorting Robos within a Type.$W$P$C07\"$C02In other words, there are lots of$Rdifferent Robos that are all$RShining Fighters.$W$P$C07\"$C02There are five Styles in all:$RNormal, Speed, Armor, Jumper,$Rand Power.$W$P$C07\"$C02I'll give you a quick rundown of$Reach one.$W$P$C07\"$C02Normal: the base for all Styles,$Rand the best balanced.$W$P$C07\"$C02Speed: more mobile than Normal,$Rbut with lower defense.$W$P$C07\"$C02Armor: higher defense than$RNormal, but less mobile.$W$P$C07\"$C02Jumper: its regular jump is$Rlonger and faster than Normal's,$Rbut its defense is lower.$W$P$C07\"$C02Power: boosts the power of$Requipped weapons, but lowers$Rdefense.$W$P$C07\"...And that's about it.$W$RThe one to pick depends on how$Ryou fight.$W$P$C07\"$C02Oh, and each Robo's #c button$Rattack is different, so keep that in$Rmind, too!$C07\"$W"
  },
  {
   "id": "ch04_065AC",
@@ -3225,7 +3225,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「これをきいておかないと、$R　ぜったいにそんをすると思うぜ・・・」$W",
-  "en": ""
+  "en": "Boy: \"If you don't hear this, I$Rswear you'll be missing out...\"$W"
  },
  {
   "id": "ch04_06600",
@@ -3238,7 +3238,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここはお子ちゃまの$R　来るようなところじゃないぜ、　えへへ」$W",
-  "en": ""
+  "en": "Boy: \"This is no place for little$Rkiddies. Heh-heh!\"$W"
  },
  {
   "id": "ch04_06657",
@@ -3251,7 +3251,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よー、$R　見ねぇかおだなー、　オメエ。$W$P「・・・おっ？$R　うしろにいるのタイヘイじゃねえか？$W$P「ボクちゃん、$R　こんなところに来てだいじょうぶ、$R　うへへ？」$W",
-  "en": ""
+  "en": "Boy: \"Yo, never seen YOUR face$Rbefore.$W$P\"...Oh? Isn't that Taihei back$Rthere?$W$P\"You sure a little boy like you$Rshould be in a place like this?$RHeh-heh!\"$W"
  },
  {
   "id": "ch04_06702",
@@ -3264,7 +3264,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「とっととかえった方が$R　いいんじゃない、　うへへ？」$W",
-  "en": ""
+  "en": "Boy: \"Maybe you oughta run$Ralong home. Heh-heh!\"$W"
  },
  {
   "id": "ch04_0674A",
@@ -3277,7 +3277,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここネ、　とってもおちつくのネ。$W$R　ボクだけのいばしょって感じなのネ？」$W",
-  "en": ""
+  "en": "Boy: \"It's sooo relaxing here,$Ry'know?$W$P\"Like it's my very own special$Rplace, y'know?\"$W"
  },
  {
   "id": "ch04_067B7",
@@ -3290,7 +3290,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「入りたきゃ、$R　そこのとびらから$R　かってに入ればいいじゃないか。$W$P「今日は負けがこんで$R　ムシャクシャしてるんだ。$R　話しかけるな！」$W",
-  "en": ""
+  "en": "Boy: \"If you wanna go in, just go$Rin through that door there.$W$P\"I keep on losing today, and I'm in$Ra lousy mood. Don't talk to me!\"$W"
  },
  {
   "id": "ch04_06855",
@@ -3303,7 +3303,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふふふ、$R　“バトルクラブ”　へようこそ。$W$P「・・・って、　この名前、$R　オレたちがかってに$R　そうよんでるだけだけどな」$W",
-  "en": ""
+  "en": "Boy: \"Heh-heh-heh. Welcome to$Rthe Battle Club.$W$P\"...Not that that's its real name.$RIt's just what we call it.\"$W"
  },
  {
   "id": "ch04_068E5",
@@ -3316,7 +3316,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ひぃはぁ、$R　ダイブのしすぎでヘロヘロだぜ。$R　やっぱりロボバトルはつかれるよ。$W$P「れんぞくでバトルをするのにも$R　げんかいがあるよな」$W",
-  "en": ""
+  "en": "Boy: \"Haah, haah... I did too$Rmany Dives, and now I'm beat.$W$P\"A Robo Battle really wears you$Rout. There's a limit to how many$Ryou can do in a row.\"$W"
  },
  {
   "id": "ch04_06983",
@@ -3329,7 +3329,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「　“タクマ塾”　って$R　さいきんよくわだいになるよな。$W$R　オマエ知ってるか、　タクマ塾？」$W$D",
-  "en": ""
+  "en": "Boy: \"Everyone's talking about$RTakuma Academy lately.$W$P\"You know about Takuma$RAcademy?\"$W$D"
  },
  {
   "id": "ch04_069EA",
@@ -3342,7 +3342,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そうか、$R　やっぱりどこでもウワサになってるんだな」$W",
-  "en": ""
+  "en": "Boy: \"Figures. Guess people are$Rtalking about it everywhere.\"$W"
  },
  {
   "id": "ch04_06A27",
@@ -3355,7 +3355,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タクマ塾ってのは$R　エリート・コマンダーの$R　養成所〔ようせいじょ〕なんだ。$W$P「近くの山の中に施設〔しせつ〕があって、$R　メンバーはそこでねとまりをして$R　訓練しているらしいんだ。$W$P「そこで修行をつんだコマンダーは$R　すごい実力がつくんで、$W$P「そつぎょう後、$R　ポリス隊に入隊〔にゅうたい〕するヤツも$R　多いって話だ。$W$P「何といっても、$R　そこでおしえてるリーダー格の３人が、$R　かなりのウデだってウワサだぜ」$W",
-  "en": ""
+  "en": "Boy: \"Takuma Academy is a$Rtraining school for elite$RCommanders.$W$P\"It's in the mountains nearby. I$Rhear the members live there while$Rthey train.$W$P\"Commanders who train there get$Rseriously good.$W$P\"So after they graduate, a lot of$Rthem join the Robo Police.$W$P\"And word is, the three$Rhead officers who teach$Rthere are something else!\"$W"
  },
  {
   "id": "ch04_06BDD",
@@ -3368,7 +3368,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ふん、$R　みんなタクマ塾がすごいっていうけど、$R　あんなの大したことないぜ！」$W",
-  "en": ""
+  "en": "Boy: \"Hmph! Everybody says$RTakuma Academy is so great,$Rbut it's no big deal!\"$W"
  },
  {
   "id": "ch04_06C3F",
@@ -3381,7 +3381,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「なかなか勝てないときは、$R　パーツはもちろんのこと、$R　ロボもかえてみるといいぜ。$W$P「バトルには相性〔あいしょう〕ってものが$R　あるからな。$W$P「勝ちやすいカスタマイズをさがすことも、$R　たいせつな戦略なんだぜ」$W",
-  "en": ""
+  "en": "Boy: \"If you're having trouble$Rwinning, try changing not just$Ryour parts, but your Robo, too.$W$P\"Some Robos just match up$Rbetter than others.$W$P\"Finding a setup that'll win is an$Rimportant part of strategy, too.\"$W"
  },
  {
   "id": "ch04_06D30",
@@ -3408,7 +3408,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタムロボは$R　すごくきけんなへいきにも$R　なりうるんだぜ。$W$P「何しろ、　$C06ポリス隊$C07も$R　使っているくらいだからな。$W$P「でも、　オレらが使っているロボは、$R　あくまできょうぎ用。$W$P「あたり前だけど、$R　人を強くきずつけるほどの$R　パワーはないぜ」$W",
-  "en": ""
+  "en": "Boy: \"A Custom Robo can be a$Rreally dangerous weapon, you$Rknow.$W$P\"I mean, even the $C06Robo Police$C07$Ruse them.$W$P\"But the Robos we use are$Rstrictly for competition.$W$P\"So of course they don't have$Renough power to seriously hurt$Ranybody.\"$W"
  },
  {
   "id": "ch04_06E4D",
@@ -3421,7 +3421,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタムロボは$R　すごくきけんなへいきにも$R　なりうるんだぜ。$W$P「何しろ、　ポリス隊も$R　使っているくらいだからな。$W$P「でも、　オレらが使っているロボは、$R　あくまできょうぎ用。$W$P「あたり前だけど、$R　人を強くきずつけるほどの$R　パワーはないぜ」$W",
-  "en": ""
+  "en": "Boy: \"A Custom Robo can be a$Rreally dangerous weapon, you$Rknow.$W$P\"I mean, even the Robo Police$Ruse them.$W$P\"But the Robos we use are$Rstrictly for competition.$W$P\"So of course they don't have$Renough power to seriously hurt$Ranybody.\"$W"
  },
  {
   "id": "ch04_06F5D",
@@ -3434,7 +3434,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C06ポリス隊$C07が$R　カスタムロボを使うときは、$R　コマンダーのまわりにシールドをはるんだ。$W$P「そうすれば、　コマンダー本人が$R　攻撃をうけることがないだろう。$W$P「ポリス隊と犯罪者〔はんざいしゃ〕の$R　コマンダーたちは$R　そうやって戦うんだぜ」$W",
-  "en": ""
+  "en": "Boy: \"When the $C06Robo Police$C07 use$Ra Custom Robo, they put up a$Rshield around the Commander.$W$P\"That way, the Commander can't$Rget hit by any attacks.$W$P\"That's how the Robo Police and$Rcriminal Commanders fight each$Rother.\"$W"
  },
  {
   "id": "ch04_0705E",
@@ -3447,7 +3447,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ポリス隊が$R　カスタムロボを使うときは、$R　コマンダーのまわりにシールドをはるんだ。$W$P「そうすれば、　コマンダー本人が$R　攻撃をうけることがないだろう。$W$P「ポリス隊と犯罪者〔はんざいしゃ〕の$R　コマンダーたちは$R　そうやって戦うんだぜ」$W",
-  "en": ""
+  "en": "Boy: \"When the Robo Police use$Ra Custom Robo, they put up a$Rshield around the Commander.$W$P\"That way, the Commander can't$Rget hit by any attacks.$W$P\"That's how the Robo Police and$Rcriminal Commanders fight each$Rother.\"$W"
  },
  {
   "id": "ch04_07177",
@@ -3460,7 +3460,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C06ポリス隊$C07や犯罪者〔はんざいしゃ〕の$R　使うロボは、　パワーがすごいかわりに、$R　精神力もすごく使うんだ。$W$P「だから、　戦って負けたときに$R　コマンダーがうけるダメージも$R　すごく大きいんだよ。$W$P「$C06コマンド$C07に精神力を使うといういみでは$R　オレたちのロボだっていっしょだけどな」$W",
-  "en": ""
+  "en": "Boy: \"The Robos used by the$R$C06Robo Police$C07 and criminals are$Rsuper powerful.$W$P\"But they use up a ton of mental$Renergy, too.$W$P\"So if you fight and lose, the$RCommander takes a ton of$Rdamage as well.$W$P\"Of course, our Robos are the$Rsame in one way. It takes mental$Renergy to $C06Command$C07 them, too.\"$W"
  },
  {
   "id": "ch04_072A6",
@@ -3486,7 +3486,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ポリス隊や犯罪者〔はんざいしゃ〕の$R　使うロボは、　パワーがすごいかわりに、$R　精神力もすごく使うんだ。$W$P「だから、　戦って負けたときに$R　コマンダーがうけるダメージも$R　すごく大きいんだよ。$W$P「$C06コマンド$C07に精神力を使うといういみでは$R　オレたちのロボだっていっしょだけどな」$W",
-  "en": ""
+  "en": "Boy: \"The Robos used by the$RRobo Police and criminals are$Rsuper powerful.$W$P\"But they use up a ton of mental$Renergy, too.$W$P\"So if you fight and lose, the$RCommander takes a ton of$Rdamage as well.$W$P\"Of course, our Robos are the$Rsame in one way. It takes mental$Renergy to $C06Command$C07 them, too.\"$W"
  },
  {
   "id": "ch04_073D6",
@@ -3499,7 +3499,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ポリス隊や犯罪者〔はんざいしゃ〕の$R　使うロボは、　パワーがすごいかわりに、$R　精神力もすごく使うんだ。$W$P「だから、　戦って負けたときに$R　コマンダーがうけるダメージも$R　すごく大きいんだよ。$W$P「コマンドに精神力を使うといういみでは$R　オレたちのロボだっていっしょだけどな」$W",
-  "en": ""
+  "en": "Boy: \"The Robos used by the$RRobo Police and criminals are$Rsuper powerful.$W$P\"But they use up a ton of mental$Renergy, too.$W$P\"So if you fight and lose, the$RCommander takes a ton of$Rdamage as well.$W$P\"Of course, our Robos are the$Rsame in one way. It takes mental$Renergy to Command them, too.\"$W"
  },
  {
   "id": "ch04_07507",
@@ -3512,7 +3512,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「うちの所長は$R　ちょっとかわった人でね。$W$P「２かいの部屋にこもって、$R　いろいろとロボの研究してることが$R　多いんだ。$W$P「たまに、　１かいへおりてきて、$R　バトルをながめたりするんだけどね」$W",
-  "en": ""
+  "en": "Attendant: \"Our director is a bit$Rof an oddball.$W$P\"He spends most of his time shut$Rup in his room on the second$Rfloor, researching Robos.$W$P\"Now and then he comes down$Rhere to watch the battles,$Rthough.\"$W"
  },
  {
   "id": "ch04_075E4",
@@ -3525,7 +3525,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W$D",
-  "en": ""
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W$D"
  },
  {
   "id": "ch04_0763F",
@@ -3538,7 +3538,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「はは、　しょうじきだね。$W$R　これは　“パーツ・ジェネレータ”　って$R　いうんだ。$W$P「バトルで勝って、　あいてから$R　パーツデータをもらっても、$R　そのままじゃ使えない。$W$P「この機械で実体化〔じったいか〕して$R　はじめて使えるようになるんだよ」$W",
-  "en": ""
+  "en": "Attendant: \"Ha ha, how honest!$W$RThis is called a Parts Generator.$W$P\"Even if you win a battle and get$Rpart data, you can't use it as is.$W$P\"You have to materialize it with$Rthis machine first.\"$W"
  },
  {
   "id": "ch04_07740",
@@ -3551,7 +3551,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「　『きくはいっときのハジ、$R　きかぬはいっしょうのハジ』$R　いいのかな〜？」$W",
-  "en": ""
+  "en": "Attendant: \"You know what they$Rsay. 'Ask, and be a fool for a$Rmoment.$W$P\"'Don't ask, and be a fool for life.'$RAre you suuure you're okay with$Rthat?\"$W"
  },
  {
   "id": "ch04_077A0",
@@ -3564,7 +3564,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここには、$R　いろんなコマンダーがあつまってくるから、$R　情報あつめにもってこいだよね。$W$P「キミも、　いろんな人に$R　こえをかけてみるといいよ」$W",
-  "en": ""
+  "en": "Boy: \"All kinds of Commanders$Rgather here, so it's great for$Rpicking up info.$W$P\"You should try talking to lots of$Rpeople, too.\"$W"
  },
  {
   "id": "ch04_07846",
@@ -3577,7 +3577,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタムロボをあやつる人のことを$R　“コマンダー”　とよぶなんて、$R　カッコイイよな〜。$W$P「オレなんか、$R　このひびきのカッコよさで、$R　コマンダーになったようなもんだよ」$W",
-  "en": ""
+  "en": "Boy: \"People who control$RCustom Robos are called$RCommanders. How cool is that?$W$P\"I pretty much became one just$Rbecause it sounds so cool.\"$W"
  },
  {
   "id": "ch04_07908",
@@ -3590,7 +3590,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ロボをはじめるときは、$R　いくつかおぼえることもあって$R　たいへんだね。$W$P「さいきん、　“ダイブ”　ってことばを$R　おぼえたよ。$R　おしえてあげようか？」$W$D",
-  "en": ""
+  "en": "Boy: \"There's so much to learn$Rwhen you start out with Robos.$RIt's tough!$W$P\"I just learned what 'Dive' means.$RWant me to tell you?\"$W$D"
  },
  {
   "id": "ch04_079AF",
@@ -3603,7 +3603,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタムロボをあやつるために、$R　ロボと心を一つにすることを、$R　ダイブするというんだ。$W$P「心をかさねあわせ、$R　自分のロボをしんじてあげることで、$R　コマンダーは強くなっていくんだよ！」$W",
-  "en": ""
+  "en": "Boy: \"To control a Custom Robo,$Ryou become one in mind with it.$RThat's called a Dive.$W$P\"Join your heart with your$RRobo's and believe in it. That's$Rhow Commanders get stronger!\"$W"
  },
  {
   "id": "ch04_07A76",
@@ -3616,7 +3616,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「やっぱり、$R　さすがにそのくらい知ってるか」$W",
-  "en": ""
+  "en": "Boy: \"Yeah, I guess you'd know$Rthat much already.\"$W"
  },
  {
   "id": "ch04_07AB6",
@@ -3629,7 +3629,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ゆうめいなロボの$R　ホログラムがならべられているのね。$W$P「・・・もちろん、$R　ほんもののカスタムロボは$R　こんなに大きくないわよ。$W$P「ほんものは、　せの高さでいうと$R　３０センチぐらいだからね。$W$R　アナタ、　かんちがいしちゃダメよ」$W",
-  "en": ""
+  "en": "Girl: \"They've got holograms of$Rfamous Robos on display here.$W$P\"...Of course, real Custom Robos$Raren't nearly this big.$W$P\"The real ones are only about 30$Rcentimeters tall.$W$RDon't get the wrong idea, okay?\"$W"
  },
  {
   "id": "ch04_07BB8",
@@ -3642,7 +3642,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここにならんでいるのは、$R　きょねんのグレート・ロボカップに$R　出場したロボばかりなんだよ。$W$P「ボクも、　ここにならぶくらいの$R　ツワモノになるんだ、　ぜったい！」$W",
-  "en": ""
+  "en": "Boy: \"The Robos lined$Rup here all fought in last$Ryear's Great Robo Cup.$W$P\"I'm gonna be good enough to get$Rmy Robo up here too. Just you$Rwait!\"$W"
  },
  {
   "id": "ch04_07C72",
@@ -3655,7 +3655,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こんどの日ようびに、$R　ここで　“サンデー・マッチ”　っていう$R　小さな大会がひらかれるんだ。$W$P「力だめしに$R　さんかしてみようかな？」$W",
-  "en": ""
+  "en": "Boy: \"There's a little tournament$Rhere this Sunday called the$RSunday Match.$W$P\"Maybe I'll enter to test my skills.\"$W"
  },
  {
   "id": "ch04_07D10",
@@ -3668,7 +3668,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「前に、　“ドレッド”　っていう$R　悪の組織〔そしき〕があったんだけど、$R　知ってる？」$W$D",
-  "en": ""
+  "en": "Boy: \"There used to be an evil$Rsyndicate called Dread. Ever$Rheard of it?\"$W$D"
  },
  {
   "id": "ch04_07D71",
@@ -3681,7 +3681,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そのドレッドを$R　１年前にかいめつさせたコマンダーが$R　この町に来てるらしいんだ。$W$P「うーん、$R　ぜひとも会ってみたいなぁ」$W",
-  "en": ""
+  "en": "Boy: \"Word is, the Commander$Rwho wiped out Dread a year ago$Ris here in town!$W$P\"Oh, man, I'd love to meet a guy$Rlike that.\"$W"
  },
  {
   "id": "ch04_07DF8",
@@ -3694,7 +3694,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あくじのかぎりをつくす$R　おそろしい組織だったらしいよ。$W$P「１年前にかいめつ$R　しちゃったんだけどね」$W",
-  "en": ""
+  "en": "Boy: \"They say it was a terrifying$Rsyndicate that did every evil deed$Rthere is.$W$P\"It got wiped out a year ago,$Rthough.\"$W"
  },
  {
   "id": "ch04_07E74",
@@ -3707,7 +3707,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ダイブ中は、　ホロセウムの中に$R　気もちが集中してるから、$W$P「話しかけられても、$R　あんまりこたえられないんだよ」$W",
-  "en": ""
+  "en": "Boy: \"During a Dive, your mind is$Rfocused inside the Holosseum.$W$P\"So even if someone talks to$Ryou, you can't really answer.\"$W"
  },
  {
   "id": "ch04_07EFC",
@@ -3720,7 +3720,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「このデッキは$R　これからオレたちが使うんだぞ」$W",
-  "en": ""
+  "en": "Boy: \"We're about to use this$Rdeck, you know.\"$W"
  },
  {
   "id": "ch04_07F3E",
@@ -3733,7 +3733,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よーし、　今日はまた$R　新しい戦法をためしてみるぞ！」$W",
-  "en": ""
+  "en": "Boy: \"Alright! I'm gonna try out$Ranother new strategy today!\"$W"
  },
  {
   "id": "ch04_07F93",
@@ -3746,7 +3746,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「バトル中だぞ。　話しかけるな！」$W",
-  "en": ""
+  "en": "Boy: \"I'm in a battle here! Don't$Rtalk to me!\"$W"
  },
  {
   "id": "ch04_07FC9",
@@ -3759,7 +3759,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「バトル中に話しかけるのは$R　マナーいはんだぞ」$W",
-  "en": ""
+  "en": "Boy: \"It's bad manners to talk to$Rsomeone in the middle of a$Rbattle.\"$W"
  },
  {
   "id": "ch04_0800B",
@@ -3772,7 +3772,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「行くぜ！　オレのコンボを見ろ！」$W",
-  "en": ""
+  "en": "Boy: \"Here goes! Check out my$Rcombo!\"$W"
  },
  {
   "id": "ch04_08041",
@@ -3785,7 +3785,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「しまった！$R　うしろからもポッドが来ていたのか！」$W",
-  "en": ""
+  "en": "Boy: \"Oh, no! There was a Pod$Rcoming from behind, too!?\"$W"
  },
  {
   "id": "ch04_08087",
@@ -3798,7 +3798,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「くっ、　もうダメ、$R　負けそう・・・」$W",
-  "en": ""
+  "en": "Boy: \"Urgh, I'm done for. I'm$Rgonna lose...\"$W"
  },
  {
   "id": "ch04_080C1",
@@ -3811,7 +3811,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「キャー、$R　もうすこしでアタシの勝ちよー！」$W",
-  "en": ""
+  "en": "Girl: \"Eeek! I'm just about to win!\"$W"
  },
  {
   "id": "ch04_08103",
@@ -3824,7 +3824,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「今日はとことんバトルするぜ！」$W",
-  "en": ""
+  "en": "Boy: \"I'm gonna battle till I drop$Rtoday!\"$W"
  },
  {
   "id": "ch04_08135",
@@ -3837,7 +3837,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あぁん、$R　もうカスタムロボにメロメロよ」$W",
-  "en": ""
+  "en": "Girl: \"Ahh, I'm head over heels$Rfor Custom Robo!\"$W"
  },
  {
   "id": "ch04_08177",
@@ -3850,7 +3850,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「いや〜、　ボク、$R　ロボをはじめたばかりで、$R　いっしょうけんめい勉強中でさ。$W$P「ホロセウムについて知りたい？」$W$D",
-  "en": ""
+  "en": "Boy: \"Aw, well, I only just started$Rwith Robos, so I'm studying as$Rhard as I can.$W$P\"Wanna know about the$RHolosseum?\"$W$D"
  },
  {
   "id": "ch04_081F4",
@@ -3863,7 +3863,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここにならんでる機械は、$R　“ホロセウム・デッキ”　って$R　いうんだってね。$W$P「自由にぶっしつの形をかえることで、$R　人工〔じんこう〕の試合場をつくり出す$R　機械なんだって。$W$P「その試合場のことを$R　“ホロセウム”　というんだよね。$W$P「いろいろなホロセウムがあるらしいから、$R　それだけでもバトルするのが$R　楽しみになるね！」$W",
-  "en": ""
+  "en": "Boy: \"The machines lined up here$Rare called Holosseum decks.$W$P\"They can freely reshape matter$Rto create an artificial arena.$W$P\"And that arena is called a$RHolosseum.$W$P\"I hear there are all kinds of$RHolosseums. That alone makes$Rbattling even more fun!\"$W"
  },
  {
   "id": "ch04_08349",
@@ -3876,7 +3876,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「せっかく勉強したのに、$R　きいて、　きいてよ」$W",
-  "en": ""
+  "en": "Boy: \"But I studied so hard!$RCome on, hear me out!\"$W"
  },
  {
   "id": "ch04_08389",
@@ -3889,7 +3889,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「むかしは、$R　パーツ・ジェネレータでは$R　ロボは実体化できなかったんだ。$W$P「機械の性能が上がって、$R　ほかのパーツとともに、$R　ロボも実体化できるようになったのさ。$W$P「・・・とはいっても、$R　みんななかなかロボデータは$R　コピーさせてくれないけどね。$W$P「まあ、　そりゃそうだよね。$W$P「ロボは、　そのコマンダーの$R　すがたや心をうつし出す、$R　もう１人の自分みたいなものだからね。$W$P「よほどのことがないと、$R　人に自分のロボデータは$R　あげたくないよね」$W",
-  "en": ""
+  "en": "Boy: \"Parts Generators didn't use$Rto be able to materialize Robos.$W$P\"The machines got better, so now$Rthey can do Robos as well as$Rother parts.$W$P\"...That said, hardly anyone will$Rlet you copy their Robo data.$W$P\"And, well, no wonder.$W$P\"A Robo reflects its$RCommander's looks and heart.$RIt's like another you.$W$P\"You wouldn't hand over your$Rown Robo's data without a very$Rgood reason.\"$W"
  },
  {
   "id": "ch04_0856F",
@@ -3902,7 +3902,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「この町にはゆうめいな$R　コマンダー３兄弟がいたんだ。$W$R　長男と、　あと下２人がふたごでね。$W$P「ふたごの方は、　まだのびざかりって$R　感じだったけど、$R　長男はホントに強かったんだよ。$W$P「でも、　その兄弟も、$R　お兄さんがタクマ塾で事故で$R　なくなられてからは・・・$W$P「うう・・・$R　これ以上はボクの口からはいえない。$W$R　すまん、　かんべんしてくれ！」$W",
-  "en": ""
+  "en": "Boy: \"This town had three$Rfamous Commander brothers.$W$P\"The eldest, and then a pair of$Rtwins.$W$P\"The twins were still coming into$Rtheir own, but the eldest was$Rseriously strong.$W$P\"But then he died in an accident$Rat Takuma Academy. Ever since,$Rthose brothers...$W$P\"*Sniff*... I can't bring myself to$Rsay any more.$W$RSorry, give me a break here!\"$W"
  },
  {
   "id": "ch04_086EF",
@@ -3915,7 +3915,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「メニューがめんについて$R　おしえてあげようか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Want me to tell you about$Rthe menu screen?\"$W$D"
  },
  {
   "id": "ch04_0872A",
@@ -3928,7 +3928,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「自由行動のときに$R　#sボタンをおしてごらん。$R　メニューがめんがひらくよ。$W$P「メニューの中で$R　だいじなものについておしえてあげるね。$W$P「　“カスタマイズ”$R　今、　自分のもってるロボやパーツを$R　かくにんすることができる。$W$P「パーツのくわしい説明をよんだり、$R　試し撃ち〔ためしうち〕することも$R　そこでできるんだ。$W$P「　“攻略〔こうりゃく〕アドバイス”$R　だいじなバトルのルールや$R　テクニックについてかかれている。$W$P「基本的には、$R　キミが人からきいた情報が$R　きろくされていくんだけど、$W$P「ときどき、　知らないうちに$R　きろくされてるばあいもあるんだ。$W$R　だから、　マメにチェックした方がいいよ。$W$P「　“用語解説〔ようごかいせつ〕”$R　カスタムロボの世界の$R　いろいろな用語について説明されている。$W$P「ここの情報も$R　“攻略アドバイス”　とおなじで$R　どんどんふえていくよ」$W",
-  "en": ""
+  "en": "Boy: \"When you're free to walk$Raround, press #s. That opens the$Rmenu screen.$W$P\"I'll tell you about the important$Rthings in there.$W$P\"First, 'Customize.' You$Rcan check the Robos and$Rparts you have now.$W$P\"You can read detailed part$Rinfo there, and even try$Rthem at the Test Range.$W$P\"Next, 'Strategy Tips.' It covers$Rimportant battle rules and$Rtechniques.$W$P\"Mostly, it keeps a record of the$Rinfo you hear from people.$W$P\"But sometimes things get added$Rwithout you noticing.$W$RSo it's good to check it often.$W$P\"Last, 'Glossary.' It explains all$Rsorts of terms from the world of$RCustom Robo.$W$P\"Just like Strategy Tips, it'll keep$Rgrowing and growing.\"$W"
  },
  {
   "id": "ch04_08A53",
@@ -3941,7 +3941,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ききたくなったらまた来てよ」$W",
-  "en": ""
+  "en": "Boy: \"Come back if you change$Ryour mind.\"$W"
  },
  {
   "id": "ch04_08A99",
@@ -3954,7 +3954,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch04_08AE2",
@@ -3967,7 +3967,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch04_08B33",
@@ -3980,7 +3980,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch04_08B6E",
@@ -3993,7 +3993,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch04_08C19",
@@ -4006,7 +4006,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタマイズがめんで$R　#cボタンをおすと、　ロボやパーツの$R　くわしい説明が見られるだろ？$W$P「その説明がめんの見方や$R　そこに出てくる用語について$R　おしえてあげようか？」$W$D",
-  "en": ""
+  "en": "Boy: \"You know how pressing #c$Ron the Customize screen shows$Rdetailed Robo and part info?$W$P\"Want me to explain how to read$Rthat screen and the terms on it?\"$W$D"
  },
  {
   "id": "ch04_08CD2",
@@ -4019,7 +4019,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$C02ではまず、$R　ロボやガンの説明で出てくる$R　グラフの見方。$W$P$C07「$C02これはかんたん、　グラフが長いほど$R　性能〔せいのう〕が高い$R　ということなんだ。$W$P$C07「$C02ロボの説明に出てくる用語について。$W$P$C07「$C02がまん・・・この性能がいいと$R　ガンなどがあたってもダウンしにくくなる。$W$P$C07「$C02防御力・・・この性能がいいと$R　うけるダメージが小さくなる。$W$P$C07「$C02空中能力・・・空中ダッシュ、$R　多段ジャンプ、　ジャンプの高さ、$R　空中での小回りなど、$W$P$C07「$C02空中でのうごきのよさを$R　まとめてあらわしている。$W$P$C07「$C02ガンなどの説明に出てくる用語について。$W$P$C07「$C02ホーミング・・・ガンをうったとき、$R　弾があいてのロボをおいかける力が$R　どのくらいあるかをあらわしてる。$W$P$C07「$C02連射・・・ガンの弾をスキなく$R　つづけてうてるかをあらわしてる。$W$P$C07「$C02ダウン力・・・ガンの弾をあてたときに$R　ロボをダウンさせやすいかを$R　あらわしてる。$W$P$C07「・・・いきなりこんなに説明されても$R　たいへんかもしれないね。$W$P「すぐにおぼえないとこまる、$R　というものではないから、$R　わすれてもいいよ。$W$P「ただ、　これからカスタムロボを$R　つづけていくうちに、$W$P「　『もっとうまくなりたい！』　と$R　思うようになるかもしれない。$W$P「そのとき、　もういちど$R　よみかえしてみるといい。$W$P「よみかえしたいときは$R　#sメニューの　“攻略アドバイス”　を$R　ひらいてごらん。$W$P「今、　ボクがいったないようは、$R　そこにぜんぶかいてあるよ」$W",
-  "en": ""
+  "en": "Boy: \"$C02First, how to read the$Rgraphs in the Robo and Gun info.$W$P$C07\"$C02This one's easy. The longer the$Rbar, the better the performance.$W$P$C07\"$C02Next, the terms used$Rin the Robo info.$W$P$C07\"$C02Endure: the higher this is, the$Rharder it is for hits to knock you$Rdown.$W$P$C07\"$C02Defense: the higher this is, the$Rless damage you take.$W$P$C07\"$C02Air Skill: air dashes, air jumps,$Rjump height, tight turns in midair...$W$P$C07\"$C02It sums up how well the Robo$Rmoves in the air.$W$P$C07\"$C02Now, the terms used in the info$Rfor Guns and such.$W$P$C07\"$C02Homing: how well a Gun's shots$Rchase the enemy Robo.$W$P$C07\"$C02Rapid: how quickly a Gun can$Rkeep firing without a gap.$W$P$C07\"$C02Knockdown: how easily a Gun's$Rshots knock a Robo down.$W$P$C07\"...I guess that's a lot to throw at$Ryou all at once.$W$P\"You don't have to$Rmemorize it right away,$Rso feel free to forget it.$W$P\"But as you keep playing Custom$RRobo...$W$P\"...you might start thinking, 'I want$Rto get better!'$W$P\"When that happens, try reading$Rit over again.$W$P\"Just open 'Strategy Tips' from$Rthe #s menu.$W$P\"Everything I just told you is$Rwritten down in there.\"$W"
  },
  {
   "id": "ch04_092D9",
@@ -4032,7 +4032,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ０４］「闇バトル会場あと」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v04] \"Dark Hall Ruins\"$RListen?$D"
  },
  {
   "id": "ch04_0930C",
@@ -4071,7 +4071,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#iトリガーをおす$R　時間の長さで$R　ジャンプの高さがかわるんだよ。$W$P$C07「$C02#iをチョコンとおして小ジャンプ。$R　・・・そんなうごきも$R　ためしてみるといいよ！$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02How long you press$Rthe #i trigger changes how$Rhigh you jump.$W$P$C07\"$C02Give #i a quick tap for$Ra little hop. You should$Rtry using that, too!$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_0945F",
@@ -4084,7 +4084,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ポッドは、$R　ガンやボムとちがって、$R　うってもスキができないんだ。$W$P$C07「$C02だから、　いつでも$R　どんどん使った方がいいよ。$W$P$C07「$C02ただ、　爆風に自分から$R　つっこんだりしないように気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Unlike your Gun and$RBomb, firing a Pod never leaves$Ryou open.$W$P$C07\"$C02So you should fire them off as$Roften as you like!$W$P$C07\"$C02Just be careful not to run into$Rthe blast yourself.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_09570",
@@ -4097,7 +4097,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02高いジャンプほど、$R　着地したときのスキも大きくなるんだ。$W$P$C07「$C02おなじ高さでも、$R　空中ダッシュからの着地は$R　さらにスキが大きくなるよ。$W$P$C07「$C02着地のときは、$R　スキをねらわれないように、$R　かべのうしろにおりたりするといいよ。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02The higher you$Rjump, the longer you're$Ropen when you land.$W$P$C07\"$C02Even from the same height,$Rlanding from an air dash is$Rworse.$W$P$C07\"$C02So try landing behind a wall,$Rwhere they can't catch you off$Rguard.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_096A5",
@@ -4110,7 +4110,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ポッドをうつときは$R　はっしゃ方向をかんがえてみてね。$W$P$C07「$C02ポッドを先回りさせて、$R　あいてのすすむ道をふさいだり、$R　いろいろな使い方ができるよ。$W$P$C07「$C02とくにホロセウムの４すみ（コーナー）に$R　おいこむようにするといいよ！$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02When you fire a Pod,$Rthink about which way you$Rlaunch it.$W$P$C07\"$C02You can send it ahead$Rto cut off your opponent,$Rand lots more.$W$P$C07\"$C02It works best if you drive them$Rinto a corner of the Holosseum!$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_097D6",
@@ -4123,7 +4123,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02空中ダッシュには、$R　いろんなおもしろい使い方があるんだよ。$W$P$C07「$C02着地すると見せかけて$R　フェイントでダッシュ、$W$P$C07「$C02遠くからあいてへの$R　急接近〔きゅうせっきん〕などなど・・・。$W$P$C07「$C02弾よけに使うのもいいけど、$R　スキが大きいから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Air dashes have all$Rkinds of fun uses.$W$P$C07\"$C02Pretend you're about to land,$Rthen fake them out with a dash...$W$P$C07\"$C02Or close in fast on an$Ropponent who's far$Raway... Things like that!$W$P$C07\"$C02They're good for dodging shots,$Rbut they leave you wide open, so$Rbe careful.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_09925",
@@ -4136,7 +4136,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#cボタン・アタックで、$R　赤く光ってる間は$R　無敵〔むてき〕なんだよ。$W$P$C07「$C02これをうまく使えば$R　あいての攻撃をすりぬけて近づくことも$R　できるんだ。$W$P$C07「$C02ただし、　その前後に$R　大きなスキがあるから、$R　きけんも大きいんだけどね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02When you do a #c button$Rattack, you're invincible while$Rglowing red.$W$P$C07\"$C02Use it well, and you can slip$Rright through enemy fire to get$Rclose!$W$P$C07\"$C02But you're wide open just$Rbefore and after, so it's also a$Rbig risk.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_09A5E",
@@ -4149,7 +4149,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#bボタンをおしたままにして$R　#tスティックをうごかすと、$R　ボムをおとすばしょがかえられるよ。$W$P$C07「$C02おとすばしょをかえて、$R　あいての道をふさぐのに使うと$R　べんりなボムもあるんだ。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Hold #b and move the #t$RStick to change where your$RBomb lands.$W$P$C07\"$C02Some Bombs are great for$Rblocking your opponent's path$Rthat way.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_09B5D",
@@ -4162,7 +4162,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02#tスティックをあいての方向へ$R　たおしながら#bボタンをおすと、$R　その分ボムが遠くまでとぶんだよ。$W$P$C07「$C02そのとき、　#bボタンを$R　少し長めにおすのがコツだよ！$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Tilt the #t Stick toward$Ryour opponent as you press #b$Rto throw Bombs farther.$W$P$C07\"$C02The trick is to hold #b down just$Ra little longer!$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch04_09C44",
@@ -4201,7 +4201,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「$A00、　おはよう。$W$R　今日もまたカスタムロボやりに$R　行くんでしょ？$W$P「どう、　すこしはじょうたつしたの？」$W",
-  "en": ""
+  "en": "$F00Mom: \"Good morning,$R$A00.$W$P\"Off to play Custom Robo again$Rtoday?$W$P\"So, are you getting any better?\"$W"
  },
  {
   "id": "ch04_09D2F",
@@ -4227,7 +4227,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ここはワシからも$R　アドバイスしてやろう。$W$P「ファニーオールドマンとの$R　戦い方についてだ。$W$P「さっききいたとおり、$R　ファニーオールドマンは$R　とにかく空中戦に強い。$W$P「だから、　ヤツが空中にいるときは$R　ムリに攻撃しようとせず、$R　にげて回るのだ。$W$P「ダッシュをおえて地上におりたとき、$R　わずかなスキができる。$R　そこをねらえ！$W$P「それと、$R　ヤツのうごきのおそさもねらい目だ。$W$P「３ウェイガンやバーティカルガンなど、$R　攻撃はんいのひろいガンに弱いぞ。$W$P「・・・もういちど指南するか？」$W",
-  "en": ""
+  "en": "$F00Professor: \"Allow me to offer$Rsome advice of my own here.$W$P\"It concerns how to fight a$RFunny Old Man, you see.$W$P\"As you just heard, a Funny Old$RMan is a terror in the air.$W$P\"So when he's airborne, don't$Rforce an attack. Run for it!$W$P\"When his dash ends and he$Rlands, there's a slight opening.$RStrike then!$W$P\"His slow movement is another$Rweakness to exploit.$W$P\"He's weak to Guns with a wide$Rspread, like the 3-Way Gun or$RVertical Gun.$W$P\"...Shall I instruct$Ryou once more, eh?\"$W"
  },
  {
   "id": "ch04_09F71",
@@ -4240,7 +4240,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ファニーオールドマンとの$R　戦い方についてアドバイスしてやろう。$W$P「ファニーオールドマンは$R　とにかく空中戦に強い。$W$P「だから、　ヤツが空中にいるときは$R　ムリに攻撃しようとせず、$R　にげて回るのだ。$W$P「ダッシュをおえて地上におりたとき、$R　わずかなスキができる。$R　そこをねらえ！$W$P「それと、$R　ヤツのうごきのおそさもねらい目だ。$W$P「３ウェイガンやバーティカルガンなど、$R　攻撃はんいのひろいガンに弱いぞ。$W$P「・・・もういちど指南するか？」$W",
-  "en": ""
+  "en": "$F00Professor: \"Let me advise you$Ron how to fight a Funny Old Man.$W$P\"A Funny Old Man is a terror in$Rthe air, you see.$W$P\"So when he's airborne, don't$Rforce an attack. Run for it!$W$P\"When his dash ends and he$Rlands, there's a slight opening.$RStrike then!$W$P\"His slow movement is another$Rweakness to exploit.$W$P\"He's weak to Guns with a wide$Rspread, like the 3-Way Gun or$RVertical Gun.$W$P\"...Shall I instruct$Ryou once more, eh?\"$W"
  },
  {
   "id": "ch04_0A144",
@@ -4279,7 +4279,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウキャ！？$W$R　（戦うか！？）」$W",
-  "en": ""
+  "en": "Caesar: \"Ook-kyah!?$W$R(Will you fight!?)\"$W"
  },
  {
   "id": "ch04_0A1DF",
@@ -4305,7 +4305,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「　『オマエだって』　・・・何だ！？$W$R　た、　戦ってやろうじゃねえか！$W$P$F01「$A00！　オレと戦え！！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Even me... WHAT!?$W$RF-fine, I'll fight! You asked for it!$W$P$F01\"$A00! Fight me!!\"$W"
  },
  {
   "id": "ch04_0A28D",
@@ -4318,7 +4318,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ふざけるな！$W$R　サルとは戦えても、$R　オレとは戦えねえっていうのか！？$W$P$F01「さあ、　オレと戦え！！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Don't screw with me!$W$RYou'll fight a monkey, but you$Rwon't fight me!?$W$P$F01\"Come on! Fight me!!\"$W"
  },
  {
   "id": "ch04_0A306",
@@ -4344,7 +4344,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00オヤジ「・・・ヌハハハハ、$R　ワシの名は人よんでロボキチ！$R　いご、　お見知りおきを！$W$P「ワシが使うロボは、$R　ファニーオールドマン型の$R　“独眼爺〔どくがんじい〕”。$W$P「空中戦では$R　あっとうてきな強さをはっきする、$R　キュートなじいさんロボじゃぞ。$W$P「空中ダッシュは、$R　速度こそおそいものの、$R　何と６回までれんぞくでできるのじゃ。$W$P「だが、　ざんねんながら$R　地上での移動はきわめておそい。$W$P「つねに空をとんでいるくらいの$R　つもりでコマンドするのがコツじゃ。$W$P「・・・今いちどの$R　指南〔しなん〕がひつようか？」$W",
-  "en": ""
+  "en": "$F00Old Man: \"...Nuhahahaha! People$Rcall me Robokichi! I bid thee$Rremember it!$W$P\"My Robo is Dokuganjii, a Funny$ROld Man type.$W$P\"He's an adorable old codger of$Ra Robo with overwhelming might$Rin the air!$W$P\"His air dash may be slow, but$Rhe can do it six times in a row, if$Ryou please!$W$P\"Alas, on the ground he is$Rdreadfully slow, I'm afraid.$W$P\"The trick is to command him as$Rthough he were always in flight.$W$P\"...Dost thou require my guidance$Ronce more?\"$W"
  },
  {
   "id": "ch04_0A574",
@@ -4357,7 +4357,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「ワシが使うロボは、$R　ファニーオールドマン型の$R　“独眼爺〔どくがんじい〕”。$W$P「空中戦では$R　あっとうてきな強さをはっきする、$R　キュートなじいさんロボじゃぞ。$W$P「空中ダッシュは、$R　速度こそおそいものの、$R　何と６回までれんぞくでできるのじゃ。$W$P「だが、　ざんねんながら$R　地上での移動はきわめておそい。$W$P「つねに空をとんでいるくらいの$R　つもりでコマンドするのがコツじゃ。$W$P「・・・今いちどの$R　指南〔しなん〕がひつようか？」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"My Robo$Ris Dokuganjii, a$RFunny Old Man type.$W$P\"He's an adorable old codger of$Ra Robo with overwhelming might$Rin the air!$W$P\"His air dash may be slow, but$Rhe can do it six times in a row, if$Ryou please!$W$P\"Alas, on the ground he is$Rdreadfully slow, I'm afraid.$W$P\"The trick is to command him as$Rthough he were always in flight.$W$P\"...Dost thou require my guidance$Ronce more?\"$W"
  },
  {
   "id": "ch04_0A73F",
@@ -4370,7 +4370,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロボキチ「では、$R　ゆうがにバトルとまいろうか？」$W",
-  "en": ""
+  "en": "$F00Robokichi: \"Then, shall we enjoy$Ran elegant duel?\"$W"
  },
  {
   "id": "ch04_0A778",
@@ -4396,7 +4396,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ワタクシのロボは、$R　リトルスプリンター型の$R　“ベル”。$W$P「地上での移動が速く、$R　とくにはしりはじめの加速〔かそく〕$R　性能はさいこうですわ。$W$P「空中#iトリガーは$R　多段〔ただん〕ジャンプになりますことよ。$W$P「防御力のひくさがたまにきずですが、$R　そこをカバーする戦いができてこその$R　リトルスプリンター使いですわ。$W$P「・・・もういちど$R　ご説明してあげてもよろしくってよ？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"My Robo is Belle, a$RLittle Sprinter type.$W$P\"She is swift on the ground, and$Rher acceleration from a$Rstandstill is simply supreme.$W$P\"The #i trigger in midair$Rgives her an air jump,$RI'll have you know.$W$P\"Her low defense is a small flaw,$Rbut a true Little Sprinter user can$Rmake up for it.$W$P\"...I might be persuaded to$Rexplain it once more, if you like?\"$W"
  },
  {
   "id": "ch04_0A95C",
@@ -4409,7 +4409,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「では、$R　バトルのじゅんびはよろしくって？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Well then, are you$Rquite prepared for battle?\"$W"
  },
  {
   "id": "ch04_0A999",
@@ -4435,7 +4435,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「ボクのロボはァ、$R　セクシースタンナー型の$R　“ジェーン”　デース！$W$P「全ロボ中、　さいだいのジャンプ力と、$R　短い４れんぞく空中ダッシュが$R　とくちょうデース！$W$P「高いところからの$R　攻撃をうまく使えば、$R　とっても強いロボデース！$W$P「・・・もういちど説明$R　テルユーしマスカァ？」$W",
-  "en": ""
+  "en": "$F00Jake: \"My Robo is the$Rfabulous Jane, a Sexy$RStunner type! Oh yeah!$W$P\"She's got the biggest jump of$RALL the Robos, plus four quick$Rair dashes in a row!$W$P\"Attack from way up high, and$Rshe's one super-strong Robo!$W$P\"...So, you want me to tell you$Rone more time, okaaay?\"$W"
  },
  {
   "id": "ch04_0AB13",
@@ -4448,7 +4448,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジェイク「さあ、　ボクとバトル、　ＯＫネ？」$W",
-  "en": ""
+  "en": "$F00Jake: \"Alrighty then! Battle with$Rme, okay?\"$W"
  },
  {
   "id": "ch04_0AB46",
@@ -4474,7 +4474,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「どうなんだ？$R　戦うのか？　にげかえるのか？」$W",
-  "en": ""
+  "en": "Boy: \"So what'll it be? You gonna$Rfight, or run on home?\"$W"
  },
  {
   "id": "ch04_0ABC2",
@@ -4500,7 +4500,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おぼっちゃん、$R　オレと戦う気かい？」$W",
-  "en": ""
+  "en": "Boy: \"Hey, rich kid, you planning$Rto fight me?\"$W"
  },
  {
   "id": "ch04_0AC34",
@@ -4526,7 +4526,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「やっぱ男はこんじょうよ、　こんじょう。$W$R　アタイと戦いたいの？」$W",
-  "en": ""
+  "en": "Girl: \"What a guy really needs is$Rguts. GUTS!$W$RSo, wanna fight me?\"$W"
  },
  {
   "id": "ch04_0ACC2",
@@ -4552,7 +4552,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここは先生やおやの目が$R　とどかないから大すきさ。$W$R　さて、　オレと戦う？」$W",
-  "en": ""
+  "en": "Boy: \"I love this place. No$Rteachers or parents to keep an$Reye on us!$W$P\"So, wanna fight me?\"$W"
  },
  {
   "id": "ch04_0AD5C",
@@ -4591,7 +4591,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ロボの$R　“タイプ”　と　“スタイル”　について$R　おしえてやろうか？」$W",
-  "en": ""
+  "en": "Boy: \"Want me to tell you about$RRobo Types and Styles?\"$W"
  },
  {
   "id": "ch04_0AE33",
@@ -4695,7 +4695,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「　“タクマ塾”　って$R　さいきんよくわだいになるよな。$W$R　オマエ知ってるか、　タクマ塾？」$W",
-  "en": ""
+  "en": "Boy: \"Everyone's talking about$RTakuma Academy lately.$W$P\"You know about Takuma$RAcademy?\"$W"
  },
  {
   "id": "ch04_0B071",
@@ -4799,7 +4799,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この機械のこと、$R　ジロジロ見てたけど、$R　もしかしてこれが何だか知らないの？」$W",
-  "en": ""
+  "en": "Attendant: \"You were staring$Rpretty hard at this machine. You$Rdo know what it is, don't you?\"$W"
  },
  {
   "id": "ch04_0B2C5",
@@ -4851,7 +4851,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ロボをはじめるときは、$R　いくつかおぼえることもあって$R　たいへんだね。$W$P「さいきん、　“ダイブ”　ってことばを$R　おぼえたよ。$R　おしえてあげようか？」$W",
-  "en": ""
+  "en": "Boy: \"There's so much to learn$Rwhen you start out with Robos.$RIt's tough!$W$P\"I just learned what 'Dive' means.$RWant me to tell you?\"$W"
  },
  {
   "id": "ch04_0B46F",
@@ -4916,7 +4916,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「前に、　“ドレッド”　っていう$R　悪の組織〔そしき〕があったんだけど、$R　知ってる？」$W",
-  "en": ""
+  "en": "Boy: \"There used to be an evil$Rsyndicate called Dread. Ever$Rheard of it?\"$W"
  },
  {
   "id": "ch04_0B602",
@@ -5098,7 +5098,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「いや〜、　ボク、$R　ロボをはじめたばかりで、$R　いっしょうけんめい勉強中でさ。$W$P「ホロセウムについて知りたい？」$W",
-  "en": ""
+  "en": "Boy: \"Aw, well, I only just started$Rwith Robos, so I'm studying as$Rhard as I can.$W$P\"Wanna know about the$RHolosseum?\"$W"
  },
  {
   "id": "ch04_0BADE",
@@ -5150,7 +5150,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「メニューがめんについて$R　おしえてあげようか？」$W",
-  "en": ""
+  "en": "Boy: \"Want me to tell you about$Rthe menu screen?\"$W"
  },
  {
   "id": "ch04_0BBF2",
@@ -5176,7 +5176,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch04_0BC98",
@@ -5215,7 +5215,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「カスタマイズがめんで$R　#cボタンをおすと、　ロボやパーツの$R　くわしい説明が見られるだろ？$W$P「その説明がめんの見方や$R　そこに出てくる用語について$R　おしえてあげようか？」$W",
-  "en": ""
+  "en": "Boy: \"You know how pressing #c$Ron the Customize screen shows$Rdetailed Robo and part info?$W$P\"Want me to explain how to read$Rthat screen and the terms on it?\"$W"
  },
  {
   "id": "ch04_0BE0B",

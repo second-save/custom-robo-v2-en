@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch57_00125",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch57_0019D",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch57_001C3",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch57_003C1",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ようこそタクマ塾へ！$W$R　課題をきっちりクリアしてきたようだな、$R　ふふふ。$W$P「では、　はじめるぞ。$W$R　ここのルールは$R　“パーツレンタル・バトル”　だ。$W$P「レンタルするのはガン$S09・・・$S99$R　弾の速度のおそいガンげんていだ！$W$P「バブル、　ホーネット、　ドラゴンなど、$R　こうしたガンを$R　うまく使えないコマンダーは多い。$W$P「ぎゃくにいえば、$R　これらを使いこなせれば、$R　あいてをあっとうすることができる。$W$P「ここをクリアすることで$R　コマンダーとしてさらに大きく$R　成長することができるだろう。$W$P「・・・もう１回説明するか？」$W$D",
-  "en": ""
+  "en": "$F00Takuma: \"Welcome to Takuma$RAcademy.$W$RHeh. You cleared every task.$W$P\"Then we begin.$W$RThe rule here is the Parts Rental$RBattle.$W$P\"You will rent Guns$S09...$S99$Rbut only Guns with slow shots.$W$P\"Bubble, Hornet, Dragon...$RFew Commanders can$Ruse such Guns well.$W$P\"Put another way, master them$Rand you can overwhelm any$Ropponent.$W$P\"Clear this place, and you will$Rgrow greatly as a Commander.$W$P\"...Shall I explain once more?\"$W$D"
  },
  {
   "id": "ch57_005F4",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「よし！　ポジションにつけ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Good. Take your$Rposition.\"$W"
  },
  {
   "id": "ch57_00640",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オレのじゅんばんはまだだ」$W",
-  "en": ""
+  "en": "$F00Takuma: \"It is not my turn yet.\"$W"
  },
  {
   "id": "ch57_00684",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「じゅんびがよければ$R　デッキの前に立て！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"When you are ready,$Rstep up to the deck.\"$W"
  },
  {
   "id": "ch57_006BD",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ふふふ、$R　おそいガンだけの戦いには$R　けっこうくろうしたんじゃないか？$W$P$F01「さいごはオレがあいてだ。$R　さあ、　はじめるぞ！」$W$D",
-  "en": ""
+  "en": "$F00Takuma: \"Heh. Fighting with only$Rslow Guns. It was quite a$Rstruggle, was it not?$W$P$F01\"I am your last opponent. Now,$Rlet us begin!\"$W$D"
  },
  {
   "id": "ch57_00767",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01タクマ「いざ、　勝負！」$W",
-  "en": ""
+  "en": "$F01Takuma: \"Now, we battle!\"$W"
  },
  {
   "id": "ch57_00790",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「どうした？$W$R　ここで修行した日々のことを$R　思い出してみろ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"What is wrong?$W$RRemember the days you spent$Rtraining here!\"$W"
  },
  {
   "id": "ch57_007EC",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「うむ、　みごとだ。$R　よくぞこれだけのハードルを$R　のりこえたな。$W$P「つぎはタクマ塾のしあげだ。$R　となりの$R　“ジロウのバトルフォート”　へ行け。$W$P「では、　また会おう！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Hmm. Splendid. You$Rovercame every one of these$Rhurdles.$W$P\"Now for Takuma Academy's$Rfinal polish. Go next door, to$RJiro's Battle Fort.$W$P\"Until we meet again.\"$W"
  },
  {
   "id": "ch57_008CC",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立って」$W",
-  "en": ""
+  "en": "$F00Girl: \"When you're ready, step up$Rto the deck.\"$W"
  },
  {
   "id": "ch57_00903",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「弾のおそいガンを使うときは$R　ボムやポッドをくみ合わせないとダメよ。$W$P「ガンだけで戦ったら、$R　それは速いガンに負けるにきまってるわ。$W$P「ボムやポッドと$R　くみ合わせることで強くなる。$W$R　だからおそいガンはおもしろいのよ。$W$P「それから、$R　オーバーロードに気をつけるのよ。$W$P「それには、　かべのカゲから$R　小ジャンプを使ってうつのもゆうこうよ。$W$R$F01　じゃ、　そろそろはじめましょうか？」$W$D",
-  "en": ""
+  "en": "$F00Girl: \"When your Gun's shots are$Rslow, you have to combine it$Rwith Bombs and Pods.$W$P\"If you fight with just the Gun, of$Rcourse you'll lose to a fast one.$W$P\"Put it together with Bombs and$RPods, and it gets strong.$W$P\"That's what makes slow Guns$Rso much fun!$W$P\"Oh, and watch out for$ROverload.$W$P\"One good trick is to fire with$Rsmall jumps from behind a wall.$W$R$F01Well, shall we get started?\"$W$D"
  },
  {
   "id": "ch57_00AA2",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少女「よろしくおねがいします！$W$R　$S09・・・$S99トテチテターーーッ！」$V60　$W",
-  "en": ""
+  "en": "$F01Girl: \"I look forward to a good$Rmatch!$W$R$S09...$S99Toot-toot-tootaaaa!\"$V60$W"
  },
  {
   "id": "ch57_00AF7",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「ありがとうございました！$W$R　・・・おそいガンはやっぱり苦手？」$W",
-  "en": ""
+  "en": "$F00Girl: \"Thank you for the match!$W$R...Still having trouble with slow$RGuns?\"$W"
  },
  {
   "id": "ch57_00B44",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少女「ありがとうございました！$W$R　・・・また戦いましょうね」$W",
-  "en": ""
+  "en": "$F02Girl: \"Thank you for the match!$W$R...Let's battle again sometime.\"$W"
  },
  {
   "id": "ch57_00B90",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「また戦いましょうね」$W",
-  "en": ""
+  "en": "Girl: \"Let's battle again$Rsometime.\"$W"
  },
  {
   "id": "ch57_00BBD",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ワシのじゅんばんはまだだぞ」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"It's not my turn$Rjust yet!\"$W"
  },
  {
   "id": "ch57_00BE6",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
-  "en": ""
+  "en": "$F05Prof. Kusama: \"When you're$Rready, step up to the deck, eh?\"$W"
  },
  {
   "id": "ch57_00C1F",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W$D"
  },
  {
   "id": "ch57_00CEE",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
-  "en": ""
+  "en": "$F01Professor: \"Now you'll see Prof.$RKusama get serious!$W$R$S09...$S99Muhah!\"$W"
  },
  {
   "id": "ch57_00D4B",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ワシ型ロボに勝てないのなら$R　スズメ型ロボでも出そうかの、　ムハハ」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"If you can't beat$Rmy eagle Robo, shall I bring out$Ra sparrow instead? Muhaha!\"$W"
  },
  {
   "id": "ch57_00D9C",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02博士「こう見えてもわかいころは$R　大型のうちゅうかいはつ用ロボを$R　そうさしてたこともあるのだが・・・。$W$P$F00「カスタムロボはかってがちがうわ、$R　ムハハ」$W",
-  "en": ""
+  "en": "$F02Prof. Kusama: \"Back in my day,$Ryou know, I used to pilot giant$Rrobots for space development...$W$P$F00\"But a Custom Robo is a whole$Rdifferent beast! Muhaha!\"$W"
  },
  {
   "id": "ch57_00E48",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「これからも気をぬくことなく$R　がんばるのじゃぞ！」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"Keep$Rat it, my boy, and don't$Ryou go slacking off!\"$W"
  },
  {
   "id": "ch57_00E94",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレのじゅんばんはまだだぞ」$W",
-  "en": ""
+  "en": "Boy: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch57_00EB9",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Boy: \"If you're ready, get up to$Rthe deck.\"$W"
  },
  {
   "id": "ch57_00EEE",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よけいなゴタクはぬきだ。$R　さっそくはじめるぞ？」$W$D",
-  "en": ""
+  "en": "$F01Boy: \"Enough small talk. Shall$Rwe get right to it?\"$W$D"
  },
  {
   "id": "ch57_00F2F",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99てなもんやーーーっ！」$V60　$W",
-  "en": ""
+  "en": "$F01Boy: \"I look forward to a good$Rmatch!$W$R$S09...$S99Thaaat's how it iiiis!\"$V60$W"
  },
  {
   "id": "ch57_00F84",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少年「ありがとうございました！$W$R　・・・タクマ塾にもう一度$R　入門した方がいいんじゃないか？」$W",
-  "en": ""
+  "en": "$F00Boy: \"Thank you for the match!$W$R...Maybe you should re-enroll at$RTakuma Academy?\"$W"
  },
  {
   "id": "ch57_00FEB",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02少年「ありがとうございました！$W$R　・・・やっぱりキミは$R　りっぱなＶコマンダーだよ！」$W",
-  "en": ""
+  "en": "$F02Boy: \"Thank you for the match!$W$R...You really are a first-rate$RV-Commander!\"$W"
  },
  {
   "id": "ch57_01051",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「やっぱりキミは$R　りっぱなＶコマンダーだよ！」$W",
-  "en": ""
+  "en": "Boy: \"You really are a first-rate$RV-Commander!\"$W"
  },
  {
   "id": "ch57_0108F",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「オレのじゅんばんはまだだ！」$W",
-  "en": ""
+  "en": "$F00Hayao: \"It's not my turn yet!\"$W"
  },
  {
   "id": "ch57_010BA",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「じゅんびがよければ$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Hayao: \"If you're ready, get up$Rto the deck.\"$W"
  },
  {
   "id": "ch57_010F1",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「また会ったな。$R　あちこち修行をつづけてる$R　みたいじゃねえか。$W$P$F05「・・・やい、　オマエ、$R　むかしのユリエのこととか$R　くわしいことは知らないだろう？$W$P$F00「オレは知ってるぞ。$W$R　アイツ、　前は体が弱くて$R　おとなしいヤツだったんだ。$W$P「１年前にけんこうになって$R　コマンダーになったんだ。$W$P$F05「せいかくがずいぶんかわって$R　おどろいたけど$S09・・・$S99$W$R　あれはあれで・・・。$W$P$F00「それからな、$R　マスコット人形づくりがすきなんだ。$W$P「オレももらったことあるぞ。$W$R$F05　$S09・・・$S99すげえヘタクソだけどな。$W$P$F00「すきな科目は、$R　音楽と算数と理科$S09・・・$S99$R　と、　さいきんは体育。$W$P「すきなたべものは$R　サザエのつぼやきと、　タケノコごはんと、$R　キムチなべだ。$W$P「ネットでのハンドル・ネームは$R　“ユリポン”　。$W$P「さいきんはカスタムロボのけいじばんで$R　『元チャンピオン・マモルの妹って$R　せいかく悪いっていうウワサ、　ホント？』$W$P「というはつげんにかみついて、$R　長いツリーをつくって$R　ネットバトルしていた。$W$P$F05「・・・$S06はぁはぁ$S09・・・$S99$W$R$F00　ど、　どうだ！？$R　オマエの知らないことばかりだろ！？$W$P$F01「さあ、　ついでにバトルでも$R　ボコボコにしてやる！$R　じゅんびはいいな？」$W$D",
-  "en": ""
+  "en": "$F00Hayao: \"So we meet again.$RLooks like you're still training all$Rover the place.$W$P$F05\"...Hey, you. I bet you$Rdon't know much about$RYurie's past, do you?$W$P$F00\"Well, I do!$W$RShe used to be a quiet girl with a$Rweak constitution.$W$P\"Then a year ago she got$Rhealthy and became a$RCommander.$W$P$F05\"I was shocked at how much her$Rpersonality changed, but$S09...$S99$W$Rshe's kind of nice that way too...$W$P$F00\"And another thing. She likes$Rmaking little mascot dolls.$W$P\"She even gave me one once!$W$R$F05$S09...$S99It was really badly made,$Rthough.$W$P$F00\"Her favorite subjects$Rare music, math,$Rscience$S09...$S99 and lately, P.E.$W$P\"Her favorite foods are grilled$Rturban shells, bamboo shoot rice$Rand kimchi hot pot.$W$P\"Her online handle is 'Yuripon.'$W$P\"Lately, somebody posted this$Ron a Custom Robo message$Rboard:$W$P\"'Is it true that ex-champion$RMamoru's little sister has a$Rnasty personality?'$W$P\"She bit back, the thread got$Rsuper long, and it turned into a$Rfull-on net battle.$W$P$F05\"...$S06Hahh, hahh$S09...$S99$W$R$F00H-how about that!? You didn't$Rknow any of it, did you!?$W$P$F01\"And now I'll pound you in battle$Rwhile I'm at it! You ready!?\"$W$D"
  },
  {
   "id": "ch57_01586",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ハヤオ「行くぜ！」$W",
-  "en": ""
+  "en": "$F01Hayao: \"Here I come!\"$W"
  },
  {
   "id": "ch57_0159F",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「ユリエがすきなのは$R　強いコマンダーなんだよ！$W$R　これでオマエはだつらくだな！」$W",
-  "en": ""
+  "en": "$F00Hayao: \"Yurie likes strong$RCommanders!$W$P\"And that means you're out of$Rthe running!\"$W"
  },
  {
   "id": "ch57_01600",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「オレはぜったいに$R　オマエのひきたてやくにはならないぜ！$R　おぼえてやがれ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"I'm never gonna be the$Rguy who makes you look good! I$Rwon't forget this!\"$W"
  },
  {
   "id": "ch57_0165D",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「・・・おぼえてやがれ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"...I won't forget this!\"$W"
  },
  {
   "id": "ch57_0168D",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ワタクシのじゅんばんは$R　まだですことよ」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"I'm afraid it is not yet$Rmy turn.\"$W"
  },
  {
   "id": "ch57_016C8",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「じゅんびがよければ$R　デッキの前にお立ちなさい」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"If you are prepared,$Rdo step up to the deck.\"$W"
  },
  {
   "id": "ch57_01709",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　$A00さん、$R　またお会いできましたわね。$W$P「タクマ塾のレベルの高さは$R　上をめざすものとしては$R　たいへんみりょくてきですわ。$W$P$F05「ところで、　ここだけの話ですが、$R　タクマ塾のうんえいしきんについて$R　ごぞんじかしら？$W$P$F01「じつは、　わがラムダ社が$R　えんじょしてるんですのよ。$W$P$F00「数年前のこと、　タクマさんは$R　コマンダーの塾をひらきたいという$R　ゆめをもっていました。$W$P$F05「ですが、　とうぜんのことながら$R　それにはたくさんのお金がひつようです。$W$P「なやんだすえ、　タクマさんは$R　ワタクシのおじいさまに$R　しきんのえんじょをたのみました。$W$P$F00「ワタクシのおじいさまというのは$R　もちろんラムダ社会長のことですわ。$W$P$F05「おじいさまは、　タクマさんの$R　ロボにかける情熱に心うたれ、$R　えんじょをひきうけたのです。$W$P$F00「塾のせいきょうぶりを見るに、$R　おじいさまのがんりきは$R　たしかだったようですわね。$W$P$F01「さあ、　バトルをはじめましょうか。$R　じゅんびはよろしくって？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"Oh my, $A00.$RHow delightful to meet again.$W$P\"For those who aim for the top,$RTakuma Academy's high$Rstandards are most attractive.$W$P$F05\"Incidentally, and just between$Rus, do you know how the$Racademy is funded?$W$P$F01\"The truth is, our very own$RLambda Corp. supports it.$W$P$F00\"Some years ago, Takuma$Rdreamed of opening a school for$RCommanders.$W$P$F05\"Naturally, however, such a$Rthing requires a great deal of$Rmoney.$W$P\"After much agonizing, Takuma$Rasked my grandfather for$Rfinancial support.$W$P$F00\"My grandfather, of course, is$Rthe Chairman of Lambda Corp.$W$P$F05\"Takuma's passion for Robos$Rtouched my grandfather's heart,$Rand he agreed to help.$W$P$F00\"Judging by how the academy$Rhas flourished, Grandfather's$Reye was quite reliable.$W$P$F01\"Now, shall we begin our battle?$RAre you quite prepared?\"$W$D"
  },
  {
   "id": "ch57_01AB8",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"Feast your eyes on$Rthe splendid dance of Belle,$R'Fairy of the Holosseum'!\"$W"
  },
  {
   "id": "ch57_01B11",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「オーッホッホッホ！$R　しゅくはいをあげましょう！$W$R　じい！　これ、　じい！$W$P$F05「$S09・・・$S99あ、$R　ここにはいないのでしたわね・・・」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"Ohhh-hohohoho! A$Rtoast to my victory!$W$RButler! I say, butler!$W$P$F05\"$S09...$S99Ah, yes. He isn't here today,$Ris he...\"$W"
  },
  {
   "id": "ch57_01BB0",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02カトレア「まあ、$R　すこしはやりますわね。$W$P$F00「ワタクシを楽しませてくれたおれいに$R　今使ったフェニックスガンについて$R　おおしえしましょう。$W$P「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W$D",
-  "en": ""
+  "en": "$F02Cattleya: \"My, you do have$Rsome skill, don't you?$W$P$F00\"As thanks for amusing me, I$Rshall teach you about the$RPhoenix Gun I just used.$W$P\"The Phoenix Gun easily hits$Rdistant foes, so do fight at long$Rrange.$W$P\"Its ground shot leaves a looong$Rribbon in the air.$W$R...Do you see what that means?$W$P\"It means it easily hits$Ropponents who jump.$W$P$F01\"Those who bounce about like$Rcircus performers will meet their$Rend! Ohohoho!$W$P$F00\"And should your opponent$Rdraw near, fire an air shot$Rwithout delay.$W$P\"A hit blows them far away, so$Ryou can return to fighting at long$Rrange.$W$P$F01\"...I would not mind explaining it$Rto you once more, if you like.\"$W$D"
  },
  {
   "id": "ch57_01EA3",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"The Phoenix Gun$Reasily hits distant foes, so do$Rfight at long range.$W$P\"Its ground shot leaves a looong$Rribbon in the air.$W$R...Do you see what that means?$W$P\"It means it easily hits$Ropponents who jump.$W$P$F01\"Those who bounce about like$Rcircus performers will meet their$Rend! Ohohoho!$W$P$F00\"And should your opponent$Rdraw near, fire an air shot$Rwithout delay.$W$P\"A hit blows them far away, so$Ryou can return to fighting at long$Rrange.$W$P$F01\"...I would not mind explaining it$Rto you once more, if you like.\"$W$D"
  },
  {
   "id": "ch57_020DE",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「ここは$R　訓練にはいいばしょですが$R　ちょっとほこりっぽいですわね。$W$P「今日は早くべっそうにもどって$R　シャワーをあびてやすむとしましょう。$W$P$F00「ええと、$R　ここからいちばん近いべっそうは・・・」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"This is a fine place to$Rtrain, but it is a trifle dusty.$W$P\"I believe I shall return to my$Rvilla early, take a shower and$Rretire for the day.$W$P$F00\"Let me see, my nearest villa$Rfrom here would be...\"$W"
  },
  {
   "id": "ch57_021B9",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「楽しいバトルでしたわ、$R　オホホホホホホ・・・」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"What a delightful$Rbattle that was. Ohohohohoho...\"$W"
  },
  {
   "id": "ch57_0220D",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「何でこんなに$R　人が少ないかというとだな、$R　ちょうきやすみ中なんだ。$W$P「ほとんどの塾生は$R　おやもとにかえってるんだよ。$W$P「・・・でも、$R　ねっしんなコマンダーは$R　こうしてのこってるんだけどな」$W",
-  "en": ""
+  "en": "Boy: \"Wondering why there's$Rhardly anyone here? It's our long$Rvacation.$W$P\"Most of the students have gone$Rhome to their parents.$W$P\"...But the really$Rkeen Commanders$Rstay behind, like us.\"$W"
  },
  {
   "id": "ch57_022E9",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレはもうにげ出さないぞ！」$W",
-  "en": ""
+  "en": "Boy: \"I'm not gonna run away$Ranymore!\"$W"
  },
  {
   "id": "ch57_02317",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「タイヘイ君、　元気にしてる？$W$R　たべすぎたりしてない？　ウフフ」$W",
-  "en": ""
+  "en": "Girl: \"Are you doing well, Taihei?$W$RNot overeating, I hope? Heehee!\"$W"
  },
  {
   "id": "ch57_0236B",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「こんどこそがんばろうね！」$W",
-  "en": ""
+  "en": "Girl: \"Let's do our best this time!\"$W"
  },
  {
   "id": "ch57_023BB",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１４］「タクマ塾ふたたび」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u14]$R\"Takuma Academy Returns\"$RWant to hear it?$D"
  },
  {
   "id": "ch57_023EE",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch57_0244E",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch57_024BB",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch57_024D6",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch57_02539",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ようこそタクマ塾へ！$W$R　課題をきっちりクリアしてきたようだな、$R　ふふふ。$W$P「では、　はじめるぞ。$W$R　ここのルールは$R　“パーツレンタル・バトル”　だ。$W$P「レンタルするのはガン$S09・・・$S99$R　弾の速度のおそいガンげんていだ！$W$P「バブル、　ホーネット、　ドラゴンなど、$R　こうしたガンを$R　うまく使えないコマンダーは多い。$W$P「ぎゃくにいえば、$R　これらを使いこなせれば、$R　あいてをあっとうすることができる。$W$P「ここをクリアすることで$R　コマンダーとしてさらに大きく$R　成長することができるだろう。$W$P「・・・もう１回説明するか？」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Welcome to Takuma$RAcademy.$W$RHeh. You cleared every task.$W$P\"Then we begin.$W$RThe rule here is the Parts Rental$RBattle.$W$P\"You will rent Guns$S09...$S99$Rbut only Guns with slow shots.$W$P\"Bubble, Hornet, Dragon...$RFew Commanders can$Ruse such Guns well.$W$P\"Put another way, master them$Rand you can overwhelm any$Ropponent.$W$P\"Clear this place, and you will$Rgrow greatly as a Commander.$W$P\"...Shall I explain once more?\"$W"
  },
  {
   "id": "ch57_0279F",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「ふふふ、$R　おそいガンだけの戦いには$R　けっこうくろうしたんじゃないか？$W$P$F01「さいごはオレがあいてだ。$R　さあ、　はじめるぞ！」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Heh. Fighting with only$Rslow Guns. It was quite a$Rstruggle, was it not?$W$P$F01\"I am your last opponent. Now,$Rlet us begin!\"$W"
  },
  {
   "id": "ch57_02832",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00少女「弾のおそいガンを使うときは$R　ボムやポッドをくみ合わせないとダメよ。$W$P「ガンだけで戦ったら、$R　それは速いガンに負けるにきまってるわ。$W$P「ボムやポッドと$R　くみ合わせることで強くなる。$W$R　だからおそいガンはおもしろいのよ。$W$P「それから、$R　オーバーロードに気をつけるのよ。$W$P「それには、　かべのカゲから$R　小ジャンプを使ってうつのもゆうこうよ。$W$R$F01　じゃ、　そろそろはじめましょうか？」$W",
-  "en": ""
+  "en": "$F00Girl: \"When your Gun's shots are$Rslow, you have to combine it$Rwith Bombs and Pods.$W$P\"If you fight with just the Gun, of$Rcourse you'll lose to a fast one.$W$P\"Put it together with Bombs and$RPods, and it gets strong.$W$P\"That's what makes slow Guns$Rso much fun!$W$P\"Oh, and watch out for$ROverload.$W$P\"One good trick is to fire with$Rsmall jumps from behind a wall.$W$R$F01Well, shall we get started?\"$W"
  },
  {
   "id": "ch57_02A12",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "$F00Prof. Kusama: \"Why, hello,$R$A00! So we meet again!$W$P\"Takuma Academy has so many$Rfine Commanders, I can't help$Rdropping in now and then.$W$P$F01\"Now then, let's battle! Are you$Rready, my boy?\"$W"
  },
  {
   "id": "ch57_02B22",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01少年「よけいなゴタクはぬきだ。$R　さっそくはじめるぞ？」$W",
-  "en": ""
+  "en": "$F01Boy: \"Enough small talk. Shall$Rwe get right to it?\"$W"
  },
  {
   "id": "ch57_02BA4",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ハヤオ「また会ったな。$R　あちこち修行をつづけてる$R　みたいじゃねえか。$W$P$F05「・・・やい、　オマエ、$R　むかしのユリエのこととか$R　くわしいことは知らないだろう？$W$P$F00「オレは知ってるぞ。$W$R　アイツ、　前は体が弱くて$R　おとなしいヤツだったんだ。$W$P「１年前にけんこうになって$R　コマンダーになったんだ。$W$P$F05「せいかくがずいぶんかわって$R　おどろいたけど$S09・・・$S99$W$R　あれはあれで・・・。$W$P$F00「それからな、$R　マスコット人形づくりがすきなんだ。$W$P「オレももらったことあるぞ。$W$R$F05　$S09・・・$S99すげえヘタクソだけどな。$W$P$F00「すきな科目は、$R　音楽と算数と理科$S09・・・$S99$R　と、　さいきんは体育。$W$P「すきなたべものは$R　サザエのつぼやきと、　タケノコごはんと、$R　キムチなべだ。$W$P「ネットでのハンドル・ネームは$R　“ユリポン”　。$W$P「さいきんはカスタムロボのけいじばんで$R　『元チャンピオン・マモルの妹って$R　せいかく悪いっていうウワサ、　ホント？』$W$P「というはつげんにかみついて、$R　長いツリーをつくって$R　ネットバトルしていた。$W$P$F05「・・・$S06はぁはぁ$S09・・・$S99$W$R$F00　ど、　どうだ！？$R　オマエの知らないことばかりだろ！？$W$P$F01「さあ、　ついでにバトルでも$R　ボコボコにしてやる！$R　じゅんびはいいな？」$W",
-  "en": ""
+  "en": "$F00Hayao: \"So we meet again.$RLooks like you're still training all$Rover the place.$W$P$F05\"...Hey, you. I bet you$Rdon't know much about$RYurie's past, do you?$W$P$F00\"Well, I do!$W$RShe used to be a quiet girl with a$Rweak constitution.$W$P\"Then a year ago she got$Rhealthy and became a$RCommander.$W$P$F05\"I was shocked at how much her$Rpersonality changed, but$S09...$S99$W$Rshe's kind of nice that way too...$W$P$F00\"And another thing. She likes$Rmaking little mascot dolls.$W$P\"She even gave me one once!$W$R$F05$S09...$S99It was really badly made,$Rthough.$W$P$F00\"Her favorite subjects$Rare music, math,$Rscience$S09...$S99 and lately, P.E.$W$P\"Her favorite foods are grilled$Rturban shells, bamboo shoot rice$Rand kimchi hot pot.$W$P\"Her online handle is 'Yuripon.'$W$P\"Lately, somebody posted this$Ron a Custom Robo message$Rboard:$W$P\"'Is it true that ex-champion$RMamoru's little sister has a$Rnasty personality?'$W$P\"She bit back, the thread got$Rsuper long, and it turned into a$Rfull-on net battle.$W$P$F05\"...$S06Hahh, hahh$S09...$S99$W$R$F00H-how about that!? You didn't$Rknow any of it, did you!?$W$P$F01\"And now I'll pound you in battle$Rwhile I'm at it! You ready!?\"$W"
  },
  {
   "id": "ch57_0307A",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　$A00さん、$R　またお会いできましたわね。$W$P「タクマ塾のレベルの高さは$R　上をめざすものとしては$R　たいへんみりょくてきですわ。$W$P$F05「ところで、　ここだけの話ですが、$R　タクマ塾のうんえいしきんについて$R　ごぞんじかしら？$W$P$F01「じつは、　わがラムダ社が$R　えんじょしてるんですのよ。$W$P$F00「数年前のこと、　タクマさんは$R　コマンダーの塾をひらきたいという$R　ゆめをもっていました。$W$P$F05「ですが、　とうぜんのことながら$R　それにはたくさんのお金がひつようです。$W$P「なやんだすえ、　タクマさんは$R　ワタクシのおじいさまに$R　しきんのえんじょをたのみました。$W$P$F00「ワタクシのおじいさまというのは$R　もちろんラムダ社会長のことですわ。$W$P$F05「おじいさまは、　タクマさんの$R　ロボにかける情熱に心うたれ、$R　えんじょをひきうけたのです。$W$P$F00「塾のせいきょうぶりを見るに、$R　おじいさまのがんりきは$R　たしかだったようですわね。$W$P$F01「さあ、　バトルをはじめましょうか。$R　じゅんびはよろしくって？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Oh my, $A00.$RHow delightful to meet again.$W$P\"For those who aim for the top,$RTakuma Academy's high$Rstandards are most attractive.$W$P$F05\"Incidentally, and just between$Rus, do you know how the$Racademy is funded?$W$P$F01\"The truth is, our very own$RLambda Corp. supports it.$W$P$F00\"Some years ago, Takuma$Rdreamed of opening a school for$RCommanders.$W$P$F05\"Naturally, however, such a$Rthing requires a great deal of$Rmoney.$W$P\"After much agonizing, Takuma$Rasked my grandfather for$Rfinancial support.$W$P$F00\"My grandfather, of course, is$Rthe Chairman of Lambda Corp.$W$P$F05\"Takuma's passion for Robos$Rtouched my grandfather's heart,$Rand he agreed to help.$W$P$F00\"Judging by how the academy$Rhas flourished, Grandfather's$Reye was quite reliable.$W$P$F01\"Now, shall we begin our battle?$RAre you quite prepared?\"$W"
  },
  {
   "id": "ch57_0346A",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02カトレア「まあ、$R　すこしはやりますわね。$W$P$F00「ワタクシを楽しませてくれたおれいに$R　今使ったフェニックスガンについて$R　おおしえしましょう。$W$P「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W",
-  "en": ""
+  "en": "$F02Cattleya: \"My, you do have$Rsome skill, don't you?$W$P$F00\"As thanks for amusing me, I$Rshall teach you about the$RPhoenix Gun I just used.$W$P\"The Phoenix Gun easily hits$Rdistant foes, so do fight at long$Rrange.$W$P\"Its ground shot leaves a looong$Rribbon in the air.$W$R...Do you see what that means?$W$P\"It means it easily hits$Ropponents who jump.$W$P$F01\"Those who bounce about like$Rcircus performers will meet their$Rend! Ohohoho!$W$P$F00\"And should your opponent$Rdraw near, fire an air shot$Rwithout delay.$W$P\"A hit blows them far away, so$Ryou can return to fighting at long$Rrange.$W$P$F01\"...I would not mind explaining it$Rto you once more, if you like.\"$W"
  },
  {
   "id": "ch57_03731",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"The Phoenix Gun$Reasily hits distant foes, so do$Rfight at long range.$W$P\"Its ground shot leaves a looong$Rribbon in the air.$W$R...Do you see what that means?$W$P\"It means it easily hits$Ropponents who jump.$W$P$F01\"Those who bounce about like$Rcircus performers will meet their$Rend! Ohohoho!$W$P$F00\"And should your opponent$Rdraw near, fire an air shot$Rwithout delay.$W$P\"A hit blows them far away, so$Ryou can return to fighting at long$Rrange.$W$P$F01\"...I would not mind explaining it$Rto you once more, if you like.\"$W"
  },
  {
   "id": "ch57_0396A",

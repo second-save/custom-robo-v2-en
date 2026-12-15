@@ -51,7 +51,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ。$W$P「・・・もういちど説明するか？」$W$D",
-  "en": ""
+  "en": "$F00Jiro: \"You've sure come a long$Rway, $A00.$W$P\"You're the real deal now.$W$RAnd if I'm the one saying it, it's$Rgotta be true.$W$P\"So naturally, your next goal$Rhas to be the 'Great Robo Cup.'$W$P\"That's why I'm gonna put a new$Rchallenge in front of you.$W$P\"I call it 'The Grand Battle'!$W$P\"The buildings you're about to$Renter are full of Commanders$Ritching to fight you.$W$P\"Beat every last one of 'em, and$Rthe door to another building$Ropens up.$W$P\"You keep battling like that, and$Ryou keep moving forward.$W$P\"This world's still got plenty of$RRobos and parts you've never$Rlaid eyes on.$W$P\"Get your hands on those, and$Rmake your own Custom Robo$RWorld bigger and bigger!$W$P\"Keep on fighting, and$Rsooner or later the Robo$RCup qualifiers will start.$W$P\"Win your way through those,$Rand it's on to the finals.$W$P\"The other Commanders out$Rthere have their eyes on the$RRobo Cup, same as you.$W$P\"Don't let all that fire overwhelm$Ryou, heh.$W$P\"...One last thing. It's important,$Rso listen up.$W$P\"In 'The Grand Battle,' you'll run$Rinto some battle rules you've$Rnever seen before.$W$P\"What kind of rules? You'll have$Rto get that far and see for$Ryourself.$W$P\"Don't sweat it. Somebody will$Rexplain things whenever you$Rneed it.$W$P\"You're not the same green$Rrookie you used to be,$R$A00.$W$P\"It'd be an insult not to set the$Rbar good and high for you,$Rheheheh.$W$P\"...Want me to go over that$Ragain?\"$W$D"
  },
  {
   "id": "ch43_0071B",
@@ -64,7 +64,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よし、　じゃあ、$R　データのままのパーツがあったら$R　ここで実体化してやろう」$W",
-  "en": ""
+  "en": "$F00Jiro: \"All right. If you've got any$Rparts that are still just data, I'll$Rmaterialize 'em here.\"$W"
  },
  {
   "id": "ch43_0078E",
@@ -77,7 +77,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「よし、　これでじゅんびＯＫだな。$W$R　じゃ、　行ってこい！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Good, that's you all set.$W$RNow get out there!\"$W"
  },
  {
   "id": "ch43_007E4",
@@ -90,7 +90,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「実体化してないパーツは$R　なかったようだな。$W$R　よし！　じゃ、　行ってこい！」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Looks like you had no$Runmaterialized parts.$W$RAll right! Now get out there!\"$W"
  },
  {
   "id": "ch43_0084C",
@@ -103,7 +103,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"You've sure come a long$Rway, $A00.$W$P\"You're the real deal now.$W$RAnd if I'm the one saying it, it's$Rgotta be true.$W$P\"So naturally, your next goal$Rhas to be the 'Great Robo Cup.'$W$P\"That's why I'm gonna put a new$Rchallenge in front of you.$W$P\"I call it 'The Grand Battle'!$W$P\"The buildings you're about to$Renter are full of Commanders$Ritching to fight you.$W$P\"Beat every last one of 'em, and$Rthe door to another building$Ropens up.$W$P\"You keep battling like that, and$Ryou keep moving forward.$W$P\"This world's still got plenty of$RRobos and parts you've never$Rlaid eyes on.$W$P\"Get your hands on those, and$Rmake your own Custom Robo$RWorld bigger and bigger!$W$P\"Keep on fighting, and$Rsooner or later the Robo$RCup qualifiers will start.$W$P\"Win your way through those,$Rand it's on to the finals.$W$P\"The other Commanders out$Rthere have their eyes on the$RRobo Cup, same as you.$W$P\"Don't let all that fire overwhelm$Ryou, heh.$W$P\"...One last thing. It's important,$Rso listen up.$W$P\"In 'The Grand Battle,' you'll run$Rinto some battle rules you've$Rnever seen before.$W$P\"What kind of rules? You'll have$Rto get that far and see for$Ryourself.$W$P\"Don't sweat it. Somebody will$Rexplain things whenever you$Rneed it.$W$P\"You're not the same green$Rrookie you used to be,$R$A00.$W$P\"It'd be an insult not to set the$Rbar good and high for you,$Rheheheh.\"$W"
  },
  {
   "id": "ch43_00E64",
@@ -116,7 +116,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$R＊　入場可能です$W",
-  "en": ""
+  "en": "$R* You may enter$W"
  },
  {
   "id": "ch43_00E79",
@@ -129,7 +129,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$R＊　入場できません$W",
-  "en": ""
+  "en": "$R* You may not enter$W"
  },
  {
   "id": "ch43_00EA4",
@@ -156,7 +156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないよ。$R　“ゲンタのバトルフォート”　を$R　クリアしてから出なおしてきてね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't enter this$Rbuilding yet. Clear 'Genta's Battle$RFort' first, then come on back.\"$W"
  },
  {
   "id": "ch43_00F31",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないよ。$R　“シンイチのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't enter this$Rbuilding yet. Clear 'Shinichi's$RCottage' first, then come back.\"$W"
  },
  {
   "id": "ch43_00FBA",
@@ -211,7 +211,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「ここにはまだ入れないよ。$R　“タイヘイのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't come in$Rhere yet. Clear 'Taihei's Cottage'$Rfirst, then come on back.\"$W"
  },
  {
   "id": "ch43_01048",
@@ -238,7 +238,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないよ。$R　“決戦！　バトルスクウェア”　を$R　クリアしてから出なおしてきてね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't enter this$Rbuilding! Clear 'Battle Square$RShowdown' first, then return.\"$W"
  },
  {
   "id": "ch43_010DE",
@@ -265,7 +265,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないよ。$R　“カリンのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't enter this$Rbuilding yet. Clear 'Karin's$RCottage' first, then come back.\"$W"
  },
  {
   "id": "ch43_01165",
@@ -292,7 +292,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないよ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't enter this$Rbuilding yet.\"$W"
  },
  {
   "id": "ch43_011BF",
@@ -320,7 +320,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「きょかのない人を$R　とおすわけにはいかないよ。　ごめんね」$W",
-  "en": ""
+  "en": "Gatekeeper: \"I can't let anyone$Rthrough without permission.$RSorry!\"$W"
  },
  {
   "id": "ch43_01220",
@@ -362,7 +362,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「ここにはまだ入れないよ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"You can't come in$Rhere yet.\"$W"
  },
  {
   "id": "ch43_012A4",
@@ -389,7 +389,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないわ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"I'm afraid you can't$Renter this building just yet.\"$W"
  },
  {
   "id": "ch43_012F4",
@@ -416,7 +416,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないぞ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"Hold it! You can't$Renter this building yet!\"$W"
  },
  {
   "id": "ch43_0133E",
@@ -444,7 +444,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "小さな子「フーちゃんがね、$R　『お兄ちゃんはまだ入っちゃダメ！』$W$R　・・・だって」$W",
-  "en": ""
+  "en": "Little Kid: \"Um, Fufu told me,$R'Big Bro can't come in yet!'$W$R...That's what she said.\"$W"
  },
  {
   "id": "ch43_013BA",
@@ -471,7 +471,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "番人「おおっと、$R　マモルさんはおくで修行中だ！$R　ジャマはゆるさん！$W$P「・・・オレは少し前まで悪の団員だった。$W$R　だが、　マモルさんのバトルを見て感動し、$R　弟子入りすることにしたんだ！$W$P「オレは一生マモルさんについていく！$W$R　にもつはこびでもクツみがきでも$R　何でもするぜ！$W$P「・・・でもマモルさん、$R　弟子はとらないっていうんだよなぁ・・・」$W",
-  "en": ""
+  "en": "Guard: \"Whoa there! Mamoru's$Rdeep inside, training! I won't let$Ranyone bother him!$W$P\"...Until a while back, I was one of$Rthe bad guys, a syndicate$Rhenchman.$W$P\"But watching Mamoru battle$Rmoved me so much, I decided to$Rbecome his disciple!$W$P\"I'll follow Mamoru for the rest of$Rmy life!$W$P\"I'll carry his bags, shine his$Rshoes, anything!$W$P\"...Thing is, Mamoru says he$Rdoesn't take disciples...\"$W"
  },
  {
   "id": "ch43_01543",
@@ -527,7 +527,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れないぜ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"Sorry, pal. You$Rcan't enter this building yet.\"$W"
  },
  {
   "id": "ch43_015D7",
@@ -570,7 +570,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "工事人「ここは古い工場あとだよ。$R　あぶないから入っちゃダメ！」$W",
-  "en": ""
+  "en": "Worker: \"This is the site$Rof an old factory. It's$Rdangerous, so keep out!\"$W"
  },
  {
   "id": "ch43_0166C",
@@ -597,7 +597,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れぬよ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"Thou mayest not$Renter this building yet.\"$W"
  },
  {
   "id": "ch43_016B8",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「部外者を$R　ここに入れるわけにはいかん！」$W",
-  "en": ""
+  "en": "Dark Commander: \"We can't let$Routsiders in here!\"$W"
  },
  {
   "id": "ch43_01718",
@@ -666,7 +666,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ここはアンタにはまだムリだよ。$R　ケガしないうちにかえりな」$W",
-  "en": ""
+  "en": "Dark Commander: \"You're not$Rready for this place. Run along$Rhome before you get hurt.\"$W"
  },
  {
   "id": "ch43_017AD",
@@ -693,7 +693,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「キャキャ！　（去れ！）」$W",
-  "en": ""
+  "en": "Gatekeeper: \"Kyah-kyah! (Go$Raway!)\"$W"
  },
  {
   "id": "ch43_017F1",
@@ -734,7 +734,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れませんわ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"I do beg your$Rpardon, but you may not enter$Rthis building yet.\"$W"
  },
  {
   "id": "ch43_01868",
@@ -761,7 +761,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「やあ、　$A00だな。$R　タクマ塾へようこそ！$W$P「・・・といいたいところだが、$R　リーダー・タクマからのでんごんだ。$W$P「　『タクマ塾へ足をふみ入れたくば、$R　トラジとナナセがまつ、$R　２つの修行場をクリアしてこい！』$W$P「・・・トラジさんとナナセさんの修行場は$R　おくの坂をさらにのぼったところにある。$W$R　けんとうをいのる！　がんばってこいよ！」$W",
-  "en": ""
+  "en": "Gatekeeper: \"Hey, you must be$R$A00. Welcome to Takuma$RAcademy!$W$P\"...Or so I'd like to say, but I've$Rgot a message from our leader,$RTakuma.$W$P\"'If you wish to set foot in$RTakuma Academy...$W$P\"'First clear the two training$Rgrounds where Toraji and$RNanase await you!'$W$P\"...Their training grounds are$Rfarther back, up at the top of the$Rslope.$W$P\"Best of luck to you! Give it all$Ryou've got!\"$W"
  },
  {
   "id": "ch43_019E9",
@@ -844,7 +844,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「グレート・ロボカップ本選の$R　かいさいはまだですよ」$W",
-  "en": ""
+  "en": "Attendant: \"The Great Robo Cup$RFinals haven't started yet.\"$W"
  },
  {
   "id": "ch43_01AE7",
@@ -871,7 +871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "門番「このたてものにはまだ入れんよ」$W",
-  "en": ""
+  "en": "Gatekeeper: \"'Fraid you can't$Renter this building yet.\"$W"
  },
  {
   "id": "ch43_01B33",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「オマエはまだ$R　ここに入ることはできない！$W$P「銀のトロフィーをぜんぶとり、$R　ブロンズ・タワーもクリアしてから$R　出なおしてこい！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You can't$Renter here yet!$W$P\"Win every silver trophy and$Rclear the Bronze Tower, then$Rcome back and try again!\"$W"
  },
  {
   "id": "ch43_01BE2",
@@ -925,7 +925,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「キミはまだ$R　ここに入ることはできないよ。$W$P「金のトロフィーをぜんぶとって、$R　シルバー・タワーもクリアしてから$R　出なおしてきなさい」$W",
-  "en": ""
+  "en": "Attendant: \"You're not able to$Renter here yet.$W$P\"Please win every gold trophy$Rand clear the Silver Tower, then$Rcome back.\"$W"
  },
  {
   "id": "ch43_01C98",
@@ -938,7 +938,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "番人「まだとおすわけにはいかないな。$R　ひつようなたてものをクリアしてから$R　出なおしてくるのだ」$W",
-  "en": ""
+  "en": "Guard: \"I can't let you through$Ryet. Clear the buildings you need$Rto, then come back again.\"$W"
  },
  {
   "id": "ch43_01D54",
@@ -951,7 +951,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "番人「ここをとおすわけにはいかないよ。$R　ひつようなたてものをクリアしてから$R　出なおしてきなさい」$W",
-  "en": ""
+  "en": "Guard: \"I'm afraid I can't let you$Rpass. Please clear the required$Rbuildings, then come back.\"$W"
  },
  {
   "id": "ch43_01DE7",
@@ -964,7 +964,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ここにいると$R　何かいいことがおきそうな気がするの」$W",
-  "en": ""
+  "en": "Girl: \"When I'm here, I get the$Rfeeling something good is about$Rto happen.\"$W"
  },
  {
   "id": "ch43_01E9E",
@@ -977,7 +977,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「まきがいに耳をあてると、$R　ホラ、　海の音がきこえるよ」$W",
-  "en": ""
+  "en": "Girl: \"Hold a seashell up to your$Rear. See? You can hear the$Rocean.\"$W"
  },
  {
   "id": "ch43_01EDF",
@@ -990,7 +990,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ロボバトルでつかれたときは$R　海を見に来るのがいちばんね」$W",
-  "en": ""
+  "en": "Girl: \"When Robo Battles wear$Ryou out, nothing beats coming to$Rsee the ocean, huh?\"$W"
  },
  {
   "id": "ch43_01F22",
@@ -1003,7 +1003,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ロボバトルでつかれたときは$R　海を見に来るのがいちばんよ」$W",
-  "en": ""
+  "en": "Girl: \"When Robo Battles wear$Ryou out, nothing beats coming to$Rsee the ocean!\"$W"
  },
  {
   "id": "ch43_01F6C",
@@ -1016,7 +1016,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$S09・・・$S99$W$R　何よ、　アナタ？　しつこいわね。$W$R　ワタシと戦おうっての？」$W$D",
-  "en": ""
+  "en": "Girl: \"$S09...$S99$W$RWhat's with you?$RYou just don't quit.$W$P\"Are you trying to pick a fight?\"$W$D"
  },
  {
   "id": "ch43_01FCE",
@@ -1029,7 +1029,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ひたってる$R　おとめのジャマをしないでね」$W",
-  "en": ""
+  "en": "Girl: \"Kindly don't disturb a$Rmaiden lost in her thoughts.\"$W"
  },
  {
   "id": "ch43_02001",
@@ -1042,7 +1042,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「まったくもー！$R　どーして男ってデリカシーがないの！？$R　人がポエムな少女にひたってるときに！」$W",
-  "en": ""
+  "en": "Girl: \"Honestly! Why are boys so$Rinsensitive!?$W$P\"Can't you see I'm busy being a$Rpoetic young lady!?\"$W"
  },
  {
   "id": "ch43_0208C",
@@ -1055,7 +1055,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ガハハ、$R　ポエムな少女をなめちゃいかんぜ！」$W",
-  "en": ""
+  "en": "Girl: \"Gahaha! Never$Runderestimate a poetic young$Rlady, bub!\"$W"
  },
  {
   "id": "ch43_020C3",
@@ -1068,7 +1068,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「きー、　ムカツクー！$W$P「とっととどこか行ってよ！$W$R　ホロセウムのデータあげるからさ」$W",
-  "en": ""
+  "en": "Girl: \"Grr, you make me so mad!$W$P\"Just go away already!$W$RI'll even give you some$RHolosseum data!\"$W"
  },
  {
   "id": "ch43_02124",
@@ -1081,7 +1081,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あいたっ！$W$R　ここはボクだけのいばしょなのネ！$W$P「このばしょをとられちゃイヤだから$R　戦うのネ！」$W$D",
-  "en": ""
+  "en": "Boy: \"Ow!$W$RThis is my own private spot, 'kay!$W$P\"I don't want you taking it, so I'm$Rgonna fight you, 'kay!\"$W$D"
  },
  {
   "id": "ch43_02195",
@@ -1094,7 +1094,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ここネ、　とってもおちつくのネ。$R　だれにもわたさないのネ」$W",
-  "en": ""
+  "en": "Boy: \"It's super relaxing here,$R'kay. I'm not giving it up to$Ranybody, 'kay.\"$W"
  },
  {
   "id": "ch43_021DA",
@@ -1107,7 +1107,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ボクが勝ったら$R　キミはどっか行くのネ！」$W",
-  "en": ""
+  "en": "Boy: \"If I win, you go someplace$Relse, 'kay!\"$W"
  },
  {
   "id": "ch43_0221E",
@@ -1120,7 +1120,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さあ、　早くここからはなれるネ！」$W",
-  "en": ""
+  "en": "Boy: \"C'mon, hurry$Rup and scram, 'kay!\"$W"
  },
  {
   "id": "ch43_02249",
@@ -1133,7 +1133,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「負けたけど$R　ボクはここからはどかないのネ。$W$P「かわりにホロセウムのデータあげるのネ」$W",
-  "en": ""
+  "en": "Boy: \"I lost, but I'm still not$Rbudging from here, 'kay.$W$P\"I'll give you some Holosseum$Rdata instead, 'kay.\"$W"
  },
  {
   "id": "ch43_022AA",
@@ -1146,7 +1146,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「むっ！？$R　よくこのばしょを見つけたな。$W$P「オレは１人しずかになれるばしょで$R　修行するのがすきなのだ。$W$P「まあ、　せっかくのおきゃくさまだ。$W$R　いいだろう！　勝負だ！」$W$D",
-  "en": ""
+  "en": "Dark Commander: \"Hm!? I'm$Rimpressed you found this place.$W$P\"I like to train where I can be$Ralone, in peace and quiet.$W$P\"Well, it's not often I get a guest.$W$RVery well! Let's battle!\"$W$D"
  },
  {
   "id": "ch43_02369",
@@ -1159,7 +1159,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「戦わないなら、　され！」$W",
-  "en": ""
+  "en": "Dark Commander: \"If you won't$Rfight, then begone!\"$W"
  },
  {
   "id": "ch43_0238E",
@@ -1172,7 +1172,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「行くぞ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Here I come!\"$W"
  },
  {
   "id": "ch43_023B6",
@@ -1185,7 +1185,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「修行にならんぜ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"You call that$Rtraining!?\"$W"
  },
  {
   "id": "ch43_023D5",
@@ -1198,7 +1198,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「キサマ、　なかなかのウデだな。$W$P「戦ったあかしに$R　ホロセウムのデータをやろう。$R　みやげにとっとけ」$W",
-  "en": ""
+  "en": "Dark Commander: \"You're pretty$Rgood, you.$W$P\"Take this Holosseum data as$Rproof that we fought. Call it a$Rsouvenir.\"$W"
  },
  {
   "id": "ch43_02461",
@@ -1211,7 +1211,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ほら、$R　たてものの上を見てごらん。$W$P「　“ゲンタのバトルフォート”　と$R　かかれたカンバンの下に$R　スコアが表示されてるだろ？$W$P「あれが今のキミのハイスコアさ。$W$R　ハイスコアはたてものごとに$R　きろくされるんだよ。$W$P「つまり、　たてものの数だけ$R　ハイスコアがあるということさ」$W",
-  "en": ""
+  "en": "Boy: \"Hey, take a look at the top$Rof the building.$W$P\"See the score under the sign$Rthat says 'Genta's Battle Fort'?$W$P\"That's your current high score.$W$RA high score is recorded for$Reach building.$W$P\"So there are as many high$Rscores as there are buildings!\"$W"
  },
  {
   "id": "ch43_02593",
@@ -1224,7 +1224,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あら・・・？$W$R　アナタ、　さっきもここをとおらなかった？」$W$D",
-  "en": ""
+  "en": "Girl: \"Huh...?$W$RDidn't you just walk by here a$Rminute ago?\"$W$D"
  },
  {
   "id": "ch43_025E1",
@@ -1237,7 +1237,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「そうよね、$R　さっきもとおったよね？$W$P「しかも、　ふくまできがえて・・・。$W$R　アンタ、　何やってんの・・・？」$W",
-  "en": ""
+  "en": "Girl: \"I knew it! You did come by$Rhere before!$W$P\"And you even changed your$Rclothes...$W$P\"What in the world are you$Rdoing...?\"$W"
  },
  {
   "id": "ch43_0265C",
@@ -1250,7 +1250,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「えっ、　ウッソー。$R　さっきもここ、　とおったじゃないの？$W$P「へんな人ねえ。$R　何回もおなじところ$R　行ったり来たりして・・・」$W",
-  "en": ""
+  "en": "Girl: \"What? No way! You totally$Rwalked by here a minute ago!$W$P\"What a weirdo. Going back and$Rforth over the same spot again$Rand again...\"$W"
  },
  {
   "id": "ch43_026F4",
@@ -1263,7 +1263,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「激闘編では$R　パーツ・ジェネレータは使わないんだ。$W$P「パーツの実体化は$R　たてもののさいごで$R　自動的にやってくれるからね」$W",
-  "en": ""
+  "en": "Boy: \"You don't use the Parts$RGenerator in The Grand Battle.$W$P\"Your parts are materialized$Rautomatically at the end of each$Rbuilding.\"$W"
  },
  {
   "id": "ch43_02786",
@@ -1276,7 +1276,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あ、　$A00じゃねえか？$W$R　オマエ・・・さいきん、　たいど悪いよな」$W",
-  "en": ""
+  "en": "Boy: \"Oh, hey, it's $A00.$W$RMan... You've had a real attitude$Rlately.\"$W"
  },
  {
   "id": "ch43_027DE",
@@ -1289,7 +1289,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「強いコマンダーなら$R　何をやってもゆるされるんだなぁ〜。$R　いいなぁ〜」$W",
-  "en": ""
+  "en": "Boy: \"So a strong Commander$Rcan get away with anything, huh?$RMust be niiice.\"$W"
  },
  {
   "id": "ch43_0283A",
@@ -1302,7 +1302,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「行きづまったら#sボタン・メニューの$R　“攻略アドバイス”　を$R　よみなおすといいわよ。$W$P「前によんだときにはわからなかったことが$R　今よむとよくりかいできたりするかもよ」$W",
-  "en": ""
+  "en": "Girl: \"If you get stuck, try$Rrereading 'Strategy Tips' in the #s$RButton menu.$W$P\"Something that made no sense$Rbefore might click when you read$Rit now!\"$W"
  },
  {
   "id": "ch43_028FA",
@@ -1315,7 +1315,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「高いスコアを出すための３かじょう。$W$P「１．　エネルギーやタイムを$R　　　たくさんのこして勝つ。$W$P「２．　負けの回数は少なくおさえる$W$P「３．　ハンディ設定は使わない」$W",
-  "en": ""
+  "en": "Girl: \"Three rules for getting a$Rhigh score!$W$P\"1. Win with lots of energy and$Rtime left.$W$P\"2. Keep your losses to a$Rminimum.$W$P\"3. Don't use the handicap$Rsetting.\"$W"
  },
  {
   "id": "ch43_029BA",
@@ -1328,7 +1328,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「#sメニューの　“ジャンプ”$R　使ってる？$W$P「いちどでもクリアしたたてものなら$R　いっしゅんで移動できるからべんりだよ。$W$P「ただし、　たてものの中では$R　このコマンドは使えないんだ。$W$R　もう知ってたかな？」$W",
-  "en": ""
+  "en": "Boy: \"Do you ever use 'Jump' in$Rthe #s menu?$W$P\"It's handy! You can zip$Rstraight to any building$Ryou've cleared once.$W$P\"But you can't use that command$Rinside a building.$W$RMaybe you knew that already?\"$W"
  },
  {
   "id": "ch43_02AA2",
@@ -1341,7 +1341,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「コンボの研究をしたいときは$R　“試し撃ち”　か$R　“フリーバトル”　がいいよ。$W$P「れんぞくヒット数と、$R　そのときにあたえた総ダメージが$R　表示されるからね。$W$P「どんな強力なコンボがつくれるか$R　ちょうせんしてみるのもおもしろいぜ！$W$P「　“フリーバトル”　は$R　激闘編からいちど外へ出ないと$R　あそべないぞ。$W$P「#sメニューで$R　“ゲームをやめる”　をえらんで$R　タイトルから入るんだ」$W",
-  "en": ""
+  "en": "Boy: \"If you want to study$Rcombos, try 'Test Range' or 'Free$RBattle.'$W$P\"They show your number of$Rconsecutive hits and the total$Rdamage you dealt.$W$P\"It's fun to see just how powerful$Ra combo you can come up with!$W$P\"To play 'Free Battle,' you have$Rto leave The Grand Battle first.$W$P\"Pick 'Quit Game' in the #s menu,$Rthen go in from the title screen.\"$W"
  },
  {
   "id": "ch43_02C40",
@@ -1354,7 +1354,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「　“パーツとりあげバトル”　や$R　“パーツレンタル・バトル”　って$R　楽しいかい？」$W$D",
-  "en": ""
+  "en": "Boy: \"Are you having fun with$Rthe 'Parts Forfeit Battle' and$R'Parts Rental Battle'?\"$W$D"
  },
  {
   "id": "ch43_02C9F",
@@ -1367,7 +1367,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「それはよかった。$W$R　カスタマイズする楽しさが$R　わかってきてるようだね！」$W",
-  "en": ""
+  "en": "Boy: \"Glad to hear it!$W$RSounds like you're getting a taste$Rfor customizing!\"$W"
  },
  {
   "id": "ch43_02CF4",
@@ -1380,7 +1380,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「くろうしてるようだね。$W$P「カスタマイズがめんの$R　パーツの説明をよんでみたかい？$R　ためになることがかいてあるよ！」$W",
-  "en": ""
+  "en": "Boy: \"Having a rough time, huh?$W$P\"Have you read the part$Rdescriptions on the customize$Rscreen? They're full of good tips!\"$W"
  },
  {
   "id": "ch43_02D7E",
@@ -1393,7 +1393,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ロボ博士にむすこがいるんだってね。$W$R　やっぱりコマンダーらしいんだけど$R　強いのかしら？」$W",
-  "en": ""
+  "en": "Girl: \"I hear the Robo Doctor has$Ra son.$W$P\"He's a Commander too, of$Rcourse. I wonder if he's any$Rgood?\"$W"
  },
  {
   "id": "ch43_02DF0",
@@ -1406,7 +1406,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「もしかして、$R　金・銀・銅のトロフィーがそろわなくて$R　くやしい思いをしてる？」$W$D",
-  "en": ""
+  "en": "Girl: \"Are you frustrated because$Ryou can't get all the gold, silver$Rand bronze trophies?\"$W$D"
  },
  {
   "id": "ch43_02E4B",
@@ -1419,7 +1419,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「トロフィーのことは気にしないで$R　先へすすんだ方がいいよ。$W$P「さいごまで行って、$R　もっとがんばりたいと思ったとき、$R　またチャレンジすればいいのよ」$W",
-  "en": ""
+  "en": "Girl: \"Don't worry about trophies.$RYou're better off moving ahead.$W$P\"Once you've reached the end$Rand feel like pushing further, you$Rcan always try again!\"$W"
  },
  {
   "id": "ch43_02EEC",
@@ -1432,7 +1432,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「すっごーい。$W$R　トロフィーがバンバンそろうなんて$R　スーパー・コマンダーなのね！」$W",
-  "en": ""
+  "en": "Girl: \"Wooow!$W$RYou're racking up trophies left$Rand right!$W$P\"You must be a super$RCommander!\"$W"
  },
  {
   "id": "ch43_02F5F",
@@ -1445,7 +1445,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "オヤジ「オレは$R　ワイルドソルジャー使いの$R　強いコマンダーがすきでな。$W$P「あのタクマってのは$R　かなりイカしたコマンダーだな！$W$R　もうバッチリ、　オレごのみだぜ！」$W",
-  "en": ""
+  "en": "Old Guy: \"I'm partial to a strong$RCommander who uses a Wild$RSoldier, see.$W$P\"And that Takuma fella is one$Rheck of a cool Commander!$W$RYep, he's just my type!\"$W"
  },
  {
   "id": "ch43_0301E",
@@ -1458,7 +1458,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "女の人「この人、　前は$R　マモルさんの大ファンだったんだけど、$W$P「彼がいんたいしてから$R　さびしい思いしてたのよ。$W$P「でも、　また新しい$R　おうえんあいてが見つかったみたいね」$W",
-  "en": ""
+  "en": "Woman: \"This guy here used$Rto be a huge fan of Mamoru.$W$P\"He's been so lonely ever since$RMamoru retired.$W$P\"But it looks like he's found$Rsomebody new to cheer for!\"$W"
  },
  {
   "id": "ch43_030E2",
@@ -1471,7 +1471,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ロボキチって$R　ふつうのホロセウムがキライなんだよ。$W$P「ダイナミックなホロセウムで$R　戦ってこそのカスタムロボだって$R　思いがあるみたい。$W$P「まあ、　ボクは$R　いろいろあった方が$R　おもしろいと思うけどね」$W",
-  "en": ""
+  "en": "Boy: \"Robokichi can't stand$Rordinary Holosseums.$W$P\"He seems to think it's not$RCustom Robo unless you battle in$Ra dynamic Holosseum.$W$P\"Me, I think it's more fun when$Rthere's lots of different kinds.\"$W"
  },
  {
   "id": "ch43_031CA",
@@ -1484,7 +1484,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ロボキチさんって$R　へんなオジさんよね。$W$P「大人なのに$R　子どものコマンダーと戦う方が$R　すきみたいなんだもの。$W$P「・・・でも、　あやしいけど$R　何だかにくめない人なのよねぇ」$W",
-  "en": ""
+  "en": "Girl: \"That Robokichi is a strange$Rold guy, isn't he?$W$P\"He's a grown-up, but he seems$Rto prefer battling kid$RCommanders.$W$P\"...He's fishy, all right,$Rbut somehow you$Rjust can't dislike him.\"$W"
  },
  {
   "id": "ch43_03294",
@@ -1497,7 +1497,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「伝説の男・マモルか$S09・・・$S99。$W$R　いちどでいいから$R　ちょくせつ戦ってみたいもんだなぁ・・・。$W$P「ホログラムとなら$R　戦ったことあるんだけどな・・・」$W",
-  "en": ""
+  "en": "Boy: \"Mamoru, the living legend$S09...$S99$W$RI'd love to battle him in person,$Rjust once...$W$P\"I've fought him as a hologram,$Rat least...\"$W"
  },
  {
   "id": "ch43_03348",
@@ -1510,7 +1510,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレ、　マモルさんの$R　公式試合〔こうしきじあい〕は$R　ぜんぶ見てるぜ！$W$P「おととしの、$R　ジロウさんとのロボカップ・タイトル戦は$R　れきしにのこる試合だったなぁ・・・。$W$P「メタルベアーのレイフォールをかいくぐって$R　カーライルがふところに入る！$W$P「マグナムガンが出るとよんで$R　アタックをかけるメタルベアー！$W$P「うらをかき、$R　回りこんでマグナムをはなつカーライル！$W$P「・・・ああ、$R　思い出すだけで体中がゾクゾクするよ」$W",
-  "en": ""
+  "en": "Boy: \"I've seen every single one$Rof Mamoru's official matches!$W$P\"His Robo Cup title match with$RJiro, the year before last, was$Rone for the history books...$W$P\"Carlyle slips through Metal$RBear's Rayfall and gets in close!$W$P\"Metal Bear sees the Magnum$RGun coming and goes for an$Rattack!$W$P\"But Carlyle outfoxes him, circles$Raround, and lets the Magnum fly!$W$P\"...Ahh, just thinking about it$Rgives me goosebumps all over!\"$W"
  },
  {
   "id": "ch43_03510",
@@ -1523,7 +1523,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オマエ、$R　そりゃ勝てなくもなってくるさ。$W$P「いつもいつも、　おなじように$R　ガトリングガンばかり使ってるなんて。$W$P「しかも、$R　ボムやポッドもあまり使わないで・・・」$W",
-  "en": ""
+  "en": "Boy: \"Dude, of course you've$Rstopped winning.$W$P\"You use the same old Gatling$RGun every single time.$W$P\"And you hardly ever use your$Rbombs or pods, either...\"$W"
  },
  {
   "id": "ch43_035D2",
@@ -1536,7 +1536,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「どんなあいてにも$R　ガトリングガンなら楽勝だと$R　思っていたのに・・・。$W$P「相性が悪いことも多いんだね。$W$R　さいきん、　ようやくわかってきたよ・・・」$W",
-  "en": ""
+  "en": "Boy: \"And here I thought the$RGatling Gun made every$Ropponent a cinch...$W$P\"But there are lots of bad$Rmatchups, huh?$W$P\"I've finally started to figure that$Rout...\"$W"
  },
  {
   "id": "ch43_03682",
@@ -1549,7 +1549,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「アナタ、$R　ニセモノさんがいるんだって？$W$R　たいへんねぇ」$W",
-  "en": ""
+  "en": "Girl: \"I hear there's an impostor$Rof you running around.$W$RThat must be rough.\"$W"
  },
  {
   "id": "ch43_036D4",
@@ -1562,7 +1562,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ニセモノの方が$R　カッコイイってウワサ、　ホント？」$W",
-  "en": ""
+  "en": "Girl: \"Is it true what they say?$RThat the impostor's the cooler$Rone?\"$W"
  },
  {
   "id": "ch43_03720",
@@ -1575,7 +1575,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ひひひ、$R　やみのエリアへようこそ。$W$R　こっちはゴライアスのゾーンだよ」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hee-hee-hee,$Rwelcome to the Dark Area.$W$P\"This side here's the Goliath$Rzone.\"$W"
  },
  {
   "id": "ch43_03786",
@@ -1588,7 +1588,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ゴライアスふっかつは$R　近ーーーいっ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Goliath's$Rrevival is niiiiigh!\"$W"
  },
  {
   "id": "ch43_037D5",
@@ -1601,7 +1601,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「また、$R　はでにあばれてやるわよ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"We'll be$Rraising a ruckus all over again!\"$W"
  },
  {
   "id": "ch43_0381C",
@@ -1614,7 +1614,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ふふふ、$R　やみのエリアへようこそ。$W$R　こっちはドレッドのゾーンさ」$W",
-  "en": ""
+  "en": "Dark Commander: \"Heheheh,$Rwelcome to the Dark Area.$W$ROver here it's the Dread zone.\"$W"
  },
  {
   "id": "ch43_0387E",
@@ -1627,7 +1627,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「スバルさまは強いぞ、　強いぞ。$R　ホントに戦う気かい、　へっへっへ」$W",
-  "en": ""
+  "en": "Dark Commander: \"Master$RSubaru's strong! Oh, so strong!$W$P\"Sure you wanna fight him?$RHeh-heh-heh.\"$W"
  },
  {
   "id": "ch43_038DE",
@@ -1640,7 +1640,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「ドレッドに$R　戦いをいどもうってのかい？$W$P「ふはは、　いのちしらずを$R　絵にかいたようなヤツだね。$W$P「四天王とシノノメさまをあいてに$R　どれだけ戦えるものか、$R　まあ見ものだね」$W",
-  "en": ""
+  "en": "Dark Commander: \"You really$Rmean to pick a fight with Dread?$W$P\"Fwahaha! You're the$Rvery picture of somebody$Rwith a death wish!$W$P\"Let's see you last against the$RDread Four and Master$RShinonome!$W$P\"This is gonna be good!\"$W"
  },
  {
   "id": "ch43_039AE",
@@ -1653,7 +1653,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "小ザル「ホイーホイー！$R　（わーいわーい、$R　ボクらのおしろだーい！）」$W",
-  "en": ""
+  "en": "Baby Monkey: \"Ooki-ooki! (Yay,$Ryay! It's our very own castle!)\"$W"
  },
  {
   "id": "ch43_03A04",
@@ -1666,7 +1666,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「うらぐちで$R　ナナセさんが出てくるのまってるの。$W$R　おしゃしんとろうと思って。$W$P「大きなこえじゃいえないけど、$R　ナナセさんがゴライアスの出身だと$R　知ってから・・・$W$P「ますますみりょくてきに思えちゃって$R　しかたがないの・・・」$W",
-  "en": ""
+  "en": "Girl: \"I'm waiting by the back door$Rfor Nanase to come out.$W$RI'm hoping to get a photo of her.$W$P\"I can't say this too loudly, but$Rwhen I found out she came from$RGoliath...$W$P\"It just made her seem even more$Rfascinating, and now I can't help$Rmyself...\"$W"
  },
  {
   "id": "ch43_03B0A",
@@ -1679,7 +1679,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「トラジさんとナナセさん$S09・・・$S99、$W$R　どっちの修行場へ行っても$R　地獄って感じだな・・・」$W",
-  "en": ""
+  "en": "Boy: \"Toraji or Nanase$S09...$S99$W$RWhichever training ground you$Rpick, it's gonna be torture...\"$W"
  },
  {
   "id": "ch43_03B84",
@@ -1692,7 +1692,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「こ、　このキツイさかみちを$R　全力で１００おうふくダッシュ中なんだ」$W",
-  "en": ""
+  "en": "Boy: \"I-I'm doing a hundred$Rfull-speed dashes up and down$Rthis killer slope...\"$W"
  },
  {
   "id": "ch43_03BE2",
@@ -1705,7 +1705,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「よう、　$A00、$R　ちょうしはどうだい？$W$P「そういや、　ジロウさんって$R　タクマ塾のそつぎょう生だったらしいな。$W$P「といっても、　入門してたのは$R　みじかい間だったらしいけどな。$W$P「$S09・・・$S99あ、$R　それって$A00、$R　オマエといっしょじゃないか？$W$P「そうか、　ジロウさんも$R　さいしょから強かったから・・・」$W",
-  "en": ""
+  "en": "Boy: \"Yo, $A00! How's it$Rgoing?$W$P\"You know, I heard Jiro's a$Rgraduate of Takuma Academy.$W$P\"They say he was only a student$Rhere for a little while, though.$W$P\"$S09...$S99Hey, isn't that just like you,$R$A00?$W$P\"I guess Jiro must've been strong$Rright from the start, too...\"$W"
  },
  {
   "id": "ch43_03D3A",
@@ -1718,7 +1718,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「さいきん、　タクマ塾も$R　ゆうめいになってきたみたいね。$W$P「何のようじだか、$R　リーダーに会いに来る人もふえたものね」$W",
-  "en": ""
+  "en": "Girl: \"Takuma Academy's gotten$Rpretty famous lately, huh?$W$P\"More and more people come to$Rsee the leader. I wonder what$Rthey want?\"$W"
  },
  {
   "id": "ch43_03DC8",
@@ -1731,7 +1731,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うーん、　うーん、　うーん・・・」$W",
-  "en": ""
+  "en": "Boy: \"Hmm... Hmmm... Hmmmm...\"$W"
  },
  {
   "id": "ch43_03E00",
@@ -1744,7 +1744,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレたちタクマ塾に$R　入門したいんだけど$S09・・・$S99$W$R　けっしんがつかないんだよ」$W",
-  "en": ""
+  "en": "Boy: \"We want to join Takuma$RAcademy$S09...$S99$W$RWe just can't work up the nerve.\"$W"
  },
  {
   "id": "ch43_03E6C",
@@ -1757,7 +1757,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「この先にまつもの$S09・・・$S99$W$R　それはグレート・ロボカップ大会ドーム！$W$P「あ〜、　一生にいちどでいいから$R　出場してみたいよぅ！」$W",
-  "en": ""
+  "en": "Boy: \"What awaits you up$Rahead$S09...$S99$W$RThe Great Robo Cup Dome!$W$P\"Ahh, if only I could compete$Rthere, just once in my whole life!\"$W"
  },
  {
   "id": "ch43_03F0A",
@@ -1770,7 +1770,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ときどき、　違法ロボを使って$R　戦ってみたいって思うことがあるよ。$W$P「キミはどう？$W$R　違法ロボを使ってみたいって$R　思ったことない？」$W$D",
-  "en": ""
+  "en": "Boy: \"Sometimes I think I'd like to$Rtry battling with an illegal Robo.$W$P\"How about you?$W$REver wished you could use an$Rillegal Robo?\"$W$D"
  },
  {
   "id": "ch43_03F9F",
@@ -1783,7 +1783,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そう、　やっぱり$S09・・・$S99。$R　みんなそう思ってるんだね。$W$R　使ってみたいなぁ・・・」$W",
-  "en": ""
+  "en": "Boy: \"Yeah, I figured$S09...$S99 So$Reverybody thinks about it.$W$RMan, I'd love to try one...\"$W"
  },
  {
   "id": "ch43_04004",
@@ -1796,7 +1796,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「違法ロボのみりょくに$R　とりつかれるのがこわいってクチだね。$W$R　その気もちもわかるよ」$W",
-  "en": ""
+  "en": "Boy: \"You're scared you'd fall$Runder an illegal Robo's spell,$Raren't you?$W$P\"Yeah, I get that.\"$W"
  },
  {
   "id": "ch43_04072",
@@ -1809,7 +1809,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "小さな子「グレート・ロボカップの$R　チャンピオンって、$R　いっちばんだれよりも強いんだよ！」$W",
-  "en": ""
+  "en": "Little Kid: \"The Great Robo Cup$RChampion is stronger than$Ranybody else in the world!\"$W"
  },
  {
   "id": "ch43_040E3",
@@ -1822,7 +1822,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「ボクら、$R　家がドームから近いこともあって$R　毎年大会を見に行ってるんだ。$W$P「おかげで子どもがカスタムロボの$R　大ファンになっちゃって」$W",
-  "en": ""
+  "en": "Father: \"Our house is close to$Rthe dome, so we come to watch$Rthe tournament every year.$W$P\"And now my kid's gone$Rand become a huge$RCustom Robo fan.\"$W"
  },
  {
   "id": "ch43_04183",
@@ -1835,7 +1835,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "母おや「ホントにみんなすきねぇ、$R　カステラロボ」$W",
-  "en": ""
+  "en": "Kid's Mom: \"My, everybody sure$Rdoes love this Custard Robo.\"$W"
  },
  {
   "id": "ch43_041CE",
@@ -1848,7 +1848,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00記者「グレート・ロボカップの$R　しゅざいに来てるんだ！」$W",
-  "en": ""
+  "en": "$F00Reporter: \"I'm here to cover the$RGreat Robo Cup!\"$W"
  },
  {
   "id": "ch43_04223",
@@ -1861,7 +1861,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00女の人「あら？$W$R　アナタ、　コマンダーね。$W$P「それも　『ボクは強いです！』　って$R　オーラが体中から出てるわよ、　ウフフ。$W$P「ワタシ、　コマンダーの子は$R　たくさん見てきてるから$R　すぐにわかるのよ」$W",
-  "en": ""
+  "en": "$F00Woman: \"Oh?$W$RYou're a Commander,$Raren't you?$W$P\"Your whole body's giving off an$R'I'm really strong!' aura, hehe!$W$P\"I've seen an awful lot of young$RCommanders, so I can tell right$Raway.\"$W"
  },
  {
   "id": "ch43_04319",
@@ -1874,7 +1874,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "キャップ「やあ、　ワタシは$R　タワーエリアの管理人〔かんりにん〕だ。$W$P「みんなからはキャップとよばれておるよ、$R　よろしく。$W$P「さあ、　このかいだんの上に$R　３つのタワーがまっているぞ。$W$P「右はしがブロンズ・タワー、$R　左はしがシルバー・タワー、$R　そして、　まん中がゴールド・タワーだ。$W$P「これがさいごのチャレンジだ。$R　全力をつくしてがんばってくれ！」$W",
-  "en": ""
+  "en": "Cap: \"Hello there! I'm the$Rcaretaker of the Tower Area.$W$P\"Everybody calls me Cap.$RPleased to meet you.$W$P\"Now then, three towers await$Ryou at the top of these stairs.$W$P\"On the far right is Bronze$RTower. On the far left is Silver$RTower.$W$P\"And right in the middle is Gold$RTower.$W$P\"This is your final challenge. Go$Rgive it everything you've got!\"$W"
  },
  {
   "id": "ch43_04488",
@@ -1887,7 +1887,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "キャップ「戦いにむかうキミに$R　ワタシからおくり物がある。$W$P「それは$S09・・・$S99$W$R　３つの　“Ｑ”　だ！$W$P「１つ目は序破急〔じょはきゅう〕$W$R　$S09・・・$S99ちょっとむずかしいことばかな？$W$P「かんたんにいうと、$R　バトルにメリハリ、　つまり$R　へんかをつけなさいということだ。$W$P「たんちょうな戦いでは$R　あいてによまれてしまうぞ。$W$P「２つ目は休息〔きゅうそく〕$W$R　・・・１時間あそんだらやすもう。$W$R　キャップとキミとのやくそくだ。$W$P「３つ目はキュート〔ＣＵＴＥ〕$W$R　・・・キュートには$R　“かわいい”　といういみがある。$W$P「負けてむかついたときほど$R　かわいいえがおを心がけよう。$W$P「気もちよくつぎのバトルができるぞ。$W$R　$S09・・・$S99え？$R　気もち悪い・・・？」$W",
-  "en": ""
+  "en": "Cap: \"I have a little gift for you$Ras you head into battle.$W$P\"And that is$S09...$S99$W$Rthree 'Qs'!$W$P\"The first is Quickening.$W$R$S09...$S99Is that a bit of a tricky word?$W$P\"Simply put, it means varying the$Rrhythm of your battles.$W$P\"If you fight in a monotonous$Rway, your opponent will read you$Rlike a book.$W$P\"The second is Quiet Time.$W$R...After an hour of play, take a$Rbreak.$W$P\"That's a promise between you$Rand your Cap.$W$P\"The third is Q-T.$W$R...As in 'cutie'! It means$R'adorable.'$W$P\"When a loss has you steaming$Rmad, that's the time to put on$Ryour cutest smile.$W$P\"You'll go into your next battle$Rfeeling great.$W$P\"$S09...$S99Eh? You say that's creepy...?\"$W"
  },
  {
   "id": "ch43_04765",
@@ -1900,7 +1900,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ００］「道場全体街」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u00] \"Hub Town\"$RWant to hear it?$D"
  },
  {
   "id": "ch43_04792",
@@ -1926,7 +1926,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ。$W$P「・・・もういちど説明するか？」$W",
-  "en": ""
+  "en": "$F00Jiro: \"You've sure come a long$Rway, $A00.$W$P\"You're the real deal now.$W$RAnd if I'm the one saying it, it's$Rgotta be true.$W$P\"So naturally, your next goal$Rhas to be the 'Great Robo Cup.'$W$P\"That's why I'm gonna put a new$Rchallenge in front of you.$W$P\"I call it 'The Grand Battle'!$W$P\"The buildings you're about to$Renter are full of Commanders$Ritching to fight you.$W$P\"Beat every last one of 'em, and$Rthe door to another building$Ropens up.$W$P\"You keep battling like that, and$Ryou keep moving forward.$W$P\"This world's still got plenty of$RRobos and parts you've never$Rlaid eyes on.$W$P\"Get your hands on those, and$Rmake your own Custom Robo$RWorld bigger and bigger!$W$P\"Keep on fighting, and$Rsooner or later the Robo$RCup qualifiers will start.$W$P\"Win your way through those,$Rand it's on to the finals.$W$P\"The other Commanders out$Rthere have their eyes on the$RRobo Cup, same as you.$W$P\"Don't let all that fire overwhelm$Ryou, heh.$W$P\"...One last thing. It's important,$Rso listen up.$W$P\"In 'The Grand Battle,' you'll run$Rinto some battle rules you've$Rnever seen before.$W$P\"What kind of rules? You'll have$Rto get that far and see for$Ryourself.$W$P\"Don't sweat it. Somebody will$Rexplain things whenever you$Rneed it.$W$P\"You're not the same green$Rrookie you used to be,$R$A00.$W$P\"It'd be an insult not to set the$Rbar good and high for you,$Rheheheh.$W$P\"...Want me to go over that$Ragain?\"$W"
  },
  {
   "id": "ch43_04DD4",
@@ -2511,7 +2511,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「$S09・・・$S99$W$R　何よ、　アナタ？　しつこいわね。$W$R　ワタシと戦おうっての？」$W",
-  "en": ""
+  "en": "Girl: \"$S09...$S99$W$RWhat's with you?$RYou just don't quit.$W$P\"Are you trying to pick a fight?\"$W"
  },
  {
   "id": "ch43_05839",
@@ -2537,7 +2537,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あいたっ！$W$R　ここはボクだけのいばしょなのネ！$W$P「このばしょをとられちゃイヤだから$R　戦うのネ！」$W",
-  "en": ""
+  "en": "Boy: \"Ow!$W$RThis is my own private spot, 'kay!$W$P\"I don't want you taking it, so I'm$Rgonna fight you, 'kay!\"$W"
  },
  {
   "id": "ch43_058E9",
@@ -2563,7 +2563,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「むっ！？$R　よくこのばしょを見つけたな。$W$P「オレは１人しずかになれるばしょで$R　修行するのがすきなのだ。$W$P「まあ、　せっかくのおきゃくさまだ。$W$R　いいだろう！　勝負だ！」$W",
-  "en": ""
+  "en": "Dark Commander: \"Hm!? I'm$Rimpressed you found this place.$W$P\"I like to train where I can be$Ralone, in peace and quiet.$W$P\"Well, it's not often I get a guest.$W$RVery well! Let's battle!\"$W"
  },
  {
   "id": "ch43_059E7",
@@ -2602,7 +2602,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あら・・・？$W$R　アナタ、　さっきもここをとおらなかった？」$W",
-  "en": ""
+  "en": "Girl: \"Huh...?$W$RDidn't you just walk by here a$Rminute ago?\"$W"
  },
  {
   "id": "ch43_05A9E",
@@ -2719,7 +2719,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「　“パーツとりあげバトル”　や$R　“パーツレンタル・バトル”　って$R　楽しいかい？」$W",
-  "en": ""
+  "en": "Boy: \"Are you having fun with$Rthe 'Parts Forfeit Battle' and$R'Parts Rental Battle'?\"$W"
  },
  {
   "id": "ch43_05CCD",
@@ -2758,7 +2758,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「もしかして、$R　金・銀・銅のトロフィーがそろわなくて$R　くやしい思いをしてる？」$W",
-  "en": ""
+  "en": "Girl: \"Are you frustrated because$Ryou can't get all the gold, silver$Rand bronze trophies?\"$W"
  },
  {
   "id": "ch43_05DA0",
@@ -3109,7 +3109,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ときどき、　違法ロボを使って$R　戦ってみたいって思うことがあるよ。$W$P「キミはどう？$W$R　違法ロボを使ってみたいって$R　思ったことない？」$W",
-  "en": ""
+  "en": "Boy: \"Sometimes I think I'd like to$Rtry battling with an illegal Robo.$W$P\"How about you?$W$REver wished you could use an$Rillegal Robo?\"$W"
  },
  {
   "id": "ch43_0645D",

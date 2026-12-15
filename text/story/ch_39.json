@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「ここでは$C06２ｏｎ２バトル$C07の$R　ことだけを説明〔せつめい〕します。$W$P「カスタムロボの$R　きほんてきなあそび方を$R　まだ知らない人は、$W$P「シナリオモードの$R　“旅立ち編”　を少しだけあそんでから、$R　ここに来てね。$W$P「$S09・・・$S99それでははじめます。$W$R　ボクは説明役〔せつめいやく〕のシンイチ。$R　よろしくね」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Here, I'll only be$Rexplaining $C062-on-2 Battles$C07.$W$P\"If you don't know the basics of$RCustom Robo yet...$W$P\"Play a little of 'A New Journey'$Rin Story Mode, then come$Rback here.$W$P\"$S09...$S99Okay, let's get started!$W$RI'm Shinichi, your guide. Nice to$Rmeet you!\"$W"
  },
  {
   "id": "ch39_00193",
@@ -23,7 +23,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「あ、　これは$R　“$C06ツーオンツー$C07”　ってよむんだよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Oh, and you read it as$R'$C06two-on-two$C07.'\"$W"
  },
  {
   "id": "ch39_001DE",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「２ｏｎ２というのは、$R　２人でチームをくんで戦うバトルなんだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"In a 2-on-2, you fight$Rin teams of two.\"$W"
  },
  {
   "id": "ch39_0022D",
@@ -49,7 +49,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シンイチ「そうだよ、　カリン。$R　とっても楽しそうだろ？$W$P「でもね、　じつは４人だけじゃなくて$R　$C06２人でも３人でも$R　あそぶことができる$C07んだよ。$W$P「そのことは、　またあとで説明するね。$W$R　まずはじっさいに$R　バトルのながれを見てみよう！」$W",
-  "en": ""
+  "en": "Shinichi: \"That's right, Karin.$RDoesn't it sound like fun?$W$P\"But actually, you don't$Rneed four people. $C06Two$Ror three can play$C07 too!$W$P\"I'll explain that part later.$W$RFirst, let's see how a battle$Ractually goes!\"$W"
  },
  {
   "id": "ch39_0034C",
@@ -62,7 +62,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「バトルは一対一で行われるんだ。$W$P「パートナーが戦ってる間、$R　もう１人はホロセウムの外で$R　まってるんだよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"The battles are$Rone-on-one.$W$P\"While one partner fights, the$Rother waits outside the$RHolosseum.\"$W"
  },
  {
   "id": "ch39_003CB",
@@ -75,7 +75,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「それははじまるまでの$R　お楽しみなんだ。$W$P「毎回、$R　どっちが先に出てくるかわからない」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"That's a surprise until$Rthe battle starts!$W$P\"You never know which of you$Rwill come out first.\"$W"
  },
  {
   "id": "ch39_00436",
@@ -88,7 +88,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「さあ、　バトルがはじまるよ！」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Okay, the battle's$Rstarting!\"$W"
  },
  {
   "id": "ch39_00465",
@@ -101,7 +101,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「ここからが$R　２ｏｎ２のオリジナル・ルールだよ。$W$P「あぶなくなったら$C06#cボタン・上か$R　#eトリガーをおせば$R　パートナーとチェンジ$C07ができるんだ。$W$P「今、　チェンジするから見ててごらん」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Here's where the$Rspecial 2-on-2 rules come in.$W$P\"If you're in trouble, $C06press #c Up$Ror the #e trigger to Change$C07$Rwith your partner.$W$P\"I'm about to Change, so watch$Rclosely!\"$W"
  },
  {
   "id": "ch39_00538",
@@ -114,7 +114,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「ただし、　ボタンをおして$R　チェンジできるのは、$R　$C06今戦ってる人だけ$C07なんだ」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"But $C06only the one who's$Rfighting right now$C07 can press the$Rbutton to Change.\"$W"
  },
  {
   "id": "ch39_0059D",
@@ -127,7 +127,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「まあ、　ちょっとまってよ。$W$R　このルールにはまだつづきがあるんだよ。$W$P「今のチェンジは$R　“$C06ノーマル・チェンジ$C07”　とよぶんだけど、$W$P「もう一つ、　例外〔れいがい〕として、$R　“$C06ダウン中チェンジ$C07”　があるんだ。$W$P「どういうことかというと、$R　$C06戦ってるロボがダウンしたときだけは$C07、$W$P「$C06今までとはぎゃくに$C07、$R　$C06外でまってる人がチェンジのボタンを$R　おすことができる$C07んだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Hold on a second.$W$RThere's more to this rule.$W$P\"What you just saw is called a$R'$C06Normal Change$C07.'$W$P\"But there's one exception,$Rcalled a '$C06Down Change$C07.'$W$P\"Here's how it works. $C06Only while$Rthe fighting Robo is knocked$Rdown$C07...$W$P\"$C06It's the other way around$C07, and$R$C06the one waiting outside can$Rpress the button to Change$C07!\"$W"
  },
  {
   "id": "ch39_0074C",
@@ -140,7 +140,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「この２つのチェンジには、$R　ほかにもちがいがあるんだけど、$R　それはまたあとで説明するね」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"There are other$Rdifferences between the two,$Rbut I'll explain those later.\"$W"
  },
  {
   "id": "ch39_007C2",
@@ -153,7 +153,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「それはまだできないんだよ、$R　カリン」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"You can't do that yet,$RKarin.\"$W"
  },
  {
   "id": "ch39_007F9",
@@ -166,7 +166,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「いちどチェンジすると、$R　$C06７秒間〔びょうかん〕は$R　つぎのチェンジができない$C07んだ」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"Once you Change, $C06you$Rcan't Change again for seven$Rseconds$C07.\"$W"
  },
  {
   "id": "ch39_0086B",
@@ -179,7 +179,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「でも、　このとおり、$R　あいてのチームは$R　とうぜんチェンジできるわけだね」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"But as you can see,$Rthe other team is still free to$RChange.\"$W"
  },
  {
   "id": "ch39_008D6",
@@ -192,7 +192,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「つぎにエネルギー・ゲージと$R　勝ち負けについて説明するね。$W$P「おなじチームのロボでも$R　エネルギー・ゲージはべつべつなんだよ。$W$P「そして、　２人のうち、$R　$C06どちらかのエネルギーがなくなると$C07、$R　$C06そのチームの負けになる$C07んだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Next, let me explain the$Renergy gauges and how you win$Ror lose.$W$P\"Even on the same team, each$RRobo has its own energy gauge.$W$P\"And if $C06either partner runs out of$Renergy$C07, $C06that team loses$C07.\"$W"
  },
  {
   "id": "ch39_009D9",
@@ -205,7 +205,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「１人でばかり戦ってると$R　負けちゃうってことだよね」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"So if one of you does$Rall the fighting, you'll lose.\"$W"
  },
  {
   "id": "ch39_00A1E",
@@ -218,7 +218,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「それは安心〔あんしん〕して。$R　とくべつルールがあるんだ。$W$P「$C06まってる人は自動的〔じどうてき〕に$R　エネルギーが$R　回復〔かいふく〕していく$C07んだよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Don't worry. There's a$Rspecial rule for that.$W$P\"$C06Whoever's waiting slowly$Rrecovers energy automatically$C07.\"$W"
  },
  {
   "id": "ch39_00ACD",
@@ -231,7 +231,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05シンイチ「でも、　エネルギー１０００のうち$R　$C06１５０まで$C07しか回復しないんだよ」$W",
-  "en": ""
+  "en": "$F05Shinichi: \"But out of$R1000 energy, you only$Rrecover $C06up to 150$C07.\"$W"
  },
  {
   "id": "ch39_00B2A",
@@ -244,7 +244,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「いやいや、$R　１５０でもかなりねばることができるよ。$R　じっさいに戦ってみるとわかるはずだよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"No, no, 150 lets you$Rhang on for quite a while! You'll$Rsee once you try it.\"$W"
  },
  {
   "id": "ch39_00B99",
@@ -257,7 +257,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「さいしょは$R　１０秒で１５０回復するよ。$W$P「でも、　$C06何度も回復させてると$C07、$R　$C06回復にかかる時間が$R　だんだん長くなっていく$C07んだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"At first, it takes ten$Rseconds to recover 150.$W$P\"But $C06the more times you$Rrecover$C07, $C06the longer it takes$C07.\"$W"
  },
  {
   "id": "ch39_00C3C",
@@ -270,7 +270,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「これでだいたい説明したかな？$R　これだけおぼえれば$R　もうあそべると思うよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"I think that covers$Rmost of it. If you remember this$Rmuch, you're ready to play!\"$W"
  },
  {
   "id": "ch39_00C99",
@@ -283,7 +283,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04シンイチ「いっけない。$R　わすれるところだったよ。$W$P$F00「そうなんだ。$R　２ｏｎ２は４人そろってなくても$R　楽しむことができるのさ。$W$P「$C06メンバーが２人のときは$R　『１Ｐｖｓ２Ｐ』$C07　をえらんでね。$W$P「このばあい、　どっちも１人で$R　２体のロボを使って戦うんだ」$W",
-  "en": ""
+  "en": "$F04Shinichi: \"Oh, shoot. I almost$Rforgot about that!$W$P$F00\"That's right. You can still enjoy$R2on2 even without a full group$Rof four.$W$P\"$C06If you have 2 players, choose$R'1P vs 2P'$C07.$W$P\"In that case, each player fights$Rsolo, using two Robos apiece.\"$W"
  },
  {
   "id": "ch39_00DB0",
@@ -296,7 +296,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「そういうこと。$R　でも、　ルールは$R　今まで説明したのとかわらないよ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Exactly. But the rules$Rare just the same as what I've$Rexplained so far.\"$W"
  },
  {
   "id": "ch39_00E07",
@@ -309,7 +309,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「それから、$R　$C06メンバーが３人のときは$R　『１Ｐｖｓ２Ｐ３Ｐ』　$C07をえらんでね。$W$P「このばあいは、$R　１Ｐがわは１人で２体を使い、$R　２Ｐと３Ｐはチームをくんで戦うんだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"And then, $C06if you have$R3 players, choose '1P vs 2P 3P'$C07.$W$P\"In that case, 1P controls two$RRobos alone, while 2P and 3P$Rfight as a team.\"$W"
  },
  {
   "id": "ch39_00EC8",
@@ -322,7 +322,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「あとはテクニックを$R　ちょっとだけ紹介〔しょうかい〕しておくね。$W$P「さっき、　チェンジには$R　ノーマル・チェンジとダウン中チェンジが$R　あるっていったよね？」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Now let me show you$Rjust a little bit of technique.$W$P\"Remember how I said there's a$RNormal Change and a Down$RChange?\"$W"
  },
  {
   "id": "ch39_00F79",
@@ -335,7 +335,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「じつは、　$C06ダウン中チェンジで$R　入れかわって出てきたロボは$C07、$R　$C06しばらくの間$C07、　$C06無敵〔むてき〕なんだ$C07！」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Guess what?$W$P\"$C06A Robo that comes in on a$RDown Change$C07 is $C06invincible$C07 $C06for a$Rlittle while$C07!\"$W"
  },
  {
   "id": "ch39_0100A",
@@ -348,7 +348,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「そう、$R　だいじなことだからくりかえすね。$W$P「$C06ダウン中チェンジのときだけは$R　チェンジして出てきたロボは$R　しばらく無敵$C07なんだ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Right. It's important, so$RI'll say it again.$W$P\"$C06Only on a Down Change, the$RRobo that comes in is invincible$Rfor a little while$C07.\"$W"
  },
  {
   "id": "ch39_010A5",
@@ -361,7 +361,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「そうだね。$W$R　でも、　ムリにチェンジするひつようも$R　ないんだよ。$W$P「いちばんだいじなのは$R　状況判断〔じょうきょうはんだん〕って$R　ことさ」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"That's right.$W$RBut you don't have to force a$RChange, either.$W$P\"What matters most of all is$Rreading the situation.\"$W"
  },
  {
   "id": "ch39_01148",
@@ -374,7 +374,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「チームワークといえば、$R　さいごにもう一つ。$W$P「さいしょにカスタマイズをきめるときに$R　パートナーと話し合っておくと$R　いいかもね。$W$P「１人が近きょり用のカスタマイズをしたら、$R　もう１人は遠きょり用にするとか」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Speaking of teamwork,$RI've got one last thing.$W$P\"It might be smart to talk things$Rover with your partner when$Ryou're first customizing.$W$P\"Say one of you builds for close$Rrange. Then the other could build$Rfor long range.\"$W"
  },
  {
   "id": "ch39_01231",
@@ -387,7 +387,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00シンイチ「じゃ、$R　これでボクらの説明はおしまい。$W$P「あとは実戦〔じっせん〕で$R　いろいろためしてみてね！」$W",
-  "en": ""
+  "en": "$F00Shinichi: \"Okay, that's the end of$Rour explanation.$W$P\"Now go try out all sorts of$Rthings in a real battle!\"$W"
  },
  {
   "id": "ch39_012A6",
@@ -400,7 +400,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04シンイチ「いや、$R　そこまであつめなくても$S09・・・$S99」$W",
-  "en": ""
+  "en": "$F04Shinichi: \"Uh, you don't need to$Rround up quite that many$S09...$S99\"$W"
  },
  {
   "id": "ch39_012E7",
@@ -413,7 +413,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「アタシはきき役のカリン。$W$R　元気じるしのコマンダーむすめよ。$R　よろしく。$W$P$F04「シンちゃん、　さっそくだけど$R　“２ｏｎ２”　ってどうよむの？」$W",
-  "en": ""
+  "en": "$F00Karin: \"I'm Karin, and I'll be$Rasking the questions!$W$P\"The Commander girl with pep to$Rspare. Nice to meet you!$W$P$F04\"So, Shin, right off the bat: how$Rdo you say '2on2'?\"$W"
  },
  {
   "id": "ch39_0138C",
@@ -426,7 +426,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「なるほど　“ツーオンツー”　ね。$W$R　りょうかいオッケーよ」$W",
-  "en": ""
+  "en": "$F00Karin: \"I see, 'two-on-two.'$W$RRoger that, A-OK!\"$W"
  },
  {
   "id": "ch39_013D7",
@@ -439,7 +439,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「へぇ〜、　ということは・・・」$W",
-  "en": ""
+  "en": "$F00Karin: \"Ooh, so that means...\"$W"
  },
  {
   "id": "ch39_01404",
@@ -452,7 +452,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「こっちのチームに２人・・・」$W",
-  "en": ""
+  "en": "$F05Karin: \"Two people on this$Rteam...\"$W"
  },
  {
   "id": "ch39_0142F",
@@ -465,7 +465,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「こっちのチームにも２人・・・$W$R$F00　つまり、　$C06２人ずつチームをくんで$R　４人で対戦する$C07のね！？」$W",
-  "en": ""
+  "en": "$F05Karin: \"And two people on this$Rteam...$W$P$F00\"So $C06four people battle in teams$Rof two$C07, right!?\"$W"
  },
  {
   "id": "ch39_014A8",
@@ -478,7 +478,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「ペアの２人のうち、$R　どっちのロボが先にしゅつげきするの？」$W",
-  "en": ""
+  "en": "$F04Karin: \"Out of the pair, whose$RRobo launches first?\"$W"
  },
  {
   "id": "ch39_014F3",
@@ -491,7 +491,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「わぁ、　ドキドキしちゃうね」$W",
-  "en": ""
+  "en": "$F00Karin: \"Ooh, my heart's$Rpounding!\"$W"
  },
  {
   "id": "ch39_0151E",
@@ -504,7 +504,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「ここまでは$R　ほかのバトルとかわらないね」$W",
-  "en": ""
+  "en": "$F05Karin: \"So far, it's no different$Rfrom any other battle.\"$W"
  },
  {
   "id": "ch39_01557",
@@ -517,7 +517,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「なるほど、$R　$C06#cボタン・上か#eトリガー$C07をおせば$R　戦う人がいっしゅんで入れかわるのね」$W",
-  "en": ""
+  "en": "$F00Karin: \"I get it! Press $C06#c Up or the$R#e trigger$C07 and the fighters swap$Rin a flash!\"$W"
  },
  {
   "id": "ch39_015C4",
@@ -530,7 +530,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「えっ？$R　外でまってる人はボタンをおせないの？$W$P$F05「そんなのズルイよ。$W$R　まってる方だって$R　自分から戦いに入りたいよ！」$W",
-  "en": ""
+  "en": "$F04Karin: \"Huh? The one waiting$Routside can't press the button?$W$P$F05\"No fair!$W$RThe one who's waiting wants to$Rjump into the fight, too!\"$W"
  },
  {
   "id": "ch39_01653",
@@ -543,7 +543,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「なるほど。$R　それはだいじなルールね。$W$P「$C06パートナーがダウンしてるときだけは$C07、$R　$C06まってる方がチェンジできる$C07のね」$W",
-  "en": ""
+  "en": "$F00Karin: \"I see. That's a pretty$Rimportant rule.$W$P\"$C06Only while your partner is$Rdown$C07, $C06the one who's waiting can$Rmake the Change$C07.\"$W"
  },
  {
   "id": "ch39_016E6",
@@ -556,7 +556,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「あっ！$R　今チェンジしたばかりのロボが負けそう！$W$R　早くまたチェンジしなきゃ！」$W",
-  "en": ""
+  "en": "$F05Karin: \"Ah! The Robo that just$Rcame in is about to lose!$W$RQuick, Change again!\"$W"
  },
  {
   "id": "ch39_01747",
@@ -569,7 +569,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「えっ？　どうして？」$W",
-  "en": ""
+  "en": "$F04Karin: \"Huh? Why not?\"$W"
  },
  {
   "id": "ch39_0176A",
@@ -582,7 +582,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「そうかぁ。$R　チェンジしほうだい$R　というわけじゃないのね」$W",
-  "en": ""
+  "en": "$F05Karin: \"Oh, okay. So$Ryou can't just Change$Ras much as you like.\"$W"
  },
  {
   "id": "ch39_017B5",
@@ -595,7 +595,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「なーるほど、$R　このへんにいろいろ$R　かけひきがありそうね」$W",
-  "en": ""
+  "en": "$F00Karin: \"I seeee! Sounds like$Rthere's room for some real mind$Rgames there.\"$W"
  },
  {
   "id": "ch39_01800",
@@ -608,7 +608,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「エネルギーがへってきたら$R　ぜったいにチェンジしなくちゃ$R　ダメってことね」$W",
-  "en": ""
+  "en": "$F05Karin: \"So when your energy$Rstarts getting low, you've$Rabsolutely got to Change.\"$W"
  },
  {
   "id": "ch39_0185B",
@@ -621,7 +621,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「でも、$R　エネルギーがゼロに近くなっちゃうと$R　戦いに出にくくなるね。$W$P「　『あとちょっとダメージをうけたら$R　おわりだー！』　って思うと$R　こわいもんね」$W",
-  "en": ""
+  "en": "$F00Karin: \"But once your energy's$Ralmost at zero, it gets hard to go$Rback out and fight.$W$P\"You'd be thinking, 'One more hit$Rand I'm done for!' That's scary!\"$W"
  },
  {
   "id": "ch39_01908",
@@ -634,7 +634,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「$C06エネルギーの自動回復$C07？$W$R$F00　へぇ、　それ、　うれしいじゃん」$W",
-  "en": ""
+  "en": "$F04Karin: \"$C06Energy recovers on its$Rown$C07?$W$R$F00Hey, now that I like!\"$W"
  },
  {
   "id": "ch39_0195F",
@@ -647,7 +647,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「たった１５０なの？$R　それいじょうは元にもどらないの？」$W",
-  "en": ""
+  "en": "$F05Karin: \"Only 150? You can't get$Rback any more than that?\"$W"
  },
  {
   "id": "ch39_019A6",
@@ -660,7 +660,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カリン「ふうん、　おもしろそうね。$W$R$F00　それで、$R　どのくらいの時間で回復するの？」$W",
-  "en": ""
+  "en": "$F05Karin: \"Hmm, sounds fun.$W$R$F00So, how long does it take to$Rrecover?\"$W"
  },
  {
   "id": "ch39_01A05",
@@ -673,7 +673,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ワオッ！　スリリングゥ！$W$R　$C06戦いが長びくほどエネルギーが$R　回復しにくくなっていく$C07のね」$W",
-  "en": ""
+  "en": "$F00Karin: \"Wow! Thrilling!$W$R$C06The longer the fight drags on, the$Rslower your energy recovers$C07!\"$W"
  },
  {
   "id": "ch39_01A76",
@@ -686,7 +686,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「あ、　そうだ、　シンちゃん！$W$P「さっき、　２ｏｎ２が$R　２人や３人でもあそべるとか$R　いってなかった？」$W",
-  "en": ""
+  "en": "$F00Karin: \"Oh, that's right, Shin!$W$P\"Didn't you say before that you$Rcan play 2on2 with two or three$Rpeople?\"$W"
  },
  {
   "id": "ch39_01AEF",
@@ -699,7 +699,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「つまり、$R　ロボを２体ずつあやつって戦う、$R　１Ｐと２Ｐの対戦ってことね？」$W",
-  "en": ""
+  "en": "$F00Karin: \"So it's 1P against 2P,$Rwith each player controlling two$RRobos?\"$W"
  },
  {
   "id": "ch39_01B4A",
@@ -712,7 +712,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「１人で２体をあやつるなんて、$R　なれるまで、　あたまが$R　こんらんしちゃいそうだね、　ヘヘ」$W",
-  "en": ""
+  "en": "$F00Karin: \"Two Robos all by$Ryourself? My head's gonna spin$Runtil I get used to that, heheh!\"$W"
  },
  {
   "id": "ch39_01BB5",
@@ -725,7 +725,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「１Ｐ対２Ｐ＋３Ｐチームの$R　対戦ってことね。$W$P「シンちゃん、　アタシ、$R　ルールかんぺきわかっちゃったよ！」$W",
-  "en": ""
+  "en": "$F00Karin: \"So it's 1P against the$Rteam of 2P and 3P.$W$P\"Shin, I've totally got the rules$Rdown now!\"$W"
  },
  {
   "id": "ch39_01C32",
@@ -738,7 +738,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「戦ってる人がチェンジできるのが$R　ノーマル・チェンジ、$W$P「まってる人がチェンジできるのが$R　ダウン中チェンジよね？」$W",
-  "en": ""
+  "en": "$F00Karin: \"With a Normal Change,$Rthe one fighting makes the swap.$W$P\"With a Down Change, it's the$Rone who's waiting. Right?\"$W"
  },
  {
   "id": "ch39_01CB7",
@@ -751,7 +751,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04カリン「えっ？$R　無敵って、　あいての攻撃〔こうげき〕を$R　うけないってこと？」$W",
-  "en": ""
+  "en": "$F04Karin: \"Huh? Invincible? You$Rmean your opponent's attacks$Rcan't hurt you?\"$W"
  },
  {
   "id": "ch39_01D0E",
@@ -764,7 +764,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「へえ〜、　それってうまく使えば$R　ピンチをチャンスにかえることが$R　できるかもしれないね」$W",
-  "en": ""
+  "en": "$F00Karin: \"Wow! Use that right and$Ryou might turn a pinch into a$Rchance!\"$W"
  },
  {
   "id": "ch39_01D77",
@@ -777,7 +777,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「チームワークが$R　勝負のきめ手って感じだね」$W",
-  "en": ""
+  "en": "$F00Karin: \"Sounds like teamwork is$Rwhat decides the match.\"$W"
  },
  {
   "id": "ch39_01DB2",
@@ -790,7 +790,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「なるほど！$R　$C06弱点をカバーし合うカスタマイズに$R　しておいて$C07、$W$P「$C06あいてに合わせて$R　ゆうりなロボを出したりする$C07んだね！$W$P「１体のロボを使ってたときより$R　かんがえることがふえて$R　おもしろそうね！」$W",
-  "en": ""
+  "en": "$F00Karin: \"I get it! $C06Customize so you$Rcover each other's weak points$C07,$W$P\"$C06then send out whichever Robo$Rhas the edge on your opponent$C07!$W$P\"There's a lot more to think$Rabout than when I used just one$RRobo. Sounds like fun!\"$W"
  },
  {
   "id": "ch39_01E9D",
@@ -803,7 +803,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「よーし！$R　友だち１００人あつめてこなくちゃ！」$W",
-  "en": ""
+  "en": "$F01Karin: \"All right! Time to go$Rround up a hundred friends!\"$W"
  },
  {
   "id": "ch39_01F31",
@@ -816,7 +816,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｔｗｏｎｔｗｏ］「２ｏｎ２解説」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[twontwo] \"2on2 Info\"$RWant to hear it?$D"
  },
  {
   "id": "ch39_01F68",

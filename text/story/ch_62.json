@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch62_00175",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch62_001ED",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch62_0021A",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch62_00411",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「！？$W$R　ちょっと、　そこのとのがた！」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"!?$W$RI say! You there, sir!\"$W"
  },
  {
   "id": "ch62_0044A",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　$A00さんじゃ$R　ありませんこと？$R　ごきげんうるわしゅう。$W$P$F00「でも、　いくらアナタでも$R　今回ばかりは$R　おとおしするわけにはいきませんことよ。$W$P「このコテージでは$R　女性コマンダーだけで$R　ゆうがな園遊会をひらいておりますの。$W$P$F05「男のかたは$R　およびじゃありませんことよ」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Why, if it isn't$R$A00! I trust you are well?$W$P$F00\"However, this time I cannot let$Reven you pass.$W$P\"We are holding an elegant$Rgarden party at this Cottage, for$Rlady Commanders only.$W$P$F05\"Gentlemen are not invited.\"$W"
  },
  {
   "id": "ch62_00599",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、$R　見かけないかたですわね？$W$P$F05「女性とはいえ、$R　まったくめんしきのないかたというのは$R　こまりますわね」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Oh my, I don't believe$RI have seen you before.$W$P$F05\"Lady or not, I cannot simply$Radmit a perfect stranger.\"$W"
  },
  {
   "id": "ch62_00620",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05カトレア「ユリエさんの$R　お知り合いのかたですか？$W$P$F00「わかりました。$R　それならきょかしましょう。$W$P「では、　$A00子さん、$R　さっそくはじめましょう」$W",
-  "en": ""
+  "en": "$F05Cattleya: \"You are an$Racquaintance of Yurie's?$W$P$F00\"Very well. In that case, I shall$Rpermit it.$W$P\"Now then, Miss $A00ko,$Rlet us begin at once.\"$W"
  },
  {
   "id": "ch62_006CE",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ここのルールは$R　“パーツレンタル・バトル”　ですわ。$W$P「レンタルするのはロボですわ。$R　女性型ロボげんていで$R　戦っていただきます。$W$P「ここではこちらも$R　女性型ロボで戦いますわ。$W$R$F01　女と女の対決ですわね、　オホホ。$W$P$F01「・・・もう１回ご説明いたしましょうか？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"Our rules here are$Rthose of the 'Parts Rental$RBattle'.$W$P\"The part you shall rent is your$RRobo. You may battle only with$Rfemale-type Robos.$W$P\"We, too, shall be using$Rfemale-type Robos.$W$R$F01Lady against lady! Oh ho ho.$W$P$F01\"...Shall I explain it once more?\"$W$D"
  },
  {
   "id": "ch62_007F7",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「では、$R　むさくるしい男たちはぬきにして、$R　エレガントに楽しみましょう」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Now, let us enjoy$Rourselves elegantly, without any$Rof those grubby men about.\"$W"
  },
  {
   "id": "ch62_00871",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ワタクシのじゅんばんは$R　まだですことよ」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"I'm afraid it is not yet$Rmy turn.\"$W"
  },
  {
   "id": "ch62_008CE",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「じゅんびがよければ$R　デッキの前にお立ちなさい」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"If you are prepared,$Rdo step up to the deck.\"$W"
  },
  {
   "id": "ch62_0090F",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「$A00子さんでしたわね。$R　よろしく。$W$P$F05「しかし、　今どき$R　“子”　がつくお名前というのも$R　古風〔こふう〕ですわね。$W$P$F00「でも、　ワタクシはすきですわよ、$R　そのお名前。$W$P「　“子”　がつく名前には$R　日本的なうつくしいひびきがありますわ。$W$P「ちなみにワタクシの名前は$S09・・・$S99$W$P$F01「ラン科でもっとも大きく$R　美しい花をさかせる$R　“カトレア”　からとられていますことよ。$W$P$F00「まさにワタクシにピッタリ、$R　これいじょうない命名〔めいめい〕ですわ。$W$P$F01「では、　そろそろはじめましょうか。$R　じゅんびはよろしくって？」$W$D",
-  "en": ""
+  "en": "$F00Cattleya: \"Miss $A00ko, I$Rbelieve? A pleasure.$W$P$F05\"I must say, a name ending in$R'-ko' is rather old-fashioned$Rthese days.$W$P$F00\"Ah, but I am quite fond of it, you$Rknow.$W$P\"Names that end in '-ko' have$Rsuch a lovely, classically$RJapanese ring to them.$W$P\"As for my own name$S09...$S99$W$P$F01\"It comes from the cattleya,$Rwhich bears the largest, loveliest$Rblooms of all the orchids.$W$P$F00\"It suits me to perfection. No$Rfiner name could possibly exist.$W$P$F01\"Now then, let us begin. Are you$Rquite ready?\"$W$D"
  },
  {
   "id": "ch62_00B5D",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"Feast your eyes on$Rthe splendid dance of Belle,$R'Fairy of the Holosseum'!\"$W"
  },
  {
   "id": "ch62_00BC0",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「園遊会さんかには$R　まだ少し早かったようですわね、$R　オホホホホッ！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"It seems you were not$Rquite ready for a garden party!$ROhohohoho!\"$W"
  },
  {
   "id": "ch62_00C24",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「あら、　アナタ、$R　なかなかいいせん行ってますわね、$R　オホホホホホホ・・・。$W$P$F00「ワタクシ、$R　アナタのような強い女性はすきですわ。$R　またあそびにいらっしゃい」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"My, you are really$Rrather good, aren't you?$ROhohohohoho...$W$P$F00\"I do like strong women such as$Ryourself. Please come and visit$Ragain.\"$W"
  },
  {
   "id": "ch62_00CF8",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カトレア「おしゃべりしてるヒマがあったら$R　バトルをいたしましょう！」$W",
-  "en": ""
+  "en": "$F01Cattleya: \"If you have time to$Rchatter, then you have time to$Rbattle!\"$W"
  },
  {
   "id": "ch62_00D55",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「ユリエお姉ちゃん、$R　そゆことは先にいっておかないと$R　ダメでしゅ。$W$P$F00「$S09・・・$S99といっても、$R　こればかりはどうしようもないでしゅね」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Yurie! You gotta tell us$Rthat kinda thing sooner!$W$P$F00\"$S09...$S99Not that there's anything we$Rcan do about this one.\"$W"
  },
  {
   "id": "ch62_00DF6",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「？」$W",
-  "en": ""
+  "en": "$F00Futaba: \"?\"$W"
  },
  {
   "id": "ch62_00E09",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「ユ、　ユリエお姉ちゃん！？$W$R　お兄ちゃんに、$R　な、　何をするんでしゅか！？」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Y-Yurie!?$W$RWh-what are you gonna do to$RBig Bro!?\"$W"
  },
  {
   "id": "ch62_00E68",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「お兄ちゃんが$S09・・・$S99$R　女の子になっちゃったでしゅ・・・」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Big Bro$S09...$S99$Rturned into a girl...\"$W"
  },
  {
   "id": "ch62_00EB7",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「$S09・・・$S99$W$R　お兄ちゃん、　とってもかわいいでしゅ。$W$P$F02「フーちゃん、$R　女としてちょっとジェラシーでしゅ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"$S09...$S99$W$RYou're super-duper$Rcute, Big Bro!$W$P$F02\"As a fellow lady, Fufu's a$Rteensy bit jealous.\"$W"
  },
  {
   "id": "ch62_00F3C",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「何のでしゅか・・・？」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Potential for what...?\"$W"
  },
  {
   "id": "ch62_00F61",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「お兄$S09・・・$S99$Wお姉ちゃん、$R　また中で会うでしゅね、　キャハハ」$W",
-  "en": ""
+  "en": "$F00Futaba: \"See you inside, Big$RBr--$S09...$S99$W Big Sis! Kyahaha!\"$W"
  },
  {
   "id": "ch62_00FB6",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅよ、$R　ムフフー」$W",
-  "en": ""
+  "en": "$F00Futaba: \"When you're ready,$Rstep right up to the deck!$RTee-hee-hee!\"$W"
  },
  {
   "id": "ch62_01003",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「あ〜ら、　$A00子しゃん、$R　はじめましてでしゅー、　ムフフー。$W$P「セミロング・ヘアーが$R　とってもおにあいでしゅねー、$R　ムフフー。$W$P$F01「さあ、　じゅんびはいいでしゅかー？$R　ムフフー」$W$D",
-  "en": ""
+  "en": "$F00Futaba: \"Why, hellooo, Miss$R$A00ko! So nice to meet$Ryou! Tee-hee-hee!$W$P\"That shoulder-length hair looks$Rsooo good on you! Tee-hee-hee!$W$P$F01\"Sooo, are you all ready?$RTee-hee-hee!\"$W$D"
  },
  {
   "id": "ch62_010D4",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
-  "en": ""
+  "en": "$F01Futaba: \"Fufu, moving ouuut!\"$W"
  },
  {
   "id": "ch62_0110B",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ひゃーい！$R　みなしゃん、　見ましたでしゅかー！？$W$P「お兄ちゃんに勝ち$S09・・・$S99$W$R　$A00子しゃんに$R　勝ちましたでしゅよー！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Yippee! Did you see$Rthat, everybody!?$W$P\"I beat Big Br--$S09...$S99$W$RI mean, I beat Miss$R$A00ko!\"$W"
  },
  {
   "id": "ch62_011A0",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フタバ「お兄$S09・・・$S99$A00子しゃん、$R　強いでしゅー。$W$R$F00　フーちゃん、　出なおしてきましゅね」$W",
-  "en": ""
+  "en": "$F02Futaba: \"Big Br--$S09...$S99 Miss$R$A00ko, you're so strong!$W$P$F00\"Fufu's gonna train and come$Rback for more!\"$W"
  },
  {
   "id": "ch62_01223",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「戦うんだろ？$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "Girl: \"You wanna fight, right?$RThen step up to the deck.\"$W"
  },
  {
   "id": "ch62_01250",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あら、　ボーイッシュでかわいい子ね。$R　よろしく、　ウフフ。$W$P「ちょっと男の子っぽいなんて$R　いわれたりするんじゃない？$W$P「ワタシは年れいより$R　大人びて見えるってよくいわれるのよねぇ。$R　こまっちゃうわん、　ウフ。$W$P「さあ、　じゅんびはいい？」$W$D",
-  "en": ""
+  "en": "Girl: \"Oh my, what a cute little$Rtomboy. Nice to meet you, hehe.$W$P\"I bet people tell you that you$Rlook a bit like a boy, don't they?$W$P\"Me, I'm always told I look so$Rmature for my age. What's a girl$Rto do? Hehe.$W$P\"Well now, are you ready?\"$W$D"
  },
  {
   "id": "ch62_01357",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
-  "en": ""
+  "en": "Girl: \"Big sis is gonna send you$Rstraight to $S09hea-ven$S99!\"$W"
  },
  {
   "id": "ch62_01394",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ア〜ラ、　ボクちゃん、$R　お姉さんのみりょくにダウンかな〜？」$W",
-  "en": ""
+  "en": "Girl: \"Awww, what's wrong, little$Rfella? Knocked flat by big sis's$Rcharms?\"$W"
  },
  {
   "id": "ch62_013DB",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「くっ！　やるね、　アンタ！」$W",
-  "en": ""
+  "en": "Girl: \"Ngh! You're not half bad!\"$W"
  },
  {
   "id": "ch62_01407",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「そっかー。$R　だいじなことをわすれていたわ。$W$P「このコテージは$R　男性コマンダーきんせいだったんだわ。$W$P「カトレアさんってね、$R　自分の家でもよく$R　こういうもよおしをやってるのよ」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Oh, that's right. I forgot$Rsomething important.$W$P\"This Cottage is off-limits to$Rmale Commanders.$W$P\"Cattleya often holds events like$Rthis at her own home, too.\"$W"
  },
  {
   "id": "ch62_014D0",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「いいえ、$R　ワタシが何とかしてあげる！$W$R　$A00、　来て！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"No, leave this to me!$W$R$A00, come here!\"$W"
  },
  {
   "id": "ch62_0151B",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「いいから、　いいから、$R　まかせておいて。$W$R$F01　こら$A00、　にげちゃダメ！」$V60　$W",
-  "en": ""
+  "en": "$F00Yurie: \"Never mind$Rthat, just trust me.$W$P$F01\"Hey! $A00, don't you run$Raway!\"$V60$W"
  },
  {
   "id": "ch62_01580",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「ワタシのふく、$R　ちょうどよかったみたいね。$W$P「それにカツラとぼうしで、$R　ほら、　もうりっぱな女の子よ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"It looks like my clothes$Rare just the right size.$W$P\"And with a wig and a hat...$RThere! Now you're a proper girl!\"$W"
  },
  {
   "id": "ch62_015FD",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・たしかに$S09・・・$S99。$W$R　$A00、　アナタ・・・$R　そしつあるかもね・・・」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...You know$S09...$S99$W$R$A00, you might actually$Rhave potential...\"$W"
  },
  {
   "id": "ch62_01660",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「・・・い、　いけない、　いけない！$W$R　ワタシ、　何をいってるのかしら！？$W$P$F00「さあ、　これでだいじょうぶ！$R　ワタシたち、　先に入ってるよ！$W$P「$A00も$R　少し間をあけて入ってらっしゃい！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"...N-no, no, no!$W$RWhat in the world am I saying!?$W$P$F00\"Okay, you're all set! We'll go in$Rahead of you!$W$P\"You wait a little while and then$Rcome in too, $A00!\"$W"
  },
  {
   "id": "ch62_01733",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「あ、　あの、　カトレアさん、$R　その子ね、　ワタシのお友だちなの。$W$P$F00「$A00子ちゃんっていうの。$R　とくべつにまぜてあげてくれない？」$W",
-  "en": ""
+  "en": "$F05Yurie: \"Um, Cattleya? That girl is$Ra friend of mine.$W$P$F00\"Her name's $A00ko.$RCouldn't you make an exception$Rand let her join in?\"$W"
  },
  {
   "id": "ch62_017D3",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
-  "en": ""
+  "en": "$F00Yurie: \"If you're ready, step up to$Rthe deck,$S06 $S99okay?\"$W"
  },
  {
   "id": "ch62_0181A",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「さんかＯＫになってよかったね、$R　$A00子ちゃん。$R　$S09・・・$S99$Wウププッ！$W$P$F05「ゴ、　ゴメンなさい・・・。$W$R$F00　しかし、　かわいいわねぇ、　アナタ。$W$P「まちがいなくカリンより女の子っぽいわ。$W$R$F05　・・・あ、　これ、$R　本人にはナイショね。$W$P$F01「じゃ、　バトルしましょうか？」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"I'm so glad they let you$Rin, $A00ko, dear. $S09...$S99$W$RPfft! Ahaha!$W$P$F05\"I-I'm sorry...$W$R$F00But really, you are just adorable.$W$P\"You're definitely more girly than$RKarin.$W$P$F05\"...Oh, but don't you dare tell her$RI said that.$W$P$F01\"Well, shall we battle?\"$W$D"
  },
  {
   "id": "ch62_01953",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Planetta, lend me your$Rstrength!\"$W"
  },
  {
   "id": "ch62_0198C",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「立てばシャクヤク、$R　すわればボタン、$R　戦うすがたはユリエちゃん！$W$P「それがクイーン・オブ・$R　エアリアルビューティ・プラネッタよ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Standing like a peony,$Rsitting like a rose, and fighting$Rlike Yurie!$W$P\"That's Planetta for you, the$RQueen of Aerial Beauties!\"$W"
  },
  {
   "id": "ch62_01A25",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「そのカッコ、$R　しゃしんにとっておいたもんね！$W$R$F01　あとでみんなにくばってやるぅ！」$W",
-  "en": ""
+  "en": "$F02Yurie: \"Just so you know, I took$Ra picture of you in that outfit!$W$P$F01\"I'm handing out copies to$Reverybody later!\"$W"
  },
  {
   "id": "ch62_01A9A",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
-  "en": ""
+  "en": "$F00Karin: \"If you're ready, step up to$Rthe deck!\"$W"
  },
  {
   "id": "ch62_01AD5",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P$F01「じゃ、　さっそくバトルしようか？」$W$D",
-  "en": ""
+  "en": "$F00Karin: \"Hiya! I'm Karin, the$RCommander girl with energy to$Rspare! Nice to meet ya!$W$P$F01\"So, ready to jump right into a$Rbattle?\"$W$D"
  },
  {
   "id": "ch62_01B60",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
-  "en": ""
+  "en": "$F01Karin: \"Win or lose, no hard$Rfeelings, okay!?\"$W"
  },
  {
   "id": "ch62_01B97",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「まあ、　女の子で$R　アタシに勝てる子なんて、$R　そうはいないからおちこまないことね」$W",
-  "en": ""
+  "en": "$F00Karin: \"Well, there aren't many$Rgirls who can beat me, so don't$Rlet it get you down.\"$W"
  },
  {
   "id": "ch62_01BFA",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「アンタ、　やるじゃん。$R　すごい、　すごい。$W$P$F04「でも、　アンタみたいな$R　強い女の子がいたら$R　知らないはずないんだけどな・・・」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hey, you're pretty good!$RWow, wow!$W$P$F04\"But if there was a girl as strong$Ras you around, I'd know about$Rher for sure...\"$W"
  },
  {
   "id": "ch62_01C98",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"If you're ready, get up$Rto the deck.\"$W"
  },
  {
   "id": "ch62_01CD1",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・アンタ、　何やってるの？$W$R　何よ、　そのカッコ？$R　そういうしゅみあったの？$W$P「$A00だろ？$W$R　すぐわかるよ、　そんなへんそう。$W$P「しょうがないねえ。$R　ここにもぐりこみたくて$R　そんなカッコしてきたんだね。$W$P「カトレアにはだまっといてやるよ。$W$R　アタシはバトルができれば$R　それでいいんでね。$W$P$F01「じゃ、　さっそく行こうか。$R　用意はいいね？」$W$D",
-  "en": ""
+  "en": "$F00Nanase: \"...What are you doing?$W$RAnd what's with that getup? Is$Rthat your idea of fun?$W$P\"You're $A00, right?$W$RI can see right through a lame$Rdisguise like that.$W$P\"Good grief. You dressed up like$Rthat just to sneak in here, huh?$W$P\"I won't tell Cattleya.$W$RLong as I get a battle out of it, I$Rdon't care.$W$P$F01\"Let's get right to it. You ready?\"$W$D"
  },
  {
   "id": "ch62_01E50",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
-  "en": ""
+  "en": "$F01Nanase: \"Annie, it's time to$Rfight!\"$W"
  },
  {
   "id": "ch62_01E79",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アンタ、　ヘンなしゅみにはしって$R　実力までおとしたんじゃない！？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Did that weird hobby of$Ryours make you go soft or$Rsomething!?\"$W"
  },
  {
   "id": "ch62_01ECC",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ナナセ「バカなカッコしてても$R　やっぱり強いね、　アンタは」$W",
-  "en": ""
+  "en": "$F02Nanase: \"Even in that dumb$Rgetup, you're still one tough$Rcustomer.\"$W"
  },
  {
   "id": "ch62_01F23",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「んもう、　$A00、$R　いつもいつもユリエのこと$R　勝たせてくれないからキラーイ！$W$P$F05「おこったからイジワルしちゃう！$W$R$F01　そのカッコのまま$R　家までかえるがいいわ！」$W",
-  "en": ""
+  "en": "$F02Yurie: \"Oh, $A00! You$Rnever, ever let me win! You're$Rsuch a meanie!$W$P$F05\"Now I'm mad, so I'll be mean$Rright back!$W$P$F01\"You can walk all the way home$Rdressed like that!\"$W"
  },
  {
   "id": "ch62_01FE9",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「はい、　フーちゃん、$R　これ、　お兄ちゃんのふくね」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Here you go, Fufu. These$Rare your big brother's clothes.\"$W"
  },
  {
   "id": "ch62_0202C",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「りょーかいオッケーでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Roger dodger,$Rokey-dokey!\"$W"
  },
  {
   "id": "ch62_0207E",
@@ -794,7 +794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「あ、　あの女の子はいったい・・・」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Wh-who in the world$Rwas that girl...?\"$W"
  },
  {
   "id": "ch62_020C6",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「$A00！$R　この前のあの女の子は何だ！？$W$P「オレは見たぞ！$W$R　オマエの家へ入っていくのを！$W$P「年かっこうから見て$R　妹の友だちじゃないだろ？$W$P「・・・オマエ、$R　ユリエちゃんとふたまたかける気か？$W$R　そういうたいどはゆるせん！$W$P「しかも$S09・・・$S99$R　けっこうかわいかったぞ、　あの子！$W$R　ますますゆるせん！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"$A00! Who was$Rthat girl the other day!?$W$P\"I saw everything!$W$RI saw her walk right into your$Rhouse!$W$P\"And judging by her age,$Rshe's no friend of your$Rlittle sister's, is she?$W$P\"...Are you trying to two-time$RYurie?$W$P\"I won't stand for that kind of$Rbehavior!$W$P\"And what's more$S09...$S99 that girl was$Rpretty darn cute!$W$P\"That makes it even more$Runforgivable!\"$W"
  },
  {
   "id": "ch62_02219",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「いいわけできるなら、　してみろ！$W$R　えっ、　どうなんだ！？$W$P「$S09・・・$S99できないようだな！$W$R　そういうヤツは$R　バトルでボコボコにしてやる！$W$P「オレに負けたら$R　そういういいかげんなたいどはやめて$R　あの子１人にしぼれ！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"If you've got an$Rexcuse, let's hear it!$W$RWell? Out with it!$W$P\"$S09...$S99Hmph. Nothing to say!$W$RThen I'll just have to pound you$Rflat in battle!$W$P\"If you lose to me, you'll quit$Rplaying around and stick with$Rthat one girl!\"$W"
  },
  {
   "id": "ch62_02312",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ツルギ「さあ、　デッキの前に立て！$R　ことわるとはいわせないぞ！」$W",
-  "en": ""
+  "en": "$F01Tsurugi: \"Now get in front of that$Rdeck! And don't even think of$Rsaying no!\"$W"
  },
  {
   "id": "ch62_02371",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「い、　いや、　アニキ$S09・・・$S99$W$R　これにはわけが・・・」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"N-no, Kengo, wait$S09...$S99$W$RI can explain...\"$W"
  },
  {
   "id": "ch62_023BE",
@@ -859,7 +859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03ツルギ「ア、　アニキ、$R　ちょ、　ちょっとまってくれ！」$W",
-  "en": ""
+  "en": "$F03Tsurugi: \"K-Kengo! H-hold on a$Rsecond!\"$W"
  },
  {
   "id": "ch62_02402",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ケンゴ「こら、　ツルギ！$R　こんなところにいたのか！$W$R　練習をサボるとはどういうことだ！」$W",
-  "en": ""
+  "en": "$F00Kengo: \"Tsurugi! So this is where$Ryou've been hiding!$W$P\"What's the idea, skipping out on$Rpractice!?\"$W"
  },
  {
   "id": "ch62_02465",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ケンゴ「さあ、　来い！」$W",
-  "en": ""
+  "en": "$F01Kengo: \"Now come along!\"$W"
  },
  {
   "id": "ch62_0248B",
@@ -898,7 +898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「あっ！　いたぜ！」$W",
-  "en": ""
+  "en": "???: \"Hey! There he is!\"$W"
  },
  {
   "id": "ch62_024A8",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「今日はプログラム・バトルで$R　対バーニングビースト$R　５０連戦のよていだろ！$W$P$F05「オマエだけにげるなんてゆるさねえぞ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"We had fifty Program$RBattles in a row lined up today,$Rall against Burning Beasts!$W$P$F05\"No way am I letting you weasel$Rout of it alone!\"$W"
  },
  {
   "id": "ch62_0253A",
@@ -924,7 +924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「あっ！$R　こんなところにいやがったな！」$W",
-  "en": ""
+  "en": "???: \"Aha! So this is where$Ryou've been hiding!\"$W"
  },
  {
   "id": "ch62_0256D",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ハヤオ「やい、　$A00！$R　てめえ、　ウワサをきいたぞ！$W$P$F01「そういうたいどはゆるせん！$R　オレとバトルしろ！」$W",
-  "en": ""
+  "en": "$F05Hayao: \"Hey, $A00!$RI've been hearing some$Rrumors about you!$W$P$F01\"I won't stand for that kind of$Rbehavior! Battle me!\"$W"
  },
  {
   "id": "ch62_02646",
@@ -950,7 +950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ１９］「カトレアの園遊会」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u19]\"Cattleya's Garden Party\"$RWant to hear it?$D"
  },
  {
   "id": "ch62_02679",
@@ -976,7 +976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch62_026D9",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch62_02746",
@@ -1002,7 +1002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch62_02761",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch62_027C4",
@@ -1041,7 +1041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「ここのルールは$R　“パーツレンタル・バトル”　ですわ。$W$P「レンタルするのはロボですわ。$R　女性型ロボげんていで$R　戦っていただきます。$W$P「ここではこちらも$R　女性型ロボで戦いますわ。$W$R$F01　女と女の対決ですわね、　オホホ。$W$P$F01「・・・もう１回ご説明いたしましょうか？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Our rules here are$Rthose of the 'Parts Rental$RBattle'.$W$P\"The part you shall rent is your$RRobo. You may battle only with$Rfemale-type Robos.$W$P\"We, too, shall be using$Rfemale-type Robos.$W$R$F01Lady against lady! Oh ho ho.$W$P$F01\"...Shall I explain it once more?\"$W"
  },
  {
   "id": "ch62_02926",
@@ -1054,7 +1054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カトレア「$A00子さんでしたわね。$R　よろしく。$W$P$F05「しかし、　今どき$R　“子”　がつくお名前というのも$R　古風〔こふう〕ですわね。$W$P$F00「でも、　ワタクシはすきですわよ、$R　そのお名前。$W$P「　“子”　がつく名前には$R　日本的なうつくしいひびきがありますわ。$W$P「ちなみにワタクシの名前は$S09・・・$S99$W$P$F01「ラン科でもっとも大きく$R　美しい花をさかせる$R　“カトレア”　からとられていますことよ。$W$P$F00「まさにワタクシにピッタリ、$R　これいじょうない命名〔めいめい〕ですわ。$W$P$F01「では、　そろそろはじめましょうか。$R　じゅんびはよろしくって？」$W",
-  "en": ""
+  "en": "$F00Cattleya: \"Miss $A00ko, I$Rbelieve? A pleasure.$W$P$F05\"I must say, a name ending in$R'-ko' is rather old-fashioned$Rthese days.$W$P$F00\"Ah, but I am quite fond of it, you$Rknow.$W$P\"Names that end in '-ko' have$Rsuch a lovely, classically$RJapanese ring to them.$W$P\"As for my own name$S09...$S99$W$P$F01\"It comes from the cattleya,$Rwhich bears the largest, loveliest$Rblooms of all the orchids.$W$P$F00\"It suits me to perfection. No$Rfiner name could possibly exist.$W$P$F01\"Now then, let us begin. Are you$Rquite ready?\"$W"
  },
  {
   "id": "ch62_02B5D",
@@ -1080,7 +1080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「あ〜ら、　$A00子しゃん、$R　はじめましてでしゅー、　ムフフー。$W$P「セミロング・ヘアーが$R　とってもおにあいでしゅねー、$R　ムフフー。$W$P$F01「さあ、　じゅんびはいいでしゅかー？$R　ムフフー」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Why, hellooo, Miss$R$A00ko! So nice to meet$Ryou! Tee-hee-hee!$W$P\"That shoulder-length hair looks$Rsooo good on you! Tee-hee-hee!$W$P$F01\"Sooo, are you all ready?$RTee-hee-hee!\"$W"
  },
  {
   "id": "ch62_02C6F",
@@ -1106,7 +1106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「あら、　ボーイッシュでかわいい子ね。$R　よろしく、　ウフフ。$W$P「ちょっと男の子っぽいなんて$R　いわれたりするんじゃない？$W$P「ワタシは年れいより$R　大人びて見えるってよくいわれるのよねぇ。$R　こまっちゃうわん、　ウフ。$W$P「さあ、　じゅんびはいい？」$W",
-  "en": ""
+  "en": "Girl: \"Oh my, what a cute little$Rtomboy. Nice to meet you, hehe.$W$P\"I bet people tell you that you$Rlook a bit like a boy, don't they?$W$P\"Me, I'm always told I look so$Rmature for my age. What's a girl$Rto do? Hehe.$W$P\"Well now, are you ready?\"$W"
  },
  {
   "id": "ch62_02DB7",
@@ -1132,7 +1132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「さんかＯＫになってよかったね、$R　$A00子ちゃん。$R　$S09・・・$S99$Wウププッ！$W$P$F05「ゴ、　ゴメンなさい・・・。$W$R$F00　しかし、　かわいいわねぇ、　アナタ。$W$P「まちがいなくカリンより女の子っぽいわ。$W$R$F05　・・・あ、　これ、$R　本人にはナイショね。$W$P$F01「じゃ、　バトルしましょうか？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"I'm so glad they let you$Rin, $A00ko, dear. $S09...$S99$W$RPfft! Ahaha!$W$P$F05\"I-I'm sorry...$W$R$F00But really, you are just adorable.$W$P\"You're definitely more girly than$RKarin.$W$P$F05\"...Oh, but don't you dare tell her$RI said that.$W$P$F01\"Well, shall we battle?\"$W"
  },
  {
   "id": "ch62_02F31",
@@ -1158,7 +1158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P$F01「じゃ、　さっそくバトルしようか？」$W",
-  "en": ""
+  "en": "$F00Karin: \"Hiya! I'm Karin, the$RCommander girl with energy to$Rspare! Nice to meet ya!$W$P$F01\"So, ready to jump right into a$Rbattle?\"$W"
  },
  {
   "id": "ch62_02FFD",
@@ -1184,7 +1184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「・・・アンタ、　何やってるの？$W$R　何よ、　そのカッコ？$R　そういうしゅみあったの？$W$P「$A00だろ？$W$R　すぐわかるよ、　そんなへんそう。$W$P「しょうがないねえ。$R　ここにもぐりこみたくて$R　そんなカッコしてきたんだね。$W$P「カトレアにはだまっといてやるよ。$W$R　アタシはバトルができれば$R　それでいいんでね。$W$P$F01「じゃ、　さっそく行こうか。$R　用意はいいね？」$W",
-  "en": ""
+  "en": "$F00Nanase: \"...What are you doing?$W$RAnd what's with that getup? Is$Rthat your idea of fun?$W$P\"You're $A00, right?$W$RI can see right through a lame$Rdisguise like that.$W$P\"Good grief. You dressed up like$Rthat just to sneak in here, huh?$W$P\"I won't tell Cattleya.$W$RLong as I get a battle out of it, I$Rdon't care.$W$P$F01\"Let's get right to it. You ready?\"$W"
  },
  {
   "id": "ch62_031BD",

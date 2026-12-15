@@ -10,7 +10,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「戻ります」$W",
-  "en": ""
+  "en": "$F00Rokudo: \"Going back.\"$W"
  },
  {
   "id": "ch41_000D4",
@@ -23,7 +23,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ロクドウ「塔５Ｆへ行きます」$W",
-  "en": ""
+  "en": "$F00Rokudo: \"Going to Tower 5F.\"$W"
  },
  {
   "id": "ch41_0041E",
@@ -36,7 +36,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「卒業の滝へ行きます」$W",
-  "en": ""
+  "en": "$F00Takuma: \"Going to Graduation$RFalls.\"$W"
  },
  {
   "id": "ch41_00496",
@@ -49,6 +49,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "キツネ「またキテネ」$W",
-  "en": ""
+  "en": "Fox: \"Bye fur now!\"$W"
  }
 ]

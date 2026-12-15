@@ -674,7 +674,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「$A00、$W$R　$A00、$W$R　おきろよ！」$W",
-  "en": ""
+  "en": "???: \"$A00...$W$R$A00...!$W$RWake up!\"$W"
  },
  {
   "id": "ch05_0052D",
@@ -687,7 +687,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「よう、　$A00、$R　オレだ、　オレ。$W$R　目がさめたか、　へへ。$W$P「おきてきがえろよ。$W$R　おもしろいところへつれてってやるぜ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yo, $A00! It's me,$Rit's me!$W$RYa awake? Heh-heh!$W$P\"C'mon, get up and get dressed.$W$RI'm takin' ya someplace fun!\"$W"
  },
  {
   "id": "ch05_005BC",
@@ -700,7 +700,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「バカッ！$R　大きいこえ出すな！$W$R　今、　ひっぱり上げてやるから！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Dummy! Keep your voice$Rdown!$W$RHang on, I'll pull ya up!\"$W"
  },
  {
   "id": "ch05_0060F",
@@ -713,7 +713,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「シーッ！$W　ブーブーいうなって。$W$R　夜じゃないと$R　いみのないところに行くんだからな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Shhh!$W Quit your whinin'.$W$RThere's no point goin' to this$Rplace except at night!\"$W"
  },
  {
   "id": "ch05_00676",
@@ -726,7 +726,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「へへへ、$R　サンデー・マッチ前のかたならしだよ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Heh-heh-heh! It's a little$Rwarm-up for the Sunday Match.\"$W"
  },
  {
   "id": "ch05_006BC",
@@ -739,7 +739,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「ゲッ！？」$W",
-  "en": ""
+  "en": "$F02Genta: \"Yikes!?\"$W"
  },
  {
   "id": "ch05_006D5",
@@ -752,7 +752,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・なんだい、　ねごとか。$R　おどかしやがる。$W$R　よし、　行くぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"...Oh, just talkin' in her$Rsleep. Sheesh, gave me a scare!$W$RAlright, let's go.\"$W"
  },
  {
   "id": "ch05_00739",
@@ -765,7 +765,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そうだ。$W$R　ヤイバたちコマンダー３兄弟の家さ。$W$P「ここのガレージに夜ごと出るっていう、$R　なくなった長男のゆうれいロボと$R　バトルしに来たのさ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yep.$W$RIt's the house of Yaiba and his$RCommander brothers.$W$P\"They say the dead eldest$Rbrother's ghost Robo haunts this$Rgarage every night.$W$P\"And we're here to battle it!\"$W"
  },
  {
   "id": "ch05_007DC",
@@ -778,7 +778,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「いいから来い！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Just c'mon already!\"$W"
  },
  {
   "id": "ch05_00808",
@@ -791,7 +791,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、　オマエさんも$R　ウワサぐらいきいてるだろう。$W$P「夜になると、　このデッキが$R　かってに起動〔きどう〕して・・・$W$P「死んだ長男ケンゴのロボが、$R　あいてをもとめてうごき出すって話さ。$W$P「たぶん、　そろそろだな・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00, you$Rmust've heard the rumors, too.$W$P\"Every night, this deck starts up$Rall on its own...$W$P\"And the Robo of Kengo, the$Rdead eldest brother, comes to$Rlife lookin' for a fight.$W$P\"It oughta be just about time...\"$W"
  },
  {
   "id": "ch05_00915",
@@ -804,7 +804,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「おちつけって、　タイヘイ！$W$R$F00　いいか、　これはオバケなんかじゃねえ。$W$P「デッキにメモリされてるデータが$R　自動的にロードされてるに$R　すぎないんだ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Calm down, Taihei!$W$R$F00Listen, this ain't no ghost.$W$P\"It's just data saved in the deck,$Rgettin' loaded automatically!\"$W"
  },
  {
   "id": "ch05_009C2",
@@ -817,7 +817,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「博士のところで$R　ホログラムを見せてもらったろ？$W$R　あれを見てピンと来たんだ。$W$P「今どきの技術〔ぎじゅつ〕なら、$R　コマンダーがいなくたって、$R　ロボをうごかすことはできる。$W$P「デッキにスイッチが入るのだって、$R　タイマーを使えば$R　かんたんにできるだろ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Remember the$Rholograms Doc showed us?$W$RThat's when it hit me.$W$P\"With today's tech, ya can make$Ra Robo move even without a$RCommander.$W$P\"And ya could switch the deck$Ron real easy with a timer.\"$W"
  },
  {
   "id": "ch05_00AD7",
@@ -830,7 +830,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「まったくどいつもコイツも、$R　今どきゆうれいだなんて$R　レトロな話だぜ。$W$P「ちょっとかんがえりゃ$R　わかりそうなもんじゃねえか。$W$P$F00「まあ、　なくなった人間の家のデッキが$R　まいばんうごき出すっていえば、$R　きみの悪い話ではあるけどな」$W",
-  "en": ""
+  "en": "$F05Genta: \"Honestly, everybody$Ryappin' about ghosts in this day$Rand age. How retro can ya get!?$W$P\"Anybody'd figure it out if they$Rthought about it for two$Rseconds.$W$P$F00\"Still, a dead guy's deck comin'$Ron every night? I'll admit, that's$Rpretty creepy.\"$W"
  },
  {
   "id": "ch05_00BD8",
@@ -843,7 +843,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「さあ、　そこまではオレにも・・・。$W$P$F00「理由〔りゆう〕はともかく、$R　$A00よ、$R　このデータと戦っちゃみねえか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Well, that part I dunno...$W$P$F00\"But never mind why. Hey,$R$A00, how about battlin'$Rthis data?\"$W"
  },
  {
   "id": "ch05_00C5D",
@@ -856,7 +856,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「プログラム・データとはいえ、$R　あのケンゴさんと戦えるんだぜ？$W$P「これをのがす手は・・・」$W",
-  "en": ""
+  "en": "$F00Genta: \"Sure, it's just program$Rdata, but ya get to fight THE$RKengo!$W$P\"No way can ya pass up a$Rchance like...\"$W"
  },
  {
   "id": "ch05_00CCF",
@@ -869,7 +869,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「あ・・・、$W$R　オマエは$S09・・・$S99ツルギ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"Ah...!$W$RYou're$S09...$S99 Tsurugi!\"$W"
  },
  {
   "id": "ch05_00D0E",
@@ -882,7 +882,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「へっ、　あいかわらず$R　オマエらふたごはキツイな、　ツルギ。$W$P$F00「ま、　ヤイバの方はあばれんぼうで、$R　オマエの方はクール、$S09　　　$S99$R　ってちがいはあるがな。$W$P「・・・それにしても、　オマエ、$R　家を出てタクマ塾に入門〔にゅうもん〕$R　したんじゃなかったのか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Heh. You twins are as$Rharsh as ever, Tsurugi.$W$P$F00\"Well, Yaiba's the wild one, and$Ryou're the cool one.$S09 $S99 That's$Rabout the only difference.$W$P\"...But hey, didn't ya leave home$Rto join Takuma Academy?\"$W"
  },
  {
   "id": "ch05_00E2F",
@@ -895,7 +895,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・そうか、$R　なくなったアニキをわすれられずに・・・$W$P「こうやって、$R　今もアニキのロボのデータを$R　うごかしているんだな」$W",
-  "en": ""
+  "en": "$F05Genta: \"...I get it. Ya just can't$Rforget your big bro...$W$P\"So ya still run his Robo's data$Rlike this, even now.\"$W"
  },
  {
   "id": "ch05_00EC0",
@@ -908,7 +908,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「何の話だい？」$W",
-  "en": ""
+  "en": "$F00Genta: \"What're ya talkin'$Rabout?\"$W"
  },
  {
   "id": "ch05_00EDD",
@@ -921,7 +921,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「まあ、　そんなところッス、　はは」$W",
-  "en": ""
+  "en": "$F05Genta: \"Uh, yeah, somethin' like$Rthat, sir. Haha...\"$W"
  },
  {
   "id": "ch05_00F0E",
@@ -934,7 +934,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・$A00、$R　やってみろよ。$W$P「いちばんウデの立つコマンダーが$R　あいてしてやるのがいいだろう。$W$R　もちろん、　イヤとはいわねえよな？」$W$D",
-  "en": ""
+  "en": "$F05Genta: \"...$A00, you take$Rthis one.$W$P\"It oughta be our very best$RCommander that fights him.$W$P\"And ya ain't gonna say no,$Rright?\"$W$D"
  },
  {
   "id": "ch05_00FB9",
@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・オマエさんには$R　場の空気〔くうき〕というものが$R　わからんのか！$W$P「オヤジさんのためにも$R　ＯＫしてやってくれよ！？」$W$D",
-  "en": ""
+  "en": "$F05Genta: \"...Man, ya just can't read$Ra room, can ya!?$W$P\"C'mon, say yes! Do it for their$Rold man, will ya!?\"$W$D"
  },
  {
   "id": "ch05_0104A",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うん、$R　オヤジさんをよろこばせてやれよ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah! Go make their old$Rman happy!\"$W"
  },
  {
   "id": "ch05_01097",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「プログラム・データとはいえ、$R　あのケンゴのロボだ。$R　気をぬくなよ！」$W",
-  "en": ""
+  "en": "$F05Genta: \"It may just be program$Rdata, but that's Kengo's Robo.$RDon't let your guard down!\"$W"
  },
  {
   "id": "ch05_010F7",
@@ -986,7 +986,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「$A00、　やったな！」$W",
-  "en": ""
+  "en": "$F00Genta: \"$A00, ya did it!\"$W"
  },
  {
   "id": "ch05_0111A",
@@ -999,7 +999,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「おいおい、　タイヘイ、$R　はしゃぎすぎだぜ。$W$P「・・・オヤジさん、$R　さっき$A00が戦った$R　ジャベリンはケンゴさんのロボでしょ。$W$P「何で、　ここにあるんスか？」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hey, hey, Taihei, dial it$Rdown a notch!$W$P\"...Sir, that Javelin$R$A00 just fought$Ris Kengo's Robo, right?$W$P\"What's it doin' here?\"$W"
  },
  {
   "id": "ch05_011CD",
@@ -1012,7 +1012,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「ツルギの方は$R　どうするんですか・・・？」$W",
-  "en": ""
+  "en": "$F05Genta: \"So, what about$RTsurugi...?\"$W"
  },
  {
   "id": "ch05_01206",
@@ -1025,7 +1025,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「そうだ、　オヤジさん、$R　こんどオレたちが$R　ようすを見に行ってやるよ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"I know! Sir, we'll go$Rcheck up on him for ya$Rsometime!\"$W"
  },
  {
   "id": "ch05_0125F",
@@ -1038,7 +1038,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おう、　そうだな！$W$R　じゃ、　今日のところはもどるか」$W",
-  "en": ""
+  "en": "$F00Genta: \"Oh, yeah, good point!$W$RAlright, let's head on back for$Rtonight.\"$W"
  },
  {
   "id": "ch05_012A6",
@@ -1051,7 +1051,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「ゲ、　ゲンちゃん、$R　は、　早くおりてよぉ。$W$R　かたがいたいよぉ」$V40　$W",
-  "en": ""
+  "en": "$F02Taihei: \"G-Gen, h-hurry up and$Rget down...!$W$RMy shoulders are killing me!\"$V40 $W"
  },
  {
   "id": "ch05_01301",
@@ -1064,7 +1064,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「もう〜、　ゲンちゃん、$R　むりやりおこしたりして、$R　ひどいよぉ。$W$P$F02「こんな夜おそく出あるいて、$R　お母ちゃんに知れたらしかられるよ〜」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Aww, Gen, you're so$Rmean, dragging me out of bed$Rlike that!$W$P$F02\"My mommy's gonna be mad if$Rshe finds out I'm wandering$Raround this late!\"$W"
  },
  {
   "id": "ch05_013A0",
@@ -1077,7 +1077,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「？？？$W$R$F00　いったい、　どこに行くつもりなの？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"???$W$R$F00Where in the world are you$Rtaking us?\"$W"
  },
  {
   "id": "ch05_013ED",
@@ -1090,7 +1090,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ちょちょちょちょっと、$R　ゲゲゲ、　ゲンちゃん、$R　こ、　ここは・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"W-w-w-wait a second!$RG-G-Gen! Th-this place is...\"$W"
  },
  {
   "id": "ch05_01446",
@@ -1103,7 +1103,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「ひいぃぃ〜、$R　ゲンちゃん、　かんべんしてよぉ！！$V60　$W$P$F05「だいたい、　人のうちにかってに$R　上がりこむなんてまずいよぉ！！」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Eeeeeek! Gen, please, no$Rmore!!$V60$W$P$F05\"And besides, we can't just$Rbarge into somebody else's$Rhouse!!\"$W"
  },
  {
   "id": "ch05_014DB",
@@ -1116,7 +1116,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「だ、　だれもいないね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Th-there's nobody$Rhere...\"$W"
  },
  {
   "id": "ch05_01508",
@@ -1129,7 +1129,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「へっ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh?\"$W"
  },
  {
   "id": "ch05_01521",
@@ -1142,7 +1142,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ロ、　ロボがうごき出した！？$W$R$F02　イ、　イヤだぁ、$R　やっぱりボクかえるぅ！！」$V90　$W",
-  "en": ""
+  "en": "$F05Taihei: \"Th-the Robo started$Rmoving!?$W$R$F02N-no! I'm going home after all!!\"$V90 $W"
  },
  {
   "id": "ch05_0158C",
@@ -1155,7 +1155,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「え・・・、　そ、　そうなの？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh...? R-really?\"$W"
  },
  {
   "id": "ch05_015BB",
@@ -1168,7 +1168,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「な、　なるほど〜」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Ohhh, I-I see...\"$W"
  },
  {
   "id": "ch05_015DE",
@@ -1181,7 +1181,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「でも、　何で夜ごとデッキが$R　オート・リピートで$R　起動してたんだろう？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"But why was the deck$Rset to start up and repeat every$Rnight?\"$W"
  },
  {
   "id": "ch05_01639",
@@ -1194,7 +1194,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ゲンちゃん・・・、$R　それがもくてきだったの・・・？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Gen... Is that what you$Rwere after all along...?\"$W"
  },
  {
   "id": "ch05_01680",
@@ -1207,7 +1207,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「えっ？　そうだったんだ？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Huh? Is that what$Rhappened?\"$W"
  },
  {
   "id": "ch05_016AB",
@@ -1220,7 +1220,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ず、　ずいぶん、$R　とりこんでるみたいだね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Th-things sound pretty$Rcomplicated here...\"$W"
  },
  {
   "id": "ch05_016EE",
@@ -1233,7 +1233,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ケ・・・ケンゴさんのこと、$R　たいへんでしたね・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"W-we're so sorry...$Rabout what happened to$RKengo...\"$W"
  },
  {
   "id": "ch05_0174B",
@@ -1246,7 +1246,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「うぅ、　グスン・・・。$W$R$F05　あ、　ゴメンね、$R　あんまりかなしい話で・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"Waah, sniff...$W$R$F05Oh, sorry. It's just such a sad$Rstory...\"$W"
  },
  {
   "id": "ch05_017AC",
@@ -1259,7 +1259,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「$A00君、　夜中だよ！$R　ここを出てどこに行こうっていうの？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"$A00, it's the$Rmiddle of the night! Where would$Ryou even go if you left here?\"$W"
  },
  {
   "id": "ch05_01802",
@@ -1299,7 +1299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ガン、　ボム、　ポッドは、$R　１こずつバラバラに使っても$R　いみがないんだよ。$W$P$C07「$C02あいてだってうごいているんだから、$R　それはよけられてあたり前さ。$W$P$C07「$C02いかにしてあいての道をふさいだり、$R　足どめしたりして、$R　攻撃があたるばめんをつくり出すか？$W$P$C07「$C02それがカスタムロボの$R　“ごくい”　なんだよ。$W$P$C07「$C02一つ基本をおしえると、$R　『ポッドではさんで、　ボムでおいこみ、$R　ガンでとどめ』$W$P$C07「$C02このじゅんばんを$R　かならずおぼえておいてね。$W$P$C07「$C02ただし、　武器のしゅるいによっては$R　かわってくることもあるからね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Firing your Gun, Bombs$Rand Pods one at a time won't get$Ryou anywhere.$W$P$C07\"$C02Your opponent's moving too, so$Rof course they'll dodge it.$W$P$C07\"$C02How do you cut off their path,$Rstop them in their tracks, and set$Rup a shot that lands?$W$P$C07\"$C02That's the real secret of$RCustom Robo.$W$P$C07\"$C02Here's the basic rule: 'Pin them$Rwith Pods, corner them with$RBombs, finish them with the Gun!'$W$P$C07\"$C02Make sure you remember that$Rorder.$W$P$C07\"$C02It can change depending on$Rwhich weapons you use, though.$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch05_01AD0",
@@ -1312,7 +1312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「すごい、　すごい！$R　ケンゴさんに勝ったよ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Wow! Wow!$RYou beat Kengo!\"$W"
  },
  {
   "id": "ch05_01B0D",
@@ -1325,7 +1325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「すごい！$R　“ストライクバニッシャー型”　の$R　ジャベリンですね！$W$P「$A00君、　これって$R　ここ１年ぐらいで発売されたばかりの$R　さいしん型なんだよ！$W$P「バトル中に見たかもしれないけど、$R　さいしんの　“$C06ステルスきのう$C07”　が$R　とうさいされていて、$W$P「空中ダッシュのときに$R　すがたがきえるんだよ！$W$P「ダッシュ回数は３回。$R　きえている間は$R　あいてのガンに対して無敵なんだ。$W$P「ただ、　通常ジャンプは、$R　シャイニングファイター型より$R　高度がひくいんだ。$W$P「そのかわり、$R　ジャンプの移動はばは大きいよ。$W$P「あ〜、　もうカッコイイ！$R　ぜひ使ってみなよ！！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Wow! That's a Strike$RVanisher type, a Javelin!$W$P\"$A00, this is a$Rbrand-new model! It only came$Rout in the last year or so!$W$P\"You might've noticed in the$Rbattle, but it's got the latest$R$C06Stealth Function$C07 built in.$W$P\"It turns invisible when it air$Rdashes!$W$P\"You get three dashes, and while$Ryou're invisible, enemy Guns$Rcan't touch you.$W$P\"The only catch is that its$Rnormal jump is lower than a$RShining Fighter type's.$W$P\"But it covers a lot more ground$Rwhen it jumps.$W$P\"Ahh, it's just so cool!$RYou've got to try it!!\"$W"
  },
  {
   "id": "ch05_01D66",
@@ -1351,7 +1351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「おなじロボを何体も・・・。$W$R　エリートだったんだね」$W",
-  "en": ""
+  "en": "$F05Taihei: \"He had several of the$Rsame Robo...$W$RHe really was one of the elite.\"$W"
  },
  {
   "id": "ch05_01DBC",
@@ -1364,7 +1364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「あの〜、　ゲンちゃん、$R　もうおそいし、$R　そろそろかえらないと・・・」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Um, Gen? It's getting$Rpretty late. We should probably$Rhead home...\"$W"
  },
  {
   "id": "ch05_01E15",
@@ -1377,7 +1377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「フーちゃんもいくでしゅ！」$W",
-  "en": ""
+  "en": "???: \"Fufu's coming too!\"$W"
  },
  {
   "id": "ch05_01E3A",
@@ -1390,7 +1390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "フタバ「フーちゃんも、$R　ステーションでロボバトルするでしゅー。$W$P「イメージ・トレーニングは$R　すでにバッチリでしゅよ。$W$R　ムニャムニャ、$W　スピースピー・・・」$W",
-  "en": ""
+  "en": "Futaba: \"Fufu's gonna have a$RRobo Battle at the Station too...$W$P\"My image training is already$Rperfect...$W$RMumble, mumble...$W Zzz... zzz...\"$W"
  },
  {
   "id": "ch05_01EEB",
@@ -1403,7 +1403,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「オマエら、$R　人のうちのガレージで何やってるんだ！？」$W",
-  "en": ""
+  "en": "???: \"Hey! What do you think$Ryou're doing in our garage!?\"$W"
  },
  {
   "id": "ch05_01F34",
@@ -1416,7 +1416,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「うん？$W$R　ああ、　ゲンタか？$W$P「ふん、　あいかわらず$R　ネズミみたいにはしり回って、$R　情報でもあつめてるのか？」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hm?$W$ROh. It's you, Genta.$W$P\"Hmph. Still scurrying around like$Ra rat, sniffing out rumors?\"$W"
  },
  {
   "id": "ch05_01FB9",
@@ -1429,7 +1429,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ふん、$R　さすがに情報通だな。$W$P「まあ、　そのとおりだ。$W$R　今日はひさしぶりに$R　にもつをとりにかえっただけだ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Hmph. Well informed,$Ras always.$W$P\"Yes, that's right.$W$RI only came back today to pick$Rup some things.\"$W"
  },
  {
   "id": "ch05_0203C",
@@ -1442,7 +1442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「いまだにアニキの$R　“ジャベリン”　のデータを$R　はしらせているのか。$W$P「みれんがましいな・・・。$R　とむらいのつもりなのか・・・」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"So you're still running$Rthe data from our brother's$RJavelin.$W$P\"You just can't let go... Is this$Rsupposed to be some kind of$Rmemorial?\"$W"
  },
  {
   "id": "ch05_020D1",
@@ -1455,7 +1455,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「ああ・・・、$R　うごかしているのは、$R　オヤジとヤイバだがな。$W$P「オレはそんな$R　みれんがましいことはやらん。$W$P「ん？・・・$W　このデータは、$W$R　・・・そうか、$R　さいごの１バトルをのこしたまま・・・」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Yeah... Though it's Dad$Rand Yaiba who keep it running.$W$P\"I don't waste my time clinging to$Rthe past.$W$P\"Hm?...$W This data...$W$R...I see. They left the very last$Rbattle unfought...\"$W"
  },
  {
   "id": "ch05_021B0",
@@ -1468,7 +1468,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「いや・・・」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"No...\"$W"
  },
  {
   "id": "ch05_021CB",
@@ -1481,7 +1481,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「にもつをとりにかえっただけだ」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"I only came to pick up$Rsome things.\"$W"
  },
  {
   "id": "ch05_021F8",
@@ -1494,7 +1494,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ツルギ「アニキが死んだのは$R　事故にすぎない。$W$R　オレはそうきいてる。$W$P「オレはアニキをこえてやる。$W$R　そのためにはタクマ塾だって$R　利用〔りよう〕するさ。$W$P「アニキが死んだショックで$R　ダイブできなくなったオマエとは$R　ちがうからな！$W$P「弱虫の兄弟をもって、$R　ふたごとしてはずかしいぜ！」$W",
-  "en": ""
+  "en": "$F00Tsurugi: \"Our brother's death$Rwas an accident. Nothing more.$W$RThat's what I was told.$W$P\"I'm going to surpass him.$W$RIf that means using Takuma$RAcademy, then I'll use it.$W$P\"I'm not like you, so shaken by$Rhis death that you can't even$RDive anymore!$W$P\"A coward for a twin brother...$RYou're an embarrassment!\"$W"
  },
  {
   "id": "ch05_0232D",
@@ -1507,7 +1507,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ツルギ・・・！？$W$R　かえってたのか？」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Tsurugi...!?$W$RYou came home?\"$W"
  },
  {
   "id": "ch05_02364",
@@ -1520,7 +1520,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「またもどるのか、　タクマ塾に？$W$P「ケンゴアニキはタクマ塾で$R　訓練中に死んだんだぞ！$W$P「アニキをころしたヤツらのところに$R　入門するなんて、　どうして・・・！？」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"You're goin' back there?$RTo Takuma Academy?$W$P\"Kengo died in training at that$Rplace!$W$P\"Those creeps killed our big bro!$RHow could you sign up with$Rthem...!?\"$W"
  },
  {
   "id": "ch05_02420",
@@ -1533,7 +1533,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ま、　まて、　ツルギ！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"W-wait, Tsurugi!\"$W"
  },
  {
   "id": "ch05_02447",
@@ -1546,7 +1546,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「くっ・・・」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Grr...\"$W"
  },
  {
   "id": "ch05_02462",
@@ -1559,7 +1559,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ああ、　そうだよ、　オヤジ・・・。$W$R　またタクマ塾にもどっちまったよ」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Yeah, Dad... It was him.$W$RHe's gone back to Takuma$RAcademy again.\"$W"
  },
  {
   "id": "ch05_024B9",
@@ -1572,7 +1572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「オヤジ！　もうやめろよ！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Dad! Cut it out already!\"$W"
  },
  {
   "id": "ch05_024E2",
@@ -1585,7 +1585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「オ、　オヤジ？$W$R　・・・何でこんなヤツらに！？」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"D-Dad?$W$R...Why're you askin' these$Rpunks!?\"$W"
  },
  {
   "id": "ch05_02523",
@@ -1598,7 +1598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「・・・」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"...\"$W"
  },
  {
   "id": "ch05_0253A",
@@ -1611,7 +1611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ふん、　オマエなんかが$R　アニキのデータに勝てるかよ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Hah! No way a punk like$Ryou could beat Big Bro's data!\"$W"
  },
  {
   "id": "ch05_02581",
@@ -1624,7 +1624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ふん、　プログラム・データが$R　ほんものよりぜんぜん弱いことくらい$R　知ってるだろ！$W$P「こんなことで$R　バカみたいによろこんでんじゃねえよ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Hah! Everybody knows$Rprogram data's nowhere near as$Rtough as the real thing!$W$P\"So quit jumpin' for joy like a$Rbuncha idiots!\"$W"
  },
  {
   "id": "ch05_02620",
@@ -1637,7 +1637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「くっ・・・！」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Grr...!\"$W"
  },
  {
   "id": "ch05_02644",
@@ -1650,7 +1650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "男「今、　出て行く人かげが見えたが、$R　あれは$S09・・・$S99ツルギだったのか・・・？」$W",
-  "en": ""
+  "en": "Man: \"I just saw someone$Rleaving. Was that...$S09...$S99Tsurugi?\"$W"
  },
  {
   "id": "ch05_0269D",
@@ -1663,7 +1663,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「そうか、　来てたのか・・・」$W",
-  "en": ""
+  "en": "Father: \"I see. So he was here...\"$W"
  },
  {
   "id": "ch05_026C4",
@@ -1676,7 +1676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「みんなは$R　ヤイバとツルギの友だちかな？」$W",
-  "en": ""
+  "en": "Father: \"Are you all friends of$RYaiba and Tsurugi?\"$W"
  },
  {
   "id": "ch05_026F9",
@@ -1689,7 +1689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「・・・ケンゴは$R　この町いちばんのコマンダーと$R　いわれていた。$W$P「だが、　あの子はそれにまんぞくせず、$R　さらに上をめざして$R　タクマ塾へ入門してしまった。$W$P「しかし、$R　そのはげしい訓練でいのちをおとし、$R　にどとかえることはなかった・・・。$W$P「遺体〔いたい〕すら・・・、$R　もどってこなかったんだよ$S09　・　・　・　$S99」$W",
-  "en": ""
+  "en": "Father: \"...They used$Rto call Kengo the best$RCommander in town.$W$P\"But that wasn't enough for him.$RHe wanted to go higher still, so$Rhe joined Takuma Academy.$W$P\"The training there was brutal. It$Rcost him his life, and he never$Rcame home again...$W$P\"They couldn't even...$Rreturn his body to us$S09...$S99\"$W"
  },
  {
   "id": "ch05_02852",
@@ -1702,7 +1702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「・・・なあ、　キミたち、$W$R　むすこの友だちと見こんで、$R　おねがいがあるんだ。$W$P「このデッキには、$R　ケンゴのバトル・プログラムが$R　くみこまれている。$W$P「タクマ塾へ行くとき、$R　弟たちの練習〔れんしゅう〕用にと、$R　ケンゴがのこしてくれたものだ。$W$P「だが、　１００バトル分のプログラムを$R　ちょうどあと１戦のこしたところで、$R　あの子の死の知らせが・・・。$W$P「そして、　ツルギは家を出てしまい、$R　ヤイバもショックで$R　ダイブできなくなってしまった。$W$P「・・・キミたちのだれでもいい。$W$R　さいごの１バトルを$R　戦ってやってくれないか？」$W",
-  "en": ""
+  "en": "Father: \"...Listen, all of you.$W$RYou're my sons' friends, so I$Rhave a favor to ask.$W$P\"This deck has Kengo's battle$Rprograms built into it.$W$P\"He left them for his little brothers$Rto practice with when he went off$Rto Takuma Academy.$W$P\"There were 100 battles in all.$RThey had exactly one left to go$Rwhen we heard that he'd died...$W$P\"After that, Tsurugi left home,$Rand Yaiba was so shaken that he$Rcould no longer Dive.$W$P\"...Any one of you will do.$W$RWould you fight that last battle$Rfor us?\"$W"
  },
  {
   "id": "ch05_02A85",
@@ -1715,7 +1715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「こんなものがのこってるから、$R　オマエもいつまでもショックから$R　立ちなおれないんじゃないのか？$W$P「もうケンゴのまぼろしに$R　なやまされるのはやめよう！$W$R　・・・ちがうか、　ヤイバ？」$W",
-  "en": ""
+  "en": "Father: \"Isn't it because this is$Rstill here that you can't get over$Rthe shock?$W$P\"Let's stop letting Kengo's ghost$Rtorment us!$W$R...Am I wrong, Yaiba?\"$W"
  },
  {
   "id": "ch05_02B4C",
@@ -1728,7 +1728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「うけてくれるか。$R　どうもありがとう・・・。$W$P「では、　よければデッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "Father: \"You'll do it?$RThank you so much...$W$P\"Then please step up to the deck$Rwhenever you're ready.\"$W"
  },
  {
   "id": "ch05_02BB1",
@@ -1741,7 +1741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「よければデッキの前に立ってくれ」$W",
-  "en": ""
+  "en": "Father: \"Please step up to the$Rdeck whenever you're ready.\"$W"
  },
  {
   "id": "ch05_02BDC",
@@ -1754,7 +1754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「$A00君といったな、$R　それからみんなも、$R　どうもありがとう。$W$P「これで、　ワタシたちも$R　少しは前へすすむことが$R　できる気がするよ。$W$P「今バトルしたロボのデータは$R　キミにプレゼントするよ。$W$R　ケンゴが使っていたのとおなじロボだ」$W",
-  "en": ""
+  "en": "Father: \"It's $A00, isn't it?$RThank you. And thank you to all$Rof you, too.$W$P\"I feel like we can finally take a$Rsmall step forward now.$W$P\"Please take the data for the$RRobo you just battled. It's a gift.$W$RIt's the same Robo Kengo used.\"$W"
  },
  {
   "id": "ch05_02CD7",
@@ -1767,7 +1767,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「ケンゴはおなじ型のロボを$R　何体かもっていた。$W$P「ここにのこされているのは、$R　そのうちの１体だよ」$W",
-  "en": ""
+  "en": "Father: \"Kengo owned several$RRobos of the same type.$W$P\"The one he left here is just one$Rof them.\"$W"
  },
  {
   "id": "ch05_02D48",
@@ -1780,7 +1780,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「すまないな。$R　あの子もそのうち$R　おちついてくれると思うんだが・・・」$W",
-  "en": ""
+  "en": "Father: \"I'm sorry about that. I$Rthink he'll calm down given some$Rtime, but...\"$W"
  },
  {
   "id": "ch05_02D9B",
@@ -1793,7 +1793,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「ワタシがきいてるかぎり、$R　タクマ塾というのは、　けっして$R　あぶないところじゃないらしいんだ。$W$P「ケンゴが訓練中に死んだのも、$R　あくまで事故だとワタシは思っている。$W$P「$S09・・・$S99もちろん、$R　そうはいっても不安〔ふあん〕はある。$W$P「だが、　ツルギは$R　ワタシのいうことなど$R　きこうともしないし・・・」$W",
-  "en": ""
+  "en": "Father: \"From everything I've$Rheard, Takuma Academy isn't a$Rdangerous place at all.$W$P\"Kengo may have died in training,$Rbut I believe it was purely an$Raccident.$W$P\"$S09...$S99Even so, of course I can't help$Rbut worry.$W$P\"But Tsurugi won't listen to a$Rword I say...\"$W"
  },
  {
   "id": "ch05_02EE2",
@@ -1806,7 +1806,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "父おや「そうか！？$W$R　どうもありがとう。　ぜひたのむよ」$W",
-  "en": ""
+  "en": "Father: \"You will!?$W$RThank you so much. I'm counting$Ron you.\"$W"
  },
  {
   "id": "ch05_02F34",
@@ -1819,7 +1819,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "（きろくされたケンゴのこえがながれる）$W$P「ツルギ、　ヤイバ、$R　よくここまでがんばってきたな。$W$P「つぎはさいごの１００戦めだ。$R　けっしてさいごまで気をぬくなよ。$W$R　さあ、　用意はいいか？」$W$D",
-  "en": ""
+  "en": "(Kengo's recorded voice plays.)$W$P\"Tsurugi, Yaiba. You've done well$Rto make it this far.$W$P\"Next is the last one, battle No.$R100. Don't let your guard down$Runtil it's over.$W$P\"Now, are you ready?\"$W$D"
  },
  {
   "id": "ch05_02FFD",
@@ -1832,7 +1832,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ケンゴ「用意ができたらデッキの前に立て」$W",
-  "en": ""
+  "en": "Kengo: \"When you're ready, step$Rup to the deck.\"$W"
  },
  {
   "id": "ch05_03028",
@@ -1845,7 +1845,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ケンゴ「さいしゅうバトル、　行くぞ！」$W",
-  "en": ""
+  "en": "Kengo: \"The final battle. Here I$Rcome!\"$W"
  },
  {
   "id": "ch05_03074",
@@ -1858,7 +1858,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ケンゴ「負けた分は１戦にかぞえない。$W$R　もちろん、　わかってるな？」$W",
-  "en": ""
+  "en": "Kengo: \"Losses don't count$Rtoward the total.$W$P\"But you already knew that,$Rright?\"$W"
  },
  {
   "id": "ch05_030BD",
@@ -1871,7 +1871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ケンゴ「よくやったな、$R　ツルギ、　ヤイバ。$W$P「オレは、　オマエらなら$R　きっとやりとげるとしんじていたぞ。$W$R　・・・おめでとう！」$W",
-  "en": ""
+  "en": "Kengo: \"Well done, Tsurugi,$RYaiba.$W$P\"I always believed you two would$Rsee it through.$W$R...Congratulations!\"$W"
  },
  {
   "id": "ch05_031A1",
@@ -1884,7 +1884,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ０５］「おばけロボ事件」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v05] \"The Ghost Robo Incident\"$RListen?$D"
  },
  {
   "id": "ch05_031D2",
@@ -1910,7 +1910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・$A00、$R　やってみろよ。$W$P「いちばんウデの立つコマンダーが$R　あいてしてやるのがいいだろう。$W$R　もちろん、　イヤとはいわねえよな？」$W",
-  "en": ""
+  "en": "$F05Genta: \"...$A00, why don't$Ryou do it?$W$P\"It oughta be our best$RCommander who$Rtakes this one on.$W$P\"And ya ain't gonna say no,$Rright?\"$W"
  },
  {
   "id": "ch05_032A4",
@@ -1923,7 +1923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「・・・オマエさんには$R　場の空気〔くうき〕というものが$R　わからんのか！$W$P「オヤジさんのためにも$R　ＯＫしてやってくれよ！？」$W",
-  "en": ""
+  "en": "$F05Genta: \"...Sheesh! Can't ya read$Rthe room at all!?$W$P\"C'mon, say you'll do it! Do it for$Rtheir old man!\"$W"
  },
  {
   "id": "ch05_03333",
@@ -1949,7 +1949,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02ガン、　ボム、　ポッドは、$R　１こずつバラバラに使っても$R　いみがないんだよ。$W$P$C07「$C02あいてだってうごいているんだから、$R　それはよけられてあたり前さ。$W$P$C07「$C02いかにしてあいての道をふさいだり、$R　足どめしたりして、$R　攻撃があたるばめんをつくり出すか？$W$P$C07「$C02それがカスタムロボの$R　“ごくい”　なんだよ。$W$P$C07「$C02一つ基本をおしえると、$R　『ポッドではさんで、　ボムでおいこみ、$R　ガンでとどめ』$W$P$C07「$C02このじゅんばんを$R　かならずおぼえておいてね。$W$P$C07「$C02ただし、　武器のしゅるいによっては$R　かわってくることもあるからね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$C02Firing your Gun, Bombs$Rand Pods one at a time won't get$Ryou anywhere.$W$P$C07\"$C02Your opponent's moving too, so$Rof course they'll dodge it.$W$P$C07\"$C02How do you cut off their path,$Rstop them in their tracks, and set$Rup a shot that lands?$W$P$C07\"$C02That's the real secret of$RCustom Robo.$W$P$C07\"$C02Here's the basic rule: 'Pin them$Rwith Pods, corner them with$RBombs, finish them with the Gun!'$W$P$C07\"$C02Make sure you remember that$Rorder.$W$P$C07\"$C02It can change depending on$Rwhich weapons you use, though.$W$P$C07\"...Should I explain it again?\"$W"
  },
  {
   "id": "ch05_035DF",
@@ -2027,6 +2027,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "（きろくされたケンゴのこえがながれる）$W$P「ツルギ、　ヤイバ、$R　よくここまでがんばってきたな。$W$P「つぎはさいごの１００戦めだ。$R　けっしてさいごまで気をぬくなよ。$W$R　さあ、　用意はいいか？」$W",
-  "en": ""
+  "en": "(Kengo's recorded voice plays.)$W$P\"Tsurugi, Yaiba. You've done well$Rto make it this far.$W$P\"Next is the last one, battle No.$R100. Don't let your guard down$Runtil it's over.$W$P\"Now, are you ready?\"$W"
  }
 ]

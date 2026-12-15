@@ -27,7 +27,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W$D",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W$D"
  },
  {
   "id": "ch63_0012D",
@@ -40,7 +40,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W$D"
  },
  {
   "id": "ch63_001A5",
@@ -53,7 +53,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」$D",
-  "en": ""
+  "en": "\"Continue battling?\"$D"
  },
  {
   "id": "ch63_001CB",
@@ -66,7 +66,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\"$D"
  },
  {
   "id": "ch63_003D6",
@@ -79,7 +79,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「知ってるとは思うが、$R　まもなくグレート・ロボカップの$R　予選〔よせん〕がはじまるのだよ。$W$P$F05「もちろん、　キミも出場するのだろうが、$R　ハッキリいって$R　ロボカップのレベルは高い！$W$P「何しろ、　すべてのコマンダーがめざす、$R　もっともえいよある大会だからな。$W$P「とくにこの地区〔ちく〕は、$R　あのコマンダー３兄弟が$R　そろって出場するらしい。$W$P「１つの地区から本選〔ほんせん〕に$R　出場できるコマンダーは$R　２名だけなのだ。$W$P「いかに$A00君といえども、$R　トーナメントで勝ちつづけるのは$R　たいへんなことだろう。$W$P「そこで！$W$R$F00　このロボ博士がキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「いぜんのように$R　強力なコマンダーのプログラムを$R　そろえてある。$W$P「とくに今回は、$R　じじょうがあってなかなかあつまれない$R　コマンダーをそろえたぞ。$W$P「だから、　とってもきちょうな$R　プログラムなのだ！$W$P「おっと、　わすれておったが、$R　ルールは　“パーツレンタル・バトル”　だ。$W$P「レンタルするのは$S09・・・$S99$W$R　おどろくなよ$S09・・・$S99$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W$D",
-  "en": ""
+  "en": "$F00Professor: \"Ah, $A00, my$Rboy! Good of you to come.$W$P\"As I'm sure you know, the$RGreat Robo Cup qualifiers are$Rabout to begin.$W$P$F05\"You'll be entering, of course, but$Rlet me be blunt. The Robo Cup is$Rno cakewalk!$W$P\"After all, it's the most glorious$Rtournament there is. Every$RCommander dreams of it!$W$P\"And this district is especially$Rtough.$W$P\"I hear those three Commander$Rbrothers are all entering!$W$P\"Only two Commanders from$Reach district can go on to the$Rfinals, you see.$W$P\"Even for you, $A00,$Rwinning match after match in a$Rtournament will be quite a trial.$W$P\"And so!$W$P$F00\"Your Robo Doctor has put$Rtogether a special training battle$Rset, just for you!$W$P\"Like last time, I've lined up$Rprograms of some mighty$Rpowerful Commanders.$W$P\"And for one reason or another,$Rthis bunch is very hard to get$Rtogether.$W$P\"So these are extremely rare$Rprograms, my boy!$W$P\"Oops, I nearly forgot. The rules$Rare those of a 'Parts Rental$RBattle'.$W$P\"And what will you be renting$S09...$S99?$W$RDon't faint on me now$S09...$S99 Every$Rsingle part except the Legs!$W$P\"Mix and match the Robos and$Rparts I've provided, and win all$Rsix battles in style!$W$P\"...Shall I go over that once$Rmore, eh?\"$W$D"
  },
  {
   "id": "ch63_00890",
@@ -92,7 +92,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「・・・とはいえ、　レッグいがい$R　すべてがレンタルというのは$R　きびしいだろう。$W$P$F00「そこで、　こちらで$R　おすすめカスタマイズというのを$R　用意してやったぞ。$W$P「やりかたはかんたん、$R　キミは何も$R　めんどうなことはしなくていい。$W$P「これからキミが戦うあいてに合わせて$R　すでに全バトル分$R　キミのカスタマイズがつくってある。$W$P「このままカスタマイズをいじらずに$R　バトルをはじめれば、$W$P「６バトルすべて、$R　あいてに対してゆうりなカスタマイズで$R　戦うことができる。$W$P「自分とあいてのカスタマイズを$R　見くらべて、$R　そしてじっさいに戦ってみて、$W$P「どうしてそれがおすすめなのか$R　かんがえてみてほしい。$W$P「・・・もちろん、$R　自分のすきなように$R　カスタマイズをいじるのも自由だ。$W$P$F05「でも、　自分でいじってしまうと、$R　そのあとのじゅんばんも$R　かわってしまい、$W$P「おすすめカスタマイズは$R　わからなくなってしまうから$R　気をつけるのだぞ。$W$P$F00「・・・ちなみに、　ここのほかにも$R　レッグいがいすべてがレンタル、$R　というばしょが出てくるが、$W$P「そこにもおなじように$R　おすすめカスタマイズが$R　せっていされておるぞ。$W$P$F00「・・・もう１回指南するかの？」$W$D",
-  "en": ""
+  "en": "$F05Professor: \"...That said, renting$Reverything but your Legs may be$Ra bit rough on you.$W$P$F00\"So I've gone and prepared what$RI call 'Recommended$RCustomizations' for you!$W$P\"It couldn't be simpler. You don't$Rhave to lift a finger!$W$P\"I've already built you a$Rcustomization for every battle,$Rmatched to each opponent.$W$P\"If you start each battle without$Rtouching your customization,$W$P\"you'll have a setup with the$Redge over your opponent in all$Rsix battles.$W$P\"Compare your customization$Rwith your opponent's, then try it$Rout in a real battle.$W$P\"I want you to think about just$Rwhy it's the one I recommend.$W$P\"...Of course, you're also free to$Rtinker with the customization$Rhowever you like.$W$P$F05\"But if you do change it yourself,$Rthe order of everything after that$Rwill change, too,$W$P\"and you'll lose track of which$Rcustomization is recommended.$RSo be careful!$W$P$F00\"...By the way, you'll come$Racross other places where$Reverything but the Legs is rented.$W$P\"You'll find Recommended$RCustomizations set up for you$Rthere as well.$W$P$F00\"...Shall I go over that once$Rmore, eh?\"$W$D"
  },
  {
   "id": "ch63_00CE7",
@@ -105,7 +105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01博士「よし！　さっそくはじめるのだ！」$W",
-  "en": ""
+  "en": "$F01Professor: \"Splendid! Let's get$Rstarted right away!\"$W"
  },
  {
   "id": "ch63_00D7A",
@@ -118,7 +118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ムハハ、　今回はワシは戦わんぞい」$W",
-  "en": ""
+  "en": "$F00Professor: \"Muhaha! I won't be$Rbattling this time around!\"$W"
  },
  {
   "id": "ch63_00DA9",
@@ -131,7 +131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「この子は$R　ピコ使いのイクちゃんだ。$W$P「たいへんな実力者だったのだが、$R　しばらく前に$R　海外留学〔りゅうがく〕してしまったのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"This girl is Iku, the$RPico user.$W$P\"She was tremendously skilled,$Rbut a while back she went off to$Rstudy abroad.\"$W"
  },
  {
   "id": "ch63_00E3A",
@@ -144,7 +144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「この子は$R　プロパン使いのナオキ君だ。$W$P「とても強かったのだが、$R　りょうり人をめざすため、$R　コマンダーをいんたいしたのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"This lad is Naoki, the$RPropane user.$W$P\"He was very strong, but he$Rretired as a Commander to$Rbecome a chef.\"$W"
  },
  {
   "id": "ch63_00EC7",
@@ -157,7 +157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「この子は$R　エイミー使いのマリちゃんだ。$W$P「しょうらいゆうぼうだったが、$R　マンガ家をめざすため、$R　カスタムロボをたちきってしまったのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"This girl is Mari, the$RAmy user.$W$P\"She had a bright future, but she$Rgave up Custom Robo to$Rbecome a manga artist.\"$W"
  },
  {
   "id": "ch63_00F62",
@@ -170,7 +170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「この子は$R　ディッキー使いのセイジ君だ。$W$P「才能あふれる少年だったが、$R　びょうきの母おやをかんびょうするため、$R　コマンダーをいんたいしたのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"This lad is Seiji, the$RDicky user.$W$P\"He was brimming with talent,$Rbut he retired as a Commander$Rto nurse his sick mom.\"$W"
  },
  {
   "id": "ch63_0100A",
@@ -183,7 +183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「マリンパークの人気者にして$R　ゆうしゅうなコマンダーの$R　クレオパトラちゃんだ。$W$P「イルカちゃんと戦いたいという$R　ようぼうは多いのだが、$W$P「マリンパークから$R　出ることができないので、$R　ホログラムがふきゅうしておるのだ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Here's the darling of$RMarine Park and a first-rate$RCommander, Cleopatra!$W$P\"Plenty of folks want to battle$Rthe dolphin,$W$P\"but since she can't leave$RMarine Park, her hologram has$Rbecome quite widespread.\"$W"
  },
  {
   "id": "ch63_01102",
@@ -196,7 +196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「ふふふ、$R　前にも戦ったことがあるな。$W$R　元チャンピオンのマモル君だ。$W$P「今回は前のときより$R　強めにちょうせいしてあるぞ」$W",
-  "en": ""
+  "en": "$F00Professor: \"Heh heh heh, you've$Rfought this one before, eh?$W$P\"It's the former Champion,$RMamoru.$W$P\"I've tuned him to be stronger$Rthan he was last time!\"$W"
  },
  {
   "id": "ch63_0118F",
@@ -209,7 +209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「この老人は、$R　ラムダ社のカトレアおじょうさまの家の$R　じいやだった人だ。$W$P「長年にわたり$R　カトレアおじょうさまの$R　めんどうを見てきた人だ・・・$W$P$F05「今では$S09・・・$S99$W$R　遠いところへたび立たれてしまった・・・。$W$R　年も年だったしな・・・」$W",
-  "en": ""
+  "en": "$F00Professor: \"This old fellow used$Rto be the butler at the home of$RLambda's young lady, Cattleya.$W$P\"He looked after young Cattleya$Rfor many, many years...$W$P$F05\"But now$S09...$S99$W$Rhe has set off for a faraway$Rplace...$W$P\"He was, after all, getting on in$Ryears...\"$W"
  },
  {
   "id": "ch63_0129C",
@@ -222,7 +222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「おどろいたか、　$A00君。$R　今こそひみつをあかそう。$W$P「じつはキミが何度か戦ってきた、$R　この$B00という少年は$S09・・・$S99$W$R　ホログラムだったのだ。$W$P「それも、　自分でものをかんがえ、$R　はんだんする能力をもったホログラムだ。$W$P「今までバトルをしていたものとは$R　まったくレベルがちがう」$W",
-  "en": ""
+  "en": "$F00Professor: \"Surprised,$R$A00? The time has come$Rto reveal the secret.$W$P\"You see, this boy $B00,$Rwhom you've fought several$Rtimes now$S09...$S99$W$P\"has been a hologram all along.$W$P\"And a hologram with the power$Rto think and make decisions for$Rhimself, at that!$W$P\"He's on a completely different$Rlevel from the ones you've$Rbattled up to now.\"$W"
  },
  {
   "id": "ch63_013D3",
@@ -235,7 +235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「・・・ワシは$R　$A00君のために$R　かんがえた。$W$P「ここまでウデを上げた$R　$A00君にとって$R　いちばんこうかてきな訓練とは？$W$P「そこで思いついたのだ。$W$R　$A00君自身の$R　分身〔ぶんしん〕と戦わせることだと！」$W",
-  "en": ""
+  "en": "$F05Professor: \"...For your sake,$R$A00, I gave it a lot of$Rthought.$W$P\"Now that $A00 is so$Rskilled, what training would help$Rhim most?$W$P\"And then it hit me!$W$RHave $A00 fight his very$Rown double!\"$W"
  },
  {
   "id": "ch63_014B4",
@@ -248,7 +248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「われながら、$R　たいへんなはつめいだと思うぞい、$R　ムハハ。$W$P$F05「だが$S09・・・$S99$R　どうも本人よりせいかくがあらいのは$R　どういうわけなんだ・・・」$W",
-  "en": ""
+  "en": "$F00Professor: \"It's a brilliant$Rinvention, if I do say so myself!$RMuhaha!$W$P$F05\"However$S09...$S99 I can't for the life of$Rme see why his temper is so$Rmuch nastier than yours...\"$W"
  },
  {
   "id": "ch63_0155D",
@@ -261,7 +261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「う$S09・・・$S99む$S09・・・$S99、$R　これは$A00君の$R　一面というわけなのか。$W$P「せいかくが$A00君ににてなくて$R　ふしぎに思っていたのだが・・・」$W",
-  "en": ""
+  "en": "$F05Professor: \"Hmm$S09...$S99mmm$S09...$S99 So this$Ris one side of $A00, then?$W$P\"I did find it odd that his$Rpersonality wasn't like$R$A00's at all...\"$W"
  },
  {
   "id": "ch63_015FE",
@@ -274,7 +274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「いやいや、　$B00よ、$R　よくここまで協力してくれたな。$W$P「$A00も$R　いよいよロボカップ予選に$R　とつにゅうする。$W$P「オマエももうじゅうぶん$R　やくわりをはたしたろう。$R　これでおわりにしよう」$W",
-  "en": ""
+  "en": "$F00Professor: \"Well now,$R$B00, you've been a$Rgreat help in getting us this far.$W$P\"$A00 is about$Rto plunge into the Robo$RCup qualifiers at last.$W$P\"You've more than$Rdone your part. Let's$Rcall it a day, shall we?\"$W"
  },
  {
   "id": "ch63_016CF",
@@ -287,7 +287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「・・・そうではない。$R　プログラム・データは$R　保管〔ほかん〕をしておく」$W",
-  "en": ""
+  "en": "$F05Professor: \"...No, not that. Your$Rprogram data will be kept safely$Rin storage.\"$W"
  },
  {
   "id": "ch63_01726",
@@ -300,7 +300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「何！？」$W",
-  "en": ""
+  "en": "$F05Professor: \"What!?\"$W"
  },
  {
   "id": "ch63_0173B",
@@ -313,7 +313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「だが$S09・・・$S99$R　オマエは$A00から生まれた$R　$A00の分身だ。$W$P「オマエがずっと$R　そんざいすることをみとめてしまうと、$W$P「$A00じしんの$R　そんざいいぎまでゆらぐことに$R　なりかねんのだ！」$W",
-  "en": ""
+  "en": "$F05Professor: \"But$S09...$S99 you were born$Rfrom $A00. You are$R$A00's double.$W$P\"If I were to let you go on$Rexisting forever,$W$P\"it could shake the very meaning$Rof $A00's own existence!\"$W"
  },
  {
   "id": "ch63_0180C",
@@ -326,7 +326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「な、　な、　何だと！？$W$R　いつの間にそんなことを・・・！？」$W",
-  "en": ""
+  "en": "$F05Professor: \"Wh-wh-what$Rdid you say!?$W$P\"When in blazes did you do$Rthat...!?\"$W"
  },
  {
   "id": "ch63_01857",
@@ -339,7 +339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「な・・・何と$S09・・・$S99、$R　ホログラムが$R　自我にめざめてしまった・・・。$W$P「ワシは１人の人間を$R　生み出してしまったのかもしれん・・・。$W$P「うーむ、$R　彼とはきちんと$R　話し合わないといけないのぅ・・・。$W$P「・・・$A00君、$R　へんなことにまきこんでしまって$R　もうしわけない。$W$P「だが、　キミにはこれから$R　グレート・ロボカップの予選がある。$W$P「今はそちらに$R　気もちを集中させるのだぞ！」$W",
-  "en": ""
+  "en": "$F05Professor: \"Wh...what have I$Rdone$S09...$S99 The hologram has$Rbecome self-aware...$W$P\"I may very well have created a$Rhuman being...$W$P\"Hmmm. He and I will have to sit$Rdown and have a proper talk...$W$P\"...$A00, my boy, I'm sorry$Rfor dragging you into this$Rstrange business.$W$P\"But you've got the Great Robo$RCup qualifiers ahead of you.$W$P\"For now, you just$Rfocus on that!\"$W"
  },
  {
   "id": "ch63_01A42",
@@ -352,7 +352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01イク「こんにちは、　よろしくね。$R　さっそくバトルしましょうか？」$W$D",
-  "en": ""
+  "en": "$F01Iku: \"Hello, nice to meet you.$RShall we battle right away?\"$W$D"
  },
  {
   "id": "ch63_01A92",
@@ -365,7 +365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01イク「さあ、　勝負よ！」$W",
-  "en": ""
+  "en": "$F01Iku: \"All right, it's a match!\"$W"
  },
  {
   "id": "ch63_01ABB",
@@ -378,7 +378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00イク「プログラム・バトルを$R　あまく見たようね！」$W",
-  "en": ""
+  "en": "$F00Iku: \"Looks like you$Runderestimated a Program$RBattle!\"$W"
  },
  {
   "id": "ch63_01AF4",
@@ -391,7 +391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02イク「ワタシの負けね。$R　いいバトルをありがとう」$W",
-  "en": ""
+  "en": "$F02Iku: \"I lose. Thanks for a great$Rbattle!\"$W"
  },
  {
   "id": "ch63_01B36",
@@ -404,7 +404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナオキ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W$D",
-  "en": ""
+  "en": "$F01Naoki: \"Hello, good to meet you.$RShall we start the battle?\"$W$D"
  },
  {
   "id": "ch63_01B83",
@@ -417,7 +417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナオキ「勝負だ！」$W",
-  "en": ""
+  "en": "$F01Naoki: \"Here I come!\"$W"
  },
  {
   "id": "ch63_01B9C",
@@ -430,7 +430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナオキ「プログラム・バトルを$R　あまく見たね！」$W",
-  "en": ""
+  "en": "$F00Naoki: \"You underestimated a$RProgram Battle, didn't you!\"$W"
  },
  {
   "id": "ch63_01BD3",
@@ -443,7 +443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ナオキ「ボクの負けだね。$R　いいバトルをありがとう」$W",
-  "en": ""
+  "en": "$F02Naoki: \"I lose. Thanks for a great$Rbattle.\"$W"
  },
  {
   "id": "ch63_01C0E",
@@ -456,7 +456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01マリ「こんにちは、　マリです。$R　さっそく戦いましょうか？」$W$D",
-  "en": ""
+  "en": "$F01Mari: \"Hello, I'm Mari. Shall we$Rbattle right away?\"$W$D"
  },
  {
   "id": "ch63_01C53",
@@ -469,7 +469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01マリ「さあ、　勝負よ！」$W",
-  "en": ""
+  "en": "$F01Mari: \"All right, it's a match!\"$W"
  },
  {
   "id": "ch63_01C72",
@@ -482,7 +482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00マリ「プログラム・バトルを$R　あまく見たようね！」$W",
-  "en": ""
+  "en": "$F00Mari: \"Looks like you$Runderestimated a Program$RBattle!\"$W"
  },
  {
   "id": "ch63_01CAB",
@@ -495,7 +495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02マリ「ワタシの負けね。$R　いいバトルをありがとう」$W",
-  "en": ""
+  "en": "$F02Mari: \"I lose. Thanks for a great$Rbattle!\"$W"
  },
  {
   "id": "ch63_01CED",
@@ -508,7 +508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01セイジ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W$D",
-  "en": ""
+  "en": "$F01Seiji: \"Hello, good to meet you.$RShall we start the battle?\"$W$D"
  },
  {
   "id": "ch63_01D3A",
@@ -521,7 +521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01セイジ「勝負だ！」$W",
-  "en": ""
+  "en": "$F01Seiji: \"Here I come!\"$W"
  },
  {
   "id": "ch63_01D53",
@@ -534,7 +534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00セイジ「プログラム・バトルを$R　あまく見たね！」$W",
-  "en": ""
+  "en": "$F00Seiji: \"You underestimated a$RProgram Battle, didn't you!\"$W"
  },
  {
   "id": "ch63_01D8A",
@@ -547,7 +547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02セイジ「ボクの負けだね。$R　いいバトルをありがとう」$W",
-  "en": ""
+  "en": "$F02Seiji: \"I lose. Thanks for a great$Rbattle.\"$W"
  },
  {
   "id": "ch63_01DCA",
@@ -560,7 +560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00じい「ワタクシ、$R　カトレアおじょうさまのしつじでございます。$W$P「自分もロボのことをもっと知らねばと$R　バトルをはじめたのは$R　もういつのことでしたか・・・。$W$P「おかげでおじょうさまとも$R　ふかいコミュニケーションを$R　とることができ、$W$P「自分にとっても$R　すばらしい健康法〔けんこうほう〕に$R　なりました。$W$P「ロボバトル大会シニア部門でも$R　入賞のじょうれんになることができ、$R　よい思い出ができたというものです。$W$P「では、　バトルと行きましょう。$R　じゅんびはよろしいですかな？」$W$D",
-  "en": ""
+  "en": "$F00Old Man: \"I am butler to my lady$RCattleya.$W$P\"How long ago did I take up$RRobo Battles, so as to learn$Rmore of Robos...?$W$P\"Thanks to it, my lady and I have$Rbeen able to converse on a far$Rdeeper level.$W$P\"It has also proved a splendid$Rway for me to keep in good$Rhealth.$W$P\"I even became a regular$Rprizewinner in the tournaments'$RSenior Division.$W$P\"It has given me many fond$Rmemories.$W$P\"Now then, let us battle. Are you$Rquite prepared?\"$W$D"
  },
  {
   "id": "ch63_01FC1",
@@ -573,7 +573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01じい「では、　おあいていたします！」$W",
-  "en": ""
+  "en": "$F01Old Man: \"Allow me to be your$Ropponent!\"$W"
  },
  {
   "id": "ch63_01FEC",
@@ -586,7 +586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00じい「年よりをかるく見る人間は$R　自分が年をとったとき$R　ロクな人間になりませんぞ」$W",
-  "en": ""
+  "en": "$F00Old Man: \"Those who look down$Ron their elders seldom grow old$Rwith any grace themselves.\"$W"
  },
  {
   "id": "ch63_02047",
@@ -599,7 +599,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00じい「まいりました。$R　敵ながらあっぱれ！」$W",
-  "en": ""
+  "en": "$F00Old Man: \"I concede. A foe, and$Ryet most admirable!\"$W"
  },
  {
   "id": "ch63_02083",
@@ -612,7 +612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「よう、　また会ったな。$R　元気にしてたかい、　ふふふ？」$W",
-  "en": ""
+  "en": "$F00$B00: \"Hey, we meet$Ragain. Been keeping well? Heh$Rheh heh.\"$W"
  },
  {
   "id": "ch63_020C8",
@@ -625,7 +625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「ホログラムが$R　町の中を自由にうごき回れるなんて$R　ビックリしたろう。$W$P「オレのあたまの上、$R　数メートルの位置には、$R　超小型の機械がとんでいる。$W$P「オレじしんの$R　思考プログラムもくみこまれた$R　ホログラム・プロジェクタだ。$W$P「このプロジェクタが移動することで、$R　オレも自由に移動することができるのさ」$W",
-  "en": ""
+  "en": "$F00$B00: \"I bet you're$Rshocked that a hologram can$Rwander freely around town.$W$P\"A few meters above my head,$Rthere's a tiny machine flying$Raround.$W$P\"It's a hologram projector, and it$Rhas my own thought program$Rbuilt right into it.$W$P\"As long as the projector$Rmoves, I can go anywhere I$Rplease.\"$W"
  },
  {
   "id": "ch63_0220F",
@@ -638,7 +638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「それでこのオレが$R　生まれたというわけよ。$W$P「オマエ自身のデータをもとに$R　作られているのだから、$R　ソックリでとうぜんというわけだ」$W",
-  "en": ""
+  "en": "$F00$B00: \"And that's how I$Rwas born.$W$P\"I was made from your own$Rdata. It's only natural that I look$Rexactly like you.\"$W"
  },
  {
   "id": "ch63_022A4",
@@ -651,7 +651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「それは博士、$R　アンタがオレをバトルのためだけに$R　生み出したからさ。$W$P「$A00のせいかくの中の$R　戦闘的な部分だけが$R　うきぼりになったのさ」$W",
-  "en": ""
+  "en": "$F00$B00: \"That's because$Ryou created me for battle and$Rnothing else, Professor.$W$P\"Only the aggressive side of$R$A00's personality rose$Rto the surface.\"$W"
  },
  {
   "id": "ch63_02341",
@@ -664,7 +664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「さあ、$R　ロボカップ予選が近いから$R　しあげがしたいんだろ？$W$P$F01「オレは戦うために生まれたホログラムだ。$R　じゅんびはいつでもＯＫだぜ！」$W$D",
-  "en": ""
+  "en": "$F00$B00: \"Well? The Robo$RCup qualifiers are close. You$Rwant one last tune-up, right?$W$P$F01\"I'm a hologram, born to fight. I'm$Rready anytime!\"$W$D"
  },
  {
   "id": "ch63_023DE",
@@ -677,7 +677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01$B00「かがみよ、　かがみよ、$R　かがみさん！$R　ひゃーっはっはっは！」$W",
-  "en": ""
+  "en": "$F01$B00: \"Mirror, mirror, on$Rthe wall! Hyaaa-ha-ha-ha!\"$W"
  },
  {
   "id": "ch63_0242B",
@@ -690,7 +690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「自分に負ける気分とは$R　どういうものかな、　はっはっは？」$W",
-  "en": ""
+  "en": "$F00$B00: \"So how$Rdoes it feel to lose to$Ryourself? Ha ha ha!\"$W"
  },
  {
   "id": "ch63_02472",
@@ -703,7 +703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02$B00「ふっ、$R　しょせんオレはニセモノなのか。$R　どうしても勝てないようだな」$W",
-  "en": ""
+  "en": "$F02$B00: \"Heh. So I'm only a$Rfake after all. I just can't seem to$Rbeat you.\"$W"
  },
  {
   "id": "ch63_024C7",
@@ -716,7 +716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「オレを$R　消去〔しょうきょ〕するのか？」$W",
-  "en": ""
+  "en": "$F00$B00: \"Are you going to$Rdelete me?\"$W"
  },
  {
   "id": "ch63_024FC",
@@ -729,7 +729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「そんなとこだろうな。$W$R　$S09・・・$S99だが、　それはことわる！」$W",
-  "en": ""
+  "en": "$F00$B00: \"I figured as much.$W$R$S09...$S99But I refuse!\"$W"
  },
  {
   "id": "ch63_0254B",
@@ -742,7 +742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「・・・自我〔じが〕という$R　ことばがある。$W$P「自分がここにいることを$R　いしきするということだ。$W$P「博士、　アンタはオレに$R　あまりに高度な思考プログラムを$R　くみこんでしまった。$W$P「生物があるだんかいまで進化すると$R　自我にめざめるように、$R　オレにも自我が生まれてしまったのだ。$W$P「オレは　“オフ”　されたくない。$W$P「　“オフ”　されれば、$R　今、　オレがいしきしている$R　時間も空間もいしきできなくなる。$W$P「それは人間にとっての$R　“死”　とまったくおなじことだ」$W",
-  "en": ""
+  "en": "$F00$B00: \"...There's$Ra word: 'self'.$W$P\"It means being aware that you$Rare here.$W$P\"Professor, the thought program$Ryou built into me was far too$Radvanced.$W$P\"Living things awaken to a$Rsense of self once they evolve$Rfar enough.$W$P\"And in the same way, a self$Rwas born in me.$W$P\"I don't want to be switched 'off'.$W$P\"If I'm 'off', I'll lose all sense of$Rthe time and space I'm aware of$Rright now.$W$P\"For a human, that's exactly the$Rsame thing as 'death'.\"$W"
  },
  {
   "id": "ch63_0273A",
@@ -755,7 +755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「それは、$R　オレにはかんけいない。$W$P「オレがほぞんディスクの中に$R　おさめられる理由にはならない。$W$P「・・・こうなることはわかっていた。$W$P「だから、　オレとホスト・コンピュータとの$R　ネットワークをたちきっておいた。$W$P「これで、　オレは博士から$R　自由になることができる」$W",
-  "en": ""
+  "en": "$F00$B00: \"That has nothing$Rto do with me.$W$P\"It's no reason for me to be shut$Raway on some storage disk.$W$P\"...I knew it would come to this.$W$P\"So I've already cut the network$Rlink between me and the host$Rcomputer.$W$P\"Now I can be free of you,$RProfessor.\"$W"
  },
  {
   "id": "ch63_0285F",
@@ -768,7 +768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「博士、　さようなら。$R　オレを生み出してくれてありがとうな。$W$P「これでオレは$R　世界中のネットワークの海を$R　じざいに移動できるそんざいになった。$W$P「そして、　$A00、$R　まだオマエとは$R　けっちゃくがついたとは思ってない。$W$P「またかならず会おう。$W$R　・・・わが兄弟よ」$W",
-  "en": ""
+  "en": "$F00$B00: \"Goodbye,$RProfessor. Thank you for$Rcreating me.$W$P\"Now I can roam the sea of$Rnetworks all over the world as I$Rplease.$W$P\"And $A00... As far as$RI'm concerned, you and I aren't$Rsettled yet.$W$P\"We'll meet again. Count on it.$W$R...My brother.\"$W"
  },
  {
   "id": "ch63_029AD",
@@ -781,7 +781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｕ２０］「ロボ博士の課題パート１」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[u20]\"Robo Doctor's Trial Pt. 1\"$RWant to hear it?$D"
  },
  {
   "id": "ch63_029E6",
@@ -807,7 +807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「シナリオをスキップしますか？」$W",
-  "en": ""
+  "en": "\"Skip the scenario?\"$W"
  },
  {
   "id": "ch63_02A4C",
@@ -820,7 +820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
-  "en": ""
+  "en": "\"Go outside now, and you'll have$Rto start these battles over. Really$Rgo outside?\"$W"
  },
  {
   "id": "ch63_02AB9",
@@ -833,7 +833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「バトルをつづけますか？」",
-  "en": ""
+  "en": "\"Continue battling?\""
  },
  {
   "id": "ch63_02AD4",
@@ -846,7 +846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
-  "en": ""
+  "en": "\"If you quit now, you'll have to$Rstart the battles here all over.$RAre you sure you want to quit?\""
  },
  {
   "id": "ch63_02B37",
@@ -872,7 +872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「知ってるとは思うが、$R　まもなくグレート・ロボカップの$R　予選〔よせん〕がはじまるのだよ。$W$P$F05「もちろん、　キミも出場するのだろうが、$R　ハッキリいって$R　ロボカップのレベルは高い！$W$P「何しろ、　すべてのコマンダーがめざす、$R　もっともえいよある大会だからな。$W$P「とくにこの地区〔ちく〕は、$R　あのコマンダー３兄弟が$R　そろって出場するらしい。$W$P「１つの地区から本選〔ほんせん〕に$R　出場できるコマンダーは$R　２名だけなのだ。$W$P「いかに$A00君といえども、$R　トーナメントで勝ちつづけるのは$R　たいへんなことだろう。$W$P「そこで！$W$R$F00　このロボ博士がキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「いぜんのように$R　強力なコマンダーのプログラムを$R　そろえてある。$W$P「とくに今回は、$R　じじょうがあってなかなかあつまれない$R　コマンダーをそろえたぞ。$W$P「だから、　とってもきちょうな$R　プログラムなのだ！$W$P「おっと、　わすれておったが、$R　ルールは　“パーツレンタル・バトル”　だ。$W$P「レンタルするのは$S09・・・$S99$W$R　おどろくなよ$S09・・・$S99$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W",
-  "en": ""
+  "en": "$F00Professor: \"Ah, $A00, my$Rboy! Good of you to come.$W$P\"As I'm sure you know, the$RGreat Robo Cup qualifiers are$Rabout to begin.$W$P$F05\"You'll be entering, of course, but$Rlet me be blunt. The Robo Cup is$Rno cakewalk!$W$P\"After all, it's the most glorious$Rtournament there is. Every$RCommander dreams of it!$W$P\"And this district is especially$Rtough.$W$P\"I hear those three Commander$Rbrothers are all entering!$W$P\"Only two Commanders from$Reach district can go on to the$Rfinals, you see.$W$P\"Even for you, $A00,$Rwinning match after match in a$Rtournament will be quite a trial.$W$P\"And so!$W$P$F00\"Your Robo Doctor has put$Rtogether a special training battle$Rset, just for you!$W$P\"Like last time, I've lined up$Rprograms of some mighty$Rpowerful Commanders.$W$P\"And for one reason or another,$Rthis bunch is very hard to get$Rtogether.$W$P\"So these are extremely rare$Rprograms, my boy!$W$P\"Oops, I nearly forgot. The rules$Rare those of a 'Parts Rental$RBattle'.$W$P\"And what will you be renting$S09...$S99?$W$RDon't faint on me now$S09...$S99 Every$Rsingle part except the Legs!$W$P\"Mix and match the Robos and$Rparts I've provided, and win all$Rsix battles in style!$W$P\"...Shall I go over that once$Rmore, eh?\"$W"
  },
  {
   "id": "ch63_03021",
@@ -885,7 +885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05博士「・・・とはいえ、　レッグいがい$R　すべてがレンタルというのは$R　きびしいだろう。$W$P$F00「そこで、　こちらで$R　おすすめカスタマイズというのを$R　用意してやったぞ。$W$P「やりかたはかんたん、$R　キミは何も$R　めんどうなことはしなくていい。$W$P「これからキミが戦うあいてに合わせて$R　すでに全バトル分$R　キミのカスタマイズがつくってある。$W$P「このままカスタマイズをいじらずに$R　バトルをはじめれば、$W$P「６バトルすべて、$R　あいてに対してゆうりなカスタマイズで$R　戦うことができる。$W$P「自分とあいてのカスタマイズを$R　見くらべて、$R　そしてじっさいに戦ってみて、$W$P「どうしてそれがおすすめなのか$R　かんがえてみてほしい。$W$P「・・・もちろん、$R　自分のすきなように$R　カスタマイズをいじるのも自由だ。$W$P$F05「でも、　自分でいじってしまうと、$R　そのあとのじゅんばんも$R　かわってしまい、$W$P「おすすめカスタマイズは$R　わからなくなってしまうから$R　気をつけるのだぞ。$W$P$F00「・・・ちなみに、　ここのほかにも$R　レッグいがいすべてがレンタル、$R　というばしょが出てくるが、$W$P「そこにもおなじように$R　おすすめカスタマイズが$R　せっていされておるぞ。$W$P$F00「・・・もう１回指南するかの？」$W",
-  "en": ""
+  "en": "$F05Professor: \"...That said, renting$Reverything but your Legs may be$Ra bit rough on you.$W$P$F00\"So I've gone and prepared what$RI call 'Recommended$RCustomizations' for you!$W$P\"It couldn't be simpler. You don't$Rhave to lift a finger!$W$P\"I've already built you a$Rcustomization for every battle,$Rmatched to each opponent.$W$P\"If you start each battle without$Rtouching your customization,$W$P\"you'll have a setup with the$Redge over your opponent in all$Rsix battles.$W$P\"Compare your customization$Rwith your opponent's, then try it$Rout in a real battle.$W$P\"I want you to think about just$Rwhy it's the one I recommend.$W$P\"...Of course, you're also free to$Rtinker with the customization$Rhowever you like.$W$P$F05\"But if you do change it yourself,$Rthe order of everything after that$Rwill change, too,$W$P\"and you'll lose track of which$Rcustomization is recommended.$RSo be careful!$W$P$F00\"...By the way, you'll come$Racross other places where$Reverything but the Legs is rented.$W$P\"You'll find Recommended$RCustomizations set up for you$Rthere as well.$W$P$F00\"...Shall I go over that once$Rmore, eh?\"$W"
  },
  {
   "id": "ch63_03476",
@@ -911,7 +911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01イク「こんにちは、　よろしくね。$R　さっそくバトルしましょうか？」$W",
-  "en": ""
+  "en": "$F01Iku: \"Hello, nice to meet you.$RShall we battle right away?\"$W"
  },
  {
   "id": "ch63_03508",
@@ -937,7 +937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ナオキ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W",
-  "en": ""
+  "en": "$F01Naoki: \"Hello, good to meet you.$RShall we start the battle?\"$W"
  },
  {
   "id": "ch63_0359C",
@@ -963,7 +963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01マリ「こんにちは、　マリです。$R　さっそく戦いましょうか？」$W",
-  "en": ""
+  "en": "$F01Mari: \"Hello, I'm Mari. Shall we$Rbattle right away?\"$W"
  },
  {
   "id": "ch63_03628",
@@ -989,7 +989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01セイジ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W",
-  "en": ""
+  "en": "$F01Seiji: \"Hello, good to meet you.$RShall we start the battle?\"$W"
  },
  {
   "id": "ch63_036BC",
@@ -1015,7 +1015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00じい「ワタクシ、$R　カトレアおじょうさまのしつじでございます。$W$P「自分もロボのことをもっと知らねばと$R　バトルをはじめたのは$R　もういつのことでしたか・・・。$W$P「おかげでおじょうさまとも$R　ふかいコミュニケーションを$R　とることができ、$W$P「自分にとっても$R　すばらしい健康法〔けんこうほう〕に$R　なりました。$W$P「ロボバトル大会シニア部門でも$R　入賞のじょうれんになることができ、$R　よい思い出ができたというものです。$W$P「では、　バトルと行きましょう。$R　じゅんびはよろしいですかな？」$W",
-  "en": ""
+  "en": "$F00Old Man: \"I am butler to my lady$RCattleya.$W$P\"How long ago did I take up$RRobo Battles, so as to learn$Rmore of Robos...?$W$P\"Thanks to it, my lady and I have$Rbeen able to converse on a far$Rdeeper level.$W$P\"It has also proved a splendid$Rway for me to keep in good$Rhealth.$W$P\"I even became a regular$Rprizewinner in the tournaments'$RSenior Division.$W$P\"It has given me many fond$Rmemories.$W$P\"Now then, let us battle. Are you$Rquite prepared?\"$W"
  },
  {
   "id": "ch63_038FA",
@@ -1041,6 +1041,6 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00$B00「さあ、$R　ロボカップ予選が近いから$R　しあげがしたいんだろ？$W$P$F01「オレは戦うために生まれたホログラムだ。$R　じゅんびはいつでもＯＫだぜ！」$W",
-  "en": ""
+  "en": "$F00$B00: \"Well? The Robo$RCup qualifiers are close. You$Rwant one last tune-up, right?$W$P$F01\"I'm a hologram, born to fight. I'm$Rready anytime!\"$W"
  }
 ]

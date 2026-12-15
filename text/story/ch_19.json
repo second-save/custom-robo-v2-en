@@ -870,7 +870,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ふふふ、$R　なぜオレたちが２人でここにいるのか、$R　ふしぎだろう？$W",
-  "en": ""
+  "en": "$F00Genta: \"Heheheh! Bet you're$Rwonderin' why the two of us are$Rup here together, huh?\"$W"
  },
  {
   "id": "ch19_00740",
@@ -883,7 +883,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「その名も、$R　“$C06デュアル・ダイブ$C07”　！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Behold! We call it... the$R$C06Dual Dive$C07!\"$W"
  },
  {
   "id": "ch19_0077F",
@@ -909,7 +909,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「このワザの強みは、$R　コマンダー２人それぞれの$R　長所が生かされること・・・、$W$P「そして、　２人でかんがえるから、$R　はんだんの速度も速くなるって$R　ところなんだ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"This move's great$R'cause it uses the strengths of$Rboth Commanders...$W$P\"And with two brains thinkin', we$Rmake decisions way faster too!\"$W"
  },
  {
   "id": "ch19_00847",
@@ -922,7 +922,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「オレたちも$R　おいてかれるばかりじゃないってことよ。$W$P「今回は$R　オレのパロットの方に２人でダイブする。$W$R　だが、　今までとはひとあじちがうぜ。$W$P$F01「さあ、　勝負だ。$R　じゅんびができたら$R　デッキの前に立ちな！」$W",
-  "en": ""
+  "en": "$F00Genta: \"We ain't gonna let ya$Rleave us in the dust forever!$W$P\"This time, we're both gonna$RDive into my Parrot.$W$RBut it ain't the same old Parrot!$W$P$F01\"Now let's do this! Step up to the$Rdeck when you're ready!\"$W"
  },
  {
   "id": "ch19_00944",
@@ -935,7 +935,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "$F00Genta: \"Step up to the deck when$Ryou're ready!\"$W"
  },
  {
   "id": "ch19_0097D",
@@ -948,7 +948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「さあ、　はじめるぜ？」$W$D",
-  "en": ""
+  "en": "$F01Genta: \"Alright, ready to get this$Rthing started?\"$W$D"
  },
  {
   "id": "ch19_009B0",
@@ -961,7 +961,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「さすがのオマエさんも$R　オレたちのひさくにビビッてるな、$R　うしゃしゃ？」$W",
-  "en": ""
+  "en": "$F00Genta: \"Even you're shakin' in$Ryour boots at our secret plan,$Rain't ya? Hahaha!\"$W"
  },
  {
   "id": "ch19_00A09",
@@ -974,7 +974,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01「行くぞ！$W$R　デュアル・ダーーーイブッ！」$V40　$W",
-  "en": ""
+  "en": "$F01\"Here we go!$W$RDual... Diiiiive!\"$V40$W"
  },
  {
   "id": "ch19_00A69",
@@ -987,7 +987,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うおぅっ！$R　ホ、　ホントに$A00に$R　勝っちゃったぜ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Whoooa! N-no way! We$Ractually beat $A00!\"$W"
  },
  {
   "id": "ch19_00AE1",
@@ -1000,7 +1000,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「うひ〜、$R　思ったほどうまくいかなかったなぁ、$R　デュアル・ダイブ・・・」$W",
-  "en": ""
+  "en": "$F02Genta: \"Aw, man! That Dual$RDive didn't go nearly as well as I$Rthought...\"$W"
  },
  {
   "id": "ch19_00B3A",
@@ -1013,7 +1013,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「う〜ん、　なるほど、$R　意外にハヤらないわけが$R　わかったきがするぜ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"Hmm, I get it$Rnow. I think I see why it$Rain't really catchin' on...\"$W"
  },
  {
   "id": "ch19_00B95",
@@ -1026,7 +1026,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「$A00、$R　ライバルになれなくてすまん。$W$R　このやくはほかのヤツらにまかせたぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"Sorry we couldn't be$Rreal rivals for ya, $A00.$W$P\"We'll leave that job to the other$Rguys.\"$W"
  },
  {
   "id": "ch19_00C04",
@@ -1039,7 +1039,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「デュアル・ダイブか。$W$R　もっと強くて、$R　いきの合う者どうしがやれば・・・$W$P「いや、　ムリだよなぁ。$W$R　やっぱりこんなことで強くなれたら、$R　くろうはないよなぁ・・・」$W",
-  "en": ""
+  "en": "$F05Genta: \"The Dual Dive, huh?$W$RMaybe if two stronger guys who$Rwere really in sync tried it...$W$P\"Nah, no way.$W$RIf it was that easy to get strong,$Rnobody'd hafta work for it...\"$W"
  },
  {
   "id": "ch19_00CC8",
@@ -1052,7 +1052,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「あらためて、　優勝おめでとう、$R　$A00！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Lemme say it again:$Rcongrats on the win,$R$A00!\"$W"
  },
  {
   "id": "ch19_00D01",
@@ -1065,7 +1065,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「しょうがねえな。$W$R$F00　ロボ・ショップで$R　チューンナップでもしてもらうか」$W",
-  "en": ""
+  "en": "$F05Genta: \"Oh, well.$W$R$F00Guess I'll go get a tune-up at the$RRobo Shop.\"$W"
  },
  {
   "id": "ch19_00D5E",
@@ -1078,7 +1078,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「ああ、　$A00のためにも$R　オレたちもウデを上げなきゃな、$R　うしゃしゃ」$W",
-  "en": ""
+  "en": "$F00Genta: \"Yeah, we gotta get$Rbetter too, for $A00's$Rsake! Hahaha!\"$W"
  },
  {
   "id": "ch19_00DC7",
@@ -1091,7 +1091,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「デュアル・ダイブは$R　もうあきらめたが、$R　ほかの方法をかんがえるぜ」$W",
-  "en": ""
+  "en": "$F05Genta: \"We're givin' up on the$RDual Dive, but I'll come up with$Rsomethin' else!\"$W"
  },
  {
   "id": "ch19_00E1C",
@@ -1104,7 +1104,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「うしゃしゃ、　それだよ、　それ！」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hahaha!$RThat's it, that's it!\"$W"
  },
  {
   "id": "ch19_00E4D",
@@ -1117,7 +1117,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「えへへ、$R　今こそおしえてあげるね。$R　今回のボクたちの作戦を」$W",
-  "en": ""
+  "en": "$F00Genta: \"Hehehe! Now we can$Rfinally tell you our plan for$Rtoday.\"$W"
  },
  {
   "id": "ch19_00E9C",
@@ -1130,7 +1130,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「さいきんハヤりつつある$R　ダイブのテクニックなんだよ。$W$P「１体のロボに$R　２人のコマンダーがダイブして$R　コマンドするんだ。$W$P「ゲンちゃんがいち早く目をつけて、$R　２人でこっそり特訓してたんだ、　へへ」$W",
-  "en": ""
+  "en": "$F00Taihei: \"It's a Dive technique$Rthat's been catching on lately.$W$P\"Two Commanders Dive into$Rone Robo and control it$Rtogether.$W$P\"Gen spotted it before anyone$Relse, and we've been training in$Rsecret! Hehe.\"$W"
  },
  {
   "id": "ch19_00F7B",
@@ -1143,7 +1143,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「ボクら、　心をオニにして$R　$A00の前に$R　立ちふさがるよ！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"It breaks our hearts, but$Rwe're going to stand in your$Rway, $A00!\"$W"
  },
  {
   "id": "ch19_00FC8",
@@ -1156,7 +1156,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Step up to the deck$Rwhen you're ready, okay?\"$W"
  },
  {
   "id": "ch19_01005",
@@ -1169,7 +1169,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$A00、$R　ボクらはキミの前に立ちふさがる$R　大きなかべさ！$W$P「この巨大なかべをみごとのりこえて、$R　グレート・コマンダーをめざして！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"$A00,$Rwe are the mighty wall$Rthat stands before you!$W$P\"Overcome this giant wall, and$Raim to become a great$RCommander!\"$W"
  },
  {
   "id": "ch19_0109E",
@@ -1182,7 +1182,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「このワザ、$R　ハマるとこんなに強かったんだね・・・」$W",
-  "en": ""
+  "en": "$F00Taihei: \"I had no idea this move$Rwas so strong when it all comes$Rtogether...\"$W"
  },
  {
   "id": "ch19_010E3",
@@ -1195,7 +1195,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02タイヘイ「けっこう練習した$R　つもりだったのに、$R　実戦となるといきが合わないね・・・」$W",
-  "en": ""
+  "en": "$F02Taihei: \"We practiced so much,$Rbut in a real match we just$Rcouldn't get in sync...\"$W"
  },
  {
   "id": "ch19_01142",
@@ -1208,7 +1208,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「ダイブで$R　心をかさね合わせるって、$R　とってもせんさいなことだからねぇ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Joining two hearts$Rtogether in a Dive is a really$Rdelicate thing, you know.\"$W"
  },
  {
   "id": "ch19_0119D",
@@ -1221,7 +1221,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、$R　ボクたちはおうえんに回るね。$R　このあともがんばって！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Well, it's our$Rturn to cheer for you.$RGood luck with the rest!\"$W"
  },
  {
   "id": "ch19_011F9",
@@ -1234,7 +1234,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「がんばってね！$R　ナナセさんたちも$R　見てくれてるんだから！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Good luck!$RNanase and the others$Rare watching you too!\"$W"
  },
  {
   "id": "ch19_0125C",
@@ -1247,7 +1247,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「デュアル・ダイブかぁ。$W$R　ゲンちゃんがメガネをかければ$R　うまくいくかもしれないなぁ」$W",
-  "en": ""
+  "en": "$F05Taihei: \"The Dual Dive, huh...$W$RMaybe it'd work if Gen wore$Rglasses too.\"$W"
  },
  {
   "id": "ch19_012C5",
@@ -1260,7 +1260,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「サンデー・マッチのときと$R　ちがって、$R　こんどはどうどうの優勝だね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"This isn't like the Sunday$RMatch. This time you won it fair$Rand square!\"$W"
  },
  {
   "id": "ch19_0131E",
@@ -1273,7 +1273,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「でも、　ボクらももっと$R　$A00の練習あいてに$R　なれればいいんだけど・・・$W$P$F02「ずいぶん差がひらいちゃったよねぇ・・・」$W",
-  "en": ""
+  "en": "$F05Taihei: \"I just wish we could be$Rbetter practice partners for you,$R$A00...$W$P$F02\"You've gotten so$Rfar ahead of us...\"$W"
  },
  {
   "id": "ch19_013AB",
@@ -1286,7 +1286,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「あ、　それ、　いいね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Oh, I like that idea!\"$W"
  },
  {
   "id": "ch19_013D2",
@@ -1299,7 +1299,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「さて、　$A00、$R　今日はそろそろかえろうか？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"So, $A00, should$Rwe head home for today?\"$W$D"
  },
  {
   "id": "ch19_01427",
@@ -1312,7 +1312,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「かえるときはこえをかけてね」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Let me know when you$Rwant to head home, okay?\"$W"
  },
  {
   "id": "ch19_01462",
@@ -1325,7 +1325,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05タイヘイ「おーい、　$A00、$R　ボクらをおいてかえっちゃうのかーい！？」$W",
-  "en": ""
+  "en": "$F05Taihei: \"Heeey, $A00! Are$Ryou leaving without us!?\"$W"
  },
  {
   "id": "ch19_014AF",
@@ -1338,7 +1338,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「かえる？」$W$D",
-  "en": ""
+  "en": "$F00Taihei: \"Want to head home?\"$W$D"
  },
  {
   "id": "ch19_014CC",
@@ -1351,7 +1351,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「じゃ、　かえろうか。$W$R　今日は$A00のうちで$R　優勝パーティだね！」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Okay, let's go home.$W$P\"There's a victory party at your$Rhouse tonight, $A00!\"$W"
  },
  {
   "id": "ch19_01536",
@@ -1364,7 +1364,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「オマエのせいちょうぶりを見るのは$R　楽しいぜ、　ふふ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"It's fun watching you grow,$Rkid. Heh.\"$W"
  },
  {
   "id": "ch19_01580",
@@ -1377,7 +1377,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ジロウ「フ、　フカシ$S09・・・$S99、$R　アイツ、　こんなとこで$R　何やってるんだ・・・」$W",
-  "en": ""
+  "en": "$F05Jiro: \"F-Fukashi$S09...$S99 What the heck$Ris he doing in a place like this...?\"$W"
  },
  {
   "id": "ch19_015DF",
@@ -1390,7 +1390,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ジロウ「ナナセとトラジは先にかえったよ。$W$R$F05　ユリエもまたにげちまったし・・・。$W$P$F00「・・・と、　それはそうと、$R　$A00、　優勝おめでとう。$W$R　かなり強くなったな。$W$P「オマエとはそろそろ$R　しんけんに戦う日が来そうだな、　ふふ」$W",
-  "en": ""
+  "en": "$F00Jiro: \"Nanase and Toraji went$Rhome already.$W$P$F05\"And Yurie's gone and slipped$Raway again...$W$P$F00\"...Well, anyway, congratulations$Ron the win, $A00.$W$RYou've gotten pretty darn strong.$W$P\"Looks like the day we fight for$Rreal isn't far off. Heh.\"$W"
  },
  {
   "id": "ch19_016E4",
@@ -1403,7 +1403,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「そっこうできめちゃうもんね！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"I'll finish this in a flash!\"$W"
  },
  {
   "id": "ch19_01718",
@@ -1416,7 +1416,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「はごたえがあるのは$R　やっぱりアナタと、$R　あとはあのヤイバ君くらいみたいね」$W",
-  "en": ""
+  "en": "$F00Yurie: \"It seems the only ones$Rworth my time are you and that$RYaiba boy.\"$W"
  },
  {
   "id": "ch19_01789",
@@ -1429,7 +1429,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「じゅんびができたら$R　デッキの前に立ちなさい」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch19_017C6",
@@ -1442,7 +1442,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「へへ〜、　$A00、$R　アナタのバトルは$R　よーく研究させてもらったわ。$W$P「気づかなかったと思うけど、$R　ジロウさんの課題に協力したのも、$R　スパイするためだったのよ、　フフ。$W$P「戦いの女神〔めがみ〕$R　ユリエちゃんのじしょに$R　“連敗〔れんぱい〕”　のもじはないわ。$W$P$F01「さあ、　行くわよ。　かくごはいい？」$W$D",
-  "en": ""
+  "en": "$F00Yurie: \"Hehe. $A00, I've$Rbeen studying your battles very$Rclosely.$W$P\"I don't suppose you noticed, but$RI only helped with Jiro's test so I$Rcould spy on you. Hehe!$W$P\"The words 'losing streak' aren't$Rin the dictionary of Yurie,$RGoddess of Battle!$W$P$F01\"Now, here I come. Are you$Rprepared?\"$W$D"
  },
  {
   "id": "ch19_01911",
@@ -1455,7 +1455,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「行くわよ。　かくごはいい？」$W$D",
-  "en": ""
+  "en": "$F01Yurie: \"Here I come. Are you$Rprepared?\"$W$D"
  },
  {
   "id": "ch19_0193E",
@@ -1468,7 +1468,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ユリエ「ワタシから勝ちにげなんて$R　ぜったいにゆるさない！」$W",
-  "en": ""
+  "en": "$F05Yurie: \"You're not going to beat$Rme and just walk away! I won't$Rallow it!\"$W"
  },
  {
   "id": "ch19_01981",
@@ -1481,7 +1481,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「プラネッタ、$R　ワタシに力をあたえて！」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Planetta, lend me your$Rstrength!\"$W"
  },
  {
   "id": "ch19_019D1",
@@ -1494,7 +1494,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「わかった？$R　これがほんとうのワタシよ！$W$R　ああ、　スッキリしたぁ！」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Now do you see? This is$Rthe real me!$W$RAhh, that felt good!\"$W"
  },
  {
   "id": "ch19_01A28",
@@ -1507,7 +1507,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ユリエ「$S09・・・$S99$Wクスン$S09・・・$S99$W$R　女の子に花をもたせられない$R　男の子なんかキラーイ！」$V60　$W",
-  "en": ""
+  "en": "$F02Yurie: \"$S09...$S99$W*Sniffle*$S09...$S99$W$RI hate boys who won't let a girl$Rhave her moment!\"$V60$W"
  },
  {
   "id": "ch19_01AB3",
@@ -1520,7 +1520,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ユリエ「・・・$A00君、$R　アナタにはホント、　やられたわ。$W$P「そうねぇ、　ワタシがみとめる$R　３人目のコマンダーに$R　にんていしてあげるわ。$W$P「あとの２人？　エヘヘ、　$S09ない$S99しょ」$W",
-  "en": ""
+  "en": "Yurie: \"...$A00, I have to$Radmit, you really got me.$W$P\"Hmm, let's see. I hereby declare$Ryou the third Commander I've$Rever acknowledged.$W$P\"The other two? Teehee! That's a$R$S09secret$S99!\"$W"
  },
  {
   "id": "ch19_01B7B",
@@ -1533,7 +1533,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「$S09・・・$S99$Wん？$R　ああ、　$A00か。$W$R　まぁ、　せいぜいがんばるんだな」$W",
-  "en": ""
+  "en": "$F00Nanase: \"$S09...$S99$WHm? Oh, it's you,$R$A00.$W$RWell, do your best, I guess.\"$W"
  },
  {
   "id": "ch19_01BD8",
@@ -1546,7 +1546,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「みっともないところは見せるなよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"Don't you dare$Rembarrass yourself.\"$W"
  },
  {
   "id": "ch19_01C07",
@@ -1559,7 +1559,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ナナセ「アホくさいけど$R　どうぶつのコマンダーを$R　ナメちゃいけないよ」$W",
-  "en": ""
+  "en": "$F00Nanase: \"It's ridiculous, but don't$Runderestimate an animal$RCommander.\"$W"
  },
  {
   "id": "ch19_01C64",
@@ -1572,7 +1572,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00トラジ「さすがヤイバ君はやるなぁ。$W$R　ツルギ君とおなじく$R　ケンゴの弟だけのことはある」$W",
-  "en": ""
+  "en": "$F00Toraji: \"That Yaiba$Rsure can fight!$W$P\"Just like Tsurugi, he's Kengo's$Rlittle brother, all right.\"$W"
  },
  {
   "id": "ch19_01CC5",
@@ -1585,7 +1585,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02トラジ「とんだスペシャル・マッチに$R　なったな、　わはは」$W",
-  "en": ""
+  "en": "$F02Toraji: \"Some special match that$Rturned out to be! Wahaha!\"$W"
  },
  {
   "id": "ch19_01D0D",
@@ -1598,7 +1598,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「ひさびさの大会！$R　あつくなれるぜ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"My first tournament in$Rages! I'm fired up!\"$W"
  },
  {
   "id": "ch19_01D42",
@@ -1611,7 +1611,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「アニキ、　オレはやるぜ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"I'm gonna do it, Big Bro!\"$W"
  },
  {
   "id": "ch19_01D74",
@@ -1624,7 +1624,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「ツルギめ、　まってろよ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"Just you wait, Tsurugi!\"$W"
  },
  {
   "id": "ch19_01D9D",
@@ -1637,7 +1637,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「じゅんびができたら$R　デッキの前に立て」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch19_01DD4",
@@ -1650,7 +1650,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「リハビリをかねての$R　大会出場だったが、$R　まぁこんなもんか。$W$P「さて、　オマエにはかりがあるからな。$R　キッチリかえさせてもらう。$W$R$F01　行くぜ！」$W$D",
-  "en": ""
+  "en": "$F00Yaiba: \"I only entered to shake$Roff the rust, but I guess I'm doin'$Rall right.$W$P\"Now, I got a score to$Rsettle with you. And I'm$Rpayin' ya back in full!$W$P$F01\"Let's go!\"$W$D"
  },
  {
   "id": "ch19_01E7F",
@@ -1663,7 +1663,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「行くぜ！」$W$D",
-  "en": ""
+  "en": "$F01Yaiba: \"Let's go!\"$W$D"
  },
  {
   "id": "ch19_01E9A",
@@ -1676,7 +1676,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ヤイバ「ふざけるな！　どこへ行く！？」$W",
-  "en": ""
+  "en": "$F05Yaiba: \"Quit screwin' around!$RWhere do ya think you're goin'!?\"$W"
  },
  {
   "id": "ch19_01EC7",
@@ -1689,7 +1689,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「ケンゴアニキにかわって$R　オレがこの町の$R　トップレベルを見せてやる！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"In my big bro Kengo's$Rplace, I'll show ya how the best$Rin this town fights!\"$W"
  },
  {
   "id": "ch19_01F37",
@@ -1702,7 +1702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「ケンゴアニキ、$R　見てくれてるか？$W$R　アニキの遺志〔いし〕はオレがつぐぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"Kengo, Big Bro, are ya$Rwatchin' me?$W$P\"I'll carry on your last wish!\"$W"
  },
  {
   "id": "ch19_01FA7",
@@ -1715,7 +1715,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ヤイバ「・・・チ、　チクショウ！$W$R　リハビリがたりてなかったようだな！$W$P$F05「$A00・・・、$R　このままじゃすまさんぜ！」$W",
-  "en": ""
+  "en": "$F02Yaiba: \"...D-dammit!$W$RGuess I'm still too rusty!$W$P$F05\"$A00... This ain't over,$Rya hear me!?\"$W"
  },
  {
   "id": "ch19_02048",
@@ -1728,7 +1728,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ママ「大会、　がんばってらっしゃいね」$W",
-  "en": ""
+  "en": "$F00Mom: \"Good luck at the$Rtournament, dear!\"$W"
  },
  {
   "id": "ch19_02075",
@@ -1741,7 +1741,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「フーちゃん、$R　だんぜんユリエお姉ちゃんの$R　ファンになりましたでしゅ！」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Fufu is now officially$RYurie's number one fan!\"$W"
  },
  {
   "id": "ch19_020CE",
@@ -1754,7 +1754,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「バトルでイルカちゃんを$R　あんまりいじめない方がいいでしゅよ。$W$P「イルカちゃんをいじめると$R　みんなうるさいでしゅからね」$W",
-  "en": ""
+  "en": "$F00Futaba: \"You'd better not be too$Rmean to the dolphin when you$Rbattle.$W$P\"People get awfully fussy if you$Rpick on dolphins, you know!\"$W"
  },
  {
   "id": "ch19_02159",
@@ -1767,7 +1767,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「そのちょうしで$R　もっと上をめざしてしゅぎょーして$R　くれたまえでしゅね」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Very good! Do keep up$Ryour training and aim even$Rhigher, young man!\"$W"
  },
  {
   "id": "ch19_021B2",
@@ -1780,7 +1780,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「ユリエお姉ちゃん、$R　カッコよかったでしゅ・・・。$W$P「お兄ちゃんに負けて$R　かわいそうだったでしゅね・・・」$W",
-  "en": ""
+  "en": "$F00Futaba: \"Yurie was so cool...$W$P\"Poor thing, losing to Big Bro$Rlike that...\"$W"
  },
  {
   "id": "ch19_0222F",
@@ -1793,7 +1793,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フタバ「けっきょく、$R　それが目あてなんでしゅね」$W",
-  "en": ""
+  "en": "$F00Futaba: \"So that's what you$Rwere after all along.\"$W"
  },
  {
   "id": "ch19_0228B",
@@ -1806,7 +1806,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "会長「$A00君、　おめでとう！$W$R　ひさしぶりに$R　見ごたえのある大会じゃったよ。$W$P「楽しいバトルをありがとう。$W$R　これからもカスタムロボと$R　なかよくつきあっておくれ」$W",
-  "en": ""
+  "en": "Chairman: \"Congratulations,$R$A00!$W$P\"It's been a long time since I saw$Rsuch a fine tournament.$W$P\"Thank you for the delightful$Rbattles.$W$P\"I hope you and Custom Robo$Rwill stay the best of friends.\"$W"
  },
  {
   "id": "ch19_02345",
@@ -1819,7 +1819,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "会長「おもしろい見ものじゃな、　ははは。$R　どんどんやっておくれ」$W",
-  "en": ""
+  "en": "Chairman: \"Ha ha ha! Now this is$Ran amusing sight. Do go right$Rahead!\"$W"
  },
  {
   "id": "ch19_023B1",
@@ -1832,7 +1832,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00老人「年がいもなく$R　ワシャ、　カスタムロボが$R　大すきでのぅ、　はっはっは」$W",
-  "en": ""
+  "en": "$F00Old Man: \"I may be too old for it,$Rbut I just adore Custom Robo.$RHa ha ha!\"$W"
  },
  {
   "id": "ch19_0240D",
@@ -1845,7 +1845,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00男「オレはこのかたのつきそいだ。$W$R　ぜひ大会を見たいというので$R　おつれしたのだ」$W",
-  "en": ""
+  "en": "$F00Man: \"I'm this gentleman's$Rattendant.$W$P\"He insisted on seeing the$Rtournament, so I brought him$Rhere.\"$W"
  },
  {
   "id": "ch19_02476",
@@ -1858,7 +1858,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "３兄弟の父おや$R「あ、　$A00君、$R　タクマ塾まで行ってくれたそうだね。$W$P「話はゲンタ君からきいたよ。$W$R　ほんとうにありがとう。$W$P「ツルギもとりあえずタクマ塾で$R　元気にやってるようだし、$W$P「ヤイバもまたバトルできるようになって$R　ほんとうによかったよ。$W$P「やはり、　あの２人に$R　カスタムロボなしの生活は$R　かんがえられないんだね」$W",
-  "en": ""
+  "en": "Three Brothers' Father:$R\"Ah, $A00.$W$P\"I hear you went all the way to$RTakuma Academy for us.$W$P\"Genta told me about it.$W$RThank you so very much.$W$P\"It seems Tsurugi is doing well$Renough at Takuma Academy.$W$P\"And I'm so glad Yaiba can battle$Ragain.$W$P\"I suppose those two just can't$Rimagine life without Custom$RRobo.\"$W"
  },
  {
   "id": "ch19_025DA",
@@ -1871,7 +1871,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「ちょーっとまつのだぁ！！」$V40　$W",
-  "en": ""
+  "en": "???: \"Hooold it right there!!\"$V40$W"
  },
  {
   "id": "ch19_02610",
@@ -1884,7 +1884,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "？？？「スタジオのツクシさーん・・・$W$R　ブクブクブク・・・」$W",
-  "en": ""
+  "en": "???: \"Come in, Mr. Tsukushi in the$Rstudio...$W$RBlub blub blub...\"$W"
  },
  {
   "id": "ch19_02651",
@@ -1897,7 +1897,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05フカシ「こちら、　海のそこより$R　レポートしております、　なのだー$S09・・・$S99$W$R　スハーーーッ。$W$P「スタジオのみなさんにも$R　このクリオネが見えますか、　なのだー$S09・・・$S99$W$R　ブクブクブク・・・」$W",
-  "en": ""
+  "en": "$F05Fukashi: \"Reporting live from the$Rbottom of the sea$S09...$S99$W$RHaaaaah.$W$P\"Viewers in the studio, can you$Rtoo behold this sea angel$S09...$S99$W$RBlub blub blub...\"$W"
  },
  {
   "id": "ch19_02728",
@@ -1910,7 +1910,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05フカシ「・・・というわけで$R　フカシさまの大登場〔だいとうじょう〕$R　なのだーっ！$W$P「$A00よ、　キサマの$R　大あまなっとう３時のオヤツかげんには$R　おそれいるのだ！$W$P「このマリンパークへ来たからには、$R　ここの最強コマンダーに勝ってから$R　チャンプを名のるがよいのだ！$W$P「さあ、　来い！$R　上のプールでまっているのだ！」$W",
-  "en": ""
+  "en": "$F05Fukashi: \"...And thus, the mighty$RFukashi makes his grand$Rentrance!$W$P\"$A00! You're as soft and$Rsweet as a candied-bean snack$Rat three o'clock! I'm appalled!$W$P\"You've come to Marine Park, so$Rbeat its strongest Commander$Rbefore calling yourself champ!$W$P\"Now, come! I shall await you at$Rthe pool above!\"$W"
  },
  {
   "id": "ch19_02878",
@@ -1923,7 +1923,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「ふふふ、$R　マリンパーク最強の$R　コマンダーといえば・・・$W$P「イルカのクレオパトラちゃんを$R　おいてほかにいないのだーっ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Heh-heh-heh! The$Rstrongest Commander in Marine$RPark is...$W$P\"None other than Cleopatra the$Rdolphin!\"$W"
  },
  {
   "id": "ch19_02905",
@@ -1936,7 +1936,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「さあ、　$A00よ、$R　オマエに勇気〔ゆうき〕があるなら$R　彼女と戦うのだ！$W$P「そして、　オマエが負けたばあい、$R　マリンパーク最強の名は、$R　このフカシさまがいただく！$W$P「だってそうだろ？　クレオパトラは$R　オレさまの弟子〔でし〕なんだから、$R　自動的にそうなるのだ！$W$P$F01「さあ、　行け、　クレオパトラよ！$W$R　海のほにゅうるいの$R　しんぴを見せてやるのだ！」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Come, $A00! If$Ryou have the courage, then$Rbattle her!$W$P\"And should you lose, the title of$RMarine Park's strongest goes to$Rthe mighty Fukashi!$W$P\"It's only logical! Cleopatra is my$Rpupil, so it's automatically mine!$W$P$F01\"Now go, Cleopatra!$W$RShow the mystic might of the$Rmammals of the sea!\"$W"
  },
  {
   "id": "ch19_02A8B",
@@ -1949,7 +1949,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00フカシ「ふふふ、$R　どうぶつだけが友だちなのだ」$W",
-  "en": ""
+  "en": "$F00Fukashi: \"Heh-heh-heh... Animals$Rare my only friends!\"$W"
  },
  {
   "id": "ch19_02AC2",
@@ -1962,7 +1962,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F03フカシ「ガハハ！$R　さすがクレオパトラちゃん、$R　オレさまもハナたかだかなのだ！」$W",
-  "en": ""
+  "en": "$F03Fukashi: \"Gahaha! That's my$RCleopatra! The mighty Fukashi$Rcouldn't be prouder!\"$W"
  },
  {
   "id": "ch19_02B1B",
@@ -1975,7 +1975,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02フカシ「うぬぬ、$R　またしてもやぶれさったか！$W$P$F00「ふっ・・・、　しょせん、$R　ほにゅうるいのくせに$R　りくに上がってこれず、$W$P「しんかのふくろこうじにつきあたった、$R　かなしき生物の$R　げんかいだったようなのだ」$W",
-  "en": ""
+  "en": "$F02Fukashi: \"Grrr! Beaten yet again!$W$P$F00\"Heh... In the end, she's a$Rmammal who can't even come$Rup on land.$W$P\"A sad creature stuck at an$Revolutionary dead end. This was$Rsimply her limit!\"$W"
  },
  {
   "id": "ch19_02BFE",
@@ -1988,7 +1988,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F04フカシ「ダアァーーーッ！$W$R　ク、　クレオパトラ、　やめるのだーっ！」$W",
-  "en": ""
+  "en": "$F04Fukashi: \"Gwaaaaaah!$W$RC-Cleopatra, stooop!\"$W"
  },
  {
   "id": "ch19_02C53",
@@ -2001,7 +2001,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウッキニー$W$R　（フカシさまがおまちだ。$R　すすむがよい）」$W",
-  "en": ""
+  "en": "Caesar: \"Ookee-ree!$W$R(Master Fukashi awaits. You may$Rproceed.)\"$W"
  },
  {
   "id": "ch19_02C9C",
@@ -2014,7 +2014,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "シーザー「ウヒャヒーヒ$W$R　（海だけに、　バトルに$R　水入りのないようにな、　ひひひ）」$W",
-  "en": ""
+  "en": "Caesar: \"Oohya-hee-hee!$W$P\"(We're by the sea, but don't let$Rthis battle be a washout!$RHeeheehee!)\"$W"
  },
  {
   "id": "ch19_02D07",
@@ -2027,7 +2027,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅんびができたら$R　デッキの前に立ちな」$W",
-  "en": ""
+  "en": "Boy: \"Step up to the deck when$Ryou're ready.\"$W"
  },
  {
   "id": "ch19_02D3A",
@@ -2040,7 +2040,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$S09・・・$S99ん？$W$R　オマエ、　ま、　まさか$S09・・・$S99$W$R　$A00$S09・・・$S99か？」$W$D",
-  "en": ""
+  "en": "Boy: \"$S09...$S99Huh?$W$RW-wait, you're not$S09...$S99$W$R$A00$S09...$S99 are you?\"$W$D"
  },
  {
   "id": "ch19_02DBB",
@@ -2053,7 +2053,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ゲエーーーッ！$V40　$W$R　や、　やっぱり・・・。$W$R　ウ、　ウワサはきいてるぞ・・・。$W$P「あのタクマ塾を数日でそつぎょうし、$R　Ｖコマンダーの称号を$R　手に入れたコマンダーだと・・・！」$W",
-  "en": ""
+  "en": "Boy: \"Gaaaaah!$V40$W$RI-I knew it...$W$RI-I've heard the rumors...$W$P\"You graduated from Takuma$RAcademy in just days...$W$P\"And you earned the title of$RV-Commander...!\"$W"
  },
  {
   "id": "ch19_02E8D",
@@ -2066,7 +2066,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「い、　いや$S09・・・$S99$R　か、　かくしてもわかるぞ。$R　ウワサはきいてる・・・。$W$P「あのタクマ塾を数日でそつぎょうし、$R　Ｖコマンダーの称号を$R　手に入れたコマンダーだと・・・」$W",
-  "en": ""
+  "en": "Boy: \"N-no$S09...$S99 Y-you can't hide it$Rfrom me. I've heard the rumors...$W$P\"You graduated from Takuma$RAcademy in just days...$W$P\"And you earned the title of$RV-Commander...\"$W"
  },
  {
   "id": "ch19_02F4C",
@@ -2079,7 +2079,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「い、　いや$S09・・・$S99$W$R　は、　ははは・・・$W$P「べつにサ、$R　そそそんなことでオレ、$R　どうようなんかしししないヨ。$W$P「お、　おなじ人間どうし、$R　そんなにちちちがいはないもんだヨ、$R　はははひは。$W$P「さ、　さぁて、$R　キューブを出して、　と$S09・・・$S99$W$R　ふふんふふ〜ん$S09・・・$S99$W　ああっ！」$W",
-  "en": ""
+  "en": "Boy: \"W-well$S09...$S99$W$RHa, hahaha...$W$P\"I-it's not like something like$Rth-th-that could r-r-rattle me.$W$P\"W-we're both human, so we$Rcan't be that d-d-different!$RHahaheeha!$W$P\"A-all right, let me just take out$Rmy Cube$S09...$S99$W$RHmm hm-hmm$S09...$S99$W Aaah!\"$W"
  },
  {
   "id": "ch19_0308F",
@@ -2092,7 +2092,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あ$S09・・・$S99あははぁ、$R　ちょ、　ちょっと手がすべって、$R　キューブおとしちゃった。$W$P「べべべつに、$R　手がふるえていたわけじゃ$R　ナイカンネッ！$W$P「$S09・・・$S99い、　今、$R　こえがうらがえったけど、$R　ビビッるわけじゃないゾ！$W$P「さ、　さあ、　じゅんびはいいか？」$W$D",
-  "en": ""
+  "en": "Boy: \"Ah$S09...$S99 Ahaha! M-my hand$Rslipped and I dropped my Cube.$W$P\"I-i-it's not like my hands were$Rshaking or ANYTHING!$W$P\"$S09...$S99M-my voice cracked just now,$Rbut I'm not scared!$W$P\"S-so, are you ready?\"$W$D"
  },
  {
   "id": "ch19_031B0",
@@ -2105,7 +2105,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「じゅ、　じゅんびができたら$R　デッキの前にタチナッ！」$W",
-  "en": ""
+  "en": "Boy: \"S-step up to the deck when$Ryou're READYYY!\"$W"
  },
  {
   "id": "ch19_031EF",
@@ -2118,7 +2118,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さ、　さあ、$R　じゅんびはイイカァッ？」$W$D",
-  "en": ""
+  "en": "Boy: \"S-so, are you READYYY?\"$W$D"
  },
  {
   "id": "ch19_03222",
@@ -2131,7 +2131,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あ、　よゆうだね、　よゆうだね？$W$R　オレをナメてる？$S09　$S99ナメてる？$W$R　は、　は、　はははっ！」$W",
-  "en": ""
+  "en": "Boy: \"Oh, so you're that relaxed,$Rhuh? Are you?$W$RYou mocking me?$S09 $S99Are you?$W$P\"Ha, ha, hahaha!\"$W"
  },
  {
   "id": "ch19_03293",
@@ -2144,7 +2144,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「い、　い、　行くぜ！$W$R　ショーブダァ！$W$P「・・・あぁ、$R　どうしてもこえがうらがえるぅ！」$W",
-  "en": ""
+  "en": "Boy: \"H-h-here I come!$W$RLet's BATTLE!$W$P\"...Aargh, my voice just won't$Rstop cracking!\"$W"
  },
  {
   "id": "ch19_03309",
@@ -2157,7 +2157,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うおぉぉっ！$W$R　Ｖコマンダーに勝った！$R　オレはやったぞぉ！」$W",
-  "en": ""
+  "en": "Boy: \"Wooohoo!$W$RI beat a V-Commander! I did it!\"$W"
  },
  {
   "id": "ch19_03352",
@@ -2170,7 +2170,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「だってだってしょうがないじゃん！$R　オレにどうしろっていうの！？$W$P「Ｖコマンダーなんかに$R　勝てるわけないんだよぅ！$R　はじめからわかってたんだよぅ！」$W",
-  "en": ""
+  "en": "Boy: \"It's not my fault! What was$RI supposed to do!?$W$P\"There's no way I could beat a$RV-Commander! I knew it from the$Rstart!\"$W"
  },
  {
   "id": "ch19_033FE",
@@ -2183,7 +2183,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュイー$W$R　（ウフフ、　よろしくネ）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyuii!$W$R(Hehe! Pleased to meet you!)\"$W"
  },
  {
   "id": "ch19_03437",
@@ -2196,7 +2196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュイキュイ$W$R　（フカシさんはワタシに$R　ダイブのすばらしさをおしえてくれたわ。$W$P「ホロセウムの中でなら、$R　ワタシは大地をかけることができるの。$W$R　イルカのワタシが、　よ。$W$P「それは、$R　海の中しか知らなかったワタシにとって、$R　とてもしんせんなたいけんだったわ。$W$P「何といえばいいのかしら。$W$R　そう、　新しい人生がひらけたような$R　感動があったわ。$W$P「フカシさんのためにもワタシは勝つ！$W$R　・・・じゃ、　デッキの前に立ってネ）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyui kyui!$W$R(Fukashi taught me how$Rwonderful it is to Dive.$W$P\"(Inside the Holosseum, I can$Rrace across the land.$W$RI, a dolphin!$W$P\"(For one who knew only the sea,$Rit was such a fresh experience.$W$P\"(How can I put it?$W$P\"(Yes, it moved me as$Rif a whole new life had$Ropened up before me.$W$P\"(For Fukashi's$Rsake too, I will win!$W$P\"...Now, please step up to the$Rdeck!)\"$W"
  },
  {
   "id": "ch19_03608",
@@ -2209,7 +2209,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュニー$W$R　（デッキの前に立ってネ）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyunii!$W$R(Please step up to the deck!)\"$W"
  },
  {
   "id": "ch19_03641",
@@ -2222,7 +2222,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュワウ！？$W$R　　　　　　　　　（戦う？）」$W$D",
-  "en": ""
+  "en": "Cleopatra: \"Kyuwau!?$W$R(Shall we battle?)\"$W$D"
  },
  {
   "id": "ch19_03682",
@@ -2235,7 +2235,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュ〜$W$R　（かえっちゃうの？　ワタシさびしいナ）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyuuu...$W$R(You're leaving? I'll be lonely...)\"$W"
  },
  {
   "id": "ch19_036C7",
@@ -2248,7 +2248,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュルルー！$W$R　（あまねく海のせいれいよ、$R　ワタシに力をかして！）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyururuuu!$W$R(O spirits of all the seas, lend me$Ryour strength!)\"$W"
  },
  {
   "id": "ch19_0373F",
@@ -2261,7 +2261,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュワーッ！$W$R　（フカシさん、　ワタシやりましたわ！）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyuwaaah!$W$R(I did it, Fukashi!)\"$W"
  },
  {
   "id": "ch19_03797",
@@ -2274,7 +2274,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュ〜ン・・・$W$R　（あぁ・・・、$R　海のもくずときえてしまいたい・・・）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyuuun...$W$R(Ahh... I wish I could vanish like$Rfoam upon the sea...)\"$W"
  },
  {
   "id": "ch19_037FD",
@@ -2287,7 +2287,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「ギュ$S09・・・$S99ギュワン！$W$R　（フ、　フカシさん$S09・・・$S99ひどいわ！$W$P「われわれイルカぞくは、$R　りくのほにゅうるいからわかれた$R　しゅぞくなのですよ！？$W$P「あえて海で生きる道をえらんだ$R　高貴〔こうき〕なせいぶつなのですよ！！$W$P「そのことば、　とりけしてください！$W$R　フカシさんといえどもゆるせません！）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Gyu$S09...$S99 Gyuwan!$W$R(F-Fukashi$S09...$S99 How cruel!$W$P\"(We dolphins are a race that$Rbranched off from the mammals$Rof the land!$W$P\"(We are noble creatures who$Rchose to live in the sea!!$W$P\"(Take back those words!$W$RI won't forgive this, Fukashi, not$Reven from you!)\"$W"
  },
  {
   "id": "ch19_03952",
@@ -2300,7 +2300,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「ギュオーッ！$W$R　（うわああん、$R　フカシさんのバカバカバカァ！）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Gyuooo!$W$R(Waaaah! Fukashi, you big, big$Rdummy!)\"$W"
  },
  {
   "id": "ch19_039B2",
@@ -2313,7 +2313,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ノーマークだった！$R　こ、　こんな子がいたなんて！」$W",
-  "en": ""
+  "en": "Boy: \"She wasn't even on my$Rradar! I-I had no idea there was a$Rgirl this good!\"$W"
  },
  {
   "id": "ch19_039EF",
@@ -2326,7 +2326,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ひっさつのトルネード・$R　ファーング！」$W",
-  "en": ""
+  "en": "Boy: \"Take my deadly Tornado$RFaaang!\"$W"
  },
  {
   "id": "ch19_03A20",
@@ -2339,7 +2339,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「くっ・・・、　ただでは負けんぞ！」$W",
-  "en": ""
+  "en": "Boy: \"Ngh... I won't go down$Rwithout a fight!\"$W"
  },
  {
   "id": "ch19_03A4B",
@@ -2352,7 +2352,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「デュアル・ダイブって$R　むずかしそうだね。$W$P「よほど２人のいきが合ってないと、$R　かえって弱くなりそうだものな」$W",
-  "en": ""
+  "en": "Boy: \"That Dual Dive looks pretty$Rtricky.$W$P\"Unless the two of them are$Rreally in sync, it probably just$Rmakes them weaker.\"$W"
  },
  {
   "id": "ch19_03AD1",
@@ -2365,7 +2365,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「わわっ、　コンボのえじき！」$W",
-  "en": ""
+  "en": "Boy: \"Waaah! I'm combo bait!\"$W"
  },
  {
   "id": "ch19_03AF6",
@@ -2378,7 +2378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うわぁ！　公式コンボだぁ！」$W",
-  "en": ""
+  "en": "Boy: \"Whoa! That's an official$Rcombo!\"$W"
  },
  {
   "id": "ch19_03B26",
@@ -2391,7 +2391,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「だれとあたるかわからないから、$R　どのバトルもよく見ておかなくちゃな」$W",
-  "en": ""
+  "en": "Boy: \"You never know who you'll$Rface, so I'd better watch every$Rbattle closely.\"$W"
  },
  {
   "id": "ch19_03B75",
@@ -2404,7 +2404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「キミとヤイバはわかってたけど、$R　あのユリエって子だよ、$R　けいさんがいだったのは・・・」$W",
-  "en": ""
+  "en": "Boy: \"I knew about you and$RYaiba, but that Yurie girl? Nobody$Rsaw her coming...\"$W"
  },
  {
   "id": "ch19_03BE3",
@@ -2417,7 +2417,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あのユリエって子、$R　見たことある気がするな・・・？$W$P「ゆうめいなコマンダーといっしょに$R　テレビに出ていたような$S09・・・$S99$R　だれだったかな？」$W",
-  "en": ""
+  "en": "Boy: \"That Yurie girl... I feel like$RI've seen her somewhere.$W$P\"I think she was on TV with some$Rfamous Commander$S09...$S99 Who was it$Ragain?\"$W"
  },
  {
   "id": "ch19_03C8F",
@@ -2430,7 +2430,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「４回勝てば優勝か。$W$R　よーし、　ねらっていくぞ〜！」$W",
-  "en": ""
+  "en": "Boy: \"Four wins and you're the$Rchampion, huh?$W$RAll right, I'm going for it!\"$W"
  },
  {
   "id": "ch19_03CD9",
@@ -2443,7 +2443,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ヤイバとどこであたるかが$R　ポイントだな・・・」$W",
-  "en": ""
+  "en": "Boy: \"It all depends on when I$Rend up facing Yaiba...\"$W"
  },
  {
   "id": "ch19_03D26",
@@ -2456,7 +2456,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「うおぅ！$R　やっぱりヤイバは、　つ、　強い！」$W",
-  "en": ""
+  "en": "Boy: \"Whoa! Y-Yaiba really is$Rstrong!\"$W"
  },
  {
   "id": "ch19_03D71",
@@ -2469,7 +2469,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「うかせてからアターック！」$W",
-  "en": ""
+  "en": "Girl: \"Launch 'em up, then$Rattaaack!\"$W"
  },
  {
   "id": "ch19_03D94",
@@ -2482,7 +2482,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「ヤイバ君のとうしに$R　ちょっとむねキュン・・・」$W",
-  "en": ""
+  "en": "Girl: \"Yaiba's fighting spirit makes$Rmy heart flutter a little...\"$W"
  },
  {
   "id": "ch19_03DCD",
@@ -2495,7 +2495,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「デュアル・ダイブとぎゃくに、$R　１人で２体のロボを$R　コマンドするってのはどう？$W$P「あいても２体を使って戦うの。$W$R　名づけて　“２ＯＮ２バトル”、$R　きっとおもしろいわ！$W$P「２人ずつチームをくんで、$R　４人でバトルすることもできるよね。$W$P「さっそく友だちをあつめて$R　やってみようかしら？」$W",
-  "en": ""
+  "en": "Girl: \"What about the opposite of$Ra Dual Dive, with one person$Rcommanding two Robos?$W$P\"And your opponent$Ruses two as well!$W$P\"We'll call it a '2-on-2 Battle'! I$Rbet it'd be fun!$W$P\"Or four people could battle in$Rteams of two.$W$P\"Maybe I'll round up my friends$Rand try it right away!\"$W"
  },
  {
   "id": "ch19_03F0B",
@@ -2508,7 +2508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「カスタムロボの試合会場で$R　こんなステキなばしょ、$R　ワタシ、　はじめて！」$W",
-  "en": ""
+  "en": "Girl: \"I've never been to a$RCustom Robo arena as beautiful$Ras this one!\"$W"
  },
  {
   "id": "ch19_03F74",
@@ -2521,7 +2521,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「試合はもうはじまってますよ。$R　さあ、　早くもどって！」$W",
-  "en": ""
+  "en": "Attendant: \"The match has$Ralready begun. Please hurry$Rback!\"$W"
  },
  {
   "id": "ch19_03FBE",
@@ -2534,7 +2534,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「あ、　ごめんね。$W$R　もう会場の中には入れないんだ。$R　かたづけのさぎょう中なんでね」$W",
-  "en": ""
+  "en": "Attendant: \"Oh, sorry.$W$P\"You can't enter the arena$Ranymore. We're cleaning up.\"$W"
  },
  {
   "id": "ch19_0402D",
@@ -2547,7 +2547,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「この先はショー用のプールだよ。$R　大会中は出入りできないんだ。$R　ゴメンね」$W",
-  "en": ""
+  "en": "Attendant: \"The show pool is up$Rahead. It's closed during the$Rtournament. Sorry!\"$W"
  },
  {
   "id": "ch19_04082",
@@ -2560,7 +2560,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「大会しゅさい社の$R　ラムダ・コーポレーション会長より、$R　トロフィーのじゅよがおこなわれます」$W",
-  "en": ""
+  "en": "Attendant: \"The trophy will now$Rbe presented by the Chairman of$Rour host, Lambda Corp.!\"$W"
  },
  {
   "id": "ch19_040E9",
@@ -2573,7 +2573,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「さいきん、$R　どうぶつにダイブさせるという$R　芸がハヤっててね。$W$P「ここにもダイブできるイルカが$R　何頭もいて、$R　イベントにしてるんだよ」$W",
-  "en": ""
+  "en": "Attendant: \"Having animals Dive$Ris a popular act lately.$W$P\"We've got several dolphins here$Rwho can Dive too, so we made it$Rinto an event.\"$W"
  },
  {
   "id": "ch19_04185",
@@ -2586,7 +2586,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「それではぁ、　これよりぃ$S09・・・$S99、$W$R　$C06ラムダ・コーポレーション$C07しゅさぁい$S09・・・$S99、$W$P「マリンパーク$S09・$S99フェスティバルをぅ$S09・・・$S99、$W$R　かいさい$S09、　$S99いたしまぁす！$W$P「ではぁ$S09、　$S99全デッキいっせいにぃ$S09・・・$S99、$W$R　レディーーーー$S09　　　　　$S99$R　ゴーーッ！」$V40　$W",
-  "en": ""
+  "en": "Attendant: \"Laaadies and$Rgentlemen$S09...$S99!$W$RHosted by $C06Lambda Corp.$C07$S09...$S99!$W$P\"The Marine Park$S09 $S99Festival$S09...$S99$W$Ris now$S09, $S99offficially open!$W$P\"And now$S09, $S99on all decks at once$S09...$S99$W$RReadyyyy$S09...$S99 GOOOO!\"$V40$W"
  },
  {
   "id": "ch19_042D4",
@@ -2612,7 +2612,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「がんばってね！」$W",
-  "en": ""
+  "en": "Attendant: \"Good luck!\"$W"
  },
  {
   "id": "ch19_04322",
@@ -2625,7 +2625,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「アイツ、　いつの間に$R　クレオパトラを手なずけたんだ・・・」$W",
-  "en": ""
+  "en": "Attendant: \"When did that guy$Rmanage to tame Cleopatra...?\"$W"
  },
  {
   "id": "ch19_04367",
@@ -2638,7 +2638,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「用意ができたら$R　デッキの前に立ってください」$W",
-  "en": ""
+  "en": "Attendant: \"Please step up to the$Rdeck when you're ready.\"$W"
  },
  {
   "id": "ch19_0439E",
@@ -2651,7 +2651,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「勝利おめでとう！$R　つぎは２回戦です。$R　３番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Ryour win! Round 2 is next. Please$Rproceed to Deck 3.\"$W"
  },
  {
   "id": "ch19_043F8",
@@ -2664,7 +2664,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは２回戦です。$R　３番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Round 2 is next.$RPlease proceed to Deck 3.\"$W"
  },
  {
   "id": "ch19_04445",
@@ -2677,7 +2677,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「指示されたばんごうの$R　デッキに行ってね」$W",
-  "en": ""
+  "en": "Attendant: \"Please go to the deck$Rnumber you were given.\"$W"
  },
  {
   "id": "ch19_04478",
@@ -2690,7 +2690,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「みんなプールの方に行っちゃったよ」$W",
-  "en": ""
+  "en": "Attendant: \"Everyone's gone$Rover to the pool.\"$W"
  },
  {
   "id": "ch19_044AA",
@@ -2703,7 +2703,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「あれ？$W$R　キミの戦うデッキはここじゃないよ」$W",
-  "en": ""
+  "en": "Attendant: \"Hm?$W$RThis isn't the deck for your$Rmatch.\"$W"
  },
  {
   "id": "ch19_044E1",
@@ -2716,7 +2716,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「勝利おめでとう！$R　つぎは準決勝戦です。$R　２番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Ryour win! The semifinal is next.$RPlease proceed to Deck 2.\"$W"
  },
  {
   "id": "ch19_04534",
@@ -2729,7 +2729,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは準決勝戦です。$R　２番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"The semifinal is next.$RPlease proceed to Deck 2.\"$W"
  },
  {
   "id": "ch19_04573",
@@ -2742,7 +2742,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「勝利おめでとう！$R　つぎはいよいよ決勝戦です。$R　１番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Ryour win! The final is next at last!$RPlease proceed to Deck 1.\"$W"
  },
  {
   "id": "ch19_045CC",
@@ -2755,7 +2755,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「つぎは決勝戦です。$R　１番デッキにすすんでください」$W",
-  "en": ""
+  "en": "Attendant: \"The final is next.$RPlease proceed to Deck 1.\"$W"
  },
  {
   "id": "ch19_04609",
@@ -2768,7 +2768,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「優勝おめでとう$A00君！$W$R　これより表彰式〔ひょうしょうしき〕を$R　おこないます！」$W",
-  "en": ""
+  "en": "Attendant: \"Congratulations on$Ryour victory, $A00!$W$P\"We will now hold the award$Rceremony!\"$W"
  },
  {
   "id": "ch19_04671",
@@ -2781,7 +2781,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「タコぶつ（タコのぶつぎり）でも$R　いいわ。$W$R　だれかごちそうして・・・」$W",
-  "en": ""
+  "en": "Girl: \"I'd even settle for$Rtako-butsu. You know, chopped$Roctopus.$W$P\"Won't somebody treat me...?\"$W"
  },
  {
   "id": "ch19_046CD",
@@ -2794,7 +2794,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「大会も見ないで$R　イルカをながめてしまうオレたちって・・・。$W$P「イルカってみりょくてきなんだよなぁ・・・。$W$R　$S09・・・$S99なぜなのだぁ」$W",
-  "en": ""
+  "en": "Boy: \"What does it say about us$Rthat we're watching dolphins and$Rnot the tournament...?$W$P\"Dolphins are just so charming...$W$R$S09...$S99But why?\"$W"
  },
  {
   "id": "ch19_04764",
@@ -2807,7 +2807,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「イルカって$R　どんな戦法でせめてくるんだろうか？」$W",
-  "en": ""
+  "en": "Boy: \"I wonder what tactics a$Rdolphin would use.\"$W"
  },
  {
   "id": "ch19_047A8",
@@ -2820,7 +2820,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「ヤイバがもどってきたか・・・。$W$R　ケンゴさんのバトルを思い出すよ」$W",
-  "en": ""
+  "en": "Boy: \"So Yaiba's back...$W$RIt reminds me of Kengo's battles.\"$W"
  },
  {
   "id": "ch19_047FE",
@@ -2833,7 +2833,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「タクマ塾でＶコマンダーの称号を$R　もらったヤツが出てるってウワサだけど$R　ホントかなぁ」$W",
-  "en": ""
+  "en": "Boy: \"I hear one of the entrants$Rwas named V-Commander at$RTakuma Academy.$W$P\"I wonder if that's true.\"$W"
  },
  {
   "id": "ch19_04868",
@@ -2846,7 +2846,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「大会って、　いつ見にきても$R　ワクワクするね！」$W",
-  "en": ""
+  "en": "Boy: \"Tournaments are so$Rexciting, no matter how many$Rtimes you come!\"$W"
  },
  {
   "id": "ch19_048AA",
@@ -2859,7 +2859,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あのユリエちゃんってコマンダー、$R　かなりやるね。$W$P「実力とルックスをかねそなえた$R　アイドル・コマンダーとして$R　デビューってのはどうだ？」$W",
-  "en": ""
+  "en": "Boy: \"That Commander named$RYurie is pretty good.$W$P\"She's got the skills and the$Rlooks. Why not debut as an idol$RCommander?\"$W"
  },
  {
   "id": "ch19_0494C",
@@ -2872,7 +2872,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「イルカちゃんのせなかにのって$R　すいへいせんのおわりまで$R　行ってみたいわ・・・」$W",
-  "en": ""
+  "en": "Girl: \"I want to ride on a dolphin's$Rback, all the way to the end of$Rthe horizon...\"$W"
  },
  {
   "id": "ch19_049A7",
@@ -2885,7 +2885,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「やーん、$R　イルカちゃんにガンをあてちゃ$R　かわいそうよ！」$W",
-  "en": ""
+  "en": "Girl: \"Nooo! Don't shoot the poor$Rdolphin with your Gun!\"$W"
  },
  {
   "id": "ch19_049F5",
@@ -2898,7 +2898,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「赤勝て！　白勝て！$W$R　えっ・・・、　何かちがう？」$W",
-  "en": ""
+  "en": "Girl: \"Go, red team! Go, white$Rteam!$W$RHuh...? Wrong event?\"$W"
  },
  {
   "id": "ch19_04A3B",
@@ -2911,7 +2911,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「すいぞくかんを使って$R　カスタムロボの大会なんて、$R　ずいぶんシャレたことするわね」$W",
-  "en": ""
+  "en": "Girl: \"A Custom Robo tournament$Rin an aquarium? Now that's$Rclassy.\"$W"
  },
  {
   "id": "ch19_04ADA",
@@ -2924,7 +2924,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「ナーゴ」$W",
-  "en": ""
+  "en": "Cat: \"Mrrrow.\"$W"
  },
  {
   "id": "ch19_04AEB",
@@ -2937,7 +2937,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "（あちこちたびをしてそうなネコだ）$W",
-  "en": ""
+  "en": "(This cat looks like it's traveled$Rall over the place.)$W"
  },
  {
   "id": "ch19_04B25",
@@ -2950,7 +2950,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「ニャー$W$R　　　（たいくつだなぁ）」$W",
-  "en": ""
+  "en": "Cat: \"Meow.$W$R(I'm so bored.)\"$W"
  },
  {
   "id": "ch19_04B52",
@@ -2963,7 +2963,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「ニャーゴニャー$W$R　（オイラもロボを手にいれて$R　ダイブでもしてみるか）」$W",
-  "en": ""
+  "en": "Cat: \"Mrow, meow.$W$R(Maybe I should get a Robo and$Rtry to Dive myself.)\"$W"
  },
  {
   "id": "ch19_04BA5",
@@ -2976,7 +2976,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「ニャ！　ニャニャニャ$W$R　（あ！　パーツだけでいいかも、$R　そんで、　オイラにつけるの）」$W",
-  "en": ""
+  "en": "Cat: \"Mew! Mew-mew-mew!$W$R(Oh! Maybe just the parts would$Rdo. I could strap them onto me!)\"$W"
  },
  {
   "id": "ch19_04C11",
@@ -2989,7 +2989,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「・・・」$W",
-  "en": ""
+  "en": "Cat: \"...\"$W"
  },
  {
   "id": "ch19_04C22",
@@ -3002,7 +3002,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ネコ「ニャニャーン・・・$W$R　（ガトリングつけてうちまくり・・・）$W",
-  "en": ""
+  "en": "Cat: \"Mew-meooow...$W$R(Strap on a Gatling and blast$Raway...)\"$W"
  },
  {
   "id": "ch19_04C90",
@@ -3015,7 +3015,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「おいおい、$R　早くマリンパークに行かなくちゃ！」$W",
-  "en": ""
+  "en": "Boy: \"Come on, you've gotta$Rhurry to Marine Park!\"$W"
  },
  {
   "id": "ch19_04CEF",
@@ -3028,7 +3028,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "ポリス隊「おっと、$R　ここは立ち入り禁止だよ。$W$R　ポリス隊がちょうさ中なんでね。$W$P「ここでコマンダーの子が$R　何人かゆくえふめいになっていて、$R　そうさくねがいが出されてるんだよ」$W",
-  "en": ""
+  "en": "Robo Police: \"Whoa there, this$Rarea's off-limits.$W$P\"The Robo Police are$Rinvestigating.$W$P\"Several young Commanders$Rhave gone missing here.$W$P\"We've been asked to search for$Rthem.\"$W"
  },
  {
   "id": "ch19_04DE6",
@@ -3041,7 +3041,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さいきん、　ここに来るコマンダー、$R　へってるような気がするんだけど・・・$W$R　気のせい？」$W",
-  "en": ""
+  "en": "Boy: \"I feel like fewer$RCommanders come here these$Rdays...$W$P\"Is it just me?\"$W"
  },
  {
   "id": "ch19_04E54",
@@ -3054,7 +3054,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「そうかい？$W$R　ステーションの方に$R　あつまってるんじゃないか？」$W",
-  "en": ""
+  "en": "Boy: \"You think so?$W$RMaybe they're all hanging out at$Rthe Station.\"$W"
  },
  {
   "id": "ch19_04EB1",
@@ -3067,7 +3067,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「$S05ふわ〜あ$S09・・・$S99$W$R　あ、　しつれい・・・。$W$P「　『あくびをするときは$R　口に手をあてなさい』　って、$R　おばあちゃんにしかられたっけ」$W",
-  "en": ""
+  "en": "Attendant: \"$S05Yaaawn$S09...$S99$W$ROh, excuse me...$W$P\"My grandma used to scold me,$R'Cover your mouth when you$Ryawn!'\"$W"
  },
  {
   "id": "ch19_04F59",
@@ -3080,7 +3080,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「このところずっと、$R　ここに来る子がへってるんだよね。$W$P「いや、　今日はマリンパークで大会だから、$R　しかたないんだけど・・・」$W",
-  "en": ""
+  "en": "Attendant: \"Fewer and fewer kids$Rhave been coming here lately.$W$P\"Well, today there's the$Rtournament at Marine Park, so$Rthat can't be helped...\"$W"
  },
  {
   "id": "ch19_04FF6",
@@ -3093,7 +3093,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "係員「おかしいわねぇ。$W$R　カスタムロボじたいは$R　今も人気が高いのに・・・」$W",
-  "en": ""
+  "en": "Attendant: \"How strange.$W$RCustom Robo itself is as popular$Ras ever...\"$W"
  },
  {
   "id": "ch19_05052",
@@ -3106,7 +3106,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少女「みんなマリンパークに$R　大会を見に行っちゃったわよ」$W",
-  "en": ""
+  "en": "Girl: \"Everybody went to Marine$RPark to watch the tournament.\"$W"
  },
  {
   "id": "ch19_0509A",
@@ -3119,7 +3119,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「マリンパークの大会、$R　出られなくてくやしいから、$R　見に行かないもんね」$W",
-  "en": ""
+  "en": "Boy: \"I'm so mad I can't be in the$RMarine Park tournament that I'm$Rnot even gonna watch it. Hmph!\"$W"
  },
  {
   "id": "ch19_050F8",
@@ -3132,7 +3132,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「オレ、　けんぶつに行きたいのに、$R　コイツにひきとめられてるんだよ・・・」$W",
-  "en": ""
+  "en": "Boy: \"I wanna go watch, but this$Rguy won't let me leave...\"$W"
  },
  {
   "id": "ch19_0515F",
@@ -3145,7 +3145,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W$D"
  },
  {
   "id": "ch19_051A8",
@@ -3158,7 +3158,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
-  "en": ""
+  "en": "Parts Generator$R\"We look forward to your next$Rvisit.\"$W"
  },
  {
   "id": "ch19_051F9",
@@ -3171,7 +3171,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
-  "en": ""
+  "en": "Parts Generator$R\"All data has been materialized.\"$W"
  },
  {
   "id": "ch19_05234",
@@ -3184,7 +3184,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
-  "en": ""
+  "en": "Parts Generator$R\"$S09...$S99You have no data on hand.$RPlease bring some data.\"$W"
  },
  {
   "id": "ch19_052FD",
@@ -3197,7 +3197,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
-  "en": ""
+  "en": "Sunday Match Trophy$R\"Sundays are best spent with the$Rfamily, don't you think?\"$W"
  },
  {
   "id": "ch19_0536E",
@@ -3210,7 +3210,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00［ｖ１４ｂ］「マリンパーク大会試合編」$R　聞くかい？$D",
-  "en": ""
+  "en": "$F00[v14b] \"Marine Park$RTournament: The Matches\"$RWant to hear it?$D"
  },
  {
   "id": "ch19_053A9",
@@ -3236,7 +3236,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「さあ、　はじめるぜ？」$W",
-  "en": ""
+  "en": "$F01Genta: \"Alright, ready to get this$Rthing started?\"$W"
  },
  {
   "id": "ch19_0540D",
@@ -3262,7 +3262,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「さて、　$A00、$R　今日はそろそろかえろうか？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"So, $A00, should$Rwe head home for today?\"$W"
  },
  {
   "id": "ch19_0548D",
@@ -3275,7 +3275,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「かえる？」$W",
-  "en": ""
+  "en": "$F00Taihei: \"Want to head home?\"$W"
  },
  {
   "id": "ch19_054A8",
@@ -3314,7 +3314,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ユリエ「へへ〜、　$A00、$R　アナタのバトルは$R　よーく研究させてもらったわ。$W$P「気づかなかったと思うけど、$R　ジロウさんの課題に協力したのも、$R　スパイするためだったのよ、　フフ。$W$P「戦いの女神〔めがみ〕$R　ユリエちゃんのじしょに$R　“連敗〔れんぱい〕”　のもじはないわ。$W$P$F01「さあ、　行くわよ。　かくごはいい？」$W",
-  "en": ""
+  "en": "$F00Yurie: \"Hehe. $A00, I've$Rbeen studying your battles very$Rclosely.$W$P\"I don't suppose you noticed, but$RI only helped with Jiro's test so I$Rcould spy on you. Hehe!$W$P\"The words 'losing streak' aren't$Rin the dictionary of Yurie,$RGoddess of Battle!$W$P$F01\"Now, here I come. Are you$Rprepared?\"$W"
  },
  {
   "id": "ch19_0566F",
@@ -3327,7 +3327,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ユリエ「行くわよ。　かくごはいい？」$W",
-  "en": ""
+  "en": "$F01Yurie: \"Here I come. Are you$Rprepared?\"$W"
  },
  {
   "id": "ch19_0569A",
@@ -3379,7 +3379,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ヤイバ「リハビリをかねての$R　大会出場だったが、$R　まぁこんなもんか。$W$P「さて、　オマエにはかりがあるからな。$R　キッチリかえさせてもらう。$W$R$F01　行くぜ！」$W",
-  "en": ""
+  "en": "$F00Yaiba: \"I only entered to shake$Roff the rust, but I guess I'm doin'$Rall right.$W$P\"Now, I got a score to$Rsettle with you. And I'm$Rpayin' ya back in full!$W$P$F01\"Let's go!\"$W"
  },
  {
   "id": "ch19_05804",
@@ -3392,7 +3392,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ヤイバ「行くぜ！」$W",
-  "en": ""
+  "en": "$F01Yaiba: \"Let's go!\"$W"
  },
  {
   "id": "ch19_0581D",
@@ -3522,7 +3522,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「$S09・・・$S99ん？$W$R　オマエ、　ま、　まさか$S09・・・$S99$W$R　$A00$S09・・・$S99か？」$W",
-  "en": ""
+  "en": "Boy: \"$S09...$S99Huh?$W$RW-wait, you're not$S09...$S99$W$R$A00$S09...$S99 are you?\"$W"
  },
  {
   "id": "ch19_05AD3",
@@ -3535,7 +3535,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「あ$S09・・・$S99あははぁ、$R　ちょ、　ちょっと手がすべって、$R　キューブおとしちゃった。$W$P「べべべつに、$R　手がふるえていたわけじゃ$R　ナイカンネッ！$W$P「$S09・・・$S99い、　今、$R　こえがうらがえったけど、$R　ビビッるわけじゃないゾ！$W$P「さ、　さあ、　じゅんびはいいか？」$W",
-  "en": ""
+  "en": "Boy: \"Ah$S09...$S99 Ahaha! M-my hand$Rslipped and I dropped my Cube.$W$P\"I-i-it's not like my hands were$Rshaking or ANYTHING!$W$P\"$S09...$S99M-my voice cracked just now,$Rbut I'm not scared!$W$P\"S-so, are you ready?\"$W"
  },
  {
   "id": "ch19_05BF2",
@@ -3548,7 +3548,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "少年「さ、　さあ、$R　じゅんびはイイカァッ？」$W",
-  "en": ""
+  "en": "Boy: \"S-so, are you READYYY?\"$W"
  },
  {
   "id": "ch19_05C23",
@@ -3574,7 +3574,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュワウ！？$W$R　　　　　　　　　（戦う？）」$W",
-  "en": ""
+  "en": "Cleopatra: \"Kyuwau!?$W$R(Shall we battle?)\"$W"
  },
  {
   "id": "ch19_05CAB",
@@ -4068,7 +4068,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
-  "en": ""
+  "en": "Parts Generator$R\"Materialize the part data you$Rare carrying?\"$W"
  },
  {
   "id": "ch19_06943",
