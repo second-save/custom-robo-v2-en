@@ -70,6 +70,7 @@ def main() -> int:
     ap.add_argument("--sheet", action="store_true", help="Generate sheet.png via $SKILL/scripts/sheet.py")
     ap.add_argument("--sheet-changed", type=float, default=0.01)
     ap.add_argument("--sheet-div", type=int, default=1)
+    ap.add_argument("--audio", help="Write the sound here: raw 16-bit stereo, 22047 Hz")
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
@@ -115,6 +116,8 @@ def main() -> int:
         cmd += ["--read-mem", r]
     for o in args.opt:
         cmd += ["--opt", o]
+    if args.audio:
+        cmd += ["--audio", args.audio]
     if args.verbose:
         cmd.append("--verbose")
 

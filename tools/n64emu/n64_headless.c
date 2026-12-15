@@ -185,6 +185,7 @@ static char g_out_dir[1024] = ".";
 static char g_sys_dir[1024] = ".";
 static char g_save_dir[1024] = ".";
 static FILE *g_logf = NULL;
+static FILE *g_audio = NULL; /* --audio: raw s16 stereo at the core's sample rate */
 static bool g_verbose = false;
 
 static enum retro_pixel_format g_pixfmt = RETRO_PIXEL_FORMAT_0RGB1555;
@@ -335,7 +336,7 @@ static bool env_cb(unsigned cmd, void *data) {
             *(bool *)data = false;
             return true;
         case RETRO_ENVIRONMENT_GET_AUDIO_VIDEO_ENABLE:
-            *(int *)data = 1; /* video only */
+            *(int *)data = g_audio ? 3 : 1; /* bit 0 video, bit 1 audio */
             return true;
         case RETRO_ENVIRONMENT_GET_RUMBLE_INTERFACE:
         case RETRO_ENVIRONMENT_SET_HW_RENDER:
@@ -396,8 +397,14 @@ static void video_cb(const void *data, unsigned width, unsigned height, size_t p
     }
 }
 
-static void audio_sample_cb(int16_t left, int16_t right) { (void)left; (void)right; }
-static size_t audio_batch_cb(const int16_t *data, size_t frames) { (void)data; return frames; }
+static size_t audio_batch_cb(const int16_t *data, size_t frames) {
+    if (g_audio) fwrite(data, 4, frames, g_audio);
+    return frames;
+}
+static void audio_sample_cb(int16_t left, int16_t right) {
+    int16_t lr[2] = { left, right };
+    audio_batch_cb(lr, 1);
+}
 static void input_poll_cb(void) {}
 
 static int16_t input_state_cb(unsigned port, unsigned device, unsigned index, unsigned id) {
@@ -616,6 +623,10 @@ int main(int argc, char **argv) {
         else if (strcmp(argv[i], "--ram-swap") == 0) swap_mode = 1;
         else if (strcmp(argv[i], "--no-ram-swap") == 0) swap_mode = 0;
         else if (strcmp(argv[i], "--verbose") == 0) g_verbose = true;
+        else if (strcmp(argv[i], "--audio") == 0 && i + 1 < argc) {
+            g_audio = fopen(argv[++i], "wb");
+            if (!g_audio) { fprintf(stderr, "cannot write %s\n", argv[i]); return 2; }
+        }
         else if (strcmp(argv[i], "--opt") == 0 && i + 1 < argc) {
             char *eq = strchr(argv[++i], '=');
             if (eq) {
@@ -780,9 +791,9 @@ int main(int argc, char **argv) {
 
     struct retro_system_av_info av = {0};
     p_retro_get_system_av_info(&av);
-    log_msg("av base=%ux%u max=%ux%u fps=%.2f",
+    log_msg("av base=%ux%u max=%ux%u fps=%.2f rate=%.0f",
             av.geometry.base_width, av.geometry.base_height,
-            av.geometry.max_width, av.geometry.max_height, av.timing.fps);
+            av.geometry.max_width, av.geometry.max_height, av.timing.fps, av.timing.sample_rate);
 
     /* Optional battery save load */
     if (sav_in) {
@@ -970,6 +981,7 @@ int main(int argc, char **argv) {
     dlclose(dl);
     free(g_fb);
     free(rom_buf);
+    if (g_audio) fclose(g_audio);
     if (g_logf) fclose(g_logf);
     return 0;
 }

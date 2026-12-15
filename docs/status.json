@@ -47,13 +47,13 @@
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "<one-command check>",
-      "passes": false
+      "check": "/opt/homebrew/bin/python3.14 -X utf8 tools/check.py && /opt/homebrew/bin/python3.14 -X utf8 tools/batches.py check && /opt/homebrew/bin/python3.14 -X utf8 tools/romdiff.py rom/crv2.z64 build/crv2_en.z64 --writes build/writes.txt",
+      "passes": true
     },
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
+      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/v09/manifest.tsv work/qa/v09/verdicts",
       "passes": false
     },
     {

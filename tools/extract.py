@@ -742,6 +742,7 @@ def extract_all(rom_path: Path = ROM_PATH, force: bool = False) -> dict:
         0x801B7B9C, 0x801B7BE0, 0x801B7C34, 0x801B84E8,
         0x801B85D0, 0x801B8AB0, 0x801B8C14, 0x801B8C98,
     })
+    known_rt_addrs[4].add(0x80180034)  # story "Saving" box, the only one of its kind in ov4
     # ov11 arena rich-text descriptions from exact 35 x 0x3C struct table at 0x8027A088 (+0x38)
     o11_rt_tbl = ov11.rom_start + (0x8027A088 - ov11.text_start)
     for i in range(35):

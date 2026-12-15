@@ -11,7 +11,7 @@ Every font or glyph sheet the build reads ends up inside the released patch, so 
 
 ## Phase 5 VWF Font Tuning Details
 
-Implemented in [crv2_patches.py](file:///Users/antoineclerc-renaud/develop/custom-robo-v2/tools/crv2_patches.py) and mirrored in [crv2_text.py](file:///Users/antoineclerc-renaud/develop/custom-robo-v2/tools/crv2_text.py) (`CRV2FontMetrics.tuned_from_rom`):
+Implemented in [crv2_patches.py](../tools/crv2_patches.py) and mirrored in [crv2_text.py](../tools/crv2_text.py) (`CRV2FontMetrics.tuned_from_rom`):
 
 - **5 `PUNCT_REMAPS` (`ROM 0x04D8C4`, index-aligned with `0x04D8A0`)**:
   - `'` (`0x27`) -> `0xA1C7` (right single quote, replaces acute accent `0xA1AD`)

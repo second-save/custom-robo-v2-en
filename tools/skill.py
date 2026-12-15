@@ -9,8 +9,8 @@ SKILL = os.environ.get("TRANSLATE_SKILL") or next(
     (
         os.path.expanduser(p)
         for p in (
+            "~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game",  # kept current
             "~/.agents/skills/translate-retro-game",
-            "~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game",
         )
         if os.path.isfile(os.path.expanduser(os.path.join(p, "SKILL.md")))
     ),

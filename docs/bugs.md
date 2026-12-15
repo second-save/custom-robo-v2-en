@@ -30,6 +30,9 @@ First playtest round, 2026-12-15: 13 agents on build `3176527033cd`. Twelve shar
 | 22 | Part Info, "Evasion Type" and "Anti-Air Type" | Touched the right-hand column ("Typepower") | Value moved 2 px left | yes |
 | 23 | Strategy Tips list | "Getting Up Fast When Downed" touched the scroll bar | "Getting Up Fast" | yes |
 | 21 | ch 1, 2, 5, 7, 8, 17, 19, 23, 26, 27, 28, 29, 51, 52, 56 | Wording reported in round 2 | Rewritten | - |
+| 24 | Story "Saving..." box | The warning not to turn the power off was missing, text off-centre | The extractor stopped at the line break inside the string. No other overlay string is cut this way (scanned) | yes |
+| 25 | Choice after the first ending | "(via title screen)" cut by the box | Shortened | yes |
+| 26 | Name entry tabs | "Katakana" ran over "Hiragana" | Padding spaces removed | yes |
 
 ## Open
 
@@ -37,6 +40,8 @@ None known.
 
 ## Ruled: no change
 
+- **Pages whose last line is a single word** ("Welcome to Bronze / Tower!"): readable and inside the box. Rewrapping would move breaks in 1,385 entries that were already playtested; not worth it for v0.9.
+- **Single chevrons on the name screen, "Close" hint 36 px left of its original place in Customize**: cosmetic.
 - **Enemy-strength box**: comes up after Start once a battle was lost 3 times (4 and 5 add weaker choices; counters at `0x800F42A8`, limits at `0x8012F2F0`). Two testers got it by losing (ch 17, 58). The Handicap line of the result was seen too. The game has no retry box.
 - **ch79, "Next: The Grand Battle!" on the last ending**: only after a chapter jump, which leaves the first campaign selected (`0x8013529C` = 0). With the second campaign selected the game shows "Thank you for playing." (seen).
 - **Strategy Tips hangs after a chapter jump**: the jump unlocks no tips, so the list is empty; the Japanese ROM does the same. With tips unlocked it opens normally (seen).

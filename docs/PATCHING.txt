@@ -1,0 +1,22 @@
+Custom Robo V2 (Nintendo 64): English translation v{VERSION}, beta
+https://github.com/second-save/custom-robo-v2-en
+
+You need your own dump of the Japanese game in .z64 format:
+  {BASE}
+
+1. If your dump is a .v64 or .n64 file, convert it to .z64 first.
+2. Apply Custom_Robo_V2_EN_v{VERSION}.xdelta with Delta Patcher, or:
+   xdelta3 -d -s "Custom Robo V2 (Japan).z64" Custom_Robo_V2_EN_v{VERSION}.xdelta "Custom Robo V2 (English).z64"
+3. The result must be:
+   {PATCHED}
+
+Start from a cold boot: savestates made with the Japanese game will not work. The game saves to a 16-Kbit EEPROM; if
+saving fails, choose that save type in your emulator or flashcart menu.
+
+To enter a name in English letters, press R twice on the name screen.
+
+Tested only in the ParaLLEl N64 emulator core, not on a real console. Many optional lines were not read in the game.
+Please report anything odd, with a screenshot: https://github.com/second-save/custom-robo-v2-en/issues
+
+Unofficial fan work, not affiliated with Nintendo or Noise. Please do not share patched ROMs.
+Translated with extensive AI assistance (Claude by Anthropic).
