@@ -46,6 +46,9 @@ OPTIONS_LABEL_IDS = {
     "ov10_801B8D04", "ov10_801B8D10", "ov10_801B8D20", "ov10_801B8D30", "ov10_801B8D40",
 }
 
+# Takuma and Roga both say this one string; naming either is wrong in the other's battle
+UNNAMED_ON_PURPOSE = {"ch30_03CE8"}
+
 # Unambiguous terms excluded from strict story-prose substring matching if generic EN words differ slightly
 # (e.g. generic stage words or single-kana false triggers; character names & core terms ARE strictly checked)
 SOFT_GLOSSARY_SECTIONS = {
@@ -398,7 +401,7 @@ def check_entry(
             for a in avoids:
                 if a and re.search(rf"\b{re.escape(a)}\b", en_norm, re.IGNORECASE):
                     errs.append(f"glossary Avoid spelling used: {a!r}")
-            if section in SOFT_GLOSSARY_SECTIONS:
+            if section in SOFT_GLOSSARY_SECTIONS or entry["id"] in UNNAMED_ON_PURPOSE:
                 continue
             if any(has_term(jp_plain, j) for j in jps):
                 # Allow natural variants for Prof. Kusama / Professor, Mamoru, etc. via glossary '/' list

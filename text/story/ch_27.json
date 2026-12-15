@@ -1824,7 +1824,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「オマエら、　ぶじか？」$W",
-  "en": "$F00Takuma: \"You kids all right?\"$W"
+  "en": "$F00Takuma: \"Are you all safe?\"$W"
  },
  {
   "id": "ch27_01EF6",
@@ -1837,7 +1837,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「みんなバラバラに$R　わかれちまったようだな・・・」$W",
-  "en": "$F00Takuma: \"Looks like we all got$Rsplit up...\"$W"
+  "en": "$F00Takuma: \"It seems we've all$Rbeen split up...\"$W"
  },
  {
   "id": "ch27_01F37",
@@ -1850,7 +1850,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タクマ「・・・$W　じゃオレは行くぞ。$R　$A00がいれば$R　そっちはしんぱいないな」$W",
-  "en": "$F00Takuma: \"...$W I'm going on$Rahead. With $A00$Rthere, you'll be fine.\"$W"
+  "en": "$F00Takuma: \"...$W I'll go on ahead.$RWith $A00 there,$Ryou'll be fine.\"$W"
  },
  {
   "id": "ch27_01F8E",
@@ -2968,7 +2968,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "やみ戦士「冷たいろうやの中で$R　しかばねになるがいい！」$W",
-  "en": "Dark Commander: \"You can rot$Raway to a corpse in a cold$Rprison cell!\"$W"
+  "en": "Dark Commander: \"You can rot$Rin a cold prison cell till$Ryou're a corpse!\"$W"
  },
  {
   "id": "ch27_03E8D",

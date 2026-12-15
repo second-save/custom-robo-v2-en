@@ -947,7 +947,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F02ゲンタ「と、　とても勝てねえ・・・！」$W",
-  "en": "$F02Genta: \"I-I can't beat this guy...!\"$W"
+  "en": "$F02Genta: \"I-I just can't win...!\"$W"
  },
  {
   "id": "ch26_00807",
@@ -960,7 +960,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00ゲンタ「おおっ、　$A00か！$R　ヤ、　ヤツを見てくれ！$R　タクマ塾のコマンダーだ！$W$P$F05「さいみんにかけられて、$R　ここにつれてこられた$R　メンバーの１人のようだぜ！$W$P「何をいっても話がつうじなくて、$R　ただ　『戦え』　って、$R　せまってくるばかりなんだよ！$W$P「しかも・・・、　かなり強い！$R　$A00、　たのむ！$W$R　コイツをたおしてくれ！」$W",
-  "en": "$F00Genta: \"Whoa, $A00!$RL-look at this guy! He's a$RTakuma Academy Commander!$W$P$F05\"Must be one of the$Rstudents they hypnotized$Rand dragged here!$W$P\"He won't listen to a word I say!$RJust keeps comin' at me, sayin'$R'Fight!'$W$P\"And get this... He's real tough!$RPlease, $A00!$W$RYa gotta beat him!\"$W"
+  "en": "$F00Genta: \"Whoa, $A00!$RL-look over there! That's a$RTakuma Academy Commander!$W$P$F05\"Must be one of the$Rstudents they hypnotized$Rand dragged here!$W$P\"Won't listen to a word I say!$RJust keeps comin' at me, sayin'$R'Fight!'$W$P\"And get this... Real tough, too!$RPlease, $A00!$W$RYa gotta win this one!\"$W"
  },
  {
   "id": "ch26_00981",
@@ -973,7 +973,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F05ゲンタ「つらいかもしれないが、$R　たおすしかねえんだ。$R　たのむ、　$A00！」$W",
-  "en": "$F05Genta: \"I know it's rough, but$Rbeatin' him's the only way.$RPlease, $A00!\"$W"
+  "en": "$F05Genta: \"I know it's rough, but$Rya gotta win. It's the only way.$RPlease, $A00!\"$W"
  },
  {
   "id": "ch26_009DD",

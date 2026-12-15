@@ -2378,7 +2378,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「強いコマンダーを$R　いっぱいそだててくれて$R　ありがとうね！$W$P「コイツらはみんな$R　ゴライアスにもってかえっちゃうかんね、$R　ひゃっひゃっひゃ！」$W",
-  "en": "$F00Kotengu: \"Thanks for$Rraisin' so many strong$RCommanders for us!$W$P\"We're takin' every last one of$R'em home to Goliath!$RHya-hya-hya!\"$W"
+  "en": "$F00Kotengu: \"Thanks for$Rraisin' so many strong$RCommanders for us!$W$P\"We're takin' every last one of$R'em home to Goliath!$RHyah-hyah-hyah!\"$W"
  },
  {
   "id": "ch23_02CF8",
@@ -2404,7 +2404,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00コテング「あ〜あ、$R　違法パーツを使いこなせてないねぇ、$R　ひゃっひゃっひゃ」$W",
-  "en": "$F00Kotengu: \"Awww! You can't$Reven use Illegal Parts right!$RHya-hya-hya!\"$W"
+  "en": "$F00Kotengu: \"Awww! You can't$Reven use Illegal Parts right!$RHyah-hyah-hyah!\"$W"
  },
  {
   "id": "ch23_02D97",
@@ -2508,7 +2508,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "「自律機動型ロボと戦いますか？」$W$D",
-  "en": "\"Fight autonomous Robos?\"$W$D"
+  "en": "\"Fight an autonomous Robo?\"$W$D"
  },
  {
   "id": "ch23_031F5",

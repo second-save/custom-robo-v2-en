@@ -913,7 +913,7 @@
     "ptr_site": "0x1188D8",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -2034,7 +2034,7 @@
     "ptr_site": "0x1189D4",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -3376,7 +3376,7 @@
     "ptr_site": "0x118B18",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -4783,7 +4783,7 @@
     "ptr_site": "0x118C5C",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -4936,7 +4936,7 @@
     "ptr_site": "0x118C80",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -5568,7 +5568,7 @@
     "ptr_site": "0x118D10",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -5879,7 +5879,7 @@
     "ptr_site": "0x118D58",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -7878,7 +7878,7 @@
     "ptr_site": "0x118F2C",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -8548,7 +8548,7 @@
     "ptr_site": "0x118FE0",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },
@@ -9384,7 +9384,7 @@
     "ptr_site": "0x1190DC",
     "slot_cap": 12,
     "jp": "移動タイプ",
-    "en": "Movement Type"
+    "en": "Mobility Type"
    }
   ]
  },

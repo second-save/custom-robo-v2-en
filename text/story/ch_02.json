@@ -702,7 +702,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F00タイヘイ「$C02こんどは#iトリガーの$R　ジャンプも使ってごらん。$W$P$C07「$C02今、　キミが使ってるロボなら、$R　ジャンプ中にさらに#iをおせば、$R　２回まで空中ダッシュができるよ。$W$P$C07「$C02それと、　#cボタンで$R　アタックも出してごらん。$W$P$C07「$C02１発であいてをダウンさせることの$R　できる攻撃だよ。$W$P$C07「$C02ダウンというのは、$R　たおれてしばらくの間$R　うごけなくなることだよ。$W$P$C07「$C02アタックは$R　地上でしか出せないから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
-  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i trigger!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you air dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c to$Rattack!$W$P$C07\"$C02One clean attack can knock$Ryour opponent down instantly.$W$P$C07\"$C02Being down means you're flat$Ron the floor and can't move.$W$P$C07\"$C02Just remember--attacks only$Rwork while you're grounded!$W$P$C07\"...Should I explain it again?\"$W$D"
+  "en": "$F00Taihei: \"$C02Now try jumping with$Rthe #i trigger!$W$P$C07\"$C02With your Robo, pressing #i$Ragain midair lets you air dash$Rup to twice!$W$P$C07\"$C02Also try pressing #c to$Ruse your Attack!$W$P$C07\"$C02One clean Attack can knock$Ryour opponent down instantly.$W$P$C07\"$C02Being down means you're flat$Ron the floor and can't move.$W$P$C07\"$C02Just remember--your Attack$Ronly works on the ground!$W$P$C07\"...Should I explain it again?\"$W$D"
  },
  {
   "id": "ch02_01BF0",

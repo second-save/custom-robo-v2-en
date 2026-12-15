@@ -948,7 +948,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "$F01ゲンタ「さあ、　はじめるぜ？」$W$D",
-  "en": "$F01Genta: \"Alright, ready to get this$Rthing started?\"$W$D"
+  "en": "$F01Genta: \"All right, ready to$Rget this thing started?\"$W$D"
  },
  {
   "id": "ch19_009B0",
@@ -2196,7 +2196,7 @@
   "sync_group": "",
   "shared_with_internal": false,
   "jp": "クレオパトラ「キュイキュイ$W$R　（フカシさんはワタシに$R　ダイブのすばらしさをおしえてくれたわ。$W$P「ホロセウムの中でなら、$R　ワタシは大地をかけることができるの。$W$R　イルカのワタシが、　よ。$W$P「それは、$R　海の中しか知らなかったワタシにとって、$R　とてもしんせんなたいけんだったわ。$W$P「何といえばいいのかしら。$W$R　そう、　新しい人生がひらけたような$R　感動があったわ。$W$P「フカシさんのためにもワタシは勝つ！$W$R　・・・じゃ、　デッキの前に立ってネ）」$W",
-  "en": "Cleopatra: \"Kyui kyui!$W$R(Fukashi taught me how$Rwonderful it is to Dive.$W$P\"(Inside the Holosseum, I can$Rrace across the land.$W$RI, a dolphin!$W$P\"(For one who knew only the sea,$Rit was such a fresh experience.$W$P\"(How can I put it?$W$P\"(Yes, it moved me as$Rif a whole new life had$Ropened up before me.$W$P\"(For Fukashi's$Rsake too, I will win!$W$P\"...Now, please step up to the$Rdeck!)\"$W"
+  "en": "Cleopatra: \"Kyui kyui!$W$R(Fukashi taught me how$Rwonderful it is to Dive.$W$P\"(Inside the Holosseum, I can$Rrace across the land.$W$RI, a dolphin!$W$P\"(For one who knew only the sea,$Rit was such a fresh experience.$W$P\"(How can I put it?$W$P\"(Yes, it moved me as$Rif a whole new life had$Ropened up before me.$W$P\"(For Fukashi's$Rsake too, I will win!$W$P\"(...Now, please step up to the$Rdeck!)\"$W"
  },
  {
   "id": "ch19_03608",
