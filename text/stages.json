@@ -1,0 +1,6325 @@
+[
+ {
+  "id": "stage_00",
+  "index": 0,
+  "sync_group": "stages",
+  "jp": "ベーシックステージＶ２",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F75C",
+    "ram_addr": "0x8007435C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x049FFC"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD330",
+    "ram_addr": "0x80165040",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4718"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CD9C0",
+    "ram_addr": "0x801656D0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C512C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEA60",
+    "ram_addr": "0x80166770",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA6B0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x1469E8",
+    "ram_addr": "0x8029F9C8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1457E0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147058",
+    "ram_addr": "0x802A0038",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1459C0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147160",
+    "ram_addr": "0x802A0140",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256064,
+      "lo_rom": 1256068,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A024",
+    "ram_addr": "0x801B7E44",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x115FC8"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9803E0",
+    "slot_cap": 32,
+    "source": "battle[0].stage"
+   },
+   {
+    "rom_off": "0x980618",
+    "slot_cap": 32,
+    "source": "battle[1].stage"
+   },
+   {
+    "rom_off": "0x980850",
+    "slot_cap": 32,
+    "source": "battle[2].stage"
+   },
+   {
+    "rom_off": "0x980A88",
+    "slot_cap": 32,
+    "source": "battle[3].stage"
+   },
+   {
+    "rom_off": "0x987740",
+    "slot_cap": 32,
+    "source": "battle[52].stage"
+   },
+   {
+    "rom_off": "0x98D000",
+    "slot_cap": 32,
+    "source": "battle[92].stage"
+   },
+   {
+    "rom_off": "0x98D238",
+    "slot_cap": 32,
+    "source": "battle[93].stage"
+   },
+   {
+    "rom_off": "0x98D470",
+    "slot_cap": 32,
+    "source": "battle[94].stage"
+   },
+   {
+    "rom_off": "0x98F380",
+    "slot_cap": 32,
+    "source": "battle[108].stage"
+   },
+   {
+    "rom_off": "0x990308",
+    "slot_cap": 32,
+    "source": "battle[115].stage"
+   },
+   {
+    "rom_off": "0x990778",
+    "slot_cap": 32,
+    "source": "battle[117].stage"
+   },
+   {
+    "rom_off": "0x995520",
+    "slot_cap": 32,
+    "source": "battle[152].stage"
+   },
+   {
+    "rom_off": "0x9964A8",
+    "slot_cap": 32,
+    "source": "battle[159].stage"
+   },
+   {
+    "rom_off": "0x9978A0",
+    "slot_cap": 32,
+    "source": "battle[168].stage"
+   },
+   {
+    "rom_off": "0x9A5680",
+    "slot_cap": 32,
+    "source": "battle[268].stage"
+   },
+   {
+    "rom_off": "0x9A96D8",
+    "slot_cap": 32,
+    "source": "battle[297].stage"
+   },
+   {
+    "rom_off": "0x9AAF40",
+    "slot_cap": 32,
+    "source": "battle[308].stage"
+   },
+   {
+    "rom_off": "0x9AC338",
+    "slot_cap": 32,
+    "source": "battle[317].stage"
+   },
+   {
+    "rom_off": "0x9AEF98",
+    "slot_cap": 32,
+    "source": "battle[337].stage"
+   },
+   {
+    "rom_off": "0x9AF878",
+    "slot_cap": 32,
+    "source": "battle[341].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801667A4",
+   "rom_off": "0x0CEA94",
+   "ptr_site": "0x0CA6BC",
+   "slot_cap": 76,
+   "jp": "     ロボバトルのきほんとなるステージ{br}     ここでみっちりウデをみがこう！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_01",
+  "index": 1,
+  "sync_group": "stages",
+  "jp": "クレバスコート",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F774",
+    "ram_addr": "0x80074374",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A000"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD348",
+    "ram_addr": "0x80165058",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C471C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CD9E8",
+    "ram_addr": "0x801656F8",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C5140"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEAE0",
+    "ram_addr": "0x801667F0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA6C4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A00",
+    "ram_addr": "0x8029F9E0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x1457E4"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147070",
+    "ram_addr": "0x802A0050",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x1459C8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147190",
+    "ram_addr": "0x802A0170",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256092,
+      "lo_rom": 1256096,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A03C",
+    "ram_addr": "0x801B7E5C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x115FCC"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9815A0",
+    "slot_cap": 32,
+    "source": "battle[8].stage"
+   },
+   {
+    "rom_off": "0x9817D8",
+    "slot_cap": 32,
+    "source": "battle[9].stage"
+   },
+   {
+    "rom_off": "0x981A10",
+    "slot_cap": 32,
+    "source": "battle[10].stage"
+   },
+   {
+    "rom_off": "0x982998",
+    "slot_cap": 32,
+    "source": "battle[17].stage"
+   },
+   {
+    "rom_off": "0x982BD0",
+    "slot_cap": 32,
+    "source": "battle[18].stage"
+   },
+   {
+    "rom_off": "0x982E08",
+    "slot_cap": 32,
+    "source": "battle[19].stage"
+   },
+   {
+    "rom_off": "0x983D90",
+    "slot_cap": 32,
+    "source": "battle[26].stage"
+   },
+   {
+    "rom_off": "0x983FC8",
+    "slot_cap": 32,
+    "source": "battle[27].stage"
+   },
+   {
+    "rom_off": "0x984200",
+    "slot_cap": 32,
+    "source": "battle[28].stage"
+   },
+   {
+    "rom_off": "0x98E1C0",
+    "slot_cap": 32,
+    "source": "battle[100].stage"
+   },
+   {
+    "rom_off": "0x98E3F8",
+    "slot_cap": 32,
+    "source": "battle[101].stage"
+   },
+   {
+    "rom_off": "0x990540",
+    "slot_cap": 32,
+    "source": "battle[116].stage"
+   },
+   {
+    "rom_off": "0x9909B0",
+    "slot_cap": 32,
+    "source": "battle[118].stage"
+   },
+   {
+    "rom_off": "0x991700",
+    "slot_cap": 32,
+    "source": "battle[124].stage"
+   },
+   {
+    "rom_off": "0x993610",
+    "slot_cap": 32,
+    "source": "battle[138].stage"
+   },
+   {
+    "rom_off": "0x993EF0",
+    "slot_cap": 32,
+    "source": "battle[142].stage"
+   },
+   {
+    "rom_off": "0x995758",
+    "slot_cap": 32,
+    "source": "battle[153].stage"
+   },
+   {
+    "rom_off": "0x9966E0",
+    "slot_cap": 32,
+    "source": "battle[160].stage"
+   },
+   {
+    "rom_off": "0x996918",
+    "slot_cap": 32,
+    "source": "battle[161].stage"
+   },
+   {
+    "rom_off": "0x997AD8",
+    "slot_cap": 32,
+    "source": "battle[169].stage"
+   },
+   {
+    "rom_off": "0x997D10",
+    "slot_cap": 32,
+    "source": "battle[170].stage"
+   },
+   {
+    "rom_off": "0x9A13F0",
+    "slot_cap": 32,
+    "source": "battle[238].stage"
+   },
+   {
+    "rom_off": "0x9A4DA0",
+    "slot_cap": 32,
+    "source": "battle[264].stage"
+   },
+   {
+    "rom_off": "0x9A6840",
+    "slot_cap": 32,
+    "source": "battle[276].stage"
+   },
+   {
+    "rom_off": "0x9A6A78",
+    "slot_cap": 32,
+    "source": "battle[277].stage"
+   },
+   {
+    "rom_off": "0x9AB178",
+    "slot_cap": 32,
+    "source": "battle[309].stage"
+   },
+   {
+    "rom_off": "0x9ACC18",
+    "slot_cap": 32,
+    "source": "battle[321].stage"
+   },
+   {
+    "rom_off": "0x9AD2C0",
+    "slot_cap": 32,
+    "source": "battle[324].stage"
+   },
+   {
+    "rom_off": "0x9AFF20",
+    "slot_cap": 32,
+    "source": "battle[344].stage"
+   },
+   {
+    "rom_off": "0x9B2710",
+    "slot_cap": 32,
+    "source": "battle[362].stage"
+   },
+   {
+    "rom_off": "0x9B3B08",
+    "slot_cap": 32,
+    "source": "battle[371].stage"
+   },
+   {
+    "rom_off": "0x9B4A90",
+    "slot_cap": 32,
+    "source": "battle[378].stage"
+   },
+   {
+    "rom_off": "0x9B55A8",
+    "slot_cap": 32,
+    "source": "battle[383].stage"
+   },
+   {
+    "rom_off": "0x9B5C20",
+    "slot_cap": 32,
+    "source": "demo_battle[1].stage"
+   },
+   {
+    "rom_off": "0x9B6120",
+    "slot_cap": 32,
+    "source": "demo_battle[3].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x8016681C",
+   "rom_off": "0x0CEB0C",
+   "ptr_site": "0x0CA6D0",
+   "slot_cap": 88,
+   "jp": "    かべのはいちや形がふきそくなステージ{br}    かべのさけ目からあいてをねらいうちだ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_02",
+  "index": 2,
+  "sync_group": "stages",
+  "jp": "カプセルデッキＡ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F784",
+    "ram_addr": "0x80074384",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A004"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD358",
+    "ram_addr": "0x80165068",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4720"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDA08",
+    "ram_addr": "0x80165718",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5154"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEB64",
+    "ram_addr": "0x80166874",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA6D8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A10",
+    "ram_addr": "0x8029F9F0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1457E8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147080",
+    "ram_addr": "0x802A0060",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459D0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A04C",
+    "ram_addr": "0x801B7E6C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FD0"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x981C48",
+    "slot_cap": 32,
+    "source": "battle[11].stage"
+   },
+   {
+    "rom_off": "0x983B58",
+    "slot_cap": 32,
+    "source": "battle[25].stage"
+   },
+   {
+    "rom_off": "0x986580",
+    "slot_cap": 32,
+    "source": "battle[44].stage"
+   },
+   {
+    "rom_off": "0x9867B8",
+    "slot_cap": 32,
+    "source": "battle[45].stage"
+   },
+   {
+    "rom_off": "0x98F5B8",
+    "slot_cap": 32,
+    "source": "battle[109].stage"
+   },
+   {
+    "rom_off": "0x991058",
+    "slot_cap": 32,
+    "source": "battle[121].stage"
+   },
+   {
+    "rom_off": "0x992AF8",
+    "slot_cap": 32,
+    "source": "battle[133].stage"
+   },
+   {
+    "rom_off": "0x9952E8",
+    "slot_cap": 32,
+    "source": "battle[151].stage"
+   },
+   {
+    "rom_off": "0x996270",
+    "slot_cap": 32,
+    "source": "battle[158].stage"
+   },
+   {
+    "rom_off": "0x99A738",
+    "slot_cap": 32,
+    "source": "battle[189].stage"
+   },
+   {
+    "rom_off": "0x9A7590",
+    "slot_cap": 32,
+    "source": "battle[282].stage"
+   },
+   {
+    "rom_off": "0x9AB5E8",
+    "slot_cap": 32,
+    "source": "battle[311].stage"
+   },
+   {
+    "rom_off": "0x9AF408",
+    "slot_cap": 32,
+    "source": "battle[339].stage"
+   },
+   {
+    "rom_off": "0x9B1BF8",
+    "slot_cap": 32,
+    "source": "battle[357].stage"
+   },
+   {
+    "rom_off": "0x9B57E0",
+    "slot_cap": 32,
+    "source": "battle[384].stage"
+   },
+   {
+    "rom_off": "0x9B5EA0",
+    "slot_cap": 32,
+    "source": "demo_battle[2].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801668A8",
+   "rom_off": "0x0CEB98",
+   "ptr_site": "0x0CA6E4",
+   "slot_cap": 60,
+   "jp": "    コーナーのかべのむきが{br}    とくちょうてきなステージだ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_03",
+  "index": 3,
+  "sync_group": "stages",
+  "jp": "カプセルデッキＢ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F798",
+    "ram_addr": "0x80074398",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A008"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD36C",
+    "ram_addr": "0x8016507C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4724"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDA2C",
+    "ram_addr": "0x8016573C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5168"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEBD4",
+    "ram_addr": "0x801668E4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA6EC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A24",
+    "ram_addr": "0x8029FA04",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1457EC"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147094",
+    "ram_addr": "0x802A0074",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459D8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A060",
+    "ram_addr": "0x801B7E80",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FD4"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9869F0",
+    "slot_cap": 32,
+    "source": "battle[46].stage"
+   },
+   {
+    "rom_off": "0x986C28",
+    "slot_cap": 32,
+    "source": "battle[47].stage"
+   },
+   {
+    "rom_off": "0x986E60",
+    "slot_cap": 32,
+    "source": "battle[48].stage"
+   },
+   {
+    "rom_off": "0x987098",
+    "slot_cap": 32,
+    "source": "battle[49].stage"
+   },
+   {
+    "rom_off": "0x9872D0",
+    "slot_cap": 32,
+    "source": "battle[50].stage"
+   },
+   {
+    "rom_off": "0x98F7F0",
+    "slot_cap": 32,
+    "source": "battle[110].stage"
+   },
+   {
+    "rom_off": "0x9914C8",
+    "slot_cap": 32,
+    "source": "battle[123].stage"
+   },
+   {
+    "rom_off": "0x995990",
+    "slot_cap": 32,
+    "source": "battle[154].stage"
+   },
+   {
+    "rom_off": "0x9A0D48",
+    "slot_cap": 32,
+    "source": "battle[235].stage"
+   },
+   {
+    "rom_off": "0x9A5448",
+    "slot_cap": 32,
+    "source": "battle[267].stage"
+   },
+   {
+    "rom_off": "0x9AB3B0",
+    "slot_cap": 32,
+    "source": "battle[310].stage"
+   },
+   {
+    "rom_off": "0x9AC9E0",
+    "slot_cap": 32,
+    "source": "battle[320].stage"
+   },
+   {
+    "rom_off": "0x9B0158",
+    "slot_cap": 32,
+    "source": "battle[345].stage"
+   },
+   {
+    "rom_off": "0x9B1E30",
+    "slot_cap": 32,
+    "source": "battle[358].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166918",
+   "rom_off": "0x0CEC08",
+   "ptr_site": "0x0CA6F8",
+   "slot_cap": 56,
+   "jp": "    新とうじょう！　{br}    高いかべとさんかくのかべ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_04",
+  "index": 4,
+  "sync_group": "stages",
+  "jp": "カプセルジェイルＡ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F7AC",
+    "ram_addr": "0x800743AC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A00C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD380",
+    "ram_addr": "0x80165090",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4728"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDA50",
+    "ram_addr": "0x80165760",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C517C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEC40",
+    "ram_addr": "0x80166950",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA700"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A38",
+    "ram_addr": "0x8029FA18",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1457F0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1470A8",
+    "ram_addr": "0x802A0088",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459E0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A074",
+    "ram_addr": "0x801B7E94",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FD8"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x988900",
+    "slot_cap": 32,
+    "source": "battle[60].stage"
+   },
+   {
+    "rom_off": "0x988B38",
+    "slot_cap": 32,
+    "source": "battle[61].stage"
+   },
+   {
+    "rom_off": "0x988FA8",
+    "slot_cap": 32,
+    "source": "battle[63].stage"
+   },
+   {
+    "rom_off": "0x9891E0",
+    "slot_cap": 32,
+    "source": "battle[64].stage"
+   },
+   {
+    "rom_off": "0x98A5D8",
+    "slot_cap": 32,
+    "source": "battle[73].stage"
+   },
+   {
+    "rom_off": "0x98AEB8",
+    "slot_cap": 32,
+    "source": "battle[77].stage"
+   },
+   {
+    "rom_off": "0x98B0F0",
+    "slot_cap": 32,
+    "source": "battle[78].stage"
+   },
+   {
+    "rom_off": "0x98B560",
+    "slot_cap": 32,
+    "source": "battle[80].stage"
+   },
+   {
+    "rom_off": "0x9900D0",
+    "slot_cap": 32,
+    "source": "battle[114].stage"
+   },
+   {
+    "rom_off": "0x99EC00",
+    "slot_cap": 32,
+    "source": "battle[220].stage"
+   },
+   {
+    "rom_off": "0x9A0230",
+    "slot_cap": 32,
+    "source": "battle[230].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x8016697C",
+   "rom_off": "0x0CEC6C",
+   "ptr_site": "0x0CA70C",
+   "slot_cap": 68,
+   "jp": "    カプセルデッキＡのコーナーに{br}    マグマがくわわったステージだ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_05",
+  "index": 5,
+  "sync_group": "stages",
+  "jp": "カプセルジェイルＢ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F7C0",
+    "ram_addr": "0x800743C0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A010"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD394",
+    "ram_addr": "0x801650A4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C472C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDA74",
+    "ram_addr": "0x80165784",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5190"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CECB0",
+    "ram_addr": "0x801669C0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA714"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A4C",
+    "ram_addr": "0x8029FA2C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1457F4"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1470BC",
+    "ram_addr": "0x802A009C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459E8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A088",
+    "ram_addr": "0x801B7EA8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FDC"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x989418",
+    "slot_cap": 32,
+    "source": "battle[65].stage"
+   },
+   {
+    "rom_off": "0x98A810",
+    "slot_cap": 32,
+    "source": "battle[74].stage"
+   },
+   {
+    "rom_off": "0x98AA48",
+    "slot_cap": 32,
+    "source": "battle[75].stage"
+   },
+   {
+    "rom_off": "0x98B328",
+    "slot_cap": 32,
+    "source": "battle[79].stage"
+   },
+   {
+    "rom_off": "0x98FA28",
+    "slot_cap": 32,
+    "source": "battle[111].stage"
+   },
+   {
+    "rom_off": "0x99E9C8",
+    "slot_cap": 32,
+    "source": "battle[219].stage"
+   },
+   {
+    "rom_off": "0x99F070",
+    "slot_cap": 32,
+    "source": "battle[222].stage"
+   },
+   {
+    "rom_off": "0x99F718",
+    "slot_cap": 32,
+    "source": "battle[225].stage"
+   },
+   {
+    "rom_off": "0x9A9030",
+    "slot_cap": 32,
+    "source": "battle[294].stage"
+   },
+   {
+    "rom_off": "0x9AD088",
+    "slot_cap": 32,
+    "source": "battle[323].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801669EC",
+   "rom_off": "0x0CECDC",
+   "ptr_site": "0x0CA720",
+   "slot_cap": 68,
+   "jp": "    カプセルデッキＢのコーナーに{br}    マグマがくわわったステージだ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_06",
+  "index": 6,
+  "sync_group": "stages",
+  "jp": "フローズンフィールド",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F7D4",
+    "ram_addr": "0x800743D4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A014"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD3A8",
+    "ram_addr": "0x801650B8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4730"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDA98",
+    "ram_addr": "0x801657A8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C51A4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CED20",
+    "ram_addr": "0x80166A30",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA728"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A60",
+    "ram_addr": "0x8029FA40",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1457F8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1470D0",
+    "ram_addr": "0x802A00B0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1459F0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A09C",
+    "ram_addr": "0x801B7EBC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x115FE0"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98C958",
+    "slot_cap": 32,
+    "source": "battle[89].stage"
+   },
+   {
+    "rom_off": "0x994598",
+    "slot_cap": 32,
+    "source": "battle[145].stage"
+   },
+   {
+    "rom_off": "0x99BB30",
+    "slot_cap": 32,
+    "source": "battle[198].stage"
+   },
+   {
+    "rom_off": "0x9A2140",
+    "slot_cap": 32,
+    "source": "battle[244].stage"
+   },
+   {
+    "rom_off": "0x9A4B68",
+    "slot_cap": 32,
+    "source": "battle[263].stage"
+   },
+   {
+    "rom_off": "0x9A6608",
+    "slot_cap": 32,
+    "source": "battle[275].stage"
+   },
+   {
+    "rom_off": "0x9A7C38",
+    "slot_cap": 32,
+    "source": "battle[285].stage"
+   },
+   {
+    "rom_off": "0x9AE6B8",
+    "slot_cap": 32,
+    "source": "battle[333].stage"
+   },
+   {
+    "rom_off": "0x9B10E0",
+    "slot_cap": 32,
+    "source": "battle[352].stage"
+   },
+   {
+    "rom_off": "0x9B2FF0",
+    "slot_cap": 32,
+    "source": "battle[366].stage"
+   },
+   {
+    "rom_off": "0x9B3228",
+    "slot_cap": 32,
+    "source": "battle[367].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166A58",
+   "rom_off": "0x0CED48",
+   "ptr_site": "0x0CA734",
+   "slot_cap": 68,
+   "jp": "     ゆかいちめんがすべて氷！{br}     カスタマイズをよくかんがえよう",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_07",
+  "index": 7,
+  "sync_group": "stages",
+  "jp": "マグマインフェルノ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F7EC",
+    "ram_addr": "0x800743EC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A018"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD3C0",
+    "ram_addr": "0x801650D0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4734"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDAC0",
+    "ram_addr": "0x801657D0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C51B8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CED8C",
+    "ram_addr": "0x80166A9C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA73C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A78",
+    "ram_addr": "0x8029FA58",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1457FC"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1470E8",
+    "ram_addr": "0x802A00C8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459F8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A0B4",
+    "ram_addr": "0x801B7ED4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FE4"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98C720",
+    "slot_cap": 32,
+    "source": "battle[88].stage"
+   },
+   {
+    "rom_off": "0x993848",
+    "slot_cap": 32,
+    "source": "battle[139].stage"
+   },
+   {
+    "rom_off": "0x9950B0",
+    "slot_cap": 32,
+    "source": "battle[150].stage"
+   },
+   {
+    "rom_off": "0x99BD68",
+    "slot_cap": 32,
+    "source": "battle[199].stage"
+   },
+   {
+    "rom_off": "0x99FDC0",
+    "slot_cap": 32,
+    "source": "battle[228].stage"
+   },
+   {
+    "rom_off": "0x9A1F08",
+    "slot_cap": 32,
+    "source": "battle[243].stage"
+   },
+   {
+    "rom_off": "0x9B0800",
+    "slot_cap": 32,
+    "source": "battle[348].stage"
+   },
+   {
+    "rom_off": "0x9B63A0",
+    "slot_cap": 32,
+    "source": "demo_battle[4].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166AC4",
+   "rom_off": "0x0CEDB4",
+   "ptr_site": "0x0CA748",
+   "slot_cap": 92,
+   "jp": "    まん中のマグマにむかってひきよせられる！{br}    ありじごくのようなおそろしいステージだ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_08",
+  "index": 8,
+  "sync_group": "stages",
+  "jp": "ゴライアスベーシック",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F800",
+    "ram_addr": "0x80074400",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A01C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD3D4",
+    "ram_addr": "0x801650E4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4738"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDAE4",
+    "ram_addr": "0x801657F4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C51CC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEE10",
+    "ram_addr": "0x80166B20",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA750"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146A8C",
+    "ram_addr": "0x8029FA6C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145800"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1470FC",
+    "ram_addr": "0x802A00DC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145A00"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A0C8",
+    "ram_addr": "0x801B7EE8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x115FE8"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98C2B0",
+    "slot_cap": 32,
+    "source": "battle[86].stage"
+   },
+   {
+    "rom_off": "0x98C4E8",
+    "slot_cap": 32,
+    "source": "battle[87].stage"
+   },
+   {
+    "rom_off": "0x98E630",
+    "slot_cap": 32,
+    "source": "battle[102].stage"
+   },
+   {
+    "rom_off": "0x98E868",
+    "slot_cap": 32,
+    "source": "battle[103].stage"
+   },
+   {
+    "rom_off": "0x992688",
+    "slot_cap": 32,
+    "source": "battle[131].stage"
+   },
+   {
+    "rom_off": "0x998828",
+    "slot_cap": 32,
+    "source": "battle[175].stage"
+   },
+   {
+    "rom_off": "0x9A2378",
+    "slot_cap": 32,
+    "source": "battle[245].stage"
+   },
+   {
+    "rom_off": "0x9A63D0",
+    "slot_cap": 32,
+    "source": "battle[274].stage"
+   },
+   {
+    "rom_off": "0x9A9B48",
+    "slot_cap": 32,
+    "source": "battle[299].stage"
+   },
+   {
+    "rom_off": "0x9AE480",
+    "slot_cap": 32,
+    "source": "battle[332].stage"
+   },
+   {
+    "rom_off": "0x9B2948",
+    "slot_cap": 32,
+    "source": "battle[363].stage"
+   },
+   {
+    "rom_off": "0x9B41B0",
+    "slot_cap": 32,
+    "source": "battle[374].stage"
+   },
+   {
+    "rom_off": "0x9B4858",
+    "slot_cap": 32,
+    "source": "battle[377].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166B4C",
+   "rom_off": "0x0CEE3C",
+   "ptr_site": "0x0CA75C",
+   "slot_cap": 80,
+   "jp": "  ６つの木ばこをこわしてしまうと{br}  ３つのかべがのこるだけのシンプルなステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_09",
+  "index": 9,
+  "sync_group": "stages",
+  "jp": "ゴライアスグレート",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F818",
+    "ram_addr": "0x80074418",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A020"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD3EC",
+    "ram_addr": "0x801650FC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C473C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB04",
+    "ram_addr": "0x80165814",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C51E0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEE8C",
+    "ram_addr": "0x80166B9C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA764"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146AA4",
+    "ram_addr": "0x8029FA84",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145804"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147114",
+    "ram_addr": "0x802A00F4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145A08"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A0E0",
+    "ram_addr": "0x801B7F00",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FEC"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98CB90",
+    "slot_cap": 32,
+    "source": "battle[90].stage"
+   },
+   {
+    "rom_off": "0x98CDC8",
+    "slot_cap": 32,
+    "source": "battle[91].stage"
+   },
+   {
+    "rom_off": "0x99A970",
+    "slot_cap": 32,
+    "source": "battle[190].stage"
+   },
+   {
+    "rom_off": "0x9A11B8",
+    "slot_cap": 32,
+    "source": "battle[237].stage"
+   },
+   {
+    "rom_off": "0x9A25B0",
+    "slot_cap": 32,
+    "source": "battle[246].stage"
+   },
+   {
+    "rom_off": "0x9A39A8",
+    "slot_cap": 32,
+    "source": "battle[255].stage"
+   },
+   {
+    "rom_off": "0x9A77C8",
+    "slot_cap": 32,
+    "source": "battle[283].stage"
+   },
+   {
+    "rom_off": "0x9AE010",
+    "slot_cap": 32,
+    "source": "battle[330].stage"
+   },
+   {
+    "rom_off": "0x9B0A38",
+    "slot_cap": 32,
+    "source": "battle[349].stage"
+   },
+   {
+    "rom_off": "0x9B59A0",
+    "slot_cap": 32,
+    "source": "demo_battle[0].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166BC4",
+   "rom_off": "0x0CEEB4",
+   "ptr_site": "0x0CA770",
+   "slot_cap": 84,
+   "jp": "    ゴライアスがごくひかいはつしたロボを{br}    きどうさせるために用意されたステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_10",
+  "index": 10,
+  "sync_group": "stages",
+  "jp": "岩山ステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD64C",
+    "ram_addr": "0x8016535C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C47C0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB28",
+    "ram_addr": "0x80165838",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C51F4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEF08",
+    "ram_addr": "0x80166C18",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA778"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146D04",
+    "ram_addr": "0x8029FCE4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145888"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147128",
+    "ram_addr": "0x802A0108",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145A10"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x119FB0",
+    "ram_addr": "0x801B7DD0",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1098548,
+      "lo_rom": 1098552,
+      "mode": "ADDIU",
+      "jal": "0x80155578"
+     }
+    ],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x11A0F4",
+    "ram_addr": "0x801B7F14",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x115FF0"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x988490",
+    "slot_cap": 32,
+    "source": "battle[58].stage"
+   },
+   {
+    "rom_off": "0x9886C8",
+    "slot_cap": 32,
+    "source": "battle[59].stage"
+   },
+   {
+    "rom_off": "0x988D70",
+    "slot_cap": 32,
+    "source": "battle[62].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166C40",
+   "rom_off": "0x0CEF30",
+   "ptr_site": "0x0CA784",
+   "slot_cap": 28,
+   "jp": "     現実空間でのバトル！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_11",
+  "index": 11,
+  "sync_group": "stages",
+  "jp": "男子トイレ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD65C",
+    "ram_addr": "0x8016536C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C47C4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB48",
+    "ram_addr": "0x80165858",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C5208"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEF4C",
+    "ram_addr": "0x80166C5C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA78C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146D14",
+    "ram_addr": "0x8029FCF4",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x14588C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147138",
+    "ram_addr": "0x802A0118",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145A18"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x119FC0",
+    "ram_addr": "0x801B7DE0",
+    "slot_cap": 12,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1098640,
+      "lo_rom": 1098644,
+      "mode": "ADDIU",
+      "jal": "0x80155578"
+     }
+    ],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x11A104",
+    "ram_addr": "0x801B7F24",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x115FF4"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98AC80",
+    "slot_cap": 32,
+    "source": "battle[76].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166C80",
+   "rom_off": "0x0CEF70",
+   "ptr_site": "0x0CA798",
+   "slot_cap": 28,
+   "jp": "     現実空間でのバトル！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_12",
+  "index": 12,
+  "sync_group": "stages",
+  "jp": "プラクティスステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD668",
+    "ram_addr": "0x80165378",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47C8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDF60",
+    "ram_addr": "0x80165C70",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C549C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEF8C",
+    "ram_addr": "0x80166C9C",
+    "slot_cap": 28,
+    "ptr_sites": [
+     "0x0CA7A0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146D20",
+    "ram_addr": "0x8029FD00",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145890"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147040",
+    "ram_addr": "0x802A0020",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1459B8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x119FCC",
+    "ram_addr": "0x801B7DEC",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1098732,
+      "lo_rom": 1098736,
+      "mode": "ADDIU",
+      "jal": "0x80155578"
+     }
+    ],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x11A35C",
+    "ram_addr": "0x801B817C",
+    "slot_cap": 36,
+    "ptr_sites": [
+     "0x116078"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9B5370",
+    "slot_cap": 32,
+    "source": "battle[382].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166CC4",
+   "rom_off": "0x0CEFB4",
+   "ptr_site": "0x0CA7AC",
+   "slot_cap": 28,
+   "jp": "    試し撃ち用のステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_13",
+  "index": 13,
+  "sync_group": "stages",
+  "jp": "サドンデスステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD60C",
+    "ram_addr": "0x8016531C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C47B4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDEF0",
+    "ram_addr": "0x80165C00",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5460"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CEFD0",
+    "ram_addr": "0x80166CE0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA7B4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146CC4",
+    "ram_addr": "0x8029FCA4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x14587C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146FD0",
+    "ram_addr": "0x8029FFB0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145988"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147938",
+    "ram_addr": "0x802A0918",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1325224,
+      "lo_rom": 1325228,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A31C",
+    "ram_addr": "0x801B813C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x11606C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9B4CC8",
+    "slot_cap": 32,
+    "source": "battle[379].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166D14",
+   "rom_off": "0x0CF004",
+   "ptr_site": "0x0CA7C0",
+   "slot_cap": 68,
+   "jp": "    もっともせまいステージ{br}    ホットなサドンデスバトルが楽しめる",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_14",
+  "index": 14,
+  "sync_group": "stages",
+  "jp": "ギガンティックステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD620",
+    "ram_addr": "0x80165330",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47B8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDF14",
+    "ram_addr": "0x80165C24",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5474"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF048",
+    "ram_addr": "0x80166D58",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA7C8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146CD8",
+    "ram_addr": "0x8029FCB8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145880"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146FE4",
+    "ram_addr": "0x8029FFC4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145990"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1471B8",
+    "ram_addr": "0x802A0198",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256120,
+      "lo_rom": 1256124,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A330",
+    "ram_addr": "0x801B8150",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116070"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9B4F00",
+    "slot_cap": 32,
+    "source": "battle[380].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166D90",
+   "rom_off": "0x0CF080",
+   "ptr_site": "0x0CA7D4",
+   "slot_cap": 64,
+   "jp": "    もっとも巨大なステージ{br}    中央で戦うか？　外ににげるか？",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_15",
+  "index": 15,
+  "sync_group": "stages",
+  "jp": "プレーンステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD638",
+    "ram_addr": "0x80165348",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C47BC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDF3C",
+    "ram_addr": "0x80165C4C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5488"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF0C0",
+    "ram_addr": "0x80166DD0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA7DC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146CF0",
+    "ram_addr": "0x8029FCD0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145884"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146FFC",
+    "ram_addr": "0x8029FFDC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145998"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A348",
+    "ram_addr": "0x801B8168",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116074"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9B5138",
+    "slot_cap": 32,
+    "source": "battle[381].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166E04",
+   "rom_off": "0x0CF0F4",
+   "ptr_site": "0x0CA7E8",
+   "slot_cap": 48,
+   "jp": "    かべがまったくそんざいしないステージ{br}    ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_16",
+  "index": 16,
+  "sync_group": "stages",
+  "jp": "ベーシックステージ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CF124",
+    "ram_addr": "0x80166E34",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA7F0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146DB0",
+    "ram_addr": "0x8029FD90",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145898"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166E64",
+   "rom_off": "0x0CF154",
+   "ptr_site": "0x0CA7FC",
+   "slot_cap": 76,
+   "jp": "     ロボバトルのきほんとなるステージ{br}     ここでみっちりウデをみがこう！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_17",
+  "index": 17,
+  "sync_group": "stages",
+  "jp": "アスレチックパーク",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F82C",
+    "ram_addr": "0x8007442C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A024"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD400",
+    "ram_addr": "0x80165110",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4740"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB64",
+    "ram_addr": "0x80165874",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C521C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF1A0",
+    "ram_addr": "0x80166EB0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA804"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146AB8",
+    "ram_addr": "0x8029FA98",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145808"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146DC4",
+    "ram_addr": "0x8029FDA4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1458A0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A110",
+    "ram_addr": "0x801B7F30",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x115FF8"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x984D18",
+    "slot_cap": 32,
+    "source": "battle[33].stage"
+   },
+   {
+    "rom_off": "0x984F50",
+    "slot_cap": 32,
+    "source": "battle[34].stage"
+   },
+   {
+    "rom_off": "0x985188",
+    "slot_cap": 32,
+    "source": "battle[35].stage"
+   },
+   {
+    "rom_off": "0x9853C0",
+    "slot_cap": 32,
+    "source": "battle[36].stage"
+   },
+   {
+    "rom_off": "0x9855F8",
+    "slot_cap": 32,
+    "source": "battle[37].stage"
+   },
+   {
+    "rom_off": "0x98D6A8",
+    "slot_cap": 32,
+    "source": "battle[95].stage"
+   },
+   {
+    "rom_off": "0x98D8E0",
+    "slot_cap": 32,
+    "source": "battle[96].stage"
+   },
+   {
+    "rom_off": "0x98DB18",
+    "slot_cap": 32,
+    "source": "battle[97].stage"
+   },
+   {
+    "rom_off": "0x98ECD8",
+    "slot_cap": 32,
+    "source": "battle[105].stage"
+   },
+   {
+    "rom_off": "0x994128",
+    "slot_cap": 32,
+    "source": "battle[143].stage"
+   },
+   {
+    "rom_off": "0x99D398",
+    "slot_cap": 32,
+    "source": "battle[209].stage"
+   },
+   {
+    "rom_off": "0x99D5D0",
+    "slot_cap": 32,
+    "source": "battle[210].stage"
+   },
+   {
+    "rom_off": "0x9A46F8",
+    "slot_cap": 32,
+    "source": "battle[261].stage"
+   },
+   {
+    "rom_off": "0x9A82E0",
+    "slot_cap": 32,
+    "source": "battle[288].stage"
+   },
+   {
+    "rom_off": "0x9AAD08",
+    "slot_cap": 32,
+    "source": "battle[307].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166EE4",
+   "rom_off": "0x0CF1D4",
+   "ptr_site": "0x0CA810",
+   "slot_cap": 68,
+   "jp": "      まん中の橋をうまくりようして{br}      ステージを立体的に使おう",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_18",
+  "index": 18,
+  "sync_group": "stages",
+  "jp": "土管広場",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F840",
+    "ram_addr": "0x80074440",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x04A028"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD414",
+    "ram_addr": "0x80165124",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C4744"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB80",
+    "ram_addr": "0x80165890",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C5230"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF218",
+    "ram_addr": "0x80166F28",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA818"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146ACC",
+    "ram_addr": "0x8029FAAC",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x14580C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146DD8",
+    "ram_addr": "0x8029FDB8",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x1458A8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A124",
+    "ram_addr": "0x801B7F44",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x115FFC"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x980CC0",
+    "slot_cap": 32,
+    "source": "battle[4].stage"
+   },
+   {
+    "rom_off": "0x980EF8",
+    "slot_cap": 32,
+    "source": "battle[5].stage"
+   },
+   {
+    "rom_off": "0x98DD50",
+    "slot_cap": 32,
+    "source": "battle[98].stage"
+   },
+   {
+    "rom_off": "0x98DF88",
+    "slot_cap": 32,
+    "source": "battle[99].stage"
+   },
+   {
+    "rom_off": "0x98EAA0",
+    "slot_cap": 32,
+    "source": "battle[104].stage"
+   },
+   {
+    "rom_off": "0x999578",
+    "slot_cap": 32,
+    "source": "battle[181].stage"
+   },
+   {
+    "rom_off": "0x9A3BE0",
+    "slot_cap": 32,
+    "source": "battle[256].stage"
+   },
+   {
+    "rom_off": "0x9A9D80",
+    "slot_cap": 32,
+    "source": "battle[300].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166F54",
+   "rom_off": "0x0CF244",
+   "ptr_site": "0x0CA824",
+   "slot_cap": 76,
+   "jp": "     土管の使い方がポイントだ{br}     弾をとおしたり、中をはしりぬけたり！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_19",
+  "index": 19,
+  "sync_group": "stages",
+  "jp": "タートルアイランド",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F89C",
+    "ram_addr": "0x8007449C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A03C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD488",
+    "ram_addr": "0x80165198",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C475C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDC44",
+    "ram_addr": "0x80165954",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C52A8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF290",
+    "ram_addr": "0x80166FA0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA82C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B40",
+    "ram_addr": "0x8029FB20",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145824"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E4C",
+    "ram_addr": "0x8029FE2C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1458D8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A198",
+    "ram_addr": "0x801B7FB8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116014"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x988020",
+    "slot_cap": 32,
+    "source": "battle[56].stage"
+   },
+   {
+    "rom_off": "0x988258",
+    "slot_cap": 32,
+    "source": "battle[57].stage"
+   },
+   {
+    "rom_off": "0x999C20",
+    "slot_cap": 32,
+    "source": "battle[184].stage"
+   },
+   {
+    "rom_off": "0x99DC78",
+    "slot_cap": 32,
+    "source": "battle[213].stage"
+   },
+   {
+    "rom_off": "0x99E0E8",
+    "slot_cap": 32,
+    "source": "battle[215].stage"
+   },
+   {
+    "rom_off": "0x9A4930",
+    "slot_cap": 32,
+    "source": "battle[262].stage"
+   },
+   {
+    "rom_off": "0x9A7A00",
+    "slot_cap": 32,
+    "source": "battle[284].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80166FD0",
+   "rom_off": "0x0CF2C0",
+   "ptr_site": "0x0CA838",
+   "slot_cap": 72,
+   "jp": "  カメが見まもる水没いせき{br}  遊覧ガメののりごこちを楽しんではいかが？",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_20",
+  "index": 20,
+  "sync_group": "stages",
+  "jp": "アイスバーン",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F8C4",
+    "ram_addr": "0x800744C4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A044"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD4D0",
+    "ram_addr": "0x801651E0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C476C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDCC4",
+    "ram_addr": "0x801659D4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C52F8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF308",
+    "ram_addr": "0x80167018",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA840"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B88",
+    "ram_addr": "0x8029FB68",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145834"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E94",
+    "ram_addr": "0x8029FE74",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x1458F8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A1E0",
+    "ram_addr": "0x801B8000",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116024"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x986348",
+    "slot_cap": 32,
+    "source": "battle[43].stage"
+   },
+   {
+    "rom_off": "0x991DA8",
+    "slot_cap": 32,
+    "source": "battle[127].stage"
+   },
+   {
+    "rom_off": "0x995E00",
+    "slot_cap": 32,
+    "source": "battle[156].stage"
+   },
+   {
+    "rom_off": "0x997F48",
+    "slot_cap": 32,
+    "source": "battle[171].stage"
+   },
+   {
+    "rom_off": "0x998180",
+    "slot_cap": 32,
+    "source": "battle[172].stage"
+   },
+   {
+    "rom_off": "0x9A3E18",
+    "slot_cap": 32,
+    "source": "battle[257].stage"
+   },
+   {
+    "rom_off": "0x9A7120",
+    "slot_cap": 32,
+    "source": "battle[280].stage"
+   },
+   {
+    "rom_off": "0x9ADDD8",
+    "slot_cap": 32,
+    "source": "battle[329].stage"
+   },
+   {
+    "rom_off": "0x9B3460",
+    "slot_cap": 32,
+    "source": "battle[368].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x8016703C",
+   "rom_off": "0x0CF32C",
+   "ptr_site": "0x0CA84C",
+   "slot_cap": 72,
+   "jp": "     中央のこおっている地面は{br}     ツルツルすべるので足もとにちゅうい",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_21",
+  "index": 21,
+  "sync_group": "stages",
+  "jp": "ブルーオーシャン",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F8B0",
+    "ram_addr": "0x800744B0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A040"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD49C",
+    "ram_addr": "0x801651AC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4760"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDC68",
+    "ram_addr": "0x80165978",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C52BC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF374",
+    "ram_addr": "0x80167084",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA854"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B54",
+    "ram_addr": "0x8029FB34",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145828"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E60",
+    "ram_addr": "0x8029FE40",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1458E0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A1AC",
+    "ram_addr": "0x801B7FCC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116018"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x987978",
+    "slot_cap": 32,
+    "source": "battle[53].stage"
+   },
+   {
+    "rom_off": "0x987BB0",
+    "slot_cap": 32,
+    "source": "battle[54].stage"
+   },
+   {
+    "rom_off": "0x987DE8",
+    "slot_cap": 32,
+    "source": "battle[55].stage"
+   },
+   {
+    "rom_off": "0x993CB8",
+    "slot_cap": 32,
+    "source": "battle[141].stage"
+   },
+   {
+    "rom_off": "0x998ED0",
+    "slot_cap": 32,
+    "source": "battle[178].stage"
+   },
+   {
+    "rom_off": "0x999E58",
+    "slot_cap": 32,
+    "source": "battle[185].stage"
+   },
+   {
+    "rom_off": "0x99D160",
+    "slot_cap": 32,
+    "source": "battle[208].stage"
+   },
+   {
+    "rom_off": "0x99D808",
+    "slot_cap": 32,
+    "source": "battle[211].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801670B4",
+   "rom_off": "0x0CF3A4",
+   "ptr_site": "0x0CA860",
+   "slot_cap": 68,
+   "jp": "      しんぴにみちた海底のステージ{br}      魚をうまく使って戦おう",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_22",
+  "index": 22,
+  "sync_group": "stages",
+  "jp": "マウンテンストリーム",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F978",
+    "ram_addr": "0x80074578",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A070"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD59C",
+    "ram_addr": "0x801652AC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47A0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDE38",
+    "ram_addr": "0x80165B48",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C53FC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF3E8",
+    "ram_addr": "0x801670F8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA868"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C54",
+    "ram_addr": "0x8029FC34",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145868"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F60",
+    "ram_addr": "0x8029FF40",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145960"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A2AC",
+    "ram_addr": "0x801B80CC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116058"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98C078",
+    "slot_cap": 32,
+    "source": "battle[85].stage"
+   },
+   {
+    "rom_off": "0x9A3538",
+    "slot_cap": 32,
+    "source": "battle[253].stage"
+   },
+   {
+    "rom_off": "0x9A44C0",
+    "slot_cap": 32,
+    "source": "battle[260].stage"
+   },
+   {
+    "rom_off": "0x9A5AF0",
+    "slot_cap": 32,
+    "source": "battle[270].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167128",
+   "rom_off": "0x0CF418",
+   "ptr_site": "0x0CA874",
+   "slot_cap": 68,
+   "jp": "    けわしい山のしゃめんでの戦い{br}    地形にまどわされたら負けだ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_23",
+  "index": 23,
+  "sync_group": "stages",
+  "jp": "シルバーランド",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F968",
+    "ram_addr": "0x80074568",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A06C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD58C",
+    "ram_addr": "0x8016529C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C479C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDE20",
+    "ram_addr": "0x80165B30",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C53E8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF45C",
+    "ram_addr": "0x8016716C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA87C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C44",
+    "ram_addr": "0x8029FC24",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145864"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F50",
+    "ram_addr": "0x8029FF30",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145958"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A29C",
+    "ram_addr": "0x801B80BC",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116054"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98BE40",
+    "slot_cap": 32,
+    "source": "battle[84].stage"
+   },
+   {
+    "rom_off": "0x9A30C8",
+    "slot_cap": 32,
+    "source": "battle[251].stage"
+   },
+   {
+    "rom_off": "0x9A4050",
+    "slot_cap": 32,
+    "source": "battle[258].stage"
+   },
+   {
+    "rom_off": "0x9A5D28",
+    "slot_cap": 32,
+    "source": "battle[271].stage"
+   },
+   {
+    "rom_off": "0x9A7358",
+    "slot_cap": 32,
+    "source": "battle[281].stage"
+   },
+   {
+    "rom_off": "0x9AF1D0",
+    "slot_cap": 32,
+    "source": "battle[338].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x8016718C",
+   "rom_off": "0x0CF47C",
+   "ptr_site": "0x0CA888",
+   "slot_cap": 76,
+   "jp": "      雪のふりつもる極寒のステージ{br}      足をとられて移動がおそくなるぞ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_24",
+  "index": 24,
+  "sync_group": "stages",
+  "jp": "マグマカタストロフィ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F990",
+    "ram_addr": "0x80074590",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A074"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD5B4",
+    "ram_addr": "0x801652C4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47A4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDE60",
+    "ram_addr": "0x80165B70",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5410"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF4C8",
+    "ram_addr": "0x801671D8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA890"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C6C",
+    "ram_addr": "0x8029FC4C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x14586C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F78",
+    "ram_addr": "0x8029FF58",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145968"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147908",
+    "ram_addr": "0x802A08E8",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1324812,
+      "lo_rom": 1324816,
+      "mode": "ADDIU",
+      "jal": null
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A2C4",
+    "ram_addr": "0x801B80E4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x11605C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98B798",
+    "slot_cap": 32,
+    "source": "battle[81].stage"
+   },
+   {
+    "rom_off": "0x98B9D0",
+    "slot_cap": 32,
+    "source": "battle[82].stage"
+   },
+   {
+    "rom_off": "0x99FFF8",
+    "slot_cap": 32,
+    "source": "battle[229].stage"
+   },
+   {
+    "rom_off": "0x9A3770",
+    "slot_cap": 32,
+    "source": "battle[254].stage"
+   },
+   {
+    "rom_off": "0x9ADBA0",
+    "slot_cap": 32,
+    "source": "battle[328].stage"
+   },
+   {
+    "rom_off": "0x9B24D8",
+    "slot_cap": 32,
+    "source": "battle[361].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167204",
+   "rom_off": "0x0CF4F4",
+   "ptr_site": "0x0CA89C",
+   "slot_cap": 76,
+   "jp": "    まわりはマグマのたぎる海！{br}    戦いにばかり気をとられていると・・・",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_25",
+  "index": 25,
+  "sync_group": "stages",
+  "jp": "プレアデスインパクト",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F9A8",
+    "ram_addr": "0x800745A8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A078"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD5CC",
+    "ram_addr": "0x801652DC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47A8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDE88",
+    "ram_addr": "0x80165B98",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5424"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF540",
+    "ram_addr": "0x80167250",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA8A4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C84",
+    "ram_addr": "0x8029FC64",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145870"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F90",
+    "ram_addr": "0x8029FF70",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145970"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A2DC",
+    "ram_addr": "0x801B80FC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116060"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98BC08",
+    "slot_cap": 32,
+    "source": "battle[83].stage"
+   },
+   {
+    "rom_off": "0x99B6C0",
+    "slot_cap": 32,
+    "source": "battle[196].stage"
+   },
+   {
+    "rom_off": "0x99C410",
+    "slot_cap": 32,
+    "source": "battle[202].stage"
+   },
+   {
+    "rom_off": "0x9A06A0",
+    "slot_cap": 32,
+    "source": "battle[232].stage"
+   },
+   {
+    "rom_off": "0x9A3300",
+    "slot_cap": 32,
+    "source": "battle[252].stage"
+   },
+   {
+    "rom_off": "0x9A8DF8",
+    "slot_cap": 32,
+    "source": "battle[293].stage"
+   },
+   {
+    "rom_off": "0x9AD4F8",
+    "slot_cap": 32,
+    "source": "battle[325].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167280",
+   "rom_off": "0x0CF570",
+   "ptr_site": "0x0CA8B0",
+   "slot_cap": 80,
+   "jp": "    機械化された小惑星上のステージ{br}    地表がぶんれつしてまた元にもどるぞ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_26",
+  "index": 26,
+  "sync_group": "stages",
+  "jp": "フューチャーコロシアム",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD420",
+    "ram_addr": "0x80165130",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4748"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDB94",
+    "ram_addr": "0x801658A4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5244"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF5C0",
+    "ram_addr": "0x801672D0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA8B8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146AD8",
+    "ram_addr": "0x8029FAB8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145810"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146DE4",
+    "ram_addr": "0x8029FDC4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1458B0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A130",
+    "ram_addr": "0x801B7F50",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116000"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98EF10",
+    "slot_cap": 32,
+    "source": "battle[106].stage"
+   },
+   {
+    "rom_off": "0x990BE8",
+    "slot_cap": 32,
+    "source": "battle[119].stage"
+   },
+   {
+    "rom_off": "0x991B70",
+    "slot_cap": 32,
+    "source": "battle[126].stage"
+   },
+   {
+    "rom_off": "0x994C40",
+    "slot_cap": 32,
+    "source": "battle[148].stage"
+   },
+   {
+    "rom_off": "0x9999E8",
+    "slot_cap": 32,
+    "source": "battle[183].stage"
+   },
+   {
+    "rom_off": "0x99ABA8",
+    "slot_cap": 32,
+    "source": "battle[191].stage"
+   },
+   {
+    "rom_off": "0x99F2A8",
+    "slot_cap": 32,
+    "source": "battle[223].stage"
+   },
+   {
+    "rom_off": "0x9A4FD8",
+    "slot_cap": 32,
+    "source": "battle[265].stage"
+   },
+   {
+    "rom_off": "0x9ABA58",
+    "slot_cap": 32,
+    "source": "battle[313].stage"
+   },
+   {
+    "rom_off": "0x9B05C8",
+    "slot_cap": 32,
+    "source": "battle[347].stage"
+   },
+   {
+    "rom_off": "0x9B1788",
+    "slot_cap": 32,
+    "source": "battle[355].stage"
+   },
+   {
+    "rom_off": "0x9B2068",
+    "slot_cap": 32,
+    "source": "battle[359].stage"
+   },
+   {
+    "rom_off": "0x9B3698",
+    "slot_cap": 32,
+    "source": "battle[369].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167304",
+   "rom_off": "0x0CF5F4",
+   "ptr_site": "0x0CA8C4",
+   "slot_cap": 84,
+   "jp": "     元チャンピオンのマモルという男が{br}     とくいとしたという、小さめのステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_27",
+  "index": 27,
+  "sync_group": "stages",
+  "jp": "チェックメイトエッジ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F860",
+    "ram_addr": "0x80074460",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A030"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD44C",
+    "ram_addr": "0x8016515C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4750"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDBE0",
+    "ram_addr": "0x801658F0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C526C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF648",
+    "ram_addr": "0x80167358",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA8CC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B04",
+    "ram_addr": "0x8029FAE4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145818"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E10",
+    "ram_addr": "0x8029FDF0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1458C0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A15C",
+    "ram_addr": "0x801B7F7C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116008"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9848A8",
+    "slot_cap": 32,
+    "source": "battle[31].stage"
+   },
+   {
+    "rom_off": "0x984AE0",
+    "slot_cap": 32,
+    "source": "battle[32].stage"
+   },
+   {
+    "rom_off": "0x9947D0",
+    "slot_cap": 32,
+    "source": "battle[146].stage"
+   },
+   {
+    "rom_off": "0x999108",
+    "slot_cap": 32,
+    "source": "battle[179].stage"
+   },
+   {
+    "rom_off": "0x9A6CB0",
+    "slot_cap": 32,
+    "source": "battle[278].stage"
+   },
+   {
+    "rom_off": "0x9ABEC8",
+    "slot_cap": 32,
+    "source": "battle[315].stage"
+   },
+   {
+    "rom_off": "0x9AC7A8",
+    "slot_cap": 32,
+    "source": "battle[319].stage"
+   },
+   {
+    "rom_off": "0x9AD968",
+    "slot_cap": 32,
+    "source": "battle[327].stage"
+   },
+   {
+    "rom_off": "0x9AFCE8",
+    "slot_cap": 32,
+    "source": "battle[343].stage"
+   },
+   {
+    "rom_off": "0x9B19C0",
+    "slot_cap": 32,
+    "source": "battle[356].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x8016738C",
+   "rom_off": "0x0CF67C",
+   "ptr_site": "0x0CA8D8",
+   "slot_cap": 64,
+   "jp": "      左右にあるベルトコンベアの{br}      使い方が勝敗をわける",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_28",
+  "index": 28,
+  "sync_group": "stages",
+  "jp": "スパークリングアリーナ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F878",
+    "ram_addr": "0x80074478",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A034"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD464",
+    "ram_addr": "0x80165174",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C4754"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDC08",
+    "ram_addr": "0x80165918",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5280"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF6BC",
+    "ram_addr": "0x801673CC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CA8E0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B1C",
+    "ram_addr": "0x8029FAFC",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x14581C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E28",
+    "ram_addr": "0x8029FE08",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x1458C8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A174",
+    "ram_addr": "0x801B7F94",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x11600C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x984438",
+    "slot_cap": 32,
+    "source": "battle[29].stage"
+   },
+   {
+    "rom_off": "0x984670",
+    "slot_cap": 32,
+    "source": "battle[30].stage"
+   },
+   {
+    "rom_off": "0x98F148",
+    "slot_cap": 32,
+    "source": "battle[107].stage"
+   },
+   {
+    "rom_off": "0x992450",
+    "slot_cap": 32,
+    "source": "battle[130].stage"
+   },
+   {
+    "rom_off": "0x996038",
+    "slot_cap": 32,
+    "source": "battle[157].stage"
+   },
+   {
+    "rom_off": "0x998C98",
+    "slot_cap": 32,
+    "source": "battle[177].stage"
+   },
+   {
+    "rom_off": "0x9A1628",
+    "slot_cap": 32,
+    "source": "battle[239].stage"
+   },
+   {
+    "rom_off": "0x9A58B8",
+    "slot_cap": 32,
+    "source": "battle[269].stage"
+   },
+   {
+    "rom_off": "0x9A8750",
+    "slot_cap": 32,
+    "source": "battle[290].stage"
+   },
+   {
+    "rom_off": "0x9AB820",
+    "slot_cap": 32,
+    "source": "battle[312].stage"
+   },
+   {
+    "rom_off": "0x9AEB28",
+    "slot_cap": 32,
+    "source": "battle[335].stage"
+   },
+   {
+    "rom_off": "0x9B2DB8",
+    "slot_cap": 32,
+    "source": "battle[365].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167400",
+   "rom_off": "0x0CF6F0",
+   "ptr_site": "0x0CA8EC",
+   "slot_cap": 72,
+   "jp": "      キューブが移動するステージ{br}      中央のスロープもうまく使おう",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_29",
+  "index": 29,
+  "sync_group": "stages",
+  "jp": "Ｌフォーメーション",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F84C",
+    "ram_addr": "0x8007444C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A02C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD438",
+    "ram_addr": "0x80165148",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C474C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDBBC",
+    "ram_addr": "0x801658CC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5258"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF738",
+    "ram_addr": "0x80167448",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA8F4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146AF0",
+    "ram_addr": "0x8029FAD0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145814"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146DFC",
+    "ram_addr": "0x8029FDDC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1458B8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A148",
+    "ram_addr": "0x801B7F68",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116004"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x983278",
+    "slot_cap": 32,
+    "source": "battle[21].stage"
+   },
+   {
+    "rom_off": "0x9834B0",
+    "slot_cap": 32,
+    "source": "battle[22].stage"
+   },
+   {
+    "rom_off": "0x9836E8",
+    "slot_cap": 32,
+    "source": "battle[23].stage"
+   },
+   {
+    "rom_off": "0x983920",
+    "slot_cap": 32,
+    "source": "battle[24].stage"
+   },
+   {
+    "rom_off": "0x990E20",
+    "slot_cap": 32,
+    "source": "battle[120].stage"
+   },
+   {
+    "rom_off": "0x991290",
+    "slot_cap": 32,
+    "source": "battle[122].stage"
+   },
+   {
+    "rom_off": "0x997668",
+    "slot_cap": 32,
+    "source": "battle[167].stage"
+   },
+   {
+    "rom_off": "0x99EE38",
+    "slot_cap": 32,
+    "source": "battle[221].stage"
+   },
+   {
+    "rom_off": "0x9A0B10",
+    "slot_cap": 32,
+    "source": "battle[234].stage"
+   },
+   {
+    "rom_off": "0x9A2C58",
+    "slot_cap": 32,
+    "source": "battle[249].stage"
+   },
+   {
+    "rom_off": "0x9A5210",
+    "slot_cap": 32,
+    "source": "battle[266].stage"
+   },
+   {
+    "rom_off": "0x9ABC90",
+    "slot_cap": 32,
+    "source": "battle[314].stage"
+   },
+   {
+    "rom_off": "0x9AC570",
+    "slot_cap": 32,
+    "source": "battle[318].stage"
+   },
+   {
+    "rom_off": "0x9AE8F0",
+    "slot_cap": 32,
+    "source": "battle[334].stage"
+   },
+   {
+    "rom_off": "0x9AED60",
+    "slot_cap": 32,
+    "source": "battle[336].stage"
+   },
+   {
+    "rom_off": "0x9AFAB0",
+    "slot_cap": 32,
+    "source": "battle[342].stage"
+   },
+   {
+    "rom_off": "0x9B1550",
+    "slot_cap": 32,
+    "source": "battle[354].stage"
+   },
+   {
+    "rom_off": "0x9B43E8",
+    "slot_cap": 32,
+    "source": "battle[375].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167478",
+   "rom_off": "0x0CF768",
+   "ptr_site": "0x0CA900",
+   "slot_cap": 80,
+   "jp": "     Ｌ字ブロックが多用されたステージ{br}     かべをうまく使って敵を出しぬけ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_30",
+  "index": 30,
+  "sync_group": "stages",
+  "jp": "グレイブヤード",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F93C",
+    "ram_addr": "0x8007453C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A060"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD560",
+    "ram_addr": "0x80165270",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C4790"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDDCC",
+    "ram_addr": "0x80165ADC",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C53AC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF7B8",
+    "ram_addr": "0x801674C8",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA908"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C18",
+    "ram_addr": "0x8029FBF8",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145858"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F24",
+    "ram_addr": "0x8029FF04",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145940"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x1473BC",
+    "ram_addr": "0x802A039C",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1258624,
+      "lo_rom": 1258628,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A270",
+    "ram_addr": "0x801B8090",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116048"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x989AC0",
+    "slot_cap": 32,
+    "source": "battle[68].stage"
+   },
+   {
+    "rom_off": "0x99B250",
+    "slot_cap": 32,
+    "source": "battle[194].stage"
+   },
+   {
+    "rom_off": "0x99E558",
+    "slot_cap": 32,
+    "source": "battle[217].stage"
+   },
+   {
+    "rom_off": "0x9A2A20",
+    "slot_cap": 32,
+    "source": "battle[248].stage"
+   },
+   {
+    "rom_off": "0x9A5F60",
+    "slot_cap": 32,
+    "source": "battle[272].stage"
+   },
+   {
+    "rom_off": "0x9A94A0",
+    "slot_cap": 32,
+    "source": "battle[296].stage"
+   },
+   {
+    "rom_off": "0x9AA898",
+    "slot_cap": 32,
+    "source": "battle[305].stage"
+   },
+   {
+    "rom_off": "0x9AF640",
+    "slot_cap": 32,
+    "source": "battle[340].stage"
+   },
+   {
+    "rom_off": "0x9B3D40",
+    "slot_cap": 32,
+    "source": "battle[372].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801674EC",
+   "rom_off": "0x0CF7DC",
+   "ptr_site": "0x0CA914",
+   "slot_cap": 80,
+   "jp": "     はかが林立するきょうふのステージ{br}     レンガべいのすき間から弾をうて！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_31",
+  "index": 31,
+  "sync_group": "stages",
+  "jp": "マグマホール",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F8D4",
+    "ram_addr": "0x800744D4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A048"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD4E0",
+    "ram_addr": "0x801651F0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C4770"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDCE4",
+    "ram_addr": "0x801659F4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C530C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF82C",
+    "ram_addr": "0x8016753C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA91C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B98",
+    "ram_addr": "0x8029FB78",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145838"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146EA4",
+    "ram_addr": "0x8029FE84",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145900"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147240",
+    "ram_addr": "0x802A0220",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1257668,
+      "lo_rom": 1257672,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147928",
+    "ram_addr": "0x802A0908",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1325184,
+      "lo_rom": 1325188,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A1F0",
+    "ram_addr": "0x801B8010",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116028"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x985830",
+    "slot_cap": 32,
+    "source": "battle[38].stage"
+   },
+   {
+    "rom_off": "0x985A68",
+    "slot_cap": 32,
+    "source": "battle[39].stage"
+   },
+   {
+    "rom_off": "0x985CA0",
+    "slot_cap": 32,
+    "source": "battle[40].stage"
+   },
+   {
+    "rom_off": "0x985ED8",
+    "slot_cap": 32,
+    "source": "battle[41].stage"
+   },
+   {
+    "rom_off": "0x986110",
+    "slot_cap": 32,
+    "source": "battle[42].stage"
+   },
+   {
+    "rom_off": "0x9928C0",
+    "slot_cap": 32,
+    "source": "battle[132].stage"
+   },
+   {
+    "rom_off": "0x994360",
+    "slot_cap": 32,
+    "source": "battle[144].stage"
+   },
+   {
+    "rom_off": "0x998A60",
+    "slot_cap": 32,
+    "source": "battle[176].stage"
+   },
+   {
+    "rom_off": "0x99ADE0",
+    "slot_cap": 32,
+    "source": "battle[192].stage"
+   },
+   {
+    "rom_off": "0x99C648",
+    "slot_cap": 32,
+    "source": "battle[203].stage"
+   },
+   {
+    "rom_off": "0x9A0468",
+    "slot_cap": 32,
+    "source": "battle[231].stage"
+   },
+   {
+    "rom_off": "0x9A4288",
+    "slot_cap": 32,
+    "source": "battle[259].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167564",
+   "rom_off": "0x0CF854",
+   "ptr_site": "0x0CA928",
+   "slot_cap": 72,
+   "jp": "      まん中の丘にちゅういだ！{br}      のるとしずんでマグマがかおを出す",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_32",
+  "index": 32,
+  "sync_group": "stages",
+  "jp": "王家の石室",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F8F8",
+    "ram_addr": "0x800744F8",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x04A050"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD510",
+    "ram_addr": "0x80165220",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C477C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD34",
+    "ram_addr": "0x80165A44",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C5348"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF89C",
+    "ram_addr": "0x801675AC",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA930"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BC8",
+    "ram_addr": "0x8029FBA8",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145844"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146ED4",
+    "ram_addr": "0x8029FEB4",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145918"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A220",
+    "ram_addr": "0x801B8040",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x116034"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x983040",
+    "slot_cap": 32,
+    "source": "battle[20].stage"
+   },
+   {
+    "rom_off": "0x98FC60",
+    "slot_cap": 32,
+    "source": "battle[112].stage"
+   },
+   {
+    "rom_off": "0x997430",
+    "slot_cap": 32,
+    "source": "battle[166].stage"
+   },
+   {
+    "rom_off": "0x99A500",
+    "slot_cap": 32,
+    "source": "battle[188].stage"
+   },
+   {
+    "rom_off": "0x9A8518",
+    "slot_cap": 32,
+    "source": "battle[289].stage"
+   },
+   {
+    "rom_off": "0x9A9268",
+    "slot_cap": 32,
+    "source": "battle[295].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801675D0",
+   "rom_off": "0x0CF8C0",
+   "ptr_site": "0x0CA93C",
+   "slot_cap": 64,
+   "jp": "      しんぴてきな王家の石室{br}      石柱の立つ丘がポイントだ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_33",
+  "index": 33,
+  "sync_group": "stages",
+  "jp": "王家の城塞",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD51C",
+    "ram_addr": "0x8016522C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C4780"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD50",
+    "ram_addr": "0x80165A60",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C535C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF900",
+    "ram_addr": "0x80167610",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA944"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BD4",
+    "ram_addr": "0x8029FBB4",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145848"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146EE0",
+    "ram_addr": "0x8029FEC0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145920"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A22C",
+    "ram_addr": "0x801B804C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x116038"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98FE98",
+    "slot_cap": 32,
+    "source": "battle[113].stage"
+   },
+   {
+    "rom_off": "0x992218",
+    "slot_cap": 32,
+    "source": "battle[129].stage"
+   },
+   {
+    "rom_off": "0x999340",
+    "slot_cap": 32,
+    "source": "battle[180].stage"
+   },
+   {
+    "rom_off": "0x99DA40",
+    "slot_cap": 32,
+    "source": "battle[212].stage"
+   },
+   {
+    "rom_off": "0x9A8988",
+    "slot_cap": 32,
+    "source": "battle[291].stage"
+   },
+   {
+    "rom_off": "0x9AD730",
+    "slot_cap": 32,
+    "source": "battle[326].stage"
+   },
+   {
+    "rom_off": "0x9B0390",
+    "slot_cap": 32,
+    "source": "battle[346].stage"
+   },
+   {
+    "rom_off": "0x9B2B80",
+    "slot_cap": 32,
+    "source": "battle[364].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167634",
+   "rom_off": "0x0CF924",
+   "ptr_site": "0x0CA950",
+   "slot_cap": 72,
+   "jp": "  シンプルな城塞のステージ{br}  長い城塞を味方につけることができるか？",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_34",
+  "index": 34,
+  "sync_group": "stages",
+  "jp": "クレイジー飛行艇",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F8E4",
+    "ram_addr": "0x800744E4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A04C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD4FC",
+    "ram_addr": "0x8016520C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4778"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD18",
+    "ram_addr": "0x80165A28",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5334"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF96C",
+    "ram_addr": "0x8016767C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA958"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BB4",
+    "ram_addr": "0x8029FB94",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145840"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146EC0",
+    "ram_addr": "0x8029FEA0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145910"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A20C",
+    "ram_addr": "0x801B802C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116030"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x981E80",
+    "slot_cap": 32,
+    "source": "battle[12].stage"
+   },
+   {
+    "rom_off": "0x99A090",
+    "slot_cap": 32,
+    "source": "battle[186].stage"
+   },
+   {
+    "rom_off": "0x99CAB8",
+    "slot_cap": 32,
+    "source": "battle[205].stage"
+   },
+   {
+    "rom_off": "0x9B0C70",
+    "slot_cap": 32,
+    "source": "battle[350].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801676A8",
+   "rom_off": "0x0CF998",
+   "ptr_site": "0x0CA964",
+   "slot_cap": 72,
+   "jp": "      ゆれる飛行艇での戦い{br}      すべりおちるコンテナに気をつけろ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_35",
+  "index": 35,
+  "sync_group": "stages",
+  "jp": "リトル空母",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD4F0",
+    "ram_addr": "0x80165200",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C4774"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD04",
+    "ram_addr": "0x80165A14",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C5320"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CF9E0",
+    "ram_addr": "0x801676F0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA96C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BA8",
+    "ram_addr": "0x8029FB88",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x14583C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146EB4",
+    "ram_addr": "0x8029FE94",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145908"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A200",
+    "ram_addr": "0x801B8020",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x11602C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9983B8",
+    "slot_cap": 32,
+    "source": "battle[173].stage"
+   },
+   {
+    "rom_off": "0x9985F0",
+    "slot_cap": 32,
+    "source": "battle[174].stage"
+   },
+   {
+    "rom_off": "0x99CCF0",
+    "slot_cap": 32,
+    "source": "battle[206].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167714",
+   "rom_off": "0x0CFA04",
+   "ptr_site": "0x0CA978",
+   "slot_cap": 64,
+   "jp": "    空母上の大決戦！{br}    超音速戦闘機が目の前をとび立っていく",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_36",
+  "index": 36,
+  "sync_group": "stages",
+  "jp": "回転寿司",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD4B0",
+    "ram_addr": "0x801651C0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C4764"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDC8C",
+    "ram_addr": "0x8016599C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C52D0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFA44",
+    "ram_addr": "0x80167754",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA980"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B68",
+    "ram_addr": "0x8029FB48",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x14582C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E74",
+    "ram_addr": "0x8029FE54",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x1458E8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A1C0",
+    "ram_addr": "0x801B7FE0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x11601C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x996FC0",
+    "slot_cap": 32,
+    "source": "battle[164].stage"
+   },
+   {
+    "rom_off": "0x9971F8",
+    "slot_cap": 32,
+    "source": "battle[165].stage"
+   },
+   {
+    "rom_off": "0x9A80A8",
+    "slot_cap": 32,
+    "source": "battle[287].stage"
+   },
+   {
+    "rom_off": "0x9AA660",
+    "slot_cap": 32,
+    "source": "battle[304].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167778",
+   "rom_off": "0x0CFA68",
+   "ptr_site": "0x0CA98C",
+   "slot_cap": 80,
+   "jp": "     ハラの虫もなる回転寿司ステージ{br}     ゆのみのお茶にふれるとアッチッチ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_37",
+  "index": 37,
+  "sync_group": "stages",
+  "jp": "バースデイケーキ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CD4BC",
+    "ram_addr": "0x801651CC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4768"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDCA8",
+    "ram_addr": "0x801659B8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C52E4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFAB8",
+    "ram_addr": "0x801677C8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA994"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B74",
+    "ram_addr": "0x8029FB54",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145830"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E80",
+    "ram_addr": "0x8029FE60",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1458F0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A1CC",
+    "ram_addr": "0x801B7FEC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116020"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9A6EE8",
+    "slot_cap": 32,
+    "source": "battle[279].stage"
+   },
+   {
+    "rom_off": "0x9A7E70",
+    "slot_cap": 32,
+    "source": "battle[286].stage"
+   },
+   {
+    "rom_off": "0x9A9FB8",
+    "slot_cap": 32,
+    "source": "battle[301].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801677F4",
+   "rom_off": "0x0CFAE4",
+   "ptr_site": "0x0CA9A0",
+   "slot_cap": 76,
+   "jp": "    大きな大きなケーキのステージ{br}    ロウソクの火にふれるとダメージだぞ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_38",
+  "index": 38,
+  "sync_group": "stages",
+  "jp": "積み木列車",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04E2F0",
+    "ram_addr": "0x80072EF0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0495C0"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x04F890",
+    "ram_addr": "0x80074490",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x04A038"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD47C",
+    "ram_addr": "0x8016518C",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C4758"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDC30",
+    "ram_addr": "0x80165940",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0C5294"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFB30",
+    "ram_addr": "0x80167840",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CA9A8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146B34",
+    "ram_addr": "0x8029FB14",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x145820"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146E40",
+    "ram_addr": "0x8029FE20",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x1458D0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A18C",
+    "ram_addr": "0x801B7FAC",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x116010"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x981130",
+    "slot_cap": 32,
+    "source": "battle[6].stage"
+   },
+   {
+    "rom_off": "0x981368",
+    "slot_cap": 32,
+    "source": "battle[7].stage"
+   },
+   {
+    "rom_off": "0x996B50",
+    "slot_cap": 32,
+    "source": "battle[162].stage"
+   },
+   {
+    "rom_off": "0x996D88",
+    "slot_cap": 32,
+    "source": "battle[163].stage"
+   },
+   {
+    "rom_off": "0x99DEB0",
+    "slot_cap": 32,
+    "source": "battle[214].stage"
+   },
+   {
+    "rom_off": "0x9AA428",
+    "slot_cap": 32,
+    "source": "battle[303].stage"
+   },
+   {
+    "rom_off": "0x9B38D0",
+    "slot_cap": 32,
+    "source": "battle[370].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167864",
+   "rom_off": "0x0CFB54",
+   "ptr_site": "0x0CA9B4",
+   "slot_cap": 76,
+   "jp": "     移動する列車をうまくりようすれば{br}     せめにもまもりにも使えるぞ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_39",
+  "index": 39,
+  "sync_group": "stages",
+  "jp": "パニックキューブ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F904",
+    "ram_addr": "0x80074504",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A054"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD528",
+    "ram_addr": "0x80165238",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4784"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD6C",
+    "ram_addr": "0x80165A7C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5370"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFBA0",
+    "ram_addr": "0x801678B0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA9BC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BE0",
+    "ram_addr": "0x8029FBC0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x14584C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146EEC",
+    "ram_addr": "0x8029FECC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145928"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x14722C",
+    "ram_addr": "0x802A020C",
+    "slot_cap": 20,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1257648,
+      "lo_rom": 1257652,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A238",
+    "ram_addr": "0x801B8058",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x11603C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9822F0",
+    "slot_cap": 32,
+    "source": "battle[14].stage"
+   },
+   {
+    "rom_off": "0x991FE0",
+    "slot_cap": 32,
+    "source": "battle[128].stage"
+   },
+   {
+    "rom_off": "0x99A2C8",
+    "slot_cap": 32,
+    "source": "battle[187].stage"
+   },
+   {
+    "rom_off": "0x99C880",
+    "slot_cap": 32,
+    "source": "battle[204].stage"
+   },
+   {
+    "rom_off": "0x9A08D8",
+    "slot_cap": 32,
+    "source": "battle[233].stage"
+   },
+   {
+    "rom_off": "0x9A8BC0",
+    "slot_cap": 32,
+    "source": "battle[292].stage"
+   },
+   {
+    "rom_off": "0x9AAAD0",
+    "slot_cap": 32,
+    "source": "battle[306].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801678DC",
+   "rom_off": "0x0CFBCC",
+   "ptr_site": "0x0CA9C8",
+   "slot_cap": 72,
+   "jp": "      巨大なキューブが出たり入ったり{br}      地形が目まぐるしくかわるぞ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_40",
+  "index": 40,
+  "sync_group": "stages",
+  "jp": "機械塔",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F94C",
+    "ram_addr": "0x8007454C",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x04A064"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD570",
+    "ram_addr": "0x80165280",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x0C4794"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDDE4",
+    "ram_addr": "0x80165AF4",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x0C53C0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFC14",
+    "ram_addr": "0x80167924",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x0CA9D0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C28",
+    "ram_addr": "0x8029FC08",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x14585C"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F34",
+    "ram_addr": "0x8029FF14",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x145948"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147920",
+    "ram_addr": "0x802A0900",
+    "slot_cap": 8,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1325144,
+      "lo_rom": 1325148,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A280",
+    "ram_addr": "0x801B80A0",
+    "slot_cap": 8,
+    "ptr_sites": [
+     "0x11604C"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x989CF8",
+    "slot_cap": 32,
+    "source": "battle[69].stage"
+   },
+   {
+    "rom_off": "0x993A80",
+    "slot_cap": 32,
+    "source": "battle[140].stage"
+   },
+   {
+    "rom_off": "0x99B018",
+    "slot_cap": 32,
+    "source": "battle[193].stage"
+   },
+   {
+    "rom_off": "0x99BFA0",
+    "slot_cap": 32,
+    "source": "battle[200].stage"
+   },
+   {
+    "rom_off": "0x99F950",
+    "slot_cap": 32,
+    "source": "battle[226].stage"
+   },
+   {
+    "rom_off": "0x9A1860",
+    "slot_cap": 32,
+    "source": "battle[240].stage"
+   },
+   {
+    "rom_off": "0x9ACE50",
+    "slot_cap": 32,
+    "source": "battle[322].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167940",
+   "rom_off": "0x0CFC30",
+   "ptr_site": "0x0CA9DC",
+   "slot_cap": 88,
+   "jp": "  円形フィールドを移動しながら戦うステージ{br}  ゆうりなポジションがへんかしつづけるぞ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_41",
+  "index": 41,
+  "sync_group": "stages",
+  "jp": "ドレッドベーシック",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F954",
+    "ram_addr": "0x80074554",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A068"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD578",
+    "ram_addr": "0x80165288",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4798"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDDFC",
+    "ram_addr": "0x80165B0C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C53D4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFC88",
+    "ram_addr": "0x80167998",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CA9E4"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C30",
+    "ram_addr": "0x8029FC10",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145860"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F3C",
+    "ram_addr": "0x8029FF1C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145950"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A288",
+    "ram_addr": "0x801B80A8",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116050"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x989F30",
+    "slot_cap": 32,
+    "source": "battle[70].stage"
+   },
+   {
+    "rom_off": "0x992F68",
+    "slot_cap": 32,
+    "source": "battle[135].stage"
+   },
+   {
+    "rom_off": "0x9997B0",
+    "slot_cap": 32,
+    "source": "battle[182].stage"
+   },
+   {
+    "rom_off": "0x99B8F8",
+    "slot_cap": 32,
+    "source": "battle[197].stage"
+   },
+   {
+    "rom_off": "0x99E320",
+    "slot_cap": 32,
+    "source": "battle[216].stage"
+   },
+   {
+    "rom_off": "0x99F4E0",
+    "slot_cap": 32,
+    "source": "battle[224].stage"
+   },
+   {
+    "rom_off": "0x9A2E90",
+    "slot_cap": 32,
+    "source": "battle[250].stage"
+   },
+   {
+    "rom_off": "0x9AE248",
+    "slot_cap": 32,
+    "source": "battle[331].stage"
+   },
+   {
+    "rom_off": "0x9B22A0",
+    "slot_cap": 32,
+    "source": "battle[360].stage"
+   },
+   {
+    "rom_off": "0x9B4620",
+    "slot_cap": 32,
+    "source": "battle[376].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x801679C4",
+   "rom_off": "0x0CFCB4",
+   "ptr_site": "0x0CA9F0",
+   "slot_cap": 80,
+   "jp": "  やみ組織ドレッドが訓練に使うというステージ{br}  コーナーのマグマは死のにおい",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_42",
+  "index": 42,
+  "sync_group": "stages",
+  "jp": "デッドライン",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F92C",
+    "ram_addr": "0x8007452C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A05C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD550",
+    "ram_addr": "0x80165260",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C478C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDDAC",
+    "ram_addr": "0x80165ABC",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C5398"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFD04",
+    "ram_addr": "0x80167A14",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CA9F8"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C08",
+    "ram_addr": "0x8029FBE8",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145854"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F14",
+    "ram_addr": "0x8029FEF4",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145938"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147260",
+    "ram_addr": "0x802A0240",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1257708,
+      "lo_rom": 1257712,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x147270",
+    "ram_addr": "0x802A0250",
+    "slot_cap": 16,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1257728,
+      "lo_rom": 1257732,
+      "mode": "ADDIU",
+      "jal": "0x802951A8"
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A260",
+    "ram_addr": "0x801B8080",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116044"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x982528",
+    "slot_cap": 32,
+    "source": "battle[15].stage"
+   },
+   {
+    "rom_off": "0x982760",
+    "slot_cap": 32,
+    "source": "battle[16].stage"
+   },
+   {
+    "rom_off": "0x987508",
+    "slot_cap": 32,
+    "source": "battle[51].stage"
+   },
+   {
+    "rom_off": "0x989888",
+    "slot_cap": 32,
+    "source": "battle[67].stage"
+   },
+   {
+    "rom_off": "0x991938",
+    "slot_cap": 32,
+    "source": "battle[125].stage"
+   },
+   {
+    "rom_off": "0x9931A0",
+    "slot_cap": 32,
+    "source": "battle[136].stage"
+   },
+   {
+    "rom_off": "0x994E78",
+    "slot_cap": 32,
+    "source": "battle[149].stage"
+   },
+   {
+    "rom_off": "0x99B488",
+    "slot_cap": 32,
+    "source": "battle[195].stage"
+   },
+   {
+    "rom_off": "0x99CF28",
+    "slot_cap": 32,
+    "source": "battle[207].stage"
+   },
+   {
+    "rom_off": "0x99E790",
+    "slot_cap": 32,
+    "source": "battle[218].stage"
+   },
+   {
+    "rom_off": "0x99FB88",
+    "slot_cap": 32,
+    "source": "battle[227].stage"
+   },
+   {
+    "rom_off": "0x9A1CD0",
+    "slot_cap": 32,
+    "source": "battle[242].stage"
+   },
+   {
+    "rom_off": "0x9AC100",
+    "slot_cap": 32,
+    "source": "battle[316].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167A38",
+   "rom_off": "0x0CFD28",
+   "ptr_site": "0x0CAA04",
+   "slot_cap": 76,
+   "jp": "  ベルトコンベアの行きつく先はマグマの海{br}  あわてずさわがずあいてをおとせ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_43",
+  "index": 43,
+  "sync_group": "stages",
+  "jp": "ローリングウォール",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F918",
+    "ram_addr": "0x80074518",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x04A058"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD53C",
+    "ram_addr": "0x8016524C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C4788"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDD88",
+    "ram_addr": "0x80165A98",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0C5384"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFD74",
+    "ram_addr": "0x80167A84",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CAA0C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146BF4",
+    "ram_addr": "0x8029FBD4",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145850"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146F00",
+    "ram_addr": "0x8029FEE0",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x145930"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A24C",
+    "ram_addr": "0x801B806C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x116040"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x9820B8",
+    "slot_cap": 32,
+    "source": "battle[13].stage"
+   },
+   {
+    "rom_off": "0x989650",
+    "slot_cap": 32,
+    "source": "battle[66].stage"
+   },
+   {
+    "rom_off": "0x9933D8",
+    "slot_cap": 32,
+    "source": "battle[137].stage"
+   },
+   {
+    "rom_off": "0x995BC8",
+    "slot_cap": 32,
+    "source": "battle[155].stage"
+   },
+   {
+    "rom_off": "0x99C1D8",
+    "slot_cap": 32,
+    "source": "battle[201].stage"
+   },
+   {
+    "rom_off": "0x9A1A98",
+    "slot_cap": 32,
+    "source": "battle[241].stage"
+   },
+   {
+    "rom_off": "0x9AA1F0",
+    "slot_cap": 32,
+    "source": "battle[302].stage"
+   },
+   {
+    "rom_off": "0x9B1318",
+    "slot_cap": 32,
+    "source": "battle[353].stage"
+   },
+   {
+    "rom_off": "0x9B3F78",
+    "slot_cap": 32,
+    "source": "battle[373].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167AAC",
+   "rom_off": "0x0CFD9C",
+   "ptr_site": "0x0CAA18",
+   "slot_cap": 80,
+   "jp": "    グルグル回るかべで大パニック！{br}    ポッドがどっちにころがるかわからない！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_44",
+  "index": 44,
+  "sync_group": "stages",
+  "jp": "体育倉庫",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CFDEC",
+    "ram_addr": "0x80167AFC",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x0CAA20"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x147010",
+    "ram_addr": "0x8029FFF0",
+    "slot_cap": 12,
+    "ptr_sites": [
+     "0x1459A0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167B20",
+   "rom_off": "0x0CFE10",
+   "ptr_site": "0x0CAA2C",
+   "slot_cap": 28,
+   "jp": "     現実空間でのバトル！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_45",
+  "index": 45,
+  "sync_group": "stages",
+  "jp": "メディカルセンター",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CFE2C",
+    "ram_addr": "0x80167B3C",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x0CAA34"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x14701C",
+    "ram_addr": "0x8029FFFC",
+    "slot_cap": 20,
+    "ptr_sites": [
+     "0x1459A8"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167B68",
+   "rom_off": "0x0CFE58",
+   "ptr_site": "0x0CAA40",
+   "slot_cap": 28,
+   "jp": "     現実空間でのバトル！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_46",
+  "index": 46,
+  "sync_group": "stages",
+  "jp": "ノジマビル裏",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CFE74",
+    "ram_addr": "0x80167B84",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CAA48"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x147030",
+    "ram_addr": "0x802A0010",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x1459B0"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167BAC",
+   "rom_off": "0x0CFE9C",
+   "ptr_site": "0x0CAA54",
+   "slot_cap": 28,
+   "jp": "     現実空間でのバトル！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_47",
+  "index": 47,
+  "sync_group": "stages",
+  "jp": "スフィアステーション",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F9C0",
+    "ram_addr": "0x800745C0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x04A07C"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD5E4",
+    "ram_addr": "0x801652F4",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C47AC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDEA8",
+    "ram_addr": "0x80165BB8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0C5438"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFEB8",
+    "ram_addr": "0x80167BC8",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CAA5C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146C9C",
+    "ram_addr": "0x8029FC7C",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145874"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146FA8",
+    "ram_addr": "0x8029FF88",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x145978"
+    ],
+    "text_refs": [
+     {
+      "hi_rom": 1230212,
+      "lo_rom": 1230252,
+      "mode": "ADDIU",
+      "jal": null
+     }
+    ],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A2F4",
+    "ram_addr": "0x801B8114",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x116064"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98A168",
+    "slot_cap": 32,
+    "source": "battle[71].stage"
+   },
+   {
+    "rom_off": "0x992D30",
+    "slot_cap": 32,
+    "source": "battle[134].stage"
+   },
+   {
+    "rom_off": "0x994A08",
+    "slot_cap": 32,
+    "source": "battle[147].stage"
+   },
+   {
+    "rom_off": "0x9A9910",
+    "slot_cap": 32,
+    "source": "battle[298].stage"
+   },
+   {
+    "rom_off": "0x9B0EA8",
+    "slot_cap": 32,
+    "source": "battle[351].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167BF8",
+   "rom_off": "0x0CFEE8",
+   "ptr_site": "0x0CAA68",
+   "slot_cap": 64,
+   "jp": "    球形のステージ{br}    バンクをせいするものが勝利をつかむ！",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_48",
+  "index": 48,
+  "sync_group": "stages",
+  "jp": "ダークスター",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x04F9D8",
+    "ram_addr": "0x800745D8",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x04A080"
+    ],
+    "text_refs": [],
+    "source": "ov00"
+   },
+   {
+    "rom_off": "0x0CD5FC",
+    "ram_addr": "0x8016530C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C47B0"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CDED0",
+    "ram_addr": "0x80165BE0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0C544C"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x0CFF28",
+    "ram_addr": "0x80167C38",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x0CAA70"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x146CB4",
+    "ram_addr": "0x8029FC94",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145878"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x146FC0",
+    "ram_addr": "0x8029FFA0",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x145980"
+    ],
+    "text_refs": [],
+    "source": "ov08"
+   },
+   {
+    "rom_off": "0x11A30C",
+    "ram_addr": "0x801B812C",
+    "slot_cap": 16,
+    "ptr_sites": [
+     "0x116068"
+    ],
+    "text_refs": [],
+    "source": "ov10"
+   },
+   {
+    "rom_off": "0x98A3A0",
+    "slot_cap": 32,
+    "source": "battle[72].stage"
+   },
+   {
+    "rom_off": "0x9A0F80",
+    "slot_cap": 32,
+    "source": "battle[236].stage"
+   },
+   {
+    "rom_off": "0x9A27E8",
+    "slot_cap": 32,
+    "source": "battle[247].stage"
+   },
+   {
+    "rom_off": "0x9A6198",
+    "slot_cap": 32,
+    "source": "battle[273].stage"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167C60",
+   "rom_off": "0x0CFF50",
+   "ptr_site": "0x0CAA7C",
+   "slot_cap": 80,
+   "jp": "    しっこくの宇宙空間にひそむ敵のすがたを{br}    キミはとらえることができるか？",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_49",
+  "index": 49,
+  "sync_group": "stages",
+  "jp": "ローアングルステージＡ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0CFFA0",
+    "ram_addr": "0x80167CB0",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CAA84"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x147148",
+    "ram_addr": "0x802A0128",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256036,
+      "lo_rom": 1256044,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167CE4",
+   "rom_off": "0x0CFFD4",
+   "ptr_site": "0x0CAA90",
+   "slot_cap": 68,
+   "jp": "     ベーシックステージＶ２を{br}     ひくい視点からうつしたステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_50",
+  "index": 50,
+  "sync_group": "stages",
+  "jp": "ローアングルステージＢ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0D0018",
+    "ram_addr": "0x80167D28",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CAA98"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x147178",
+    "ram_addr": "0x802A0158",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256060,
+      "lo_rom": 1256080,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167D5C",
+   "rom_off": "0x0D004C",
+   "ptr_site": "0x0CAAA4",
+   "slot_cap": 60,
+   "jp": "     クレバスコートを{br}     ひくい視点からうつしたステージ",
+   "en": ""
+  }
+ },
+ {
+  "id": "stage_51",
+  "index": 51,
+  "sync_group": "stages",
+  "jp": "ローアングルステージＣ",
+  "en": "",
+  "sync_sites": [
+   {
+    "rom_off": "0x0D0088",
+    "ram_addr": "0x80167D98",
+    "slot_cap": 24,
+    "ptr_sites": [
+     "0x0CAAAC"
+    ],
+    "text_refs": [],
+    "source": "ov06"
+   },
+   {
+    "rom_off": "0x1471A0",
+    "ram_addr": "0x802A0180",
+    "slot_cap": 24,
+    "ptr_sites": [],
+    "text_refs": [
+     {
+      "hi_rom": 1256088,
+      "lo_rom": 1256108,
+      "mode": "ADDIU",
+      "jal": "0x8029D4D8"
+     }
+    ],
+    "source": "ov08"
+   }
+  ],
+  "desc": {
+   "format": "richtext",
+   "ram_addr": "0x80167DCC",
+   "rom_off": "0x0D00BC",
+   "ptr_site": "0x0CAAB8",
+   "slot_cap": 68,
+   "jp": "     ギガンティックステージを{br}     ひくい視点からうつしたステージ",
+   "en": ""
+  }
+ }
+]

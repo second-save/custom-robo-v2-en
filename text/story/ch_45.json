@@ -1,0 +1,747 @@
+[
+ {
+  "id": "ch45_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch45_000C1",
+  "pool_off": 193,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_0011C",
+  "pool_off": 284,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_00194",
+  "pool_off": 404,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_001BA",
+  "pool_off": 442,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_003B6",
+  "pool_off": 950,
+  "raw_len": 20,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "パーツとりあげバトル",
+  "en": ""
+ },
+ {
+  "id": "ch45_003D4",
+  "pool_off": 980,
+  "raw_len": 1000,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、　ボクはシンイチ。$R　このコテージのガイドだよ。$W$P「キミの名まえは$R　$A00君だったよね。$R　話はきいてるよ、　よろしくね。$W$P「ここのルールは$R　“パーツとりあげバトル”　だよ。$W$P「ここでは、　どのロボもパーツも$R　１回ずつしか使うことができないんだ。$W$P「だから、　勝ちすすむたびに、$R　使えるロボやパーツが$R　どんどんへっていくんだよ。$W$P「ただし、$R　$A00君が負けたバトルで$R　使ってたパーツはへらないよ。$W$P「勝ったときに使ってた$R　ロボやパーツだけが$R　そのあと使えなくなるんだ。$W$P「ただし、　レッグだけは例外〔れいがい〕で、$R　おなじものが何回でも使えるよ。$W$P「レッグは、　ほかのパーツとちがって$R　しゅるいが少ないからね。$W$P「この　“パーツとりあげバトル”　は、$R　激闘編のきほんともいえる$R　ルールなんだ。$W$P「このルールだと、$R　いろんなロボやパーツを$R　使いこなさなきゃならないから、$W$P「カスタムロボ・バトルをマスターするのに$R　もってこいなんだよ。$W$P「これからもどんどん出てくるから、$R　がんばってなれてね。$W$P「・・・もう１回説明する？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_007BD",
+  "pool_off": 1981,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「じゃ、　さっそく行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0080E",
+  "pool_off": 2062,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「ボクのじゅんばんはまだだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0085D",
+  "pool_off": 2141,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0089A",
+  "pool_off": 2202,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクはね、$R　“理論派〔りろんは〕のシンちゃん”　と$R　よばれているんだ。$W$P$F01「かんたんには負けないからね。$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_00950",
+  "pool_off": 2384,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「ボクの理論派バトル、$R　見せてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00995",
+  "pool_off": 2453,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクの勝ちだね。$W$R　もっとかんがえて戦わなきゃ勝てないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_009EF",
+  "pool_off": 2543,
+  "raw_len": 420,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「$A00君、　おめでとう！$R　いい試合だったよ。$W$P「ここをクリアしたことで、$R　つぎは　“タイヘイのコテージ”　に$R　行けるようになったよ！$W$P「ここを出たら$R　となりのたてものを見てごらん。$W$P「　“タイヘイのコテージ”　って$R　名まえがついてるはずだよ。$W$P「この　“シンイチのコテージ”　にも、$R　いつでももどってこれるからね。$R　ときどきまたチャレンジしに来てね。$W$P「・・・もう１回説明する？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_00BA8",
+  "pool_off": 2984,
+  "raw_len": 370,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ここをクリアしたことで、$R　つぎは　“タイヘイのコテージ”　に$R　行けるようになったよ！$W$P「ここを出たら$R　となりのたてものを見てごらん。$W$P「　“タイヘイのコテージ”　って$R　名まえがついてるはずだよ。$W$P「この　“シンイチのコテージ”　にも、$R　いつでももどってこれるからね。$R　ときどきまたチャレンジしに来てね。$W$P「・・・もう１回説明する？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_00D1B",
+  "pool_off": 3355,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゃ、　またね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00D45",
+  "pool_off": 3397,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「あ、　じゅんばん前の$R　コマンダーとのおしゃべりは禁止だよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00D92",
+  "pool_off": 3474,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「さあ、　早くはじめようよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00DCD",
+  "pool_off": 3533,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00E08",
+  "pool_off": 3592,
+  "raw_len": 446,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P「アンタ、　$A00っていったよね。$R　ウワサはきいてるよ。$W$R　ゴライアスをブッつぶしたんだって？$W$P「ヘヘー、$R　そういうすごいヤツをまってたんだ！$W$P「アタシね、　グレート・ロボカップ$R　本選〔ほんせん〕出場をめざしてるの！$W$P「だから、$R　強いコマンダーとバンバン戦って$R　たくさんけいけんをつみたいわけよ。$W$P$F01「じゃ、　バトルしよっか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_00FC7",
+  "pool_off": 4039,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_00FFE",
+  "pool_off": 4094,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「おおっ！？$W$R　ウワサの$A00を$R　たおしちゃったぞ！$W$P「今年のグレート・ロボカップ本選出場は$R　もらったかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0107F",
+  "pool_off": 4223,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02カリン「ぬぬぬ、$R　このカリンさまをたおすとは$S09・・・$S99$R　ゆ、　ゆるせん$S09・・・$S99$W$F00ナンちって。$W$P「アンタ、　やるじゃん。$R　また戦おうね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01132",
+  "pool_off": 4402,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「じゅんびがよければ$R　デッキの前に立つのだー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01171",
+  "pool_off": 4465,
+  "raw_len": 376,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F04「おお、　$A00よ、$R　ゴライアス基地では$R　チョイとばかりせわになったのだ。$W$P$F01「そのはたらきをみとめ、$R　ほうびとしてオレさまが$R　ちょくせつあいてしてやるのだ。$W$P$F03「ガハハ、　ありがたいだろう。$W$R$F01　さあ、　えんりょせずに$R　『はい』　といえ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_012EA",
+  "pool_off": 4842,
+  "raw_len": 702,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04フカシ「おっと、　そうそう、$R　かんだいなるフカシさまが、$R　ありがたいアドバイスをしてやるのだ。$W$P$F00「さいしょに説明したとおり、$R　ここのルールは$R　“パーツとりあげバトル”　なのだ。$W$P「このあと、　ちゃんと$R　カスタマイズがめんを$R　ひらいてみるのだぞ。$W$P「さっきのバトルで$R　勝ったときに使っていたロボとパーツは、$W$P「名前のところがくらくなって、$R　使えなくなっているのだ。$W$P$F03「これからは、　とくいなカスタマイズを$R　ふやしていかないと$R　勝ちすすめないのだ、　ふふふ。$W$P$F04「レッグは例外だかんね。$W$R　レッグだけは、　つぎもおなじものが$R　使えるのだ。$W$P$F00「それでは$S09・・・$S99$W$R$F01　よっしゃあぁぁ、　達人のバトルに$R　おそれいるがいいのだあぁぁっ！」$V40　$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_015A9",
+  "pool_off": 5545,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「ガハハハハーッ。$W$R$F01　まだまだこのフカシさまと$R　戦えるうつわじゃなかったようだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01612",
+  "pool_off": 5650,
+  "raw_len": 408,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フカシ「$S09む$S99・む$S09む・・・$S99、$W$R$F01　うむ！　おみごとなのだ！$W$P$F03「ほうびとして、　オマエを$R　オレさまのえいえんのライバルに$R　にんていしてやるのだ！$W$P「$S09・・・$S99えっ？$W$R$F04　ホログラムのオレさまからも$R　同じことをいわれた？$W$P$F03「くぅ〜、　このフカシさまから$R　２回もライバルにんていされるとは$R　かほう者よのぉ！$W$P$F00「では、　さらばなのだ、$R　わがライバルよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_017BB",
+  "pool_off": 6075,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「じゅんびがよければ$R　デッキの前にお立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_017FC",
+  "pool_off": 6140,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「オーッホッホッホ！$R　ワタクシの名まえはカトレア。$W$P$F00「ロボメーカー・ラムダ社の$R　社長れいじょうにして$R　会長のまごむすめですわ。$W$P「お金、　びぼう、　才能、$R　すべてがそろった$R　パーフェクト・コマンダーですことよ！$W$P$F01「では、$R　バトルのじゅんびはよろしくって？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_01927",
+  "pool_off": 6439,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01980",
+  "pool_off": 6528,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「すべてのコマンダーは$R　ワタクシの前にひれふすのですわ、$R　オーッホッホッホ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_019E1",
+  "pool_off": 6625,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02カトレア「まあ、　すこしはやりますわね。$R　楽しいバトルでしたわ、$R　オホホホホホホ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01A4D",
+  "pool_off": 6733,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「じゅんびがよければ$R　デッキの前に立つネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01A8A",
+  "pool_off": 6794,
+  "raw_len": 126,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ハーイ、　ボクはジェイク！$R　アメリカ生まれのナイス・コマンダーネ！$W$R　さあ、　ボクとバトル、　ＯＫネ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_01B09",
+  "pool_off": 6921,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ヘイ、　レッツバトルネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01B34",
+  "pool_off": 6964,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ニッポンのコマンダーのレベル、$R　そんなものデスカァ？$W$P「それではアメリカのチャレンジャーたちに$R　ぬかれる日も近そうデスネ、$R　ハッハッハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01BD5",
+  "pool_off": 7125,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ジェイク「オー！$R　ユー、　ナイス・コマンダーネ！$W$P$F00「でも、　ユーのクセはつかんだネ。$R　つぎの対戦が楽しみネ、　フフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01C82",
+  "pool_off": 7298,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０２］「シンイチのコテージ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch45_01CB7",
+  "pool_off": 7351,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01CF6",
+  "pool_off": 7414,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01D19",
+  "pool_off": 7449,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01D86",
+  "pool_off": 7558,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch45_01DA1",
+  "pool_off": 7585,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch45_01E04",
+  "pool_off": 7684,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_01E3B",
+  "pool_off": 7739,
+  "raw_len": 998,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、　ボクはシンイチ。$R　このコテージのガイドだよ。$W$P「キミの名まえは$R　$A00君だったよね。$R　話はきいてるよ、　よろしくね。$W$P「ここのルールは$R　“パーツとりあげバトル”　だよ。$W$P「ここでは、　どのロボもパーツも$R　１回ずつしか使うことができないんだ。$W$P「だから、　勝ちすすむたびに、$R　使えるロボやパーツが$R　どんどんへっていくんだよ。$W$P「ただし、$R　$A00君が負けたバトルで$R　使ってたパーツはへらないよ。$W$P「勝ったときに使ってた$R　ロボやパーツだけが$R　そのあと使えなくなるんだ。$W$P「ただし、　レッグだけは例外〔れいがい〕で、$R　おなじものが何回でも使えるよ。$W$P「レッグは、　ほかのパーツとちがって$R　しゅるいが少ないからね。$W$P「この　“パーツとりあげバトル”　は、$R　激闘編のきほんともいえる$R　ルールなんだ。$W$P「このルールだと、$R　いろんなロボやパーツを$R　使いこなさなきゃならないから、$W$P「カスタムロボ・バトルをマスターするのに$R　もってこいなんだよ。$W$P「これからもどんどん出てくるから、$R　がんばってなれてね。$W$P「・・・もう１回説明する？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_02222",
+  "pool_off": 8738,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクはね、$R　“理論派〔りろんは〕のシンちゃん”　と$R　よばれているんだ。$W$P$F01「かんたんには負けないからね。$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_022C1",
+  "pool_off": 8897,
+  "raw_len": 418,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「$A00君、　おめでとう！$R　いい試合だったよ。$W$P「ここをクリアしたことで、$R　つぎは　“タイヘイのコテージ”　に$R　行けるようになったよ！$W$P「ここを出たら$R　となりのたてものを見てごらん。$W$P「　“タイヘイのコテージ”　って$R　名まえがついてるはずだよ。$W$P「この　“シンイチのコテージ”　にも、$R　いつでももどってこれるからね。$R　ときどきまたチャレンジしに来てね。$W$P「・・・もう１回説明する？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_02464",
+  "pool_off": 9316,
+  "raw_len": 368,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ここをクリアしたことで、$R　つぎは　“タイヘイのコテージ”　に$R　行けるようになったよ！$W$P「ここを出たら$R　となりのたてものを見てごらん。$W$P「　“タイヘイのコテージ”　って$R　名まえがついてるはずだよ。$W$P「この　“シンイチのコテージ”　にも、$R　いつでももどってこれるからね。$R　ときどきまたチャレンジしに来てね。$W$P「・・・もう１回説明する？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_025D5",
+  "pool_off": 9685,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0261A",
+  "pool_off": 9754,
+  "raw_len": 444,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P「アンタ、　$A00っていったよね。$R　ウワサはきいてるよ。$W$R　ゴライアスをブッつぶしたんだって？$W$P「ヘヘー、$R　そういうすごいヤツをまってたんだ！$W$P「アタシね、　グレート・ロボカップ$R　本選〔ほんせん〕出場をめざしてるの！$W$P「だから、$R　強いコマンダーとバンバン戦って$R　たくさんけいけんをつみたいわけよ。$W$P$F01「じゃ、　バトルしよっか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_027D7",
+  "pool_off": 10199,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_0281C",
+  "pool_off": 10268,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F04「おお、　$A00よ、$R　ゴライアス基地では$R　チョイとばかりせわになったのだ。$W$P$F01「そのはたらきをみとめ、$R　ほうびとしてオレさまが$R　ちょくせつあいてしてやるのだ。$W$P$F03「ガハハ、　ありがたいだろう。$W$R$F01　さあ、　えんりょせずに$R　『はい』　といえ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_02993",
+  "pool_off": 10643,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_029D8",
+  "pool_off": 10712,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「オーッホッホッホ！$R　ワタクシの名まえはカトレア。$W$P$F00「ロボメーカー・ラムダ社の$R　社長れいじょうにして$R　会長のまごむすめですわ。$W$P「お金、　びぼう、　才能、$R　すべてがそろった$R　パーフェクト・コマンダーですことよ！$W$P$F01「では、$R　バトルのじゅんびはよろしくって？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_02B01",
+  "pool_off": 11009,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０２　「シンイチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch45_02B46",
+  "pool_off": 11078,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ハーイ、　ボクはジェイク！$R　アメリカ生まれのナイス・コマンダーネ！$W$R　さあ、　ボクとバトル、　ＯＫネ？」$W",
+  "en": ""
+ }
+]

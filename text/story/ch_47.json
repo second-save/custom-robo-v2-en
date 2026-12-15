@@ -1,0 +1,1449 @@
+[
+ {
+  "id": "ch47_00000",
+  "pool_off": 0,
+  "raw_len": 24,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ch47_0011E",
+  "pool_off": 286,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_00174",
+  "pool_off": 372,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_001EC",
+  "pool_off": 492,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_00212",
+  "pool_off": 530,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_0043D",
+  "pool_off": 1085,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「こ、　これは$S09・・・$S99$R　どういうこと・・・？$W$R　どっちかが$S09・・・$S99ニセモノ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_004A8",
+  "pool_off": 1192,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「$B00$S09・・・$S99$R　いかにもニセモノくさい名まえね・・・。$W$P「いつもとふくの色もちがうし、$R　ロボも少しちがってるし、$R　へんだなとは思ってたけど・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00569",
+  "pool_off": 1385,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「$B00$S09・・・$S99$R　いかにもニセモノくさい名まえね・・・。$W$P「いつもとふくの色もちがうし、$R　ロボも少しちがってるし、$R　クツもとんがってるじゃないの！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00616",
+  "pool_off": 1558,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「$S09・・・$S99たしかに、$R　ワタシの目から見ても$R　なかなかの実力だったわ。$W$P「なら・・・、$R　なおさらアナタのもくてきは何なの！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_006AD",
+  "pool_off": 1709,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「ゆうめい人に$R　シットしてるだけじゃないの！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_006EA",
+  "pool_off": 1770,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「な・・・何いってるのよ、　アナタ！$W$P「$A00！$R　こんなヤツの$R　くちぐるまにのっちゃダメよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00776",
+  "pool_off": 1910,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「いったい何者なの、　コイツ・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_007A9",
+  "pool_off": 1961,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「ほらほら、$R　そんなところでおしゃべりしてないで$R　早くバトルよ、　バトル！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00832",
+  "pool_off": 2098,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「いったい今のコマンダー・・・、$R　だれ・・・？$W$P「だれかが$A00に$R　へんそうしてるにしても、$R　あれだけの実力者、　そうはいないわ。$W$P「う〜ん、　あやしいわね・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_008EB",
+  "pool_off": 2283,
+  "raw_len": 248,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「わかった、　わかりましたよ！$R　つづけますよぉ！$W$P$F00「・・・ええと、　じゃ、$R　$A00が今のところ$R　１勝ってことね。$W$P「５連勝したら$R　ワタシがデートしてあげる$R　ってルールなの。$W$P「あと４勝だよ。$R　がんばってね、　エヘヘ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00A48",
+  "pool_off": 2632,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「今回はワタシは戦わないよ。$W$P$F01「男どもよ、$R　ワタシをかけて戦うがよいぞ$S09・・・$S99$W$R$F00　なんちゃって」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00AC9",
+  "pool_off": 2761,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「すなおじゃないなぁ、　ハヤオゥ！$W$R　ワタシにラブラブって$R　はっきりいいなさいよぅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00B30",
+  "pool_off": 2864,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「$A00、　ハヤオってね、$R　ワタシとおなじ学校の$R　同級生〔どうきゅうせい〕なんだよ。$W$P「ワタシのことがすきなくせに$R　すなおじゃなくてこまっちゃうんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00BD9",
+  "pool_off": 3033,
+  "raw_len": 116,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「$A00、　スゴーイ！$R　おめでとう！$W$P「はえあるワタシとのデートけんは$R　$A00がかくとくしましたー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00C4E",
+  "pool_off": 3150,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「マ、　マモルお兄ちゃん・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00C7D",
+  "pool_off": 3197,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「ゴ・・・ゴメンなさい・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00CA8",
+  "pool_off": 3240,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「ひ、　ひぇっ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00CD8",
+  "pool_off": 3288,
+  "raw_len": 390,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「・・・あぁ、　ビックリしたぁ。$R　いきなり来るんだものなぁ・・・。$W$P「あ、　$A00は会うの$R　はじめてだったよね。$R　今のがワタシのお兄ちゃん。$W$P「今はポリス隊めざして$R　勉強中なんだけど、$R　あのとおりうるさくてこまっちゃう。$W$P「$S09・・・$S99$F00それはそうと、$R　やくそくどおり、　デートしてあげるネ！$W$P「そうねえ、$R　すいぞくかんにでも行きましょうか、$R　エヘヘ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00E71",
+  "pool_off": 3697,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「やーん、$R　イルカちゃん、　かわいいっ！$W$R　ここに来てよかったね、　$A00」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00ECC",
+  "pool_off": 3788,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「それはそうと、$R　ねえ、　$A00、$R　おなかすかない？$W$P$F00「ユリエねえ、$R　サザエのつぼやきがたべたいなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00F49",
+  "pool_off": 3913,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「何、　つっ立ってんのよ？$W$R$F01　こういうときは$R　男の子がかいに行くものなのよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_00FAC",
+  "pool_off": 4012,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「えっ？$R　サザエのつぼやきがないから$R　イカのまるやきをかってきた？$W$P$F02「やだやだやだもん！$R　ユリエ、$R　サザエのつぼやきがたべたいの！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0104B",
+  "pool_off": 4171,
+  "raw_len": 222,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「えっ？$W$P「近くのりょうしさんにたのんだけど、$R　サザエのつぼやきがなかったから、$R　生ガキをわけてもらってきた？$W$P$F02「やだやだやだもん！$R　ユリエ、　生ガキじゅるじゅるしてるから$R　キライなんだもん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0112A",
+  "pool_off": 4394,
+  "raw_len": 262,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「えっ？$R　どうしても見つからないから$R　アワビでかんべんしてくれ？$W$P$F00「ま、　それでもいっか。$W$R　$A00、　どうもありがとう。$R　ユリエ、　うれしいっ！$W$P「アワビ、　４まいあるから$R　２人でわけようね。$W$P「ユリエが３まい、$R　$A00が１まい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01246",
+  "pool_off": 4678,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「やーん、$R　クリオネちゃん、　かわいいっ！$W$R　ここに来てよかったね、　$A00」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_012A3",
+  "pool_off": 4771,
+  "raw_len": 126,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「それはそうと、$R　ねえ、　$A00、$R　のどかわかない？$W$P$F00「ユリエねえ、$R　イチジク・ジュースがのみたいなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01322",
+  "pool_off": 4898,
+  "raw_len": 352,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「あー、$R　今日はとっても楽しかったね、$R　$A00！$W$P「つぎはワタシの友だちが$R　ガイドをしてるコテージを$R　しょうかいしてあげるね。$W$P「　“カリンのコテージ”　って$R　いうところだよ。$W$P「そこはね、　あいてのカスタマイズに$R　ちょっとしたテーマが設定されてるの。$W$P「そんなにむずかしくはないと思うけど、$R　きっと勉強になるはずよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0148C",
+  "pool_off": 5260,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「ふっふっふ・・・、$R　さあて、　おもしろくなってきたな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_014CF",
+  "pool_off": 5327,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「あっさりはくじょうしてやるぜ。$W$R　オレは$A00じゃない。$W$R　名まえは$S09・・・$S99$B00だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01538",
+  "pool_off": 5432,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「その　“ニセモノ”　って$R　いい方はやめてもらおうかな。$W$P「オレのこれまでのバトルを見てたろう？$W$R　そんなインチキな実力に見えたか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_015CB",
+  "pool_off": 5579,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「ふん、$R　$A00が気に入らないだけさ。$W$P「ゴライアスをかいめつさせたとかで、$R　このところずいぶん$R　デカいかおしてるようじゃないか。$W$P「ちょっとからかって$R　おしおきしてやろうかと思ってねえ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01698",
+  "pool_off": 5784,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「$A00よ、$R　じつは、　ここに来てたのも、$R　オマエに会うためだったのさ。$W$P「さあ、　こっちへ来な。$R　そして、　オレと勝負しろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0172E",
+  "pool_off": 5934,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「$A00よ、$R　先にやくそくしてもらおう。$W$P「オレが勝ったら$S09・・・$S99、$W$R　オマエの　“$A00”　の名は$R　オレがいただく！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_017B7",
+  "pool_off": 6071,
+  "raw_len": 4,
+  "opcodes": [
+   "op_11"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "戦う",
+  "en": ""
+ },
+ {
+  "id": "ch47_017BC",
+  "pool_off": 6076,
+  "raw_len": 6,
+  "opcodes": [
+   "op_11"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "にげる",
+  "en": ""
+ },
+ {
+  "id": "ch47_017C3",
+  "pool_off": 6083,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「オレは$A00に$R　きいてるんだぜ。$W$P「さあ、　どうする？$R　ちょうせんをうけるのか？$R　それともにげるのか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_0185C",
+  "pool_off": 6236,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「戦う気があるなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0188F",
+  "pool_off": 6287,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「さあ、　どうする？$R　ちょうせんをうけるのか？$W$R　それともにげるのか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_018F8",
+  "pool_off": 6392,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「かがみの中の自分と$R　戦う気分をあじわわせてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01945",
+  "pool_off": 6469,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「ははははは！$R　“$A00”　の名はもらった！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0197E",
+  "pool_off": 6526,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02$B00「やはりやるな。$R　さすがに　“ほんもの”　はちがうねえ。$W$P「だが、　これでおわったわけではない。$W$R　オレはこれからも$R　カゲのようにつきまとうぜ、　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01A42",
+  "pool_off": 6722,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「オレはハヤオ。$W$R　ユリエとは$S09・・・$S99$R　まあ、　むかしからの知り合いだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01AA1",
+  "pool_off": 6817,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「な、　何いってやがる！$W$R　・・・オマエ、　コマンダーになってから$R　ホント、　かわったな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01B0C",
+  "pool_off": 6924,
+  "raw_len": 350,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ええい、　うるせえ、　うるせえ！$V40　$W$R$F00　・・・やい、　$A00！$R　ウワサはきいてるぜ。$W$P「ゴライアスをブッつぶしたり、$R　ユリエの回りをチョロチョロしたり、$R　ずいぶんいそがしそうじゃねえか？$W$P「オマエとはいちど$R　手合わせしてみたいと思ってた。$R　ようやくそのチャンスが来たようだな。$W$P$F01「さあ、　じゅんびはいいな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_01C6B",
+  "pool_off": 7275,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01CA2",
+  "pool_off": 7330,
+  "raw_len": 302,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「・・・やい、　$A00！$R　ウワサはきいてるぜ。$W$P「ゴライアスをブッつぶしたり、$R　ユリエの回りをチョロチョロしたり、$R　ずいぶんいそがしそうじゃねえか？$W$P「オマエとはいちど$R　手合わせしてみたいと思ってた。$R　ようやくそのチャンスが来たようだな。$W$P$F01「さあ、　じゅんびはいいな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_01DD1",
+  "pool_off": 7633,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01DEA",
+  "pool_off": 7658,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「これにこりたら$R　もうユリエの回りを$R　ウロチョロするんじゃねえぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01E3F",
+  "pool_off": 7743,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ハヤオ「くっ！$W$R$F05　・・・けっこうやるじゃねえか！$R　おぼえてやがれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01E9B",
+  "pool_off": 7835,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「ちょっとまった！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01EB8",
+  "pool_off": 7864,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「ユリエ！　オマエってヤツは、$R　きけんなことにばかり$R　クビをつっこんで・・・$W$P$F05「兄ちゃんがどれだけしんぱいしたと$R　思ってるんだ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01F55",
+  "pool_off": 8021,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05マモル「だが、　それはまだゆるそう。$W$P「しかし$S09・・・$S99$W$R$F01　男の子とデートだなんて$R　ぜったいにゆるさーーーん！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_01FE0",
+  "pool_off": 8160,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0201D",
+  "pool_off": 8221,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「$A00君といったな。$R　ボクと勝負したまえ！$W$P「キミがほんとうに$R　ユリエにふさわしいコマンダーかどうか、$R　ボクがたしかめる！$W$P「さあ、　じゅんびはいいな！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_020D2",
+  "pool_off": 8402,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「兄として、　コマンダーとして、$R　キミに戦いをいどむ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02119",
+  "pool_off": 8473,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「このていどの男に$R　妹をやるわけにはいかんな、　され！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02160",
+  "pool_off": 8544,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05マモル「しまった・・・。$W$R　いんたいしてから$R　かなりウデがなまってる・・・。$W$P「$A00君、　今回はゆるそう。$W$R　だが、　妹をなかしたら$R　タダじゃすまないぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0221F",
+  "pool_off": 8735,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0225A",
+  "pool_off": 8794,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「かわいいユリエちゃんと$R　デートしたいぞ！$W$R　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_022B5",
+  "pool_off": 8885,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「うおおっ！　行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_022D8",
+  "pool_off": 8920,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「うおおっ！$R　あと４勝でデートだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02309",
+  "pool_off": 8969,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うおおっ！$R　バトルで負けてこんなにかなしいのは$R　はじめてだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0236F",
+  "pool_off": 9071,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_023A6",
+  "pool_off": 9126,
+  "raw_len": 238,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99$W$R　な、　何だ、　その目は！？$W$P「オ、　オレはな、$R　デートけんなんてどうでもいいんだ！$W$P「ここで練習をしようと思ったら、$R　こんなことにまきこまれただけだ！$W$R$F01　さ、　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_02495",
+  "pool_off": 9365,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ「いでよ、　スピア！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_024B8",
+  "pool_off": 9400,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ「・・・よしっ！　あと４勝！$W$R$F00　$S09・・・$S99な、　何でもないぞ！$R　ひとりごとだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02521",
+  "pool_off": 9505,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99ふん！$R　ああいうワガママな女は$R　くろうするぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02577",
+  "pool_off": 9591,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じゅんびができたら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_025AE",
+  "pool_off": 9646,
+  "raw_len": 400,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じつは、　ここに来れば$R　マモルに会えるというウワサをきいて$R　来たんだが・・・$W$P「ううむ、　どうやらデマだったようだな。$W$R　ひさしぶりにヤツと$R　戦ってみたかったんだが・・・。$W$P「ユリエとのデートけん？$W$R　バカなことをいうな、$R　まだ子どもじゃないか・・・。$W$P「だいたい、　オレには・・・$W$R　いや、　ゴホン！$W$P$F01「まあ、　ちょうどいい。$W$R　$A00、　オレと戦うか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_0273F",
+  "pool_off": 10047,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「いざ、　勝負！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0275E",
+  "pool_off": 10078,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「まだオマエに$R　マモルのかわりはムリだったかな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0279D",
+  "pool_off": 10141,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「いい試合だったよ。$W$R　いっしゅん、　オマエとマモルが$R　ダブッて見えたぜ、　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02822",
+  "pool_off": 10274,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「黒い方も$R　ウワサにきいてた$A00と$R　おなじような実力だったぞ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02871",
+  "pool_off": 10353,
+  "raw_len": 190,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ユリエちゃん、$R　いつものスパイだましいが$R　もえあがってきてるみたいだけど・・・$W$P「かんじんの　“ユリエちゃんとのデートけん$R　そうだつ勝ちぬきバトル”　を$R　わすれないでよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02930",
+  "pool_off": 10544,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「おおーっ！？$V40　$R　伝説の男・マモルさんじゃねえかっ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02975",
+  "pool_off": 10613,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「うおー、$R　やっぱり$A00はすげえや！$R　これで４連勝だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_029B8",
+  "pool_off": 10680,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「いやあ、$R　ホントに$A00はスゴイや。$R　大したもんだ。$W$P「さすがゴライアスをかいめつさせた$R　コマンダーだよなあ。$W$P「なあ、　オマエもそう思うだろ？$W$R　・・・あれ？$W$R　・・・あれーーーっ！？？$V40　$W$P「$A00が・・・$W２人・・・？？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02AB3",
+  "pool_off": 10931,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「$A00と$B00・・・$R　ユリエちゃんをはさんで$R　３人でデートって手もあったな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02B08",
+  "pool_off": 11016,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「そうだ、　そうだ！$R　オレたち、　それが目あてで$R　あつまってるんだからさ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02B5F",
+  "pool_off": 11103,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「あ、　あのグレート・ロボカップ$R　３年れんぞく優勝の・・・$W$R　す、　すげえ！」$V40　$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02BBE",
+  "pool_off": 11198,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「５連勝したコマンダーは$R　ユリエちゃんとデートしてもらえるんだろ？$R　いよいよあと１勝じゃないか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02C2D",
+  "pool_off": 11309,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「$A00と$R　$B00・・・。$R　ホントにソックリだな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02CBA",
+  "pool_off": 11450,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０４］「決戦！　バトルスクウェア」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch47_02CF5",
+  "pool_off": 11509,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02D3A",
+  "pool_off": 11578,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02D5D",
+  "pool_off": 11613,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02DCA",
+  "pool_off": 11722,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch47_02DE5",
+  "pool_off": 11749,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch47_02E48",
+  "pool_off": 11848,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｙｕｒｉｅ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02E87",
+  "pool_off": 11911,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｂｌａｃｋ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02EC6",
+  "pool_off": 11974,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「オレは$A00に$R　きいてるんだぜ。$W$P「さあ、　どうする？$R　ちょうせんをうけるのか？$R　それともにげるのか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02F3D",
+  "pool_off": 12093,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「さあ、　どうする？$R　ちょうせんをうけるのか？$W$R　それともにげるのか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02F94",
+  "pool_off": 12180,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｈａｙａｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_02FD3",
+  "pool_off": 12243,
+  "raw_len": 348,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ええい、　うるせえ、　うるせえ！$V40　$W$R$F00　・・・やい、　$A00！$R　ウワサはきいてるぜ。$W$P「ゴライアスをブッつぶしたり、$R　ユリエの回りをチョロチョロしたり、$R　ずいぶんいそがしそうじゃねえか？$W$P「オマエとはいちど$R　手合わせしてみたいと思ってた。$R　ようやくそのチャンスが来たようだな。$W$P$F01「さあ、　じゅんびはいいな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03130",
+  "pool_off": 12592,
+  "raw_len": 300,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「・・・やい、　$A00！$R　ウワサはきいてるぜ。$W$P「ゴライアスをブッつぶしたり、$R　ユリエの回りをチョロチョロしたり、$R　ずいぶんいそがしそうじゃねえか？$W$P「オマエとはいちど$R　手合わせしてみたいと思ってた。$R　ようやくそのチャンスが来たようだな。$W$P$F01「さあ、　じゅんびはいいな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0325D",
+  "pool_off": 12893,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$Rｍａｍｏｒｕ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0329E",
+  "pool_off": 12958,
+  "raw_len": 178,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「$A00君といったな。$R　ボクと勝負したまえ！$W$P「キミがほんとうに$R　ユリエにふさわしいコマンダーかどうか、$R　ボクがたしかめる！$W$P「さあ、　じゅんびはいいな！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03351",
+  "pool_off": 13137,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0339C",
+  "pool_off": 13212,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「かわいいユリエちゃんと$R　デートしたいぞ！$W$R　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_033F5",
+  "pool_off": 13301,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03440",
+  "pool_off": 13376,
+  "raw_len": 236,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99$W$R　な、　何だ、　その目は！？$W$P「オ、　オレはな、$R　デートけんなんてどうでもいいんだ！$W$P「ここで練習をしようと思ったら、$R　こんなことにまきこまれただけだ！$W$R$F01　さ、　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0352D",
+  "pool_off": 13613,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03578",
+  "pool_off": 13688,
+  "raw_len": 398,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じつは、　ここに来れば$R　マモルに会えるというウワサをきいて$R　来たんだが・・・$W$P「ううむ、　どうやらデマだったようだな。$W$R　ひさしぶりにヤツと$R　戦ってみたかったんだが・・・。$W$P「ユリエとのデートけん？$W$R　バカなことをいうな、$R　まだ子どもじゃないか・・・。$W$P「だいたい、　オレには・・・$W$R　いや、　ゴホン！$W$P$F01「まあ、　ちょうどいい。$W$R　$A00、　オレと戦うか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03707",
+  "pool_off": 14087,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_03752",
+  "pool_off": 14162,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch47_0379D",
+  "pool_off": 14237,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０４　「決戦！　バトルスクウェア」#t$RＥＸＴＲＡ／ｂｏｙ＿３．ａｃｔ$W",
+  "en": ""
+ }
+]

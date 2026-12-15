@@ -1,0 +1,54 @@
+[
+ {
+  "id": "ch41_000B0",
+  "pool_off": 176,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「戻ります」$W",
+  "en": ""
+ },
+ {
+  "id": "ch41_000D4",
+  "pool_off": 212,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「塔５Ｆへ行きます」$W",
+  "en": ""
+ },
+ {
+  "id": "ch41_0041E",
+  "pool_off": 1054,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「卒業の滝へ行きます」$W",
+  "en": ""
+ },
+ {
+  "id": "ch41_00496",
+  "pool_off": 1174,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "キツネ「またキテネ」$W",
+  "en": ""
+ }
+]

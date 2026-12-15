@@ -1,0 +1,734 @@
+[
+ {
+  "id": "ch58_00000",
+  "pool_off": 0,
+  "raw_len": 22,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch58_000D5",
+  "pool_off": 213,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_00129",
+  "pool_off": 297,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_001A1",
+  "pool_off": 417,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_001C7",
+  "pool_off": 455,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_003B8",
+  "pool_off": 952,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「よく来たな、　$A00。$R　がんばって修行をつづけているようだな。$W$P「じゃ、　さっそく行くぜ。$W$R　ここのルールは$R　“ノンリミット・バトル”　だ！$W$P$F05「対戦あいてのレベルも上がってきてる。$R　あいてがだれであれ、$R　ゆだんするなよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_004DB",
+  "pool_off": 1243,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「オレのじゅんばんはまだだぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00528",
+  "pool_off": 1320,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0055F",
+  "pool_off": 1375,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「さて、$R　ひさしぶりにオマエの成長ぶり、$R　見せてもらおうか。$W$P$F01「行くぜ、　じゅんびはいいか！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_005ED",
+  "pool_off": 1517,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジロウ「今やオマエはわがライバル！$R　本気で行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00634",
+  "pool_off": 1588,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「きたいしていたほどは$R　のびてないようだな。$W$R　出なおしてこい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00694",
+  "pool_off": 1684,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「くっ$S09・・・$S99！$R　何てヤツだ。$R　ここまで実力をのばしていたか！$W$P$F00「$A00、$R　オマエは大したヤツだな。$R　この先もがんばれよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00736",
+  "pool_off": 1846,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「ほら、　しゃべってないで、$R　チャッチャと行こうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0078B",
+  "pool_off": 1931,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_007C4",
+  "pool_off": 1988,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ようッス、　$A00！$R　今、　ジロウさんのいったとおりだぜ。$W$P「オレやタイヘイも$R　少しずつ実力をつけてきてる。$R　あまく見ない方がいいぞ。$W$P$F01「さあ、　行くぜ。$R　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_00893",
+  "pool_off": 2195,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「このゲンタさまが$R　バトルの何たるかをおしえてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_008DA",
+  "pool_off": 2266,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「おいおい、　$A00、$R　体のちょうしでも悪いのかい？$W$P「それともオレの実力が$R　オマエを上回っちゃったのか？$W$R$F05　$S09・・・$S99まさかな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0097D",
+  "pool_off": 2429,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゲンタ「まったく、$R　オマエにゃかなわないぜ、$R　$A00。$W$P$F00「最近、　オマエのニセモノが$R　出回ってるって話だけど、$R　本物の敵じゃねえよ。$W$P「オレがほしょうするぜ、　うしゃしゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00A50",
+  "pool_off": 2640,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00A8D",
+  "pool_off": 2701,
+  "raw_len": 272,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「やあ、　$A00。$R　さいきんボク、$R　何かみなぎるものを感じてるよ！$W$P「これは、　ごはんをいっぱいたべたときに$R　みなぎってくる力とは$R　またちがうと思うんだ。$W$P「ボクの中にも$R　何かがめざめつつあるということだね。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_00B9E",
+  "pool_off": 2974,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タイヘイ「生まれかわりつつあるボクに$R　ちゅうもくしてね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00BE1",
+  "pool_off": 3041,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんとオヤツ、　たべてないね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00C28",
+  "pool_off": 3112,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「ホントに$R　$A00は強いね。$W$R$F05　その強さのひみつは何なんだろう？$W$P$F00「やっぱりママさんの手りょうりを$R　いつもたべてるからかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00CD7",
+  "pool_off": 3287,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00D0C",
+  "pool_off": 3340,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「タクマ塾の本分はひたすらバトル！$R　さっそくはじめようか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_00D57",
+  "pool_off": 3415,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ハウーーーッ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00DA6",
+  "pool_off": 3494,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ありがとうございました！$W$R　・・・ウワサの$A00も$R　われわれにおいつかれたようだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00E0B",
+  "pool_off": 3595,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ありがとうございました！$W$R　・・・さすがに$A00に$R　おいつくのはむずかしいのか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00E7E",
+  "pool_off": 3710,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「じゅんびがよければ$R　デッキの前に立つのじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_00EBF",
+  "pool_off": 3775,
+  "raw_len": 288,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_00FE0",
+  "pool_off": 4064,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01025",
+  "pool_off": 4133,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「すじは悪くないが、$R　まだまだバトルがかたいのぅ。$W$P「オヌシいじょうの子どもは$R　世界中にゴロゴロしておるぞ、$R　ヌハハハハ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_010B8",
+  "pool_off": 4280,
+  "raw_len": 234,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ふふふ、$R　オヌシの力、　しかと見せてもらったぞ！$W$P「だが、　東海道五十三次$R　〔とうかいどうごじゅうさんつぎ〕より$R　長き道、　それがカスタムロボ道じゃ！$W$P「さらなるしょうじんをせい！$W$R　では、　さらばじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_011AA",
+  "pool_off": 4522,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_011E3",
+  "pool_off": 4579,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「またオマエか、$R　ってかおしてるな？$W$P$F00「オレも修行中の身でな。$R　このあたりはレベルが高いんで$R　よく来るんだよ。$W$P$F05「$S09・・・$S99きいたぞ。$W$R　オマエ、　ゴライアスでユリエと$R　２人だけで行動してたそうだな・・・。$W$P$F01「・・・ボコボコにしてやる！　勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_0130A",
+  "pool_off": 4874,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01323",
+  "pool_off": 4899,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「シャイニングファイター型を$R　使わせたら$R　このオレがいちばんさ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01376",
+  "pool_off": 4982,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ハヤオ「オレのソルの力は$R　こんなもんじゃねえ！$W$R$F05　つ、　つぎこそは$S09・・・$S99見てやがれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01410",
+  "pool_off": 5136,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１５］「ジロウのバトルフォート」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch58_01449",
+  "pool_off": 5193,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0148C",
+  "pool_off": 5260,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_014AF",
+  "pool_off": 5295,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0151C",
+  "pool_off": 5404,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch58_01537",
+  "pool_off": 5431,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch58_0159A",
+  "pool_off": 5530,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_015D5",
+  "pool_off": 5589,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「さて、$R　ひさしぶりにオマエの成長ぶり、$R　見せてもらおうか。$W$P$F01「行くぜ、　じゅんびはいいか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0164C",
+  "pool_off": 5708,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01695",
+  "pool_off": 5781,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ようッス、　$A00！$R　今、　ジロウさんのいったとおりだぜ。$W$P「オレやタイヘイも$R　少しずつ実力をつけてきてる。$R　あまく見ない方がいいぞ。$W$P$F01「さあ、　行くぜ。$R　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01762",
+  "pool_off": 5986,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_017AB",
+  "pool_off": 6059,
+  "raw_len": 270,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「やあ、　$A00。$R　さいきんボク、$R　何かみなぎるものを感じてるよ！$W$P「これは、　ごはんをいっぱいたべたときに$R　みなぎってくる力とは$R　またちがうと思うんだ。$W$P「ボクの中にも$R　何かがめざめつつあるということだね。$W$R$F01　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_018BA",
+  "pool_off": 6330,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01903",
+  "pool_off": 6403,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「タクマ塾の本分はひたすらバトル！$R　さっそくはじめようか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_0194C",
+  "pool_off": 6476,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01995",
+  "pool_off": 6549,
+  "raw_len": 286,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ヌハハハハッ！$R　ロボキチさんじょう！$W$P「このタクマ塾、$R　ちょっとよらせてもらったが、$R　おもしろいところじゃのぅ。$W$P「しょうらいゆうぼうなコマンダーが多くて$R　楽しませてもらっておるぞ。$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01AB4",
+  "pool_off": 6836,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１５　「ジロウのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch58_01AFD",
+  "pool_off": 6909,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「またオマエか、$R　ってかおしてるな？$W$P$F00「オレも修行中の身でな。$R　このあたりはレベルが高いんで$R　よく来るんだよ。$W$P$F05「$S09・・・$S99きいたぞ。$W$R　オマエ、　ゴライアスでユリエと$R　２人だけで行動してたそうだな・・・。$W$P$F01「・・・ボコボコにしてやる！　勝負だ！」$W",
+  "en": ""
+ }
+]

@@ -1,0 +1,981 @@
+[
+ {
+  "id": "ch60_00000",
+  "pool_off": 0,
+  "raw_len": 28,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ch60_000E9",
+  "pool_off": 233,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_0014B",
+  "pool_off": 331,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_001C3",
+  "pool_off": 451,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_001E9",
+  "pool_off": 489,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_003DD",
+  "pool_off": 989,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「やあ、　$A00君、$R　マリンパークへようこそ！$W$P「ここは、　ラムダ社がけいえいする$R　しせつなんですよ。$W$P「キミのことは会長から$R　うけたまわっています。$W$P「では、　はじめましょうか！$R　ここのルールは$R　“ノンリミット・バトル”　です！$W$P「・・・もういちど説明しましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_00508",
+  "pool_off": 1288,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「それでははじめてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0057A",
+  "pool_off": 1402,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「ワタシは戦いません。$R　$S09・・・$S99じつはバトル弱くて・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_005C7",
+  "pool_off": 1479,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「６戦目は$R　ぶたいをプールにうつします！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00607",
+  "pool_off": 1543,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「では、　バトルをはじめてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00641",
+  "pool_off": 1601,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「バトルをはじめてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_006A3",
+  "pool_off": 1699,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_006DC",
+  "pool_off": 1756,
+  "raw_len": 276,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君！$R　さっそくバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99もしかして、$R　いいかげん、　ムッとしてる・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_00806",
+  "pool_off": 2054,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0086D",
+  "pool_off": 2157,
+  "raw_len": 196,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$A00よ、$R　今こそあかそう！$W$P「$S09・・・$S99ワシはオマエのじつの$S09・・・$S99$W$R　母おやだ！$W$P「$S09・・・$S99$W$R$F02　ひ・・・ひねってみたんだけど、$R　ダメ？　このギャグ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00932",
+  "pool_off": 2354,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「しばらく研究室にもどって$R　ダイブはおやすみした方が$R　よいかのぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_009A0",
+  "pool_off": 2464,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「ムフ〜ッ、　やるのお！$W$R　じつはけっこう気合を入れて$R　のぞんだのだが・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00A06",
+  "pool_off": 2566,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「じつは今回のバトルセットは$R　あいてのロボがみんな$R　どうぶつ風だったんだが知ってた？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00A7B",
+  "pool_off": 2683,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ボクのじゅんばんはまだです」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00AA4",
+  "pool_off": 2724,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってください・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00AE9",
+  "pool_off": 2793,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ゆうめい人の$A00さんと$R　戦えるというので、$R　ちょっときんちょうしてます・・・。$W$P「よ、　よろしいですか・・・？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_00B6E",
+  "pool_off": 2926,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「い、　行きます・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00B91",
+  "pool_off": 2961,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「$S09あ、　あ、　$S99ありゃりゃ！$R　勝っちゃいましたぁ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00BD8",
+  "pool_off": 3032,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ゆうめい人とバトルできただけでも$R　よしとしますですぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00C2A",
+  "pool_off": 3114,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ゆうめい人とバトルできただけでも$R　よしとしますですぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00C75",
+  "pool_off": 3189,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「この前、$R　クレオパトラのバトルを見たよ。$W$P「レイフォールを使いこなしていて$R　すごかったよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00CE5",
+  "pool_off": 3301,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「マキャキャ$W$R　（ボクのじゅんばんはまだだよ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00D22",
+  "pool_off": 3362,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00D59",
+  "pool_off": 3417,
+  "raw_len": 324,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シーザー「ウキャ！？$W$R　（イルカやサルは$R　こうしてダイブできるけど・・・$W$P「どんなどうぶつでも$R　できるんだろうか？$W$P「ネコは？　カラスは？　ウサギは？$R　ネズミはダイブして$R　バトルできるのだろうか？$W$P「いろんなどうぶつがあつまって$R　バトルできたら楽しいかもな、$R　ははは。$W$P「さあ、　戦うか！？）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_00E9E",
+  "pool_off": 3742,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シーザー「キシャーッ！$W$R　（野生の血がさわぐぜ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00EDB",
+  "pool_off": 3803,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ホイッヒャ！$W$R　（ふだんから身がるなサルぞくが$R　ダイブしても強いのはとうぜん！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00F42",
+  "pool_off": 3906,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02シーザー「ムギャッシュ$W$R　（山へこもって$R　イチから修行しなおすかな・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00FA0",
+  "pool_off": 4000,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ムギャーナ$W$R　（ボクの負けだ。$R　サルも木からおちたようだな、　ははは）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_00FF9",
+  "pool_off": 4089,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ムギャーナ$W$R　（クレオパトラちゃん、　がんばって！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01056",
+  "pool_off": 4182,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「ワシのじゅんばんはまだズラ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0107B",
+  "pool_off": 4219,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「じゅんびができたら$R　デッキの前に立つズ$S06・・・$S99$R　立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_010C8",
+  "pool_off": 4296,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "いように大きな男$R「このマリンパークってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　さんかさせてもらいましたズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_011C5",
+  "pool_off": 4549,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「ワシのパワーバトルにおどろくズラ！$W$R　$S06・・・$S99ズラ$S06・・・$S99$W$P「・・・$C04スズメ$C07のくれた$C04つズラ$C07、$R　ボクなら大きい方をもらいますね、$R　ははは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0127E",
+  "pool_off": 4734,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00大男「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！$W$P「$S09・・・$S99$W$R$F02　はうーっ！$R　ぜんぶしゃべっちゃったズラ！」$V90　$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0131B",
+  "pool_off": 4891,
+  "raw_len": 116,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「グェェッ！$R　ま、　また負けたズラ！$W$P「・・・い、　いえ、　はじめてですよね、$R　ボクらが会うのは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01390",
+  "pool_off": 5008,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「ま、　また負けたズラ！$W$R　$S09・・・$S99い、　いえ、　はじめてですよね、$R　ボクらが会うのは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_013FF",
+  "pool_off": 5119,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「イルカのタマゴってうまいズラか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01431",
+  "pool_off": 5169,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「オレのじゅんばんはまだだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0145C",
+  "pool_off": 5212,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「じゅんびができたら$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01495",
+  "pool_off": 5269,
+  "raw_len": 300,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「おおっと、$R　オレがこんなところにいるからって$R　あわてるなよ。$W$P「オレはもう$R　改心〔かいしん〕したんだからな。$W$P「ゴライアスももうなくなってしまったし、$R　オレも１人のコマンダーとして$R　やりなおすことにしたのさ、　ふふふ。$W$P$F01「では、　はじめるぞ！$R　かくごはいいな！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_015C2",
+  "pool_off": 5570,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロウガ「$A00よ、　勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_015E5",
+  "pool_off": 5605,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「わがウルフェンに死角なし！$R　力なき者はさるがよい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0162A",
+  "pool_off": 5674,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ロウガ「またもや、　こんなこぞうに・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0165D",
+  "pool_off": 5725,
+  "raw_len": 122,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「イルカをやみの戦士にそだてれば$R　海のエリアもせいはできるな。$W$R　$S09・・・$S99あ、　いや、　何でもない」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_016DF",
+  "pool_off": 5855,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "クレオパトラ「キュイン$W$R　（ワタシは最終戦で$R　おあいてをしますわ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0172A",
+  "pool_off": 5930,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00クレオパトラ「キュニー$W$R　（デッキの前に立ってネ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01767",
+  "pool_off": 5991,
+  "raw_len": 444,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00クレオパトラ「キュイキュイ$W$R　（おひさしぶりね、　$A00君。$W$P「あれからもね、　よくバトルしてるのよ。$W$R　さいきんはアシカさんやカメさんたちと$R　よく戦ってるの。$W$P「・・・ただ、　あの人たち、$R　ルールとかあんまりよくわかってない$R　みたいだけど。$W$P「フカシさんもたまにあそびに来るわよ。$W$P「じつに自分かってな人なんだけど、$R　ふしぎとどうぶつなかまの間では$R　人気があるのよねぇ。$W$P$F01「・・・じゃ、　戦いましょうか？）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_01924",
+  "pool_off": 6436,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01クレオパトラ「キュルルー！$W$R　（あまねく海のせいれいよ、$R　ワタシに力をかして！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01981",
+  "pool_off": 6529,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00クレオパトラ「キュワーッ！$W$R　（　“ダイブ”　といわれるだけあって・・・$W$P「ロボバトルは、$R　ワタシたち海の生物の方が$R　センスがあるような気しますわ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01A26",
+  "pool_off": 6694,
+  "raw_len": 414,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02クレオパトラ「キュ〜ン$S09・・・$S99$W$R　（あぁ$S09・・・$S99、$R　海のもくずときえてしまいたい・・・。$W$P「アナタ、　やっぱり強いわね。$W$R　こんどワタシのせなかにのって$R　海にあそびに行かない、　ウフフ？$W$P「じゃあ、$R　ワタシのお友だちの$R　ユリエちゃんをしょうかいするわね。$W$P「あら？　もう知ってるの？$W$R　それなら話が早いわね。$W$P「となりの　“ユリエのバトルフォート”　よ。$R　がんばってね）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01BF2",
+  "pool_off": 7154,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１７］「マリンパーク・フェスティバル」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch60_01C31",
+  "pool_off": 7217,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01C7A",
+  "pool_off": 7290,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01C9D",
+  "pool_off": 7325,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01D0A",
+  "pool_off": 7434,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch60_01D25",
+  "pool_off": 7461,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch60_01D88",
+  "pool_off": 7560,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＥＸＴＲＡ／ｓｔａｆｆ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01DD7",
+  "pool_off": 7639,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「やあ、　$A00君、$R　マリンパークへようこそ！$W$P「ここは、　ラムダ社がけいえいする$R　しせつなんですよ。$W$P「キミのことは会長から$R　うけたまわっています。$W$P「では、　はじめましょうか！$R　ここのルールは$R　“ノンリミット・バトル”　です！$W$P「・・・もういちど説明しましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01F00",
+  "pool_off": 7936,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_01F4F",
+  "pool_off": 8015,
+  "raw_len": 274,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君！$R　さっそくバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99もしかして、$R　いいかげん、　ムッとしてる・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_02062",
+  "pool_off": 8290,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_020B1",
+  "pool_off": 8369,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ゆうめい人の$A00さんと$R　戦えるというので、$R　ちょっときんちょうしてます・・・。$W$P「よ、　よろしいですか・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_02134",
+  "pool_off": 8500,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_02183",
+  "pool_off": 8579,
+  "raw_len": 322,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シーザー「ウキャ！？$W$R　（イルカやサルは$R　こうしてダイブできるけど・・・$W$P「どんなどうぶつでも$R　できるんだろうか？$W$P「ネコは？　カラスは？　ウサギは？$R　ネズミはダイブして$R　バトルできるのだろうか？$W$P「いろんなどうぶつがあつまって$R　バトルできたら楽しいかもな、$R　ははは。$W$P「さあ、　戦うか！？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_022C6",
+  "pool_off": 8902,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_02315",
+  "pool_off": 8981,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "いように大きな男$R「このマリンパークってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　さんかさせてもらいましたズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_02410",
+  "pool_off": 9232,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0245F",
+  "pool_off": 9311,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「おおっと、$R　オレがこんなところにいるからって$R　あわてるなよ。$W$P「オレはもう$R　改心〔かいしん〕したんだからな。$W$P「ゴライアスももうなくなってしまったし、$R　オレも１人のコマンダーとして$R　やりなおすことにしたのさ、　ふふふ。$W$P$F01「では、　はじめるぞ！$R　かくごはいいな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_0258A",
+  "pool_off": 9610,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１７　「マリンパーク・フェスティバル」#t$RＺＡＫＯ／ｚａｋｏ＿８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch60_025D9",
+  "pool_off": 9689,
+  "raw_len": 442,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00クレオパトラ「キュイキュイ$W$R　（おひさしぶりね、　$A00君。$W$P「あれからもね、　よくバトルしてるのよ。$W$R　さいきんはアシカさんやカメさんたちと$R　よく戦ってるの。$W$P「・・・ただ、　あの人たち、$R　ルールとかあんまりよくわかってない$R　みたいだけど。$W$P「フカシさんもたまにあそびに来るわよ。$W$P「じつに自分かってな人なんだけど、$R　ふしぎとどうぶつなかまの間では$R　人気があるのよねぇ。$W$P$F01「・・・じゃ、　戦いましょうか？）」$W",
+  "en": ""
+ }
+]

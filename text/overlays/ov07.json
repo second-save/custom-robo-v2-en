@@ -1,0 +1,260 @@
+[
+ {
+  "id": "ov07_801CF5A0",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5A0",
+  "rom_off": "0x100B20",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 979804,
+    "lo_rom": 979816,
+    "mode": "ADDIU",
+    "jal": "0x80040564"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "本当にやめますか",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF5B4",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5B4",
+  "rom_off": "0x100B34",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x0FDCDC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "プレーヤーの勝ち",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF5C8",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5C8",
+  "rom_off": "0x100B48",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x0FDCE0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "プレーヤーの負け",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF5DC",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5DC",
+  "rom_off": "0x100B5C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0FDCE4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF5EC",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5EC",
+  "rom_off": "0x100B6C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0FDCE8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "操作説明を見る",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF5FC",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF5FC",
+  "rom_off": "0x100B7C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0FDCEC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルを抜ける",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF60C",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF60C",
+  "rom_off": "0x100B8C",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 980592,
+    "lo_rom": 980628,
+    "mode": "ADDIU",
+    "jal": "0x8002F1F0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "リタイアする",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF61C",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF61C",
+  "rom_off": "0x100B9C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 980696,
+    "lo_rom": 980700,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "PAUSE",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF660",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF660",
+  "rom_off": "0x100BE0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0FDCFC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF670",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF670",
+  "rom_off": "0x100BF0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x0FDD00"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタマイズにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF688",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF688",
+  "rom_off": "0x100C08",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x0FDD04"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ステージ選択にもどる",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF6A0",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF6A0",
+  "rom_off": "0x100C20",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x0FDD08"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "フリーバトルをやめる",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF6B8",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF6B8",
+  "rom_off": "0x100C38",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0FDD0C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "操作説明を見る",
+  "en": ""
+ },
+ {
+  "id": "ov07_801CF6C8",
+  "overlay": 7,
+  "format": "cstr",
+  "ram_addr": "0x801CF6C8",
+  "rom_off": "0x100C48",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 981956,
+    "lo_rom": 981960,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "PAUSE",
+  "en": ""
+ }
+]

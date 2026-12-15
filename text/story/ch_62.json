@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "ch62_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ch62_00118",
+  "pool_off": 280,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_00175",
+  "pool_off": 373,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_001ED",
+  "pool_off": 493,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_0021A",
+  "pool_off": 538,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_00411",
+  "pool_off": 1041,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カトレア「！？$W$R　ちょっと、　そこのとのがた！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0044A",
+  "pool_off": 1098,
+  "raw_len": 312,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　$A00さんじゃ$R　ありませんこと？$R　ごきげんうるわしゅう。$W$P$F00「でも、　いくらアナタでも$R　今回ばかりは$R　おとおしするわけにはいきませんことよ。$W$P「このコテージでは$R　女性コマンダーだけで$R　ゆうがな園遊会をひらいておりますの。$W$P$F05「男のかたは$R　およびじゃありませんことよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00599",
+  "pool_off": 1433,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、$R　見かけないかたですわね？$W$P$F05「女性とはいえ、$R　まったくめんしきのないかたというのは$R　こまりますわね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00620",
+  "pool_off": 1568,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カトレア「ユリエさんの$R　お知り合いのかたですか？$W$P$F00「わかりました。$R　それならきょかしましょう。$W$P「では、　$A00子さん、$R　さっそくはじめましょう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_006CE",
+  "pool_off": 1742,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「ここのルールは$R　“パーツレンタル・バトル”　ですわ。$W$P「レンタルするのはロボですわ。$R　女性型ロボげんていで$R　戦っていただきます。$W$P「ここではこちらも$R　女性型ロボで戦いますわ。$W$R$F01　女と女の対決ですわね、　オホホ。$W$P$F01「・・・もう１回ご説明いたしましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_007F7",
+  "pool_off": 2039,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「では、$R　むさくるしい男たちはぬきにして、$R　エレガントに楽しみましょう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00871",
+  "pool_off": 2161,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「ワタクシのじゅんばんは$R　まだですことよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_008CE",
+  "pool_off": 2254,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「じゅんびがよければ$R　デッキの前にお立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0090F",
+  "pool_off": 2319,
+  "raw_len": 568,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「$A00子さんでしたわね。$R　よろしく。$W$P$F05「しかし、　今どき$R　“子”　がつくお名前というのも$R　古風〔こふう〕ですわね。$W$P$F00「でも、　ワタクシはすきですわよ、$R　そのお名前。$W$P「　“子”　がつく名前には$R　日本的なうつくしいひびきがありますわ。$W$P「ちなみにワタクシの名前は$S09・・・$S99$W$P$F01「ラン科でもっとも大きく$R　美しい花をさかせる$R　“カトレア”　からとられていますことよ。$W$P$F00「まさにワタクシにピッタリ、$R　これいじょうない命名〔めいめい〕ですわ。$W$P$F01「では、　そろそろはじめましょうか。$R　じゅんびはよろしくって？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_00B5D",
+  "pool_off": 2909,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00BC0",
+  "pool_off": 3008,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「園遊会さんかには$R　まだ少し早かったようですわね、$R　オホホホホッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00C24",
+  "pool_off": 3108,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　アナタ、$R　なかなかいいせん行ってますわね、$R　オホホホホホホ・・・。$W$P$F00「ワタクシ、$R　アナタのような強い女性はすきですわ。$R　またあそびにいらっしゃい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00CF8",
+  "pool_off": 3320,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「おしゃべりしてるヒマがあったら$R　バトルをいたしましょう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00D55",
+  "pool_off": 3413,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「ユリエお姉ちゃん、$R　そゆことは先にいっておかないと$R　ダメでしゅ。$W$P$F00「$S09・・・$S99といっても、$R　こればかりはどうしようもないでしゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00DF6",
+  "pool_off": 3574,
+  "raw_len": 18,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00E09",
+  "pool_off": 3593,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「ユ、　ユリエお姉ちゃん！？$W$R　お兄ちゃんに、$R　な、　何をするんでしゅか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00E68",
+  "pool_off": 3688,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「お兄ちゃんが$S09・・・$S99$R　女の子になっちゃったでしゅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00EB7",
+  "pool_off": 3767,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「$S09・・・$S99$W$R　お兄ちゃん、　とってもかわいいでしゅ。$W$P$F02「フーちゃん、$R　女としてちょっとジェラシーでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00F3C",
+  "pool_off": 3900,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「何のでしゅか・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00F61",
+  "pool_off": 3937,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「お兄$S09・・・$S99$Wお姉ちゃん、$R　また中で会うでしゅね、　キャハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_00FB6",
+  "pool_off": 4022,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅよ、$R　ムフフー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01003",
+  "pool_off": 4099,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「あ〜ら、　$A00子しゃん、$R　はじめましてでしゅー、　ムフフー。$W$P「セミロング・ヘアーが$R　とってもおにあいでしゅねー、$R　ムフフー。$W$P$F01「さあ、　じゅんびはいいでしゅかー？$R　ムフフー」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_010D4",
+  "pool_off": 4308,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0110B",
+  "pool_off": 4363,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ひゃーい！$R　みなしゃん、　見ましたでしゅかー！？$W$P「お兄ちゃんに勝ち$S09・・・$S99$W$R　$A00子しゃんに$R　勝ちましたでしゅよー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_011A0",
+  "pool_off": 4512,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「お兄$S09・・・$S99$A00子しゃん、$R　強いでしゅー。$W$R$F00　フーちゃん、　出なおしてきましゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01223",
+  "pool_off": 4643,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「戦うんだろ？$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01250",
+  "pool_off": 4688,
+  "raw_len": 262,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「あら、　ボーイッシュでかわいい子ね。$R　よろしく、　ウフフ。$W$P「ちょっと男の子っぽいなんて$R　いわれたりするんじゃない？$W$P「ワタシは年れいより$R　大人びて見えるってよくいわれるのよねぇ。$R　こまっちゃうわん、　ウフ。$W$P「さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_01357",
+  "pool_off": 4951,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01394",
+  "pool_off": 5012,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ア〜ラ、　ボクちゃん、$R　お姉さんのみりょくにダウンかな〜？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_013DB",
+  "pool_off": 5083,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「くっ！　やるね、　アンタ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01407",
+  "pool_off": 5127,
+  "raw_len": 200,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「そっかー。$R　だいじなことをわすれていたわ。$W$P「このコテージは$R　男性コマンダーきんせいだったんだわ。$W$P「カトレアさんってね、$R　自分の家でもよく$R　こういうもよおしをやってるのよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_014D0",
+  "pool_off": 5328,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「いいえ、$R　ワタシが何とかしてあげる！$W$R　$A00、　来て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0151B",
+  "pool_off": 5403,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「いいから、　いいから、$R　まかせておいて。$W$R$F01　こら$A00、　にげちゃダメ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01580",
+  "pool_off": 5504,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「ワタシのふく、$R　ちょうどよかったみたいね。$W$P「それにカツラとぼうしで、$R　ほら、　もうりっぱな女の子よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_015FD",
+  "pool_off": 5629,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「・・・たしかに$S09・・・$S99。$W$R　$A00、　アナタ・・・$R　そしつあるかもね・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01660",
+  "pool_off": 5728,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「・・・い、　いけない、　いけない！$W$R　ワタシ、　何をいってるのかしら！？$W$P$F00「さあ、　これでだいじょうぶ！$R　ワタシたち、　先に入ってるよ！$W$P「$A00も$R　少し間をあけて入ってらっしゃい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01733",
+  "pool_off": 5939,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「あ、　あの、　カトレアさん、$R　その子ね、　ワタシのお友だちなの。$W$P$F00「$A00子ちゃんっていうの。$R　とくべつにまぜてあげてくれない？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_017D3",
+  "pool_off": 6099,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0181A",
+  "pool_off": 6170,
+  "raw_len": 312,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「さんかＯＫになってよかったね、$R　$A00子ちゃん。$R　$S09・・・$S99$Wウププッ！$W$P$F05「ゴ、　ゴメンなさい・・・。$W$R$F00　しかし、　かわいいわねぇ、　アナタ。$W$P「まちがいなくカリンより女の子っぽいわ。$W$R$F05　・・・あ、　これ、$R　本人にはナイショね。$W$P$F01「じゃ、　バトルしましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_01953",
+  "pool_off": 6483,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0198C",
+  "pool_off": 6540,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「立てばシャクヤク、$R　すわればボタン、$R　戦うすがたはユリエちゃん！$W$P「それがクイーン・オブ・$R　エアリアルビューティ・プラネッタよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01A25",
+  "pool_off": 6693,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「そのカッコ、$R　しゃしんにとっておいたもんね！$W$R$F01　あとでみんなにくばってやるぅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01A9A",
+  "pool_off": 6810,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01AD5",
+  "pool_off": 6869,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P$F01「じゃ、　さっそくバトルしようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_01B60",
+  "pool_off": 7008,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01B97",
+  "pool_off": 7063,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「まあ、　女の子で$R　アタシに勝てる子なんて、$R　そうはいないからおちこまないことね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01BFA",
+  "pool_off": 7162,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「アンタ、　やるじゃん。$R　すごい、　すごい。$W$P$F04「でも、　アンタみたいな$R　強い女の子がいたら$R　知らないはずないんだけどな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01C98",
+  "pool_off": 7320,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01CD1",
+  "pool_off": 7377,
+  "raw_len": 382,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「・・・アンタ、　何やってるの？$W$R　何よ、　そのカッコ？$R　そういうしゅみあったの？$W$P「$A00だろ？$W$R　すぐわかるよ、　そんなへんそう。$W$P「しょうがないねえ。$R　ここにもぐりこみたくて$R　そんなカッコしてきたんだね。$W$P「カトレアにはだまっといてやるよ。$W$R　アタシはバトルができれば$R　それでいいんでね。$W$P$F01「じゃ、　さっそく行こうか。$R　用意はいいね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_01E50",
+  "pool_off": 7760,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01E79",
+  "pool_off": 7801,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「アンタ、　ヘンなしゅみにはしって$R　実力までおとしたんじゃない！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01ECC",
+  "pool_off": 7884,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ナナセ「バカなカッコしてても$R　やっぱり強いね、　アンタは」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01F23",
+  "pool_off": 7971,
+  "raw_len": 186,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「んもう、　$A00、$R　いつもいつもユリエのこと$R　勝たせてくれないからキラーイ！$W$P$F05「おこったからイジワルしちゃう！$W$R$F01　そのカッコのまま$R　家までかえるがいいわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_01FE9",
+  "pool_off": 8169,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「はい、　フーちゃん、$R　これ、　お兄ちゃんのふくね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0202C",
+  "pool_off": 8236,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「りょーかいオッケーでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0207E",
+  "pool_off": 8318,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「あ、　あの女の子はいったい・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_020C6",
+  "pool_off": 8390,
+  "raw_len": 338,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$A00！$R　この前のあの女の子は何だ！？$W$P「オレは見たぞ！$W$R　オマエの家へ入っていくのを！$W$P「年かっこうから見て$R　妹の友だちじゃないだろ？$W$P「・・・オマエ、$R　ユリエちゃんとふたまたかける気か？$W$R　そういうたいどはゆるせん！$W$P「しかも$S09・・・$S99$R　けっこうかわいかったぞ、　あの子！$W$R　ますますゆるせん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02219",
+  "pool_off": 8729,
+  "raw_len": 248,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「いいわけできるなら、　してみろ！$W$R　えっ、　どうなんだ！？$W$P「$S09・・・$S99できないようだな！$W$R　そういうヤツは$R　バトルでボコボコにしてやる！$W$P「オレに負けたら$R　そういういいかげんなたいどはやめて$R　あの子１人にしぼれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02312",
+  "pool_off": 8978,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ「さあ、　デッキの前に立て！$R　ことわるとはいわせないぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02371",
+  "pool_off": 9073,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「い、　いや、　アニキ$S09・・・$S99$W$R　これにはわけが・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_023BE",
+  "pool_off": 9150,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03ツルギ「ア、　アニキ、$R　ちょ、　ちょっとまってくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02402",
+  "pool_off": 9218,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「こら、　ツルギ！$R　こんなところにいたのか！$W$R　練習をサボるとはどういうことだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02465",
+  "pool_off": 9317,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ケンゴ「さあ、　来い！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0248B",
+  "pool_off": 9355,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「あっ！　いたぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_024A8",
+  "pool_off": 9384,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「今日はプログラム・バトルで$R　対バーニングビースト$R　５０連戦のよていだろ！$W$P$F05「オマエだけにげるなんてゆるさねえぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0253A",
+  "pool_off": 9530,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「あっ！$R　こんなところにいやがったな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_0256D",
+  "pool_off": 9581,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「やい、　$A00！$R　てめえ、　ウワサをきいたぞ！$W$P$F01「そういうたいどはゆるせん！$R　オレとバトルしろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02646",
+  "pool_off": 9798,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１９］「カトレアの園遊会」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch62_02679",
+  "pool_off": 9849,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_026B6",
+  "pool_off": 9910,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_026D9",
+  "pool_off": 9945,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02746",
+  "pool_off": 10054,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch62_02761",
+  "pool_off": 10081,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch62_027C4",
+  "pool_off": 10180,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$Rｈｏｓｔｅｓｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_027FF",
+  "pool_off": 10239,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「ここのルールは$R　“パーツレンタル・バトル”　ですわ。$W$P「レンタルするのはロボですわ。$R　女性型ロボげんていで$R　戦っていただきます。$W$P「ここではこちらも$R　女性型ロボで戦いますわ。$W$R$F01　女と女の対決ですわね、　オホホ。$W$P$F01「・・・もう１回ご説明いたしましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02926",
+  "pool_off": 10534,
+  "raw_len": 566,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「$A00子さんでしたわね。$R　よろしく。$W$P$F05「しかし、　今どき$R　“子”　がつくお名前というのも$R　古風〔こふう〕ですわね。$W$P$F00「でも、　ワタクシはすきですわよ、$R　そのお名前。$W$P「　“子”　がつく名前には$R　日本的なうつくしいひびきがありますわ。$W$P「ちなみにワタクシの名前は$S09・・・$S99$W$P$F01「ラン科でもっとも大きく$R　美しい花をさかせる$R　“カトレア”　からとられていますことよ。$W$P$F00「まさにワタクシにピッタリ、$R　これいじょうない命名〔めいめい〕ですわ。$W$P$F01「では、　そろそろはじめましょうか。$R　じゅんびはよろしくって？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02B5D",
+  "pool_off": 11101,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02BA0",
+  "pool_off": 11168,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「あ〜ら、　$A00子しゃん、$R　はじめましてでしゅー、　ムフフー。$W$P「セミロング・ヘアーが$R　とってもおにあいでしゅねー、$R　ムフフー。$W$P$F01「さあ、　じゅんびはいいでしゅかー？$R　ムフフー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02C6F",
+  "pool_off": 11375,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02CB2",
+  "pool_off": 11442,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「あら、　ボーイッシュでかわいい子ね。$R　よろしく、　ウフフ。$W$P「ちょっと男の子っぽいなんて$R　いわれたりするんじゃない？$W$P「ワタシは年れいより$R　大人びて見えるってよくいわれるのよねぇ。$R　こまっちゃうわん、　ウフ。$W$P「さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02DB7",
+  "pool_off": 11703,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02DFA",
+  "pool_off": 11770,
+  "raw_len": 310,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「さんかＯＫになってよかったね、$R　$A00子ちゃん。$R　$S09・・・$S99$Wウププッ！$W$P$F05「ゴ、　ゴメンなさい・・・。$W$R$F00　しかし、　かわいいわねぇ、　アナタ。$W$P「まちがいなくカリンより女の子っぽいわ。$W$R$F05　・・・あ、　これ、$R　本人にはナイショね。$W$P$F01「じゃ、　バトルしましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02F31",
+  "pool_off": 12081,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02F74",
+  "pool_off": 12148,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！　アタシ、　カリン！$R　元気じるしのコマンダーむすめよ。$R　よろしくね。$W$P$F01「じゃ、　さっそくバトルしようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_02FFD",
+  "pool_off": 12285,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_03040",
+  "pool_off": 12352,
+  "raw_len": 380,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「・・・アンタ、　何やってるの？$W$R　何よ、　そのカッコ？$R　そういうしゅみあったの？$W$P「$A00だろ？$W$R　すぐわかるよ、　そんなへんそう。$W$P「しょうがないねえ。$R　ここにもぐりこみたくて$R　そんなカッコしてきたんだね。$W$P「カトレアにはだまっといてやるよ。$W$R　アタシはバトルができれば$R　それでいいんでね。$W$P$F01「じゃ、　さっそく行こうか。$R　用意はいいね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_031BD",
+  "pool_off": 12733,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｙｕｒｉｅ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_031FA",
+  "pool_off": 12794,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｈｕｔａｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_03239",
+  "pool_off": 12857,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｔｕｒｕｇｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_03278",
+  "pool_off": 12920,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｋｅｎｇｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_032B5",
+  "pool_off": 12981,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｙａｉｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch62_032F2",
+  "pool_off": 13042,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１９　「カトレアの園遊会」#t$RＥＤ／ｈａｙａｏ．ａｃｔ$W",
+  "en": ""
+ }
+]

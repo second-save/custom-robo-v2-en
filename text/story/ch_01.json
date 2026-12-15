@@ -1,0 +1,353 @@
+[
+ {
+  "id": "ch01_000C5",
+  "pool_off": 197,
+  "raw_len": 358,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00妹のフタバ$R「ど、　どうしたでしゅか、$R　$A00お兄ちゃん！？$R　すごい音がしたでしゅよ・・・。$W$P「ああ・・・$R　ベッドからころげおちたんでしゅね。$W$P「また$C06カスタムロボ$C07のゆめでも$R　見てたんでしゅね。$W$P「・・・あ、　そうでしゅ！$W$R　そのカスタムロボでしゅよ。$W$P「お兄ちゃんあてに$R　ロボがとどいていましゅよ！$R　早くおりてくるでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0022C",
+  "pool_off": 556,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタムロボ",
+  "en": ""
+ },
+ {
+  "id": "ch01_00249",
+  "pool_off": 585,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「やりましたね、　お兄ちゃん！$R　プレゼントがあたったでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00296",
+  "pool_off": 662,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「そうでしゅ！$W$R　今どきカスタムロボを$R　もってない子どもなんていないでしゅ。$W$P「ママがかってくれないから、$R　お兄ちゃんはプレゼントで$R　あてたんでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00343",
+  "pool_off": 835,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「フーちゃんも$R　見たい見たいでしゅー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0037A",
+  "pool_off": 890,
+  "raw_len": 240,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「まったく、$R　ママは何にもしらないんでしゅね。$W$P「これは　“$C06ロボキューブ$C07”　といって、$R　もちはこぶときは$R　こういう形をしてるのでしゅ。$W$P「使うときにカッコよく$R　ロボにへんしーん！$W$R　・・・ってするんでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0046B",
+  "pool_off": 1131,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボキューブ",
+  "en": ""
+ },
+ {
+  "id": "ch01_00478",
+  "pool_off": 1144,
+  "raw_len": 226,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「・・・ママ、$R　ロボにくわしくないくせに、$R　ツッコミがするどいでしゅ。$W$P「さあ、　お兄ちゃん、$R　さっそく$C06ロボバトル$C07するでしゅ！$W$P「フーちゃんといっしょに$R　$C06ロボステーション$C07に行くでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0055B",
+  "pool_off": 1371,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボバトル",
+  "en": ""
+ },
+ {
+  "id": "ch01_00566",
+  "pool_off": 1382,
+  "raw_len": 16,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボステーション",
+  "en": ""
+ },
+ {
+  "id": "ch01_00577",
+  "pool_off": 1399,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「今、　はてしない$R　ぼうけんのとびらが$R　ひらかれたのでしゅ！$W$P「少年はなみだをこらえ、$R　ママにわかれをつげて$R　たびだつのでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00619",
+  "pool_off": 1561,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$A00のママ$R「おはよう、　$A00。$R　あいかわらずおねぼうさんね。$W$P「あのね、　アナタあてに$R　こづつみがとどいているのよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0069C",
+  "pool_off": 1692,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「はい、　これ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_006B7",
+  "pool_off": 1719,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「これが前から$R　２人でさわいでいたカスタムロボなのね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_006FA",
+  "pool_off": 1786,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「へぇ、　そうなんだ。$W$R　ゴメンね、　そんなにハヤッてるとは$R　しらなかったわ。$W$P「ねえ、　つつみをあけて$R　ママにも見せてよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00789",
+  "pool_off": 1929,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「・・・何、　それ？$W$R　そのしかくいサイコロみたいなのが$R　カスタムロボなの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_007E6",
+  "pool_off": 2022,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「それをいうなら$R　変形〔へんけい〕でしょ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0081F",
+  "pool_off": 2079,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「がんばってらっしゃいね〜」$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0087A",
+  "pool_off": 2170,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　パーツデータを実体化します。$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_008B1",
+  "pool_off": 2225,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　すべてのパーツの実体化が$R　おわりました。$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_008E0",
+  "pool_off": 2272,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　実体化してないパーツは$R　ありませんでした。$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0091A",
+  "pool_off": 2330,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　$A00はつつみをひらいて$R　なかみをとり出した。$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_0097A",
+  "pool_off": 2426,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｖ０１］「レイＩＩきたる」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch01_009AB",
+  "pool_off": 2475,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０１　「レイＩＩきたる」#t$Rｈｕｔａｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_009E2",
+  "pool_off": 2530,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０１　「レイＩＩきたる」#t$Rｍａｍａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00A15",
+  "pool_off": 2581,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０１　「レイＩＩきたる」#t$RＧＨＯＳＴ／ｈｅｒｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch01_00A54",
+  "pool_off": 2644,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０１　「レイＩＩきたる」#t$RＧＨＯＳＴ／ｈｅｒｏ２．ａｃｔ$W",
+  "en": ""
+ }
+]

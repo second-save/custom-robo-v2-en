@@ -1,0 +1,2448 @@
+[
+ {
+  "id": "ov11_8027A8C0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A8C0",
+  "rom_off": "0x128F50",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127B10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A8DC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A8DC",
+  "rom_off": "0x128F6C",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127B18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A900",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A900",
+  "rom_off": "0x128F90",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127B30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A920",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A920",
+  "rom_off": "0x128FB0",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127B38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A948",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A948",
+  "rom_off": "0x128FD8",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x127B50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A96C",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A96C",
+  "rom_off": "0x128FFC",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127B58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A998",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A998",
+  "rom_off": "0x129028",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127B70"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ユリエのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A9B4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A9B4",
+  "rom_off": "0x129044",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127B78"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ユリエのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A9D8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A9D8",
+  "rom_off": "0x129068",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127B90"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027A9F4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027A9F4",
+  "rom_off": "0x129084",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127B98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AA18",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AA18",
+  "rom_off": "0x1290A8",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127BB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AA34",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AA34",
+  "rom_off": "0x1290C4",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127BB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AA58",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AA58",
+  "rom_off": "0x1290E8",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127BD0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ケンゴのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AA74",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AA74",
+  "rom_off": "0x129104",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127BD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ケンゴのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AA98",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AA98",
+  "rom_off": "0x129128",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127BF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ予選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AAB8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AAB8",
+  "rom_off": "0x129148",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127BF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ予選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AAE0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AAE0",
+  "rom_off": "0x129170",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127C10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB00",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB00",
+  "rom_off": "0x129190",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127C18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB28",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB28",
+  "rom_off": "0x1291B8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127C30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB40",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB40",
+  "rom_off": "0x1291D0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127C38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB60",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB60",
+  "rom_off": "0x1291F0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127C50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB78",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB78",
+  "rom_off": "0x129208",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127C58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AB98",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AB98",
+  "rom_off": "0x129228",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127C70"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ABB8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ABB8",
+  "rom_off": "0x129248",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127C78"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ABE0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ABE0",
+  "rom_off": "0x129270",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127C90"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ABF8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ABF8",
+  "rom_off": "0x129288",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127C98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AC18",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AC18",
+  "rom_off": "0x1292A8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127CB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AC30",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AC30",
+  "rom_off": "0x1292C0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127CB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AC50",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AC50",
+  "rom_off": "0x1292E0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127CD0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AC68",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AC68",
+  "rom_off": "0x1292F8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127CD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AC88",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AC88",
+  "rom_off": "0x129318",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x127CF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ACAC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ACAC",
+  "rom_off": "0x12933C",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x127CF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ACD8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ACD8",
+  "rom_off": "0x129368",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127D10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "はいビルにひそむ悪",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ACF0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ACF0",
+  "rom_off": "0x129380",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127D18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "はいビルにひそむ悪",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD10",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD10",
+  "rom_off": "0x1293A0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127D30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD24",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD24",
+  "rom_off": "0x1293B4",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x127D38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD40",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD40",
+  "rom_off": "0x1293D0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127D50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD54",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD54",
+  "rom_off": "0x1293E4",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x127D58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD70",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD70",
+  "rom_off": "0x129400",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127D70"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AD88",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AD88",
+  "rom_off": "0x129418",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127D78"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ADA8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ADA8",
+  "rom_off": "0x129438",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127D90"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ADC0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ADC0",
+  "rom_off": "0x129450",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127D98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ADE0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ADE0",
+  "rom_off": "0x129470",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127DB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027ADF4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027ADF4",
+  "rom_off": "0x129484",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x127DB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE10",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE10",
+  "rom_off": "0x1294A0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127DD0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドッペルゲンガー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE28",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE28",
+  "rom_off": "0x1294B8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127DD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドッペルゲンガー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE48",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE48",
+  "rom_off": "0x1294D8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127DF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE60",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE60",
+  "rom_off": "0x1294F0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127DF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE80",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE80",
+  "rom_off": "0x129510",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127E10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AE98",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AE98",
+  "rom_off": "0x129528",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127E18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AEB8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AEB8",
+  "rom_off": "0x129548",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127E30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AED4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AED4",
+  "rom_off": "0x129564",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127E38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AEF8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AEF8",
+  "rom_off": "0x129588",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127E50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF0C",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF0C",
+  "rom_off": "0x12959C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x127E58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF28",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF28",
+  "rom_off": "0x1295B8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127E70"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF40",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF40",
+  "rom_off": "0x1295D0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127E78"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF60",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF60",
+  "rom_off": "0x1295F0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127E90"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF78",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF78",
+  "rom_off": "0x129608",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127E98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AF98",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AF98",
+  "rom_off": "0x129628",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127EB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AFB4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AFB4",
+  "rom_off": "0x129644",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127EB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AFD8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AFD8",
+  "rom_off": "0x129668",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127ED0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027AFEC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027AFEC",
+  "rom_off": "0x12967C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x127ED8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B008",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B008",
+  "rom_off": "0x129698",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x127EF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B024",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B024",
+  "rom_off": "0x1296B4",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127EF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B048",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B048",
+  "rom_off": "0x1296D8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127F10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B060",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B060",
+  "rom_off": "0x1296F0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127F18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B080",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B080",
+  "rom_off": "0x129710",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127F30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B098",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B098",
+  "rom_off": "0x129728",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127F38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B0B8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B0B8",
+  "rom_off": "0x129748",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x127F50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027B0D0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027B0D0",
+  "rom_off": "0x129760",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x127F58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C428",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C428",
+  "rom_off": "0x12AAB8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128718"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C440",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C440",
+  "rom_off": "0x12AAD0",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128750"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C4BC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C4BC",
+  "rom_off": "0x12AB4C",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x128754"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C4D8",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C4D8",
+  "rom_off": "0x12AB68",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x12878C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C554",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C554",
+  "rom_off": "0x12ABE4",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x128790"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C574",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C574",
+  "rom_off": "0x12AC04",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x1287C8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C5F0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C5F0",
+  "rom_off": "0x12AC80",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x1287CC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ユリエのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C608",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C608",
+  "rom_off": "0x12AC98",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128804"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C684",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C684",
+  "rom_off": "0x12AD14",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128808"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C69C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C69C",
+  "rom_off": "0x12AD2C",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128840"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C718",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C718",
+  "rom_off": "0x12ADA8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128844"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C730",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C730",
+  "rom_off": "0x12ADC0",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x12887C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C7AC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C7AC",
+  "rom_off": "0x12AE3C",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128880"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ケンゴのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C7C4",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C7C4",
+  "rom_off": "0x12AE54",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x1288B8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C840",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C840",
+  "rom_off": "0x12AED0",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x1288BC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ予選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C85C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C85C",
+  "rom_off": "0x12AEEC",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x1288F4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C8D8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C8D8",
+  "rom_off": "0x12AF68",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x1288F8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C8F4",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C8F4",
+  "rom_off": "0x12AF84",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128930"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全７戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C970",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027C970",
+  "rom_off": "0x12B000",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128934"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027C984",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027C984",
+  "rom_off": "0x12B014",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x12896C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CA0C",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CA0C",
+  "rom_off": "0x12B09C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128970"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CA20",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CA20",
+  "rom_off": "0x12B0B0",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x1289A8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CAA8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CAA8",
+  "rom_off": "0x12B138",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x1289AC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CAC4",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CAC4",
+  "rom_off": "0x12B154",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x1289E4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CB40",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CB40",
+  "rom_off": "0x12B1D0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x1289E8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CB54",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CB54",
+  "rom_off": "0x12B1E4",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128A20"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CBDC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CBDC",
+  "rom_off": "0x12B26C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128A24"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CBF0",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CBF0",
+  "rom_off": "0x12B280",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128A5C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CC6C",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CC6C",
+  "rom_off": "0x12B2FC",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128A60"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CC80",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CC80",
+  "rom_off": "0x12B310",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128A98"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CD08",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CD08",
+  "rom_off": "0x12B398",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x128A9C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CD28",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CD28",
+  "rom_off": "0x12B3B8",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128AD4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CDA4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CDA4",
+  "rom_off": "0x12B434",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128AD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "はいビルにひそむ悪",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CDB8",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CDB8",
+  "rom_off": "0x12B448",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128B10"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CE40",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CE40",
+  "rom_off": "0x12B4D0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x128B14"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CE50",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CE50",
+  "rom_off": "0x12B4E0",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128B4C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CED8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CED8",
+  "rom_off": "0x12B568",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x128B50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CEE8",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CEE8",
+  "rom_off": "0x12B578",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128B88"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CF70",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027CF70",
+  "rom_off": "0x12B600",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128B8C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027CF84",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027CF84",
+  "rom_off": "0x12B614",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128BC4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D000",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D000",
+  "rom_off": "0x12B690",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128BC8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D014",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D014",
+  "rom_off": "0x12B6A4",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128C00"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D090",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D090",
+  "rom_off": "0x12B720",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x128C04"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D0A0",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D0A0",
+  "rom_off": "0x12B730",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128C3C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D128",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D128",
+  "rom_off": "0x12B7B8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128C40"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドッペルゲンガー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D13C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D13C",
+  "rom_off": "0x12B7CC",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x128C78"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D1C4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D1C4",
+  "rom_off": "0x12B854",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128C7C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D1D8",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D1D8",
+  "rom_off": "0x12B868",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128CB4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D25C",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D25C",
+  "rom_off": "0x12B8EC",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128CB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D270",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D270",
+  "rom_off": "0x12B900",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128CF0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D2F4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D2F4",
+  "rom_off": "0x12B984",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128CF4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D30C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D30C",
+  "rom_off": "0x12B99C",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128D2C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D390",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D390",
+  "rom_off": "0x12BA20",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x128D30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D3A0",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D3A0",
+  "rom_off": "0x12BA30",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128D68"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全５戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D424",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D424",
+  "rom_off": "0x12BAB4",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128D6C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D438",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D438",
+  "rom_off": "0x12BAC8",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128DA4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D4BC",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D4BC",
+  "rom_off": "0x12BB4C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128DA8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D4D0",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D4D0",
+  "rom_off": "0x12BB60",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128DE0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D554",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D554",
+  "rom_off": "0x12BBE4",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128DE4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D56C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D56C",
+  "rom_off": "0x12BBFC",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128E1C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D5F0",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D5F0",
+  "rom_off": "0x12BC80",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x128E20"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D600",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D600",
+  "rom_off": "0x12BC90",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x128E58"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全６戦{col:N}”　です！{br}ルールは　“{col:M}パーツレンタル・バトル{col:N}”　です！{br}あらかじめ用意されたパーツを使って戦え！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D684",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D684",
+  "rom_off": "0x12BD14",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x128E5C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D69C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D69C",
+  "rom_off": "0x12BD2C",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x128E94"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全８戦{col:N}”　です！{br}ルールは　“{col:M}ノンリミット・バトル{col:N}”　です！{br}どのパーツも使うことができるぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D718",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D718",
+  "rom_off": "0x12BDA8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128E98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D72C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D72C",
+  "rom_off": "0x12BDBC",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x128ED0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D7B8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D7B8",
+  "rom_off": "0x12BE48",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128ED4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D7CC",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D7CC",
+  "rom_off": "0x12BE5C",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x128F0C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D858",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D858",
+  "rom_off": "0x12BEE8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x128F10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D86C",
+  "overlay": 11,
+  "format": "richtext",
+  "ram_addr": "0x8027D86C",
+  "rom_off": "0x12BEFC",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x128F48"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここのバトルは　“{col:M}全１０戦{col:N}”　です！{br}ルールは　“{col:M}パーツとりあげバトル{col:N}”　です！{br}バトルに勝つごとに使えるパーツがへっていくぞ！",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D990",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D990",
+  "rom_off": "0x12C020",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1209840,
+    "lo_rom": 1209860,
+    "mode": "ADDIU",
+    "jal": "0x8003B924"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D9A4",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D9A4",
+  "rom_off": "0x12C034",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1209964,
+    "lo_rom": 1209972,
+    "mode": "ADDIU",
+    "jal": "0x8003B924"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov11_8027D9B8",
+  "overlay": 11,
+  "format": "cstr",
+  "ram_addr": "0x8027D9B8",
+  "rom_off": "0x12C048",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 1210096,
+    "lo_rom": 1210104,
+    "mode": "ADDIU",
+    "jal": "0x8003B924"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ }
+]

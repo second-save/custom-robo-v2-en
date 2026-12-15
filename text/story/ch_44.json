@@ -1,0 +1,877 @@
+[
+ {
+  "id": "ch44_00000",
+  "pool_off": 0,
+  "raw_len": 22,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch44_000D5",
+  "pool_off": 213,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00129",
+  "pool_off": 297,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_001A1",
+  "pool_off": 417,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_001C7",
+  "pool_off": 455,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_003B8",
+  "pool_off": 952,
+  "raw_len": 20,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ノンリミット・バトル",
+  "en": ""
+ },
+ {
+  "id": "ch44_003CD",
+  "pool_off": 973,
+  "raw_len": 570,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00618",
+  "pool_off": 1560,
+  "raw_len": 364,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00785",
+  "pool_off": 1925,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「それじゃ、　さっそく行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_007D8",
+  "pool_off": 2008,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「オレのじゅんばんはまだだぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_00825",
+  "pool_off": 2085,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0085E",
+  "pool_off": 2142,
+  "raw_len": 254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「この、　そうそうたるメンバーの$R　ラストバトルがオレさまとは、$R　何とまあ。$W$P$F00「いやはや、　じつに気分がいいねえ。$W$R　ま、　$A00そだてのおやの$R　とっけんってやつかな、　うしゃしゃ！$W$P$F01「さあ、　行くぜ。　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00972",
+  "pool_off": 2418,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「今こそ$R　バトルの何たるかをおしえてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_009B9",
+  "pool_off": 2489,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「$A00、$R　オレをうらむなよ。$R　これがバトルのきびしさってもんだ！$W$P$F00「（ホントに勝っちゃうとは$R　思わなかったぜ・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_00A55",
+  "pool_off": 2645,
+  "raw_len": 680,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「やっぱり強いな、　$A00！$R　おめでとうさん！$W$P「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00D12",
+  "pool_off": 3346,
+  "raw_len": 630,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_00F89",
+  "pool_off": 3977,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「うし！　じゃ、　先へすすめ！$R　がんばれよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_00FCF",
+  "pool_off": 4047,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「おっと、　じゅんばん前の$R　コマンダーとのおしゃべりは禁止だぜ！$R　すまんな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0102C",
+  "pool_off": 4140,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「おいおい、　早くはじめようぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01069",
+  "pool_off": 4201,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_010A8",
+  "pool_off": 4264,
+  "raw_len": 314,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「フフフ、$R　おどろきましたでしゅか？$R　おどろきましたでしゅね！$W$P$F00「フーちゃん、　どうどうの$R　コマンダー・デビューでしゅ！$W$P「じつは、$R　ひそかにユリエお姉ちゃんに$R　でし入りしてたのでしゅよ！$W$P「$A00お兄ちゃんを$R　みごとこえてみせましゅ！$W$R$F01　さあ、　じゅんびはいいでしゅか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_011E3",
+  "pool_off": 4579,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0121A",
+  "pool_off": 4634,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ひゃーい！$R　みなしゃん、　見ましたでしゅかー！？$W$P「血をわけた妹が兄をこえた$R　ドラマチックなしゅんかんでしゅー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_012A1",
+  "pool_off": 4769,
+  "raw_len": 16,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "スコア・システム",
+  "en": ""
+ },
+ {
+  "id": "ch44_012B2",
+  "pool_off": 4786,
+  "raw_len": 406,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「ふにー、$R　兄よ、　アナタは強かったでしゅー。$W$P$F00「今、　スコアが$R　表示〔ひょうじ〕されましたでしゅね。$W$P「激闘編では$R　バトルのせいせきが$R　スコアで出るんでしゅよ。$W$P「たてものごとに$R　ハイスコアもきろくされましゅよ。$W$P$F01「くわしいスコア・システムは$R　#sボタンをおしてメニューの$R　“激闘編ルール”　をよむのでしゅ！$W$P$F00「それではフーちゃん、$R　出なおしてきましゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01457",
+  "pool_off": 5207,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01490",
+  "pool_off": 5264,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ヤイバ「オマエにはいろいろ$R　かりをつくっちまったが、$R　キッチリかえしてやる！　行くぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_014F5",
+  "pool_off": 5365,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ヤイバ「われらコマンダー３兄弟の$R　上に立つことはゆるさん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0153A",
+  "pool_off": 5434,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「よしっ！　この町のトップ３は$R　オレたち３兄弟できまりだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01587",
+  "pool_off": 5511,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ヤイバ「チ$S09・・・$S99チクショウ！$W$R$F05　$A00、$R　このままじゃすまさんぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_015EE",
+  "pool_off": 5614,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0162B",
+  "pool_off": 5675,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクもまったく元気だよ。$W$P$F01「さあ、　今日もバリバリ、$R　バトルと行こうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_016BC",
+  "pool_off": 5820,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01トラジ「　風$V20　　林$V20　　火$V20　　山ッ$V20　$W$R　ゴォホオォォォーーーッ！！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0171D",
+  "pool_off": 5917,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01756",
+  "pool_off": 5974,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0179D",
+  "pool_off": 6045,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_017E4",
+  "pool_off": 6116,
+  "raw_len": 246,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P「さぁてと、　いつまでもアナタに$R　おくれをとってるわけにはいかないよね。$W$P「伝説のチャンピオンの妹が$R　負けっぱなしなんて、$R　カッコつかないもんね。$W$P$F01「さあ、　行くわよ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_018DB",
+  "pool_off": 6363,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01914",
+  "pool_off": 6420,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「わかった？$R　これがほんとうのワタシよ！$W$R　ああ、　スッキリしたぁ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0196B",
+  "pool_off": 6507,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「$S09・・・$S99$W$R　クスン$S09・・・$S99女の子に花をもたせられない$R　男の子なんかキラーイ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_019E5",
+  "pool_off": 6629,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01A1E",
+  "pool_off": 6686,
+  "raw_len": 548,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「いろいろなことがあったな・・・。$W$R　オマエにもめいわくかけちまって$S09・・・$S99$R　悪かったな。$W$P「アタシさ$S09・・・$S99、$W$R　いちおう自由の身にはなったんだけど、$R　行くとこなくなっちまってさ・・・。$W$P「タクマやトラジは塾にもどってこいって$R　いうんだけど・・・、$W$R　そんなことできないよな。$W$P「だからさ、　とりあえず、$R　あちこち修行して回ろうかと$R　思ってるんだ。$W$P「あの武者修行バカの$R　ジロウみたいなものかな、　はは・・・。$W$P「そういうことで、$R　これも修行のいっかんさ。$W$R$F01　さあ、　用意はいいね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_01C43",
+  "pool_off": 7235,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01C6C",
+  "pool_off": 7276,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フン、　そのていどかい？$W$R　アンタがアタシのメイジェルを$R　たおしたなんてしんじられないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01CDB",
+  "pool_off": 7387,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ナナセ「くっ！$W$R$F00　・・・今回はオマエの勝ちということに$R　しといてやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01D61",
+  "pool_off": 7521,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０１］「ゲンタのバトルフォート」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch44_01D9A",
+  "pool_off": 7578,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01DDD",
+  "pool_off": 7645,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01E00",
+  "pool_off": 7680,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01E6D",
+  "pool_off": 7789,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch44_01E88",
+  "pool_off": 7816,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch44_01EEB",
+  "pool_off": 7915,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_01F26",
+  "pool_off": 7974,
+  "raw_len": 568,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よう、$R　$A00、　来たな！$W$P「オレがこのフォートの$R　ガイド（あんないやく）だ！　よろしくな！$W$P「ちなみに　“フォート”　ってのは$R　“とりで”　っていみだ。$W$R　べつにおぼえなくてもいいけどよ。$W$P「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0215F",
+  "pool_off": 8543,
+  "raw_len": 362,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「このフォートのルールは$R　“ノンリミット・バトル”　だ。$W$P「つまり自由に戦ってくれってルールだ。$W$R　さいしょだからな。$R　小手しらべってところだ！$W$P「それと、　この激闘編ではバトルに$R　時間制限〔じかんせいげん〕がつくぜ。$W$P「時間ぎれのときは$R　のこりエネルギーの多い方が勝ちだ。$R　わかったな？$W$P$F00「・・・もういっぺん説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_022CA",
+  "pool_off": 8906,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「この、　そうそうたるメンバーの$R　ラストバトルがオレさまとは、$R　何とまあ。$W$P$F00「いやはや、　じつに気分がいいねえ。$W$R　ま、　$A00そだてのおやの$R　とっけんってやつかな、　うしゃしゃ！$W$P$F01「さあ、　行くぜ。　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_023C7",
+  "pool_off": 9159,
+  "raw_len": 678,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「やっぱり強いな、　$A00！$R　おめでとうさん！$W$P「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0266E",
+  "pool_off": 9838,
+  "raw_len": 628,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ここをクリアしたことで、$R　“シンイチのコテージ”　に$R　行けるようになったぞ！$W$P「ここを出たら$R　となりのたてものを見てみな。$W$P「　“シンイチのコテージ”　って$R　名まえがついてるはずだ。$W$P「それが、　そのたてものに$R　チャレンジできるようになったという$R　しるしなんだ。$W$P「それから、$R　もう一つだいじなことをおしえておくぞ。$W$P「ここ、$R　つまり　“ゲンタのバトルフォート”　には、$R　いつでもまたもどってこれるんだ。$W$P「つまり、　何回でも$R　今とおなじバトルにトライできるんだよ。$W$P「練習したくなったら$R　いつでもブラリとかおを出してくれや、$R　うしゃしゃ。$W$P「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_028E3",
+  "pool_off": 10467,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_0292C",
+  "pool_off": 10540,
+  "raw_len": 312,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「フフフ、$R　おどろきましたでしゅか？$R　おどろきましたでしゅね！$W$P$F00「フーちゃん、　どうどうの$R　コマンダー・デビューでしゅ！$W$P「じつは、$R　ひそかにユリエお姉ちゃんに$R　でし入りしてたのでしゅよ！$W$P「$A00お兄ちゃんを$R　みごとこえてみせましゅ！$W$R$F01　さあ、　じゅんびはいいでしゅか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02A65",
+  "pool_off": 10853,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02AAE",
+  "pool_off": 10926,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ヤイバ「オマエにはいろいろ$R　かりをつくっちまったが、$R　キッチリかえしてやる！　行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02B11",
+  "pool_off": 11025,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02B5A",
+  "pool_off": 11098,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクもまったく元気だよ。$W$P$F01「さあ、　今日もバリバリ、$R　バトルと行こうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02BE9",
+  "pool_off": 11241,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02C32",
+  "pool_off": 11314,
+  "raw_len": 244,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P「さぁてと、　いつまでもアナタに$R　おくれをとってるわけにはいかないよね。$W$P「伝説のチャンピオンの妹が$R　負けっぱなしなんて、$R　カッコつかないもんね。$W$P$F01「さあ、　行くわよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02D27",
+  "pool_off": 11559,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０１　「ゲンタのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch44_02D70",
+  "pool_off": 11632,
+  "raw_len": 546,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「いろいろなことがあったな・・・。$W$R　オマエにもめいわくかけちまって$S09・・・$S99$R　悪かったな。$W$P「アタシさ$S09・・・$S99、$W$R　いちおう自由の身にはなったんだけど、$R　行くとこなくなっちまってさ・・・。$W$P「タクマやトラジは塾にもどってこいって$R　いうんだけど・・・、$W$R　そんなことできないよな。$W$P「だからさ、　とりあえず、$R　あちこち修行して回ろうかと$R　思ってるんだ。$W$P「あの武者修行バカの$R　ジロウみたいなものかな、　はは・・・。$W$P「そういうことで、$R　これも修行のいっかんさ。$W$R$F01　さあ、　用意はいいね？」$W",
+  "en": ""
+ }
+]

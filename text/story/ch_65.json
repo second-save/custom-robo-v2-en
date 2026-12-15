@@ -1,0 +1,1137 @@
+[
+ {
+  "id": "ch65_00000",
+  "pool_off": 0,
+  "raw_len": 22,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ch65_000D9",
+  "pool_off": 217,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_00134",
+  "pool_off": 308,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_001AC",
+  "pool_off": 428,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_001D2",
+  "pool_off": 466,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_0040A",
+  "pool_off": 1034,
+  "raw_len": 442,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「つぎはいよいよ$R　グレート・ロボカップ本選だな。$W$R　何だかワシまでワクワクするぞい。$W$P「今回もキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「ルールは　“パーツレンタル・バトル”　だ。$W$R　レンタルするのは今回も$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_005C5",
+  "pool_off": 1477,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「よし！　さっそくはじめるのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00654",
+  "pool_off": 1620,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　今回もワシは戦わんぞい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00683",
+  "pool_off": 1667,
+  "raw_len": 336,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　またいきなり$R　自分と同じすがたがあらわれて$R　おどろいたか？$W$P「このホログラムは$R　$B00とはちがうから$R　安心せい。$W$P「使用するロボもレイⅡダークではなく、$R　ふつうのレイⅡだ。$W$P「といっても、　$A00君の強さは$R　あるていどコピーされているから$R　手ごたえは十分だと思うぞ。$W$P「さあ、　はじめるがよい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_007D4",
+  "pool_off": 2004,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「あ・・・そうか。$W$R　この$A00君は$R　しゃべることができなかったんだ。$W$P「じゃ、　ワシがかわりにきくぞ。$R　はじめるか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_0086F",
+  "pool_off": 2159,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ワシがかわりにきくぞ。$R　はじめるか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_008A6",
+  "pool_off": 2214,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「レイⅡダークには勝てて$R　レイⅡには勝てんのか、　ムハハ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_008EF",
+  "pool_off": 2287,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「よい勝負だったな、　ムハハ。$W$R　こんなバトルもよいだろう？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0093A",
+  "pool_off": 2362,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　ハロゲン使いのジュウゾウ君だ。$W$P「いいウデをもっていたのだが、$R　プロレスラーの道をえらび、$R　コマンダーをいんたいしたのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_009D3",
+  "pool_off": 2515,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　ステラ使いのサチコちゃんだ。$W$P「がんばりやさんだったが、$R　花よめ修行のため、$R　いんたいしてしまったのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00A5A",
+  "pool_off": 2650,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　アクス使いのミツル君だ。$W$P「センスある少年だったが、$R　手品師としての才能に気づき、$R　そちらの道へすすんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00AEA",
+  "pool_off": 2794,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ゴライアスの$R　やみ戦士のデータもとってあるぞい。$W$R　すごいだろ、　ムハハ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00B4E",
+  "pool_off": 2894,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「つぎはおなじくゴライアスの幹部・$R　ロウガさんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00B8D",
+  "pool_off": 2957,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　$A00君、$R　あいかわらずみごとなウデだの！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00BDF",
+  "pool_off": 3039,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ふっふっふ、　さっしがいいな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00C2B",
+  "pool_off": 3115,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「おい！？$R　ワシのるすの間にかってに入りこんで$R　何をしておる！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00C7C",
+  "pool_off": 3196,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「ワ・・・ワシとおなじすがた・・・？$R　キサマ、　何者だ！？$W$R　$S09・・・$S99まさか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00CE1",
+  "pool_off": 3297,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「やはりオマエか・・・！$W$R　もう悪さはよすのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00D20",
+  "pool_off": 3360,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「今のように$R　他人になりすますなぞ$R　じゅうぶんな悪さだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00D69",
+  "pool_off": 3433,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$S09・・・$S99そうだ。$W$R　おなじ人間が$R　２人そんざいしてはいかんのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00DD4",
+  "pool_off": 3540,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「ううぬ、　アヤツ、$R　いろいろちえをつけてきとるのぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00E1D",
+  "pool_off": 3613,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$B00よ、$R　いろいろかんがえたのだが、$R　話し合おうじゃないか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00E6C",
+  "pool_off": 3692,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「たとえば、　行動はんいを$R　ワシの研究施設だけにげんていして$R　かつどうをゆるすとかだな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00ED9",
+  "pool_off": 3801,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「またどこかへきえてしまったか・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_00F0A",
+  "pool_off": 3850,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$A00君、$R　キミじしんはどう思う？$W$P「もう１人の自分が$R　おなじ世界に$R　そんざいしてもよいと思うか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_00F97",
+  "pool_off": 3991,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「そうか$S09・・・$S99。$W$R　だが、　$A00君には$R　まだわからないのかもしれないな。$W$P「自分は１人だけだから$R　何のむじゅんももんだいもなく$R　生きていけるのだ。$W$P「おなじ人間が２人いたら$R　かならずこまったもんだいが$R　おこることだろう・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_010A5",
+  "pool_off": 4261,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「やはりそうだろうな$S09・・・$S99。$R　何とかして$R　たいさくをかんがえないとな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0111F",
+  "pool_off": 4383,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ホログラムの$A00$R「$S09　・　・　・　$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01181",
+  "pool_off": 4481,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジュウゾウ「やあ、　よろしく。$R　さっそくバトルをはじめる？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_011C8",
+  "pool_off": 4552,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジュウゾウ「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_011E5",
+  "pool_off": 4581,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジュウゾウ「プログラム・バトルを$R　あまく見たね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01220",
+  "pool_off": 4640,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ジュウゾウ「ボクの負けだね。$R　また、　しめいしてくれよ、$R　はっはっは」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0127A",
+  "pool_off": 4730,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サチコ「こんにちは、　サチコです。$R　さっそく戦いましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_012C3",
+  "pool_off": 4803,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サチコ「さあ、　勝負よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_012E4",
+  "pool_off": 4836,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00サチコ「プログラム・バトルを$R　あまく見たようね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0131F",
+  "pool_off": 4895,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02サチコ「ワタシの負けね。$R　しあわせなバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01369",
+  "pool_off": 4969,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミツル「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_013B6",
+  "pool_off": 5046,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミツル「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_013CF",
+  "pool_off": 5071,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ミツル「プログラム・バトルを$R　あまく見たね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01406",
+  "pool_off": 5126,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ミツル「ボクの負けだね。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0144A",
+  "pool_off": 5194,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「何だよー、　オマエ？$R　オイラとバトルする気かぁ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_01491",
+  "pool_off": 5265,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「コテング殺法を見せてやるぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_014C0",
+  "pool_off": 5312,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「オイラの勝ちだぁい！$W$R　ひゃっほう！$R　やーい、　へたっぴー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01513",
+  "pool_off": 5395,
+  "raw_len": 618,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「いいか。$R　今オイラが使ったスマッシュボムは$R　対空用の武器なんだぞ。$W$P「対空というのは、$R　空中から近づいてくるあいてを$R　うちおとす武器ということさ。$W$P「ジャンプやダッシュで$R　急接近〔きゅうせっきん〕してくる$R　あいてに強いぞ！$W$P「接近をよそうして$R　うち出せるようになると$R　おもしろいようにあたってくれるぜ。$W$P「でも、　まさに空中にいるあいてにだけ$R　力をはっきするボムだから、$W$P「地上に強いカスタマイズと$R　くみ合わせて使わないとやばいぜ。$W$P「ちなみにアンブレラポッドも$R　使い方はおなじだ。$W$R　だいじなことだからおぼえておきな。$W$P「・・・もういっぺん説明してやろうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_017AC",
+  "pool_off": 6060,
+  "raw_len": 608,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「今オイラが使った$R　スマッシュボムは$R　対空用の武器なんだ。$W$P「対空というのは、$R　空中から近づいてくるあいてを$R　うちおとす武器ということさ。$W$P「ジャンプやダッシュで$R　急接近〔きゅうせっきん〕してくる$R　あいてに強いぞ！$W$P「接近をよそうして$R　うち出せるようになると$R　おもしろいようにあたってくれるぜ。$W$P「でも、　まさに空中にいるあいてにだけ$R　力をはっきするボムだから、$W$P「地上に強いカスタマイズと$R　くみ合わせて使わないとやばいぜ。$W$P「ちなみにアンブレラポッドも$R　使い方はおなじだ。$W$R　だいじなことだからおぼえておきな。$W$P「・・・もういっぺん説明してやろうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_01A0D",
+  "pool_off": 6669,
+  "raw_len": 190,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「$S09・・・$S99$W$R$F02　何でオイラがこんなこと$R　説明しなきゃいけねーんだよ！$W$P「ホログラムだと思ってかってなこと$R　プログラムしやがって！$R　コテングさまをなめるなよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01AD5",
+  "pool_off": 6869,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「ホログラムというのは$R　じつにべんりだねぇ。$W$P「データさえ手に入れれば$R　こうして人のすがたをかりることも$R　かんたんにできる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01B62",
+  "pool_off": 7010,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「悪さ？$W$R　オレがどんないけないことを$R　やっているというんだ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01BAD",
+  "pool_off": 7085,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「なるほど$S09・・・$S99$W$P「おなじりくつでこのじょうたいのオレは、$R　$A00になりすました$R　悪いヤツということか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01C2A",
+  "pool_off": 7210,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「またその話か。$W$R　知ったことか！$R　オレはもう生まれてしまったんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01C79",
+  "pool_off": 7289,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「$A00、$R　こっちだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01C9A",
+  "pool_off": 7322,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「オレは$S09・・・$S99$W$P「オマエと戦っているときに$R　いちばん自分というそんざいを$R　感じることができる。$W$P「オマエとのバトルはオレにとって$S09・・・$S99$W$R　エネルギーのようなものだと$R　わかってきたぜ。$W$P$F01「・・・さあ、　オレと戦え！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_01D9F",
+  "pool_off": 7583,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「行くぞ、$R　$A00！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01DC0",
+  "pool_off": 7616,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「これが$S09・・・$S99$R　生きているかんかくなのか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01E03",
+  "pool_off": 7683,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02$B00「負けたが、$R　何だかとてもいい気もちだ。$W$R　これが生きているということなのか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01E60",
+  "pool_off": 7776,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「話し合う？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01E79",
+  "pool_off": 7801,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「イヤなこったな！$W$P「そんなの$A00の$R　何百分の一の自由も$R　あたえられてないじゃないか。$W$P「$A00、　あばよ！$W$R　また戦いをいどませてもらうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01F49",
+  "pool_off": 8009,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２２］「ロボ博士の課題パート２」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch65_01F82",
+  "pool_off": 8066,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01FC5",
+  "pool_off": 8133,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_01FE8",
+  "pool_off": 8168,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02055",
+  "pool_off": 8277,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch65_02070",
+  "pool_off": 8304,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch65_020D3",
+  "pool_off": 8403,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02112",
+  "pool_off": 8466,
+  "raw_len": 440,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「つぎはいよいよ$R　グレート・ロボカップ本選だな。$W$R　何だかワシまでワクワクするぞい。$W$P「今回もキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「ルールは　“パーツレンタル・バトル”　だ。$W$R　レンタルするのは今回も$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_022CB",
+  "pool_off": 8907,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「あ・・・そうか。$W$R　この$A00君は$R　しゃべることができなかったんだ。$W$P「じゃ、　ワシがかわりにきくぞ。$R　はじめるか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02354",
+  "pool_off": 9044,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ワシがかわりにきくぞ。$R　はじめるか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02389",
+  "pool_off": 9097,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$Rａｄｏｃｔｏｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_023CA",
+  "pool_off": 9162,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$A00君、$R　キミじしんはどう思う？$W$P「もう１人の自分が$R　おなじ世界に$R　そんざいしてもよいと思うか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02441",
+  "pool_off": 9281,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0248A",
+  "pool_off": 9354,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_024D3",
+  "pool_off": 9427,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジュウゾウ「やあ、　よろしく。$R　さっそくバトルをはじめる？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02518",
+  "pool_off": 9496,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02561",
+  "pool_off": 9569,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サチコ「こんにちは、　サチコです。$R　さっそく戦いましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_025A8",
+  "pool_off": 9640,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_025F1",
+  "pool_off": 9713,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミツル「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_0263C",
+  "pool_off": 9788,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02685",
+  "pool_off": 9861,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「何だよー、　オマエ？$R　オイラとバトルする気かぁ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_026CA",
+  "pool_off": 9930,
+  "raw_len": 616,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「いいか。$R　今オイラが使ったスマッシュボムは$R　対空用の武器なんだぞ。$W$P「対空というのは、$R　空中から近づいてくるあいてを$R　うちおとす武器ということさ。$W$P「ジャンプやダッシュで$R　急接近〔きゅうせっきん〕してくる$R　あいてに強いぞ！$W$P「接近をよそうして$R　うち出せるようになると$R　おもしろいようにあたってくれるぜ。$W$P「でも、　まさに空中にいるあいてにだけ$R　力をはっきするボムだから、$W$P「地上に強いカスタマイズと$R　くみ合わせて使わないとやばいぜ。$W$P「ちなみにアンブレラポッドも$R　使い方はおなじだ。$W$R　だいじなことだからおぼえておきな。$W$P「・・・もういっぺん説明してやろうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02933",
+  "pool_off": 10547,
+  "raw_len": 606,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「今オイラが使った$R　スマッシュボムは$R　対空用の武器なんだ。$W$P「対空というのは、$R　空中から近づいてくるあいてを$R　うちおとす武器ということさ。$W$P「ジャンプやダッシュで$R　急接近〔きゅうせっきん〕してくる$R　あいてに強いぞ！$W$P「接近をよそうして$R　うち出せるようになると$R　おもしろいようにあたってくれるぜ。$W$P「でも、　まさに空中にいるあいてにだけ$R　力をはっきするボムだから、$W$P「地上に強いカスタマイズと$R　くみ合わせて使わないとやばいぜ。$W$P「ちなみにアンブレラポッドも$R　使い方はおなじだ。$W$R　だいじなことだからおぼえておきな。$W$P「・・・もういっぺん説明してやろうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02B92",
+  "pool_off": 11154,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２２　「ロボ博士の課題パート２」#t$RＺＡＫＯ／ｚａｋｏ＿８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch65_02BDB",
+  "pool_off": 11227,
+  "raw_len": 258,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「オレは$S09・・・$S99$W$P「オマエと戦っているときに$R　いちばん自分というそんざいを$R　感じることができる。$W$P「オマエとのバトルはオレにとって$S09・・・$S99$W$R　エネルギーのようなものだと$R　わかってきたぜ。$W$P$F01「・・・さあ、　オレと戦え！」$W",
+  "en": ""
+ }
+]

@@ -1,0 +1,3498 @@
+[
+ {
+  "id": "ov01_8012F6A0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F6A0",
+  "rom_off": "0x058DA0",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 338528,
+    "lo_rom": 338540,
+    "mode": "ADDIU",
+    "jal": "0x8002F1B0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "POSITION",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F6AC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F6AC",
+  "rom_off": "0x058DAC",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 338820,
+    "lo_rom": 338828,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "CONSOLE",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F6E8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F6E8",
+  "rom_off": "0x058DE8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 344472,
+    "lo_rom": 344480,
+    "mode": "ADDIU",
+    "jal": "0x8002F1A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "name",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F8F0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F8F0",
+  "rom_off": "0x058FF0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058A04"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "今までどおりの強さ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F904",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F904",
+  "rom_off": "0x059004",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058A08"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "エネルギー２５％減",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F918",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F918",
+  "rom_off": "0x059018",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058A0C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "エネルギー５０％減",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F92C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F92C",
+  "rom_off": "0x05902C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058A10"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "エネルギー７５％減",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F950",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F950",
+  "rom_off": "0x059050",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058A20"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "敵の強さが選べます！",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F998",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F998",
+  "rom_off": "0x059098",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 354016,
+    "lo_rom": 354020,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "はやい",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012F9A0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012F9A0",
+  "rom_off": "0x0590A0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 354068,
+    "lo_rom": 354072,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "おそい",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA00",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA00",
+  "rom_off": "0x059100",
+  "slot_cap": 52,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 355040,
+    "lo_rom": 355056,
+    "mode": "ADDIU",
+    "jal": "0x80040564"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "やめると前にセーブした所からになります。よいですか",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA48",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA48",
+  "rom_off": "0x059148",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A58"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ゲームにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA58",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA58",
+  "rom_off": "0x059158",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A5C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタマイズ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA68",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA68",
+  "rom_off": "0x059168",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A60"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "攻略アドバイス",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA78",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA78",
+  "rom_off": "0x059178",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058A64"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "用語解説",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA84",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA84",
+  "rom_off": "0x059184",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A68"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "激闘編ルール",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FA94",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FA94",
+  "rom_off": "0x059194",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A6C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "文字速度変更",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FAA4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FAA4",
+  "rom_off": "0x0591A4",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058A70"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ジャンプ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FAB0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FAB0",
+  "rom_off": "0x0591B0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A74"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ゲームをやめる",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FAC4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FAC4",
+  "rom_off": "0x0591C4",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 356228,
+    "lo_rom": 356232,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "PAUSE",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB20",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB20",
+  "rom_off": "0x059220",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058A8C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタマイズにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB38",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB38",
+  "rom_off": "0x059238",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A90"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ゲームにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB48",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB48",
+  "rom_off": "0x059248",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058A94"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "試し撃ちにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB5C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB5C",
+  "rom_off": "0x05925C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058A98"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "操作説明を見る",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB6C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB6C",
+  "rom_off": "0x05926C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 357256,
+    "lo_rom": 357260,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "PAUSE",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB84",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB84",
+  "rom_off": "0x059284",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 358972,
+    "lo_rom": 358988,
+    "mode": "ADDIU",
+    "jal": "0x80031AEC"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "試し撃ち",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FB90",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FB90",
+  "rom_off": "0x059290",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058AA0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "アイ・コンタクト・レジスター",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FBB0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FBB0",
+  "rom_off": "0x0592B0",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AA4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "違法パーツ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FBBC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FBBC",
+  "rom_off": "0x0592BC",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058AA8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタムロボ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FBCC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FBCC",
+  "rom_off": "0x0592CC",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058AAC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "キャノボット",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FBDC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FBDC",
+  "rom_off": "0x0592DC",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058AB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FBF4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FBF4",
+  "rom_off": "0x0592F4",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AB4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "コマンダー",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC00",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC00",
+  "rom_off": "0x059300",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "コマンド",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC0C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC0C",
+  "rom_off": "0x05930C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058ABC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "さいみんチップ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC1C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC1C",
+  "rom_off": "0x05931C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058AC0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "サンデー・マッチ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC30",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC30",
+  "rom_off": "0x059330",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058AC4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ステルスきのう",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC40",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC40",
+  "rom_off": "0x059340",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x058AC8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ダイブ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC48",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC48",
+  "rom_off": "0x059348",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058ACC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "タクマ塾",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC54",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC54",
+  "rom_off": "0x059354",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058AD0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "デュアル・ダイブ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC68",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC68",
+  "rom_off": "0x059368",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x058AD4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "パーツ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC70",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC70",
+  "rom_off": "0x059370",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058AD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "パーツ・ジェネレータ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FC88",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FC88",
+  "rom_off": "0x059388",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058ADC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ひみつけっしゃゴライアス",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCA4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCA4",
+  "rom_off": "0x0593A4",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058AE0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "Ｖコマンダー",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCB4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCB4",
+  "rom_off": "0x0593B4",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058AE4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ポータブル・ホロセウム",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCCC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCCC",
+  "rom_off": "0x0593CC",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AE8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ポリス隊",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCD8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCD8",
+  "rom_off": "0x0593D8",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AEC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ホログラム",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCE4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCE4",
+  "rom_off": "0x0593E4",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058AF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ホロセウム",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FCF0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FCF0",
+  "rom_off": "0x0593F0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058AF4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "マスコット人形",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD00",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD00",
+  "rom_off": "0x059400",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x058AF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "マモル",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD08",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD08",
+  "rom_off": "0x059408",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058AFC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD28",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD28",
+  "rom_off": "0x059428",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058B00"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "やみ戦士（やみコマンダー）",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD44",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD44",
+  "rom_off": "0x059444",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058B04"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "やみ組織ドレッド",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD58",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD58",
+  "rom_off": "0x059458",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058B08"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "やみバトル",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD64",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD64",
+  "rom_off": "0x059464",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058B0C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ラムダ・コーポレーション",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD88",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD88",
+  "rom_off": "0x059488",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058B14"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボキューブ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FD98",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FD98",
+  "rom_off": "0x059498",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058B18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボステーション",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FDAC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FDAC",
+  "rom_off": "0x0594AC",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058B1C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボバトル",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FDB8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8012FDB8",
+  "rom_off": "0x0594B8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058B20"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボ・リジェネレータ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FDD0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8012FDD0",
+  "rom_off": "0x0594D0",
+  "slot_cap": 260,
+  "ptr_sites": [
+   "0x058B24"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタムロボは{col:M}さいしょに目を合わせた人間が{br}ただ１人のもちぬし{col:N}となり、　ほかの人間の{br}命令〔めいれい〕をうけつけなくなる。{br}この登録〔とうろく〕をアイ・コンタクト・{br}レジスターとよぶ。{br}ロボを手に入れたコマンダーがさいしょに行なう{br}ぎしきのようなものだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8012FED4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8012FED4",
+  "rom_off": "0x0595D4",
+  "slot_cap": 356,
+  "ptr_sites": [
+   "0x058B28"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルに使うパーツにはレギュレーションが{br}もうけられている。　これに{col:M}いはんしたパーツでは{br}大会に出場できない{col:N}。{br}また、　きょうぎ用バトルのパーツには、{br}人をきずつけるほどの性能はない。{br}そのようなパーツをもつことがゆるされるのは{br}ポリス隊だけである。{br}みんかん人が人をきずつけられるパーツをもって{br}いたら、それは{col:M}違法〔いほう〕パーツ{col:N}とよばれる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130038",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130038",
+  "rom_off": "0x059738",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x058B2C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ロボットこうがくの技術をあつめてつくられた{br}{col:M}体高〔たいこう〕やく３０センチていどの小型ロボ{col:N}。{br}人間の精神力でそうさすることができる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801300C4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801300C4",
+  "rom_off": "0x0597C4",
+  "slot_cap": 80,
+  "ptr_sites": [
+   "0x058B30"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルのさいしょにロボキューブをホロセウムに{br}うち出す{col:M}ほうだいロボット{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130114",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130114",
+  "rom_off": "0x059814",
+  "slot_cap": 260,
+  "ptr_sites": [
+   "0x058B34"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}すべてのコマンダーがさいしゅうもくひょうとする{col:N}、　{br}{col:M}もっともけんいあるレベルの高いロボバトルの大会{col:N}。{br}おととしまでマモルというコマンダーが３年連続{br}チャンピオンの座〔ざ〕にくんりんしていたが、{br}げんざいはべつのコマンダーがチャンピオンと{br}なっている。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130218",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130218",
+  "rom_off": "0x059918",
+  "slot_cap": 40,
+  "ptr_sites": [
+   "0x058B38"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}カスタムロボのそうじゅう者{col:N}のこと。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130240",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130240",
+  "rom_off": "0x059940",
+  "slot_cap": 40,
+  "ptr_sites": [
+   "0x058B3C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}カスタムロボをそうじゅう{col:N}すること。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130268",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130268",
+  "rom_off": "0x059968",
+  "slot_cap": 164,
+  "ptr_sites": [
+   "0x058B40"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "このチップがしかけられたロボにダイブすると、{br}しばらくしてからさいみんじょうたいにおちいり、{br}とくていの人間たちの{col:M}思うがままにあやつられて{br}しまう{col:N}ようになる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013030C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013030C",
+  "rom_off": "0x059A0C",
+  "slot_cap": 120,
+  "ptr_sites": [
+   "0x058B44"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}この町のロボ・ステーションで行われる小さな大会{col:N}。{br}日ようびにていきてきにかいさいされる{br}ところからこうよばれる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130384",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130384",
+  "rom_off": "0x059A84",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x058B48"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ロボの中には、　空中ダッシュやアタック中に{br}{col:M}いちじてきにすがたをけす{col:N}きのうをもった{br}機体もある。　これをステルスきのうとよぶ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130408",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130408",
+  "rom_off": "0x059B08",
+  "slot_cap": 172,
+  "ptr_sites": [
+   "0x058B4C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "コマンダーがロボをコマンドするために{col:M}ロボと心を{br}一つにする{col:N}ことを、　ダイブするという。{br}長時間のダイブになるほど、　コマンダーにあたえる{br}精神てきふたんは大きくなる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801304B4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801304B4",
+  "rom_off": "0x059BB4",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x058B50"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}タクマという男がリーダーをしている{col:N}、{br}{col:M}コマンダーの訓練施設〔くんれんしせつ〕{col:N}。{br}日夜、　きびしい訓練が行なわれているという。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013053C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013053C",
+  "rom_off": "0x059C3C",
+  "slot_cap": 144,
+  "ptr_sites": [
+   "0x058B54"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}２人のコマンダーがどうじに１体のロボにダイブする{col:N}{br}こと。　いきを合わせることができれば、強い力を{br}はっきすることができるといわれている。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801305CC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801305CC",
+  "rom_off": "0x059CCC",
+  "slot_cap": 216,
+  "ptr_sites": [
+   "0x058B58"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタムロボのパーツは、　{col:M}ボディ{col:N}、　{col:M}右ウデ{col:N}、　{br}{col:M}左ウデ{col:N}、　{col:M}せなか{col:N}、　{col:M}両足の５部位〔ぶい〕{col:N}で{br}できている。{br}それぞれを自由にくみかえることによって、　{br}自分だけのカスタムロボをつくることができる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801306A4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801306A4",
+  "rom_off": "0x059DA4",
+  "slot_cap": 92,
+  "ptr_sites": [
+   "0x058B5C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}パーツデータを実体化する機械{col:N}。　いぜんは{br}たいへん高かったが、　さいきんねさがりした。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130700",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130700",
+  "rom_off": "0x059E00",
+  "slot_cap": 196,
+  "ptr_sites": [
+   "0x058B60"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}カスタムロボを悪用して{col:N}、　{col:M}悪のかぎりをつくす{col:N}、{br}{col:M}なぞのひみつけっしゃ{col:N}。{br}すぐれたコマンダーをさいみんにかけてさらってきて、。{br}組織の団員〔だんいん〕としてはたらかせている{br}という。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801307C4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801307C4",
+  "rom_off": "0x059EC4",
+  "slot_cap": 76,
+  "ptr_sites": [
+   "0x058B64"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}タクマ塾をそつぎょうしたものにあたえられる{col:N}と{br}いう称号〔しょうごう〕。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130810",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130810",
+  "rom_off": "0x059F10",
+  "slot_cap": 180,
+  "ptr_sites": [
+   "0x058B68"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}携帯〔けいたい〕用のホロセウム・デッキ{col:N}。{br}バトルの勝敗はんていきのう、　パーツ転送オン・{br}オフきりかえ、　ソフトのこうかんによるホロセウムの{br}へんこうもかのうなすぐれモノ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801308C4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801308C4",
+  "rom_off": "0x059FC4",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x058B6C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}この世界のけいさつかん{col:N}。　身をまもったり、　{br}犯罪者〔はんざいしゃ〕と戦うため、　高性能な{br}カスタムロボを携帯〔けいたい〕している。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130950",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130950",
+  "rom_off": "0x05A050",
+  "slot_cap": 44,
+  "ptr_sites": [
+   "0x058B70"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}立体映像〔りったいえいぞう〕{col:N}のこと。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013097C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013097C",
+  "rom_off": "0x05A07C",
+  "slot_cap": 132,
+  "ptr_sites": [
+   "0x058B74"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "３．６×３．６メートル四方の{col:M}人工〔じんこう〕の{br}バトル空間{col:N}。{br}ホロセウムをつくり出す機械のことをホロセウム・{br}デッキとよぶ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130A00",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130A00",
+  "rom_off": "0x05A100",
+  "slot_cap": 148,
+  "ptr_sites": [
+   "0x058B78"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}こうふくをもたらすおまもりの人形{col:N}。　マスコット{br}人形をつくって友だちにくばるのがユリエのしゅみ。{br}みんなよろこんでうけとってくれているようだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130A94",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130A94",
+  "rom_off": "0x05A194",
+  "slot_cap": 136,
+  "ptr_sites": [
+   "0x058B7C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}元グレートロボ・カップ３年れんぞくチャンピオン{col:N}。{br}伝説〔でんせつ〕の男とよばれていたが、　{br}げんざいは引退〔いんたい〕している。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130B1C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130B1C",
+  "rom_off": "0x05A21C",
+  "slot_cap": 144,
+  "ptr_sites": [
+   "0x058B80"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "マリンパークとよばれる{col:M}水族館〔すいぞくかん〕で{br}行われる大会{col:N}。　ふだんは{col:M}りこうでかわいいイルカ{col:N}{br}たちのショーが行なわれていたりする。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130BAC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130BAC",
+  "rom_off": "0x05A2AC",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058B84"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}悪のコマンダー{col:N}のこと。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130BC8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130BC8",
+  "rom_off": "0x05A2C8",
+  "slot_cap": 224,
+  "ptr_sites": [
+   "0x058B88"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}１年前にかいめつした悪のひみつ組織〔そしき〕{col:N}。{br}ボスのシノノメやとうじの四天王などはみな{br}ポリス隊につかまってしまった。{br}幹部〔かんぶ〕クラスの団結〔だんけつ〕心が{br}弱かったことがかいめつのいちいんとも{br}いわれている。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130CA8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130CA8",
+  "rom_off": "0x05A3A8",
+  "slot_cap": 264,
+  "ptr_sites": [
+   "0x058B8C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "おもての世界に対する、　{col:M}うらの世界のバトル{col:N}が{br}“やみバトル”　。　そこでは、　バトルに対して{br}かんきゃくがお金をかけ、　コマンダーはロボが{br}こわれるまで戦いつづけるという。　しゅさい{br}していた組織がかいめつしたため、　げんざいは{br}かいさいされていないらしい。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130DB0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130DB0",
+  "rom_off": "0x05A4B0",
+  "slot_cap": 240,
+  "ptr_sites": [
+   "0x058B90"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "もともとは大型の工業用ロボットかいはつをメイン{br}じぎょうとしていた会社だが、　小型ロボットの{br}しょうらいせいにいち早く目をつけ、　げんざいでは{br}{col:M}カスタムロボ・ビジネスにおいても{col:N}、　{col:M}もっとも{br}大きなメーカーとしてくんりん{col:N}している。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130EA0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130EA0",
+  "rom_off": "0x05A5A0",
+  "slot_cap": 140,
+  "ptr_sites": [
+   "0x058B94"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "キミにさいしょにあたえられたロボの名前。{br}{col:M}シャイニングファイター型、　スタイル：ジャンパー{col:N}。{br}能力バランスにすぐれた使いやすいロボ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130F2C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130F2C",
+  "rom_off": "0x05A62C",
+  "slot_cap": 120,
+  "ptr_sites": [
+   "0x058B98"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタムロボは非バトル時、　もちはこびにべんりな{br}{col:M}サイコロじょうのすがた{col:N}をしている。これを{br}ロボキューブとよぶ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80130FA4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80130FA4",
+  "rom_off": "0x05A6A4",
+  "slot_cap": 180,
+  "ptr_sites": [
+   "0x058B9C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "パーツ・ジェネレータ、　対戦用のホロセウム・デッキ{br}などがそろった、　{col:M}コマンダーのつどう{br}施設〔しせつ〕{col:N}。　ここでコマンダーたちは{br}情報交換を行ない、ウデをみがいていくのだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131058",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131058",
+  "rom_off": "0x05A758",
+  "slot_cap": 264,
+  "ptr_sites": [
+   "0x058BA0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カスタムロボのバトルは、ホロセウムの中で{br}{col:M}一対一で行われる{col:N}。　勝敗がきまると、　負けた{br}方が使用していたパーツのデータが勝者のロボに{br}転送され、　きろくされる。{br}勝者はこれを{col:M}パーツ・ジェネレータ{col:N}にもって行く{br}ことで、　そのパーツを手に入れることができる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131160",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131160",
+  "rom_off": "0x05A860",
+  "slot_cap": 152,
+  "ptr_sites": [
+   "0x058BA4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}２体いじょうのロボを１体の強力なロボに{br}つくりかえるマシン{col:N}。　ここで生み出されたロボは{br}デュアル・ダイブによってもっともその能力を{br}はっきする。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131250",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131250",
+  "rom_off": "0x05A950",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058BB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ゲームルール",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131260",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131260",
+  "rom_off": "0x05A960",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x058BB4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "そうさ方法",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013126C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013126C",
+  "rom_off": "0x05A96C",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058BB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "キューブのうち出し１",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131284",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131284",
+  "rom_off": "0x05A984",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058BBC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "キューブのうち出し２",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013129C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013129C",
+  "rom_off": "0x05A99C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058BC0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "パーツの実体化",
+  "en": ""
+ },
+ {
+  "id": "ov01_801312AC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801312AC",
+  "rom_off": "0x05A9AC",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058BC4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズへの心がまえ",
+  "en": ""
+ },
+ {
+  "id": "ov01_801312C8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801312C8",
+  "rom_off": "0x05A9C8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058BC8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボのタイプについて",
+  "en": ""
+ },
+ {
+  "id": "ov01_801312E0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801312E0",
+  "rom_off": "0x05A9E0",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058BCC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボのスタイルについて１",
+  "en": ""
+ },
+ {
+  "id": "ov01_801312FC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801312FC",
+  "rom_off": "0x05A9FC",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058BD0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ロボのスタイルについて２",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131318",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131318",
+  "rom_off": "0x05AA18",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BD4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について１",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013133C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013133C",
+  "rom_off": "0x05AA3C",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BD8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について２",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131360",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131360",
+  "rom_off": "0x05AA60",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BDC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について３",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131384",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131384",
+  "rom_off": "0x05AA84",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BE0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について４",
+  "en": ""
+ },
+ {
+  "id": "ov01_801313A8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801313A8",
+  "rom_off": "0x05AAA8",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BE4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について５",
+  "en": ""
+ },
+ {
+  "id": "ov01_801313CC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801313CC",
+  "rom_off": "0x05AACC",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058BE8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "カスタマイズのパーツ説明について６",
+  "en": ""
+ },
+ {
+  "id": "ov01_801313F0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801313F0",
+  "rom_off": "0x05AAF0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058BEC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ダウン・システム",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131404",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131404",
+  "rom_off": "0x05AB04",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058BF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ダウンから早くおき上がるワザ",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131424",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131424",
+  "rom_off": "0x05AB24",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058BF4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "はしりはじめの加速",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131438",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131438",
+  "rom_off": "0x05AB38",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058BF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ガンのはっしゃあとにスキあり",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131458",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131458",
+  "rom_off": "0x05AB58",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058BFC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "スライド・ショット",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013146C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013146C",
+  "rom_off": "0x05AB6C",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058C00"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "かべ・障害物の使い方１",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131484",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131484",
+  "rom_off": "0x05AB84",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058C04"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "かべ・障害物の使い方２",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013149C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013149C",
+  "rom_off": "0x05AB9C",
+  "slot_cap": 36,
+  "ptr_sites": [
+   "0x058C08"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "４すみ（コーナー）にちゅういせよ",
+  "en": ""
+ },
+ {
+  "id": "ov01_801314C0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801314C0",
+  "rom_off": "0x05ABC0",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C0C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ジャンプの高さのちょうせい",
+  "en": ""
+ },
+ {
+  "id": "ov01_801314DC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801314DC",
+  "rom_off": "0x05ABDC",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "高いジャンプはスキが大きい",
+  "en": ""
+ },
+ {
+  "id": "ov01_801314F8",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801314F8",
+  "rom_off": "0x05ABF8",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C14"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ポッドのはっしゃにスキなし",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131514",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131514",
+  "rom_off": "0x05AC14",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ポッドがうち出される方向",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131530",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131530",
+  "rom_off": "0x05AC30",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C1C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ポッドであいての道をふさげ",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013154C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013154C",
+  "rom_off": "0x05AC4C",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C20"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "そのばにおくポッドの使い方",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131568",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131568",
+  "rom_off": "0x05AC68",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C24"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ボムをおとすばしょのちょうせい",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131588",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131588",
+  "rom_off": "0x05AC88",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058C28"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ボムを遠くへおとすワザ",
+  "en": ""
+ },
+ {
+  "id": "ov01_801315A0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801315A0",
+  "rom_off": "0x05ACA0",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C2C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ボムとポッドの爆風のしゅるい１",
+  "en": ""
+ },
+ {
+  "id": "ov01_801315C0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801315C0",
+  "rom_off": "0x05ACC0",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C30"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ボムとポッドの爆風のしゅるい２",
+  "en": ""
+ },
+ {
+  "id": "ov01_801315E0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801315E0",
+  "rom_off": "0x05ACE0",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C34"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "空中ダッシュの使い方いろいろ",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131600",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131600",
+  "rom_off": "0x05AD00",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058C38"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ていくうダッシュ",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131614",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131614",
+  "rom_off": "0x05AD14",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C3C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "アタックで赤いときは無敵",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131630",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131630",
+  "rom_off": "0x05AD30",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C40"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "アタックはロボごとにことなる",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131650",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131650",
+  "rom_off": "0x05AD50",
+  "slot_cap": 40,
+  "ptr_sites": [
+   "0x058C44"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ガン、　ボム、　ポッドを合わせて使え１",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131678",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131678",
+  "rom_off": "0x05AD78",
+  "slot_cap": 40,
+  "ptr_sites": [
+   "0x058C48"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ガン、　ボム、　ポッドを合わせて使え２",
+  "en": ""
+ },
+ {
+  "id": "ov01_801316A0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801316A0",
+  "rom_off": "0x05ADA0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058C4C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "コンボのれい",
+  "en": ""
+ },
+ {
+  "id": "ov01_801316B0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801316B0",
+  "rom_off": "0x05ADB0",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "オーバーロード・システム",
+  "en": ""
+ },
+ {
+  "id": "ov01_801316CC",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801316CC",
+  "rom_off": "0x05ADCC",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058C54"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "オーバーロードをねらえ",
+  "en": ""
+ },
+ {
+  "id": "ov01_801316E4",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x801316E4",
+  "rom_off": "0x05ADE4",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "空中で性能のかわる武器１",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131700",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131700",
+  "rom_off": "0x05AE00",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C5C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "空中で性能のかわる武器２",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013171C",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x8013171C",
+  "rom_off": "0x05AE1C",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C60"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "空中で性能のかわる武器３",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131738",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131738",
+  "rom_off": "0x05AE38",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x058C64"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "多段ジャンプで弾をよけるワザ",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131758",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131758",
+  "rom_off": "0x05AE58",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C68"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ホーミングの強い弾のよけ方",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131774",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131774",
+  "rom_off": "0x05AE74",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C6C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "速い弾は円をえがいてよけろ",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131790",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80131790",
+  "rom_off": "0x05AE90",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x058C70"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "空中からあいてに近づくワザ",
+  "en": ""
+ },
+ {
+  "id": "ov01_801317AC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801317AC",
+  "rom_off": "0x05AEAC",
+  "slot_cap": 76,
+  "ptr_sites": [
+   "0x058C74"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}ロボとロボの一対一のバトルだ{col:N}。{br}{col:M}あいてのエネルギーをゼロにせよ{col:N}！",
+  "en": ""
+ },
+ {
+  "id": "ov01_801317F8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801317F8",
+  "rom_off": "0x05AEF8",
+  "slot_cap": 388,
+  "ptr_sites": [
+   "0x058C78"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#tスティックで{col:M}移動{col:N}、　#aボタンで{col:M}ガン{col:N}攻撃。{br}#bボタンで{col:M}ボム{col:N}攻撃、　#zトリガーで{col:M}ポッド{col:N}攻撃。{br}#iトリガーは{col:M}ジャンプ{col:N}。{br}ジャンプ中さらに#iで２回まで{col:M}空中ダッシュ{col:N}。{br}（レイⅡのばあい）{br}#cボタンで{col:M}アタック（近せつ攻撃）{col:N}。{br}１発であいてをダウンさせることができる。{br}ただし、　{col:M}地上でしか出せないのでちゅうい{col:N}。{br}そうさ方法をわすれたら、　{col:M}バトル中に#sボタン{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013197C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013197C",
+  "rom_off": "0x05B07C",
+  "slot_cap": 300,
+  "ptr_sites": [
+   "0x058C7C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルがはじまると、　さいしょにキューブ{br}うち出しロボ、　“キャノボット”　があらわれる。{br}左がわ、　{col:M}赤いウデからうち出されるのが{br}プレイヤーのロボキューブ{col:N}。{br}ロボキューブは地上をころがり、　とまったところで{br}ロボに変形する。{br}変形がおわったところで、　はじめて攻撃ができる{br}じょうたいになる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131AA8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131AA8",
+  "rom_off": "0x05B1A8",
+  "slot_cap": 360,
+  "ptr_sites": [
+   "0x058C80"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "うち出しの方向は、　#t{col:M}スティックでかえられる{col:N}。{br}着地してとまったときにどの面が上になるかで{br}変形がおわるまでの時間がかわる。{br}あたまが上ならもっとも早く、　足はもっともおそい。{br}変形してる間、　#t{col:M}スティックをす早く左右に{br}たおすか{col:N}、　{col:M}ボタンをれんだすることで{col:N}、{br}早くおき上がることができる。{br}ボタン（トリガー）は#a　#b　#c　#z　#iどれでもＯＫ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131C10",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131C10",
+  "rom_off": "0x05B310",
+  "slot_cap": 320,
+  "ptr_sites": [
+   "0x058C84"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトルに勝つと{col:M}あいてのパーツのデータ{col:N}を{br}手に入れることができる。{br}このデータは町のあちこちにはいちされた{br}{col:M}パーツ・ジェネレータ{col:N}で実体化することができる。{br}実体化したパーツは、　つぎのバトルからすぐに{br}使うことができるぞ。{br}メニューから{col:M}試し撃ち〔ためしうち〕{col:N}に入ることで{br}新しいパーツをためすこともできる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131D50",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131D50",
+  "rom_off": "0x05B450",
+  "slot_cap": 312,
+  "ptr_sites": [
+   "0x058C88"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "新しいパーツを手に入れて、　それをそうびしたから{br}といって、　きゅうに自分が強くなるわけではない。{br}カスタムロボは、　{col:M}武器のくみ合わせ、　そして{br}対戦あいてや地形のことまでかんがえて戦う{br}戦略〔せんりゃく〕ゲーム{col:N}だ。{br}むやみにパーツをとりかえたりせずに、　これと{br}きめたパーツでしばらく戦いつづけるとよい。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80131E88",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80131E88",
+  "rom_off": "0x05B588",
+  "slot_cap": 436,
+  "ptr_sites": [
+   "0x058C8C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "タイプとは、　シャイニングファイター型、　{br}エアリアルビューティ型など、　{col:M}ロボのしゅるいを{br}わける、　いちばん大きなくぎり{col:N}のこと。{br}タイプがちがえば、　性能もまったくことなる。{br}シャイニングファイターなら、　空中#iはダッシュ、{br}エアリアルビューティなら、　多段ジャンプになる{br}・・・などなど。　ほかにもいろいろなちがいがある。{br}よりくわしい説明は、　#sボタンでメニューをひらき、　{br}ロボをえらんで、　#cボタンをおしたままにする。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013203C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013203C",
+  "rom_off": "0x05B73C",
+  "slot_cap": 376,
+  "ptr_sites": [
+   "0x058C90"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "スタイルとは、　タイプの中のもっとこまかい{br}わけかた。{br}たとえば、　シャイニングファイター型の中にも{br}さらにいろんなロボがいるということだ。{br}スタイルはぜんぶで５しゅるい。{br}{col:K}ノーマル：　{col:N}全スタイルの基本になる。{br}　　　　　　　もっとも{col:M}バランスのとれた{col:N}スタイル。{br}{col:K}スピード：　{col:N}ノーマルより{col:M}移動力が高い{col:N}。{br}　　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801321B4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801321B4",
+  "rom_off": "0x05B8B4",
+  "slot_cap": 364,
+  "ptr_sites": [
+   "0x058C94"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:K}アーマー：　{col:N}ノーマルより{col:M}防御力が高い{col:N}。{br}　　　　　　　そのかわり{col:H}移動力がひくく{col:N}なっている。{br}{col:K}ジャンパー：　{col:N}ノーマルより{col:M}通常〔つうじょう〕{br}　　　　　　　　　ジャンプが長く速い{col:N}。{br}　　　　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。{br}{col:K}パワー：　{col:N}そうびした{col:M}武器のパワーが上がる{col:N}。{br}　　　　　　そのかわり{col:H}防御力がひくく{col:N}なっている。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132320",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132320",
+  "rom_off": "0x05BA20",
+  "slot_cap": 436,
+  "ptr_sites": [
+   "0x058C98"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:I}ロボ{col:N}{br}{col:K}スタイル：　{col:N}タイプの中のもっとこまかいわけかた。{br}　　　　　　　{col:M}ロボのスタイルについて１{col:N}、　{col:M}２{col:N}を見てね。{br}{col:K}防御力：　{col:N}ロボがガンやボムにあたったときに{br}　　　　　どれだけダメージをふせげるかをあらわす。{br}　　　　　　グラフが長いほど{col:M}ダメージが少なくなる{col:N}。{br}{col:K}がまん：　{col:N}ロボがガンやボムにあたったときに{br}　　　　　　どのくらいダウンしにくいかをあらわす。{br}　　　　　　グラフが長いほど{col:M}ダウンしにくい{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801324D4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801324D4",
+  "rom_off": "0x05BBD4",
+  "slot_cap": 396,
+  "ptr_sites": [
+   "0x058C9C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:K}素早さ：　{col:N}ロボの足の速さをあらわす。{br}　　　　　　グラフが長いほど{col:M}足が速い{col:N}。{br}{col:K}空中能力：　{col:N}空中ダッシュ、　多段ジャンプ、{br}　　　　　　　ジャンプの高さ、　空中での小回りなど{br}　　　　　　　空中でのうごきのよさをあらわす。{br}　　　　　　　グラフが長いと{col:M}空中でのうごきがよい{col:N}。{br}{col:K}アタック：　{col:N}ロボのアタックのタイプの説明。{br}　　　　　　　{col:M}アタックはロボごとにことなる{col:N}を見てね。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132660",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132660",
+  "rom_off": "0x05BD60",
+  "slot_cap": 432,
+  "ptr_sites": [
+   "0x058CA0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:I}ガン{col:N}{br}{col:K}攻撃力：　{col:N}ロボにガンの弾をあてたときにどのくらい。{br}　　　　　　　ダメージをあたえられるかをあらわす。{br}　　　　　　　グラフが長いほど{col:M}ダメージが大きい{col:N}。{br}{col:K}弾速：　{col:N}ガンの弾がとんでいく速さをあらわす。{br}　　　　　グラフが長いほど{col:M}速くとんでいく{col:N}。{br}{col:K}ホーミング：　{col:N}ガンの弾があいてのロボをどのくらい{br}　　　　　　　　おいかける力があるかをあらわす。{br}　　　　　　　　グラフが長いほど{col:M}あいてのロボをおう{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132810",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132810",
+  "rom_off": "0x05BF10",
+  "slot_cap": 404,
+  "ptr_sites": [
+   "0x058CA4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:K}連射：　{col:N}ガンの弾〔たま〕をスキなくつづけて{br}　　　　　うてるかをあらわす。{br}　　　　　グラフが長いほど{col:M}スキなくつづけてうてる{col:N}。{br}{col:K}ダウン力：　{col:N}ロボにガンの弾をあてたときに{br}　　　　　　　　ロボをダウンさせやすいかをあらわす。{br}　　　　　　グラフが長いとロボを{col:M}ダウンさせやすい{col:N}。{br}{col:K}有効射程：　{col:N}ガンの弾のとどくきょり。　または{col:M}一番{br}　　　　　　　　　そのガンがゆうこうに使えるきょり{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801329A4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801329A4",
+  "rom_off": "0x05C0A4",
+  "slot_cap": 256,
+  "ptr_sites": [
+   "0x058CA8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:I}ボム{col:N}{br}{col:K}攻撃力：　{col:N}ボムがあたったときにロボにあたえる{br}　　　　　　　{col:M}ダメージの高さ{col:N}をあらわす。{br}{col:K}弾数：　{col:N}ボムをうったときに出る{col:M}弾の数{col:N}をあらわす。{br}{col:K}スピード：　{col:N}あいてのロボにむかってとんでいく{br}　　　　　　　{col:M}ボムの速さ{col:N}をしめす。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132AA4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132AA4",
+  "rom_off": "0x05C1A4",
+  "slot_cap": 248,
+  "ptr_sites": [
+   "0x058CAC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:I}ポッド{col:N}{br}{col:K}弾数：　{col:N}ポッドをがめん上に{col:M}何個おくことが{br}　　　　　できるか{col:N}をあらわす。{br}{col:K}スピード：　{col:N}ポッドが{col:M}とんでいく速さ{col:N}。{br}{col:K}ホーミング：　{col:N}ポッドがあいてのロボを{col:M}どのくらい{br}　　　　　　　　　おいかける力があるか{col:N}をあらわす。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132B9C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132B9C",
+  "rom_off": "0x05C29C",
+  "slot_cap": 188,
+  "ptr_sites": [
+   "0x058CB0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:H}強い攻撃をうけたり、　みじかい時間で{br}れんぞくダメージをうけるとダウンする{col:N}。{br}ダウン中は何もできないかわりに、　{br}{col:M}おき上がったちょくごはしばらく無敵〔むてき〕{br}じょうたいになる{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132C58",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132C58",
+  "rom_off": "0x05C358",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x058CB4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ダウン中にも、　{col:M}#tスティックをす早く左右に{br}たおすか{col:N}、　{col:M}ボタンをれんだすることで{col:N}、{br}早くおき上がることができる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132CD4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132CD4",
+  "rom_off": "0x05C3D4",
+  "slot_cap": 152,
+  "ptr_sites": [
+   "0x058CB8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ロボはいちどうごきをとめると、　{col:H}はしりはじめは{br}加速〔かそく〕に時間がかかる{col:N}。{br}うごきをとめるということは、　とてもあぶない{br}ことでもあるのだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132D6C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132D6C",
+  "rom_off": "0x05C46C",
+  "slot_cap": 148,
+  "ptr_sites": [
+   "0x058CBC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}あいてがガンをうったちょくごのスキをねらう{col:N}ことは{br}バトルの基本〔きほん〕だ。{br}ぎゃくにいえば、　自分がガンをうったあとも{br}ねらわれやすいぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132E00",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132E00",
+  "rom_off": "0x05C500",
+  "slot_cap": 240,
+  "ptr_sites": [
+   "0x058CC0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ガンをうったあとには、　大きなスキができる。{br}それをカバーするのが{col:M}スライド・ショット{col:N}だ。{br}{col:M}移動しながら#aボタンをおす{col:N}と、　その方向に{br}すべりながらガンをうてる。{br}これを使えば、　{col:M}うちながらかべにかくれる{col:N}ような{br}こともできる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132EF0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132EF0",
+  "rom_off": "0x05C5F0",
+  "slot_cap": 144,
+  "ptr_sites": [
+   "0x058CC4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "かんがえなしに、　ひろいところにとび出してはダメ。{br}{col:M}かべのうしろにかくれて、　弾をよけたり{col:N}、　{col:M}{br}あいてのスキをうかがうクセをつけよう{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80132F80",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80132F80",
+  "rom_off": "0x05C680",
+  "slot_cap": 300,
+  "ptr_sites": [
+   "0x058CC8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "攻撃するときは障害物〔しょうがいぶつ〕を{br}うまく使おう。{br}あいてに近づくばかりでなく、　{col:M}かべのカゲから{br}ボムをうったり、　おなじく、　かべのカゲから、　{br}小さくジャンプしてガンをうったりする{col:N}のだ。{br}そうすれば、　攻撃のあとも自分はかくれたまま{br}だから、　スキをねらわれなくてすむというわけだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801330AC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801330AC",
+  "rom_off": "0x05C7AC",
+  "slot_cap": 156,
+  "ptr_sites": [
+   "0x058CCC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}ホロセウムの４すみ（コーナー）にはちゅういが{br}ひつよう{col:N}だ。{br}りょうがわからポッドをながされて、　そこへ{br}ボムでもうたれたら、　もうにげばがなくなるぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133148",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133148",
+  "rom_off": "0x05C848",
+  "slot_cap": 104,
+  "ptr_sites": [
+   "0x058CD0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}#iトリガーをおす長さでジャンプの高さがかわる{col:N}。{br}#iをチョコンとおして小ジャンプも{br}ためしてみよう",
+  "en": ""
+ },
+ {
+  "id": "ov01_801331B0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801331B0",
+  "rom_off": "0x05C8B0",
+  "slot_cap": 224,
+  "ptr_sites": [
+   "0x058CD4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "高いジャンプほど、　着地したときの{col:H}スキも{br}大きくなる{col:N}。{br}おなじ高さでも、　空中ダッシュからの着地は{br}{col:H}さらにスキが大きくなる{col:N}。{br}着地のときは、　スキをねらわれないように、　{br}{col:M}かべのうしろにおりるなどするといい{col:N}ぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133290",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133290",
+  "rom_off": "0x05C990",
+  "slot_cap": 180,
+  "ptr_sites": [
+   "0x058CD8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ポッドは、　ガンやボムとちがって、　{col:M}うってもスキが{br}できない{col:N}。{br}だから、　いつでもどんどん使った方がいいぞ。{br}ただ、　爆風に自分からつっこんだりしないように{br}気をつけよう。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133344",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133344",
+  "rom_off": "0x05CA44",
+  "slot_cap": 204,
+  "ptr_sites": [
+   "0x058CDC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ポッドをうち出す方向は、　自分できめられる。{br}{col:M}うち出したい方向に#tスティックをたおしながら{br}#zトリガーだ{col:N}。{br}スティックをたおさずにうつと、　{br}自動的〔じどうてき〕にあいての方向へ{br}はっしゃされる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133410",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133410",
+  "rom_off": "0x05CB10",
+  "slot_cap": 228,
+  "ptr_sites": [
+   "0x058CE0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ポッドをうつときは、　{col:M}はっしゃ方向をかんがえよう{col:N}。{br}{col:M}ポッドを先回りさせて{col:N}、　{col:M}あいてのすすむ道を{br}ふさいだり{col:N}、　いろいろな使い方ができるぞ。{br}とくに{col:M}ホロセウムの４すみ（コーナー）においこむ{col:N}{br}ようにするといいぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801334F4",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801334F4",
+  "rom_off": "0x05CBF4",
+  "slot_cap": 332,
+  "ptr_sites": [
+   "0x058CE4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "そのばにおくタイプのポッドは三角〔さんかく〕{br}フォーメーションが基本だ。{br}{col:M}あいてがとおりそうなところに{col:N}、　{col:M}少しずつ間を{br}あけて３こ{col:N}、　{col:M}おく{col:N}。{br}おなじところに３つともおいたり、　ぎゃくに、　{br}はなしすぎてもダメだ。{br}うまくきまれば、　あいてはすごくうごきづらくなる。{br}{col:K}れい:　{col:N}スパイダーポッド、　ヤジューポッドなど。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133640",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133640",
+  "rom_off": "0x05CD40",
+  "slot_cap": 168,
+  "ptr_sites": [
+   "0x058CE8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#bボタンをおしたままにして#tスティックを{br}うごかすと、　{col:M}ボムをおとすばしょがかえられる{col:N}。{br}おとすばしょをかえて、　あいての道をふさぐのに{br}使うとよいボムもある。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801336E8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801336E8",
+  "rom_off": "0x05CDE8",
+  "slot_cap": 144,
+  "ptr_sites": [
+   "0x058CEC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#tスティックをあいての方向へたおしながら{br}#bボタンをおすと、　{col:M}その分ボムが遠くまでとぶ{col:N}。{br}そのとき、　#bボタンを少し長めにおすのがコツだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133778",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133778",
+  "rom_off": "0x05CE78",
+  "slot_cap": 460,
+  "ptr_sites": [
+   "0x058CF0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "名前のさいごに何もマークがないのはノーマル型。{br}爆風にあたると、　{col:M}ななめ上にふきとばされる{col:N}。{br}{col:K}#Gゲイザー型:　{col:M}あたると上にふきとばされる{col:N}。{br}{col:K}#Hホライゾン型:　{col:M}よこにひくくゆっくり{br}　　　　　　　　　　　　　ふきとばされる{col:N}。{br}{col:K}#Bバースト型:　{col:M}よこにひくくふきとばされる{col:N}。{br}　　　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。{br}{col:K}#Dデストロイ型:　{col:M}ななめ上にふきとばされる{col:N}。{br}　　　　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133944",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133944",
+  "rom_off": "0x05D044",
+  "slot_cap": 404,
+  "ptr_sites": [
+   "0x058CF4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:K}#Sスタン型:　{col:M}いっしゅんそのばでうごけなくなる{col:N}。{br}{col:K}#Pピラー型:　{col:M}上にふきとばされる{col:N}。{br}　　　　　　　　　　{col:M}爆風がしばらくのこるタイプ{col:N}。{br}{col:K}#Fフリッパー型:　{col:M}よこにひくくふきとばされる{col:N}。{br}{col:K}#Cサイクロン型:　{col:M}上にゆっくりふきとばされる{col:N}。{br}{col:K}#Uトラクション型:　{col:M}あたったあいては自分の{br}　　　　　　　　　　　　　　方向にふきとばされる{col:N}。{br}知っておくとコンボのくみ立てにやく立つぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133AD8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133AD8",
+  "rom_off": "0x05D1D8",
+  "slot_cap": 228,
+  "ptr_sites": [
+   "0x058CF8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "空中ダッシュには、　いろいろな使い方がある。{br}{col:M}着地すると見せかけてフェイントでダッシュ{col:N}、　{br}{col:M}遠くからあいてへの急接近〔きゅうせっきん〕{col:N}{br}などなど・・・。{br}弾よけに使うのもよいが、　{col:H}スキが大きい{col:N}ので{br}気をつけよう。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133BBC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133BBC",
+  "rom_off": "0x05D2BC",
+  "slot_cap": 124,
+  "ptr_sites": [
+   "0x058CFC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}地上で#iトリガーをす早くれんぞくでおす{col:N}と、　{br}ていくうダッシュができる。{br}かべからかべへ弾をよけながら移動できるぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133C38",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133C38",
+  "rom_off": "0x05D338",
+  "slot_cap": 216,
+  "ptr_sites": [
+   "0x058D00"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#cボタン・アタックで、　{col:M}赤くひかってる間は{br}無敵〔むてき〕{col:N}だ。{br}これをうまく使えば相手の攻撃をすりぬけて{br}近づくこともできるぞ。{br}ただし、　その{col:H}前後に大きなスキがある{col:N}ので、　{br}きけんも大きい。ちゅういせよ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133D10",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133D10",
+  "rom_off": "0x05D410",
+  "slot_cap": 360,
+  "ptr_sites": [
+   "0x058D04"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "アタックはロボごとにまったくちがうぞ。{br}大きくわけるとつぎの４つ。{br}{col:K}攻撃系〔こうげきけい〕：　{col:M}あいてにつっこんでいく{col:N}。{br}{col:K}対空系〔たいくうけい〕：　{col:M}空中にとんでいく{col:N}。{br}{col:K}移動系〔いどうけい〕：　{col:M}かべなどをのりこえる{col:N}。{br}{col:K}回避系〔かいひけい〕：　{col:M}無敵で攻撃をかわす{col:N}。{br}いろいろためしてみて、　どう使えばやく立つか、　{br}自分でかんがえてみよう。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133E78",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133E78",
+  "rom_off": "0x05D578",
+  "slot_cap": 284,
+  "ptr_sites": [
+   "0x058D08"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ガン、　ボム、　ポッドは、　{col:H}１こずつバラバラに{br}使ってもいみがない{col:N}。{br}あいてだってうごいているのだから、　それは{br}よけられてあたり前。{br}いかにして{col:M}あいての道をふさいだり{col:N}、　{col:M}足どめ{br}したりして{col:N}、　{col:M}攻撃があたるばめんをつくり出す{col:N}か？{br}それがカスタムロボのごくいである。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80133F94",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80133F94",
+  "rom_off": "0x05D694",
+  "slot_cap": 356,
+  "ptr_sites": [
+   "0x058D0C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "まずあいてを{col:M}はさみこむように２つのポッド{col:N}をうつ。{br}そうしてあいてのにげ道をふさいでおいて、　{br}{col:M}ボムでおいうち{col:N}をかける。{br}そこで、　おびき出されたり、　爆発にまきこまれた{br}あいてに、　{col:M}とどめのガン{col:N}をうちこむ。{br}・・・というのが、　もっとも基本的な戦法だ。{br}武器のしゅるいによってはこのかぎりではないが、　{br}それらもすべてこれのおうようである。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801340F8",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801340F8",
+  "rom_off": "0x05D7F8",
+  "slot_cap": 360,
+  "ptr_sites": [
+   "0x058D10"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ポッドやボムであいてをうかせておき、　ガンなどで{br}とどめをさす。このれんぞく攻撃を{col:M}コンボ{col:N}とよぶ。{br}{col:K}れい：　{col:N}ジャンピングポッド#Bがあいてのあたまの{br}上で爆発したら、　ストレートボム#Gをあてる。{br}上にふきとんだあいてはあたまの上の爆風に{br}あたり、　地面にたたきつけられる。そこに{br}バーティカルガンでおいうちをかける！{br}（{col:M}ヘッドクラッシャー・コンボ{col:N}）",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134260",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134260",
+  "rom_off": "0x05D960",
+  "slot_cap": 284,
+  "ptr_sites": [
+   "0x058D14"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "両方のロボがガンをうちあったとき、　その弾で{br}どちらかがダウンすると、　ダウンしたロボの弾は{br}きえてしまう。{br}つまり、　{col:M}おそい弾がとんできたら{col:N}、　{col:M}それより先に{br}こちらの速い弾をあててダウンさせれば{col:N}、　{br}{col:M}あいての弾をまったくうけずにすむ{col:N}。{br}これを{col:M}オーバーロード{col:N}とよぶ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_8013437C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x8013437C",
+  "rom_off": "0x05DA7C",
+  "slot_cap": 248,
+  "ptr_sites": [
+   "0x058D18"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "あいてのロボが、　弾がすぐにむかって{br}来ないガンを使ってるときは、　{col:M}思いきってあいてに{br}近づいてオーバーロードをねらってみる{col:N}のもいいぞ。{br}たとえば、　ホーネットガン、　レイフォールガン、　{br}バブルガンなどをあいてにするときは{br}ねらいやすいぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134474",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134474",
+  "rom_off": "0x05DB74",
+  "slot_cap": 364,
+  "ptr_sites": [
+   "0x058D1C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ガンやボムの中には、　{col:M}ジャンプしながらうつと{br}性能がかわる{col:N}ものがある。{br}レイフォールガンなどは、　そのだいひょうれい。{br}地上と空中とでは、　弾があいてにとどくまでの{br}時間がまったくかわる。{br}こういう武器は、　{col:M}地上と空中をうまく{br}使いわける{col:N}と攻撃パターンがひろがる。{br}{col:M}空中と地上でれんぞくしてうつ{col:N}ことでワナを{br}はったり、　コンボをしかけることもできる。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801345E0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801345E0",
+  "rom_off": "0x05DCE0",
+  "slot_cap": 164,
+  "ptr_sites": [
+   "0x058D20"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "空中用の攻撃を出したいとき、　{col:M}#iをチョコンとおす{br}小ジャンプとくみ合わせるとよい{col:N}。{br}これを使えば、　いっしゅんで地上と空中の攻撃を{br}うちわけることができるぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134684",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134684",
+  "rom_off": "0x05DD84",
+  "slot_cap": 192,
+  "ptr_sites": [
+   "0x058D24"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "空中用の攻撃を出したいが、　高いジャンプは{br}したくない。　そんなときは、　{col:M}#iトリガーと{br}#aボタンをどうじにおしてみよう{col:N}。{br}{col:M}ほとんどジャンプせずに空中ショットをうつことが{br}できる{col:N}ぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134744",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134744",
+  "rom_off": "0x05DE44",
+  "slot_cap": 204,
+  "ptr_sites": [
+   "0x058D28"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "多段ジャンプ系のロボを使った、　弾のよけ方。{br}{col:M}空中では{col:N}、　{col:M}弾をうんとひきつけてタイミングよく{br}#iトリガーをおしてよける{col:N}。{br}#iトリガーをやたらにれんだすると、　着地のスキを{br}ねらわれるのでそんだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134810",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134810",
+  "rom_off": "0x05DF10",
+  "slot_cap": 208,
+  "ptr_sites": [
+   "0x058D2C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ゆっくりとんで来るホーミングの強い弾は、　{br}こうやってよけよう。{br}{col:M}ギリギリまでひきつけてから{col:N}、　{col:M}ジャンプして弾の{br}上をとびこえる{col:N}。{br}ジャンプのあとは、　着地のときにスキができる{br}から気をつけること。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801348E0",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801348E0",
+  "rom_off": "0x05DFE0",
+  "slot_cap": 236,
+  "ptr_sites": [
+   "0x058D30"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ガトリングガンのような、　たくさん速い弾が{br}はっしゃされる武器は、　こうやってよける。{br}{col:M}あいてを中心に、　大きく円をえがくように{br}回りこんでかわす{col:N}。{br}れんしゃ系の弾はホーミング力が弱いため、　{br}こうすると、　おって来られないのだ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_801349CC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x801349CC",
+  "rom_off": "0x05E0CC",
+  "slot_cap": 184,
+  "ptr_sites": [
+   "0x058D34"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "空中ダッシュや多段ジャンプであいてに近づく{br}ときは、　まっすぐつっこむばかりじゃダメだ。{br}{col:M}あいてを中心に大きく円をえがくように移動{br}すれば、　弾をよけながらあいてに近づける{col:N}ぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134AE0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134AE0",
+  "rom_off": "0x05E1E0",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058D40"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "激闘編について",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134AF0",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134AF0",
+  "rom_off": "0x05E1F0",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058D44"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "旅立ち編とのかんけい",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B08",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134B08",
+  "rom_off": "0x05E208",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058D48"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ノンリミット・バトル",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B20",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134B20",
+  "rom_off": "0x05E220",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058D4C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "パーツとりあげバトル",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B38",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134B38",
+  "rom_off": "0x05E238",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x058D50"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "パーツレンタル・バトル",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B50",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134B50",
+  "rom_off": "0x05E250",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x058D54"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "スコア・システム",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B64",
+  "overlay": 1,
+  "format": "cstr",
+  "ram_addr": "0x80134B64",
+  "rom_off": "0x05E264",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x058D58"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "dev_only": false,
+  "jp": "ノルマスコア",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134B74",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134B74",
+  "rom_off": "0x05E274",
+  "slot_cap": 264,
+  "ptr_sites": [
+   "0x058D5C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "激闘編とは、　旅立ち編をクリアしたキミにおくる{br}さらにあつい{col:M}シナリオモード第二部{col:N}だ。{br}たてもの１つを１セットとしてバトルが用意されてる。{br}さいしょはたてもの一つにしか入れないが、{br}{col:M}たてものをクリアするごとに{col:N}、　{col:M}べつのたてものに{br}入れるようになる{col:N}ぞ。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134C7C",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134C7C",
+  "rom_off": "0x05E37C",
+  "slot_cap": 180,
+  "ptr_sites": [
+   "0x058D60"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}激闘編であつめたロボやパーツは{col:N}、　{col:M}旅立ち編でも{br}使うことができる{col:N}ぞ。{br}さいしょに旅立ち編をあそんだときには{br}もってなかったパーツで、　もういちどチャレンジ{br}してみよう。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134D30",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134D30",
+  "rom_off": "0x05E430",
+  "slot_cap": 88,
+  "ptr_sites": [
+   "0x058D64"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}手もちのロボ{col:N}、　{col:M}パーツはすべて自由に{br}使うことができる{col:N}。　むせいげんバトル。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134D88",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134D88",
+  "rom_off": "0x05E488",
+  "slot_cap": 340,
+  "ptr_sites": [
+   "0x058D68"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ロボもパーツも{col:M}１回ずつしか使うことができない{col:N}。{br}つまり、　{col:M}勝ちすすむごとに使えるロボやパーツが{br}どんどんへっていく{col:N}というルール。{br}ただし、　キミが{col:M}負けたバトルで使っていたものは{br}へらない{col:N}ぞ。　勝ったときに使っていたものだけが{br}そのあと使えなくなるのだ。{br}なお、　{col:M}レッグだけは例外で{col:N}、　{col:M}何回でも自由に{br}使うことができる{col:N}。",
+  "en": ""
+ },
+ {
+  "id": "ov01_80134EDC",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80134EDC",
+  "rom_off": "0x05E5DC",
+  "slot_cap": 324,
+  "ptr_sites": [
+   "0x058D6C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}ガイドの用意したロボやパーツを使ってバトルする{col:N}。{br}指示されたパーツいがいは“パーツとりあげバトル”{br}のルールになる。{br}たとえば、　“ガンがレンタル”のばあい、　ロボ、　{br}ボム、　ポッドについては、　自分のもちものを{br}使うことができる。　ただし、使って勝つごとに{br}へっていくのだ。{br}（{col:M}レッグは例外で何回でも使える{col:N}）",
+  "en": ""
+ },
+ {
+  "id": "ov01_80135020",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80135020",
+  "rom_off": "0x05E720",
+  "slot_cap": 240,
+  "ptr_sites": [
+   "0x058D70"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:K}エネルギー：　　　{col:N}１％につき３００点{br}{col:K}　　タイム　：　　　{col:N}１秒につき１００点{br}{col:K}　負け回数：　　　{col:N}１回につきスコア１０％ダウン{br}{col:K}　　ハンディ：　{col:N}２５％につきスコア２５％ダウン{br}{col:K}違法パーツ：　　{col:N}使用するとスコア５０％ダウン",
+  "en": ""
+ },
+ {
+  "id": "ov01_80135110",
+  "overlay": 1,
+  "format": "richtext",
+  "ram_addr": "0x80135110",
+  "rom_off": "0x05E810",
+  "slot_cap": 180,
+  "ptr_sites": [
+   "0x058D74"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "{col:M}３だんかいにせっていされたもくひょうのスコア{col:N}。{br}スコアはたてものごとにちがうぞ。{br}これをこえると{col:M}金・銀・銅のトロフィーがもらえる{col:N}。{br}トロフィーをあつめるといいことあるよ。",
+  "en": ""
+ }
+]

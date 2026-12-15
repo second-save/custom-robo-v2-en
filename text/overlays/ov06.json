@@ -1,0 +1,24 @@
+[
+ {
+  "id": "ov06_80167E10",
+  "overlay": 6,
+  "format": "cstr",
+  "ram_addr": "0x80167E10",
+  "rom_off": "0x0D0100",
+  "slot_cap": 32,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 795848,
+    "lo_rom": 795852,
+    "mode": "ADDIU",
+    "jal": "0x8015A140"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ノーコメント",
+  "en": ""
+ }
+]

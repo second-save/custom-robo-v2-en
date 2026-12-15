@@ -1,0 +1,1189 @@
+[
+ {
+  "id": "ch78_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ch78_00118",
+  "pool_off": 280,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00169",
+  "pool_off": 361,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_001FA",
+  "pool_off": 506,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00220",
+  "pool_off": 544,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00451",
+  "pool_off": 1105,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00591",
+  "pool_off": 1425,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「ウェルカム・トゥ・ゴールド・タワー！$W$P「いよいよ、　ここがさいごのタワーよ！$W$R　きゅうきょくのバトルを楽しんでいってね！$W$P「ルールは　“パーツとりあげバトル”　よ！$W$R　さあ、　レッツ・チャレンジ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0068F",
+  "pool_off": 1679,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「さあ、　レッツ・チャレンジ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_006BA",
+  "pool_off": 1722,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「おみごとね、　$A00君$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00736",
+  "pool_off": 1846,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00775",
+  "pool_off": 1909,
+  "raw_len": 280,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フッタバの$R　$C04フ$C07の字はファイトのフゥ。$W$P$F00「フッタバの$R　$C04タ$C07の字はタマゴのタァ。$W$P$F02「フッタバの$R　$C04バ$C07の字はバンカラのバァ。$W$P$F00「$S09・・・$S99フーちゃんおうえんかでしゅ。$W$R　いかがでしゅ？$W$P$F01「じゃ、　バトルしましゅ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00897",
+  "pool_off": 2199,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　とつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_008D6",
+  "pool_off": 2262,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「妹の才能の方が$R　上だということが$R　わかっちゃったでしゅね、　お兄ちゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00931",
+  "pool_off": 2353,
+  "raw_len": 352,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「$S09・・・$S99お兄ちゃんは$R　けっしてフーちゃんの前から$R　にげることはできないでしゅ。$W$P「なぜなら、$R　フーちゃんとお兄ちゃんは$R　兄妹だからでしゅ！$W$P$F00「フーちゃん、　学校に行っても、$R　しゅーしょくしても、　およめに行っても、$R　オバしゃんになっても$S09・・・$S99$W$P$F01「$A00お兄ちゃんに$R　ちょうせんしつづけるでしゅ！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00AA2",
+  "pool_off": 2722,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00ADB",
+  "pool_off": 2779,
+  "raw_len": 388,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「やあ、　$A00君、$R　$B00のことでは$R　めいわくをかけてすまなかったのぅ。$W$P$F05「これからはホログラムに$R　人格〔じんかく〕をあたえるにしても$R　もっとかんがえにゃいかんな。$W$P「それにしても彼は$R　どこへ行ってしまったんだろうなぁ・・・。$W$P「どことも知れぬ、$R　バトルのたびに出てしまったのかのぅ。$W$P$F01「ともあれ、　ワシらもバトルと行くかの。$R　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00C60",
+  "pool_off": 3168,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「ムーーーッ！$W　・・・ムハッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00C8D",
+  "pool_off": 3213,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「$A00君、$R　大人をなめちゃいかんよ、　大人を、$R　ムハハ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00CD6",
+  "pool_off": 3286,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「ムフ〜ッ、$R　$A00には$R　ぜんぜんかなわないのぅ。$W$P「ホークマンはやめて$R　イーグルマンにでもかえてみるかのぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00D6B",
+  "pool_off": 3435,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00DA6",
+  "pool_off": 3494,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「こんなところへよび出されるとは$R　ワタシもなかなかのものね。$W$P$F01「さあ、　世の中はひろいってことを$R　おしえてあげるわ、　勝負よ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_00E3D",
+  "pool_off": 3645,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「さあ、　かかってらっしゃい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00E68",
+  "pool_off": 3688,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「こんなところまでよび出しておいて、$R　そんな戦いはないでしょ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00EB5",
+  "pool_off": 3765,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「ここまで来たかいがあったわ。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_00F0E",
+  "pool_off": 3854,
+  "raw_len": 498,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「$A00君ね。$R　ひさしぶり、　元気でやってる？$W$P「$S09・・・$S99といってもワタシのことなんか$R　おぼえてないかな。$W$P「アナタがいたころから$R　ずっとタクマ塾で修行してるのよ。$W$P「ナナセさんがいなくなった今、$R　塾の最強女性コマンダーはだれか、$R　ずっときそい合ってるのよ。$W$P「もちろん、$R　最強に男も女もかんけいないんだけど、$R　やっぱり気にしちゃうのよね。$W$P「ちなみに、$R　げんざいの最強はワタシだと思うわ、$R　ウフフ。$W$P$F01「うぬぼれだと思う？$R　ならさっそく勝負ね！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_01101",
+  "pool_off": 4353,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「よろしくおねがいします！$W$R　$S09・・・$S99フニーーーッ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01150",
+  "pool_off": 4432,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「ありがとうございました！$W$R　・・・見た？$R　これが今のタクマ塾のレベルなのよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_011AF",
+  "pool_off": 4527,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「ありがとうございました！$W$R　・・・やはりアナタはモノがちがうわね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0120E",
+  "pool_off": 4622,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0124B",
+  "pool_off": 4683,
+  "raw_len": 526,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「やあ、　$A00君、$W$R$F05　ユリエのことはなかせてないだろうね？$W$P$F00「$S09・・・$S99でも、$R　そろそろ妹のしんぱいするのも$R　やめた方がいいかな。$W$P「アイツもいつまでも子どもじゃないしな。$W$R$F05　ちょっとさびしいけど。$W$P$F00「・・・それはそうと、$R　グレート・ロボカップ優勝おめでとう。$W$P「まさにコマンダー界も$R　戦国時代といったところかな、　ふふふ。$W$P「そうそう、　ボクはぶじに$R　ポリス隊の試験に$R　合格することができたよ。$W$P$F01「合格いわいということで$R　１戦ぱぁっと行こうか、　ふふふ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_0145A",
+  "pool_off": 5210,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「よーし、　思いきり戦うぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01485",
+  "pool_off": 5253,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「そんなかんたんに負けるようじゃ$R　チャンピオンの名がすたるぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_014D4",
+  "pool_off": 5332,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02マモル「完敗だ。$W$R$F00　さすがチャンピオン、$R　その名にふさわしい実力だったよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0153D",
+  "pool_off": 5437,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01578",
+  "pool_off": 5496,
+  "raw_len": 494,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ボクは$B00君によばれて$R　ここまで来たんだよ。$W$R　$S09・・・$S99なるほど、　キミとそっくりだね。$W$P「ウデを見こまれて、$R　$A00君のあいてを$R　してやってほしいとたのまれてね。$W$P「それにしても$S09・・・$S99$R　$B00君じしんは$R　どうしたんだろう？$W$P「ここに来るとちゅうでも見なかったし・・・。$R　かおくらい見せたっていいのにね。$W$P「まあ、　いいや。$W$R　ロボカップのチャンピオンと$R　バトルができるなんてこうえいだよ。$W$P$F01「試合をはじめよう。$R　じゅんびはいいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_01767",
+  "pool_off": 5991,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「はじめっから全開で行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01790",
+  "pool_off": 6032,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「練習の中身を$R　もういちどかんがえなおした方が$R　いいんじゃない？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_017E1",
+  "pool_off": 6113,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ボクもウデには$R　かなり自信をもっていたけど、$R　やっぱりキミはさすがだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01838",
+  "pool_off": 6200,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリスマ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01877",
+  "pool_off": 6263,
+  "raw_len": 390,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「キミがグレート・$R　ロボカップ・チャンピオンの$R　$A00君か。$W$P「さぞかし強いんだろうけど、$R　あの大会に出るコマンダーだけが$R　すべてだと思っちゃあまいぜ。$W$P「大会に出ないだけで、$R　すぐれたコマンダーはあちこちにいるのさ。$W$P「かくいうオレもその１人だ。$W$R　地元じゃ　“カリスマ・コマンダー”　と$R　よばれているんだぜ。$W$P$F01「今からその力を見せてやる！　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_019FE",
+  "pool_off": 6654,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリスマ「しょっぱいバトルは$R　おことわりだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01A37",
+  "pool_off": 6711,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリスマ「だれよりも多くのバトルを$R　こなしてるこのオレに、$R　勝てるとでも思ったかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01A98",
+  "pool_off": 6808,
+  "raw_len": 240,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02カリスマ「うぬぬ、$R　カリスマとよばれたこのオレが$S09・・・$S99。$W$P$F00「グレート・ロボカップ・$R　チャンピオンの実力、$R　とくと見せてもらったぜ。$W$P「オレたちコマンダーは$R　どこにいてもみんななかまだ。$W$R　またいつか会おう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01B99",
+  "pool_off": 7065,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「オレは$R　近きょり戦用カスタマイズで$R　オマエに勝負をいどむ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01BE7",
+  "pool_off": 7143,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「心のじゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01C22",
+  "pool_off": 7202,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ファイナル３連戦その１！$R　近きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_01C7B",
+  "pool_off": 7291,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「$A00！$R　オマエとのバトルは楽しいぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01CB0",
+  "pool_off": 7344,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「オレがこのバトルを$R　用意したわけをよくかんがえてみろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01CF7",
+  "pool_off": 7415,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「まずは第１戦クリアだな。$W$R　このあともゆだんするなよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01D3C",
+  "pool_off": 7484,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「オレは$R　中きょり戦用カスタマイズで$R　戦わせてもらおう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01D86",
+  "pool_off": 7558,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「まだオレの$R　じゅんばんじゃないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01DB3",
+  "pool_off": 7603,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ファイナル３連戦その２！$R　中きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_01E0C",
+  "pool_off": 7692,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「$A00！$R　力いっぱい戦おうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01E39",
+  "pool_off": 7737,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ちがう！$W$R　オマエはまだ$R　カスタムロボがわかってない！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01E82",
+  "pool_off": 7810,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「いよいよさいごだな。$R　全身全霊〔ぜんしんぜんれい〕を$R　かけて戦え！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_01EDC",
+  "pool_off": 7900,
+  "raw_len": 464,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「・・・すごーい！$W$R　むかうところ敵なしって感じね！$W$R　$S09・・・$S99なーんつってな！$W$P「ひさしぶりだな、　$A00。$W$R　またむしょうに勝負したくなって$R　ここまで来たぜ。$W$P「今こそオマエと$S09・・・$S99$W$R　さいごの戦いをするときだって、$R　そんな強い思いにかられてな。$W$P「このバトルがおわったら、$R　もうオレはオマエの前に$R　すがたをあらわさない。$W$P「おたがいのため、$R　それがいいだろう、　ふふふ。$W$R　じゃあ、　さいごのうたげと行こうか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_020AD",
+  "pool_off": 8365,
+  "raw_len": 328,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「おどろいたか？$W$R　さいきんおぼえた技術なんだ。$W$P「古いことばでいえば$R　分身の術〔ぶんしんのじゅつ〕って$R　やつかな、　へへへ。$W$P「見てのとおり、$R　ホログラムのコピーを$R　つくり出したというわけさ。$W$P「みんなまさしくオレ自身だ。$R　どれがニセモノというのはない。$W$P「何でこんなことをしたかというとだね・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_021F6",
+  "pool_off": 8694,
+  "raw_len": 356,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「そしてオレは$R　遠きょり戦用カスタマイズだ。$W$P「オマエとのさいごのバトルが$R　１回かぎりなんてさびしいだろ？$W$P「だから、　近・中・遠きょり$R　それぞれのカスタマイズを$R　用意することにした！$W$P「１人で３連戦すればいいって？$W$R　いやだなあ。$R　それじゃもり上がりにかけるじゃないか。$W$P「さあ、　レイⅡダーク・ファイナル３連戦、$R　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0235B",
+  "pool_off": 9051,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「ファイナル３連戦その３！$R　遠きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_023B4",
+  "pool_off": 9140,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「$A00！$R　これがさいごのバトルだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_023E5",
+  "pool_off": 9189,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「さいごに来て$R　オレをがっかりさせないでくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0242F",
+  "pool_off": 9263,
+  "raw_len": 656,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「すばらしい戦いだったな。$R　ありがとう。$W$P「さいごにいい勉強になったろう？$W$R　レイⅡダークはプレゼントするぜ！$W$P「じゃ、　やくそくどおり、$R　オレはオマエの前からすがたをけすよ。$W$P「じつはな、　すがたをかえたり、$R　分身する技術をおぼえてから$R　人生楽しくてなぁ！$W$P「だって、　こんなこと$R　人間にはできないだろ？$W$P「オレはホログラムだからこそ、$R　何人分もの人生を楽しむことができる。$W$R　それがわかったんだ。$W$P「ふふふ、　どこへ行こうかな？$W$R　北か南か、　東か西か？$W$P「何をしようか？$R　どんな人間になろうか？$W$R　ワクワクしてくるぜ。$W$P「おっと、　わかれはあっさりの方がいいな。$W$R　じゃあな、　けんとうをいのるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_026ED",
+  "pool_off": 9965,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ３５］「ゴールド・タワー」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch78_02720",
+  "pool_off": 10016,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0275D",
+  "pool_off": 10077,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02780",
+  "pool_off": 10112,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_027ED",
+  "pool_off": 10221,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch78_02808",
+  "pool_off": 10248,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch78_0286B",
+  "pool_off": 10347,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_028AC",
+  "pool_off": 10412,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02955",
+  "pool_off": 10581,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$Rｍａｎａｇｅｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02990",
+  "pool_off": 10640,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_029D5",
+  "pool_off": 10709,
+  "raw_len": 278,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フッタバの$R　$C04フ$C07の字はファイトのフゥ。$W$P$F00「フッタバの$R　$C04タ$C07の字はタマゴのタァ。$W$P$F02「フッタバの$R　$C04バ$C07の字はバンカラのバァ。$W$P$F00「$S09・・・$S99フーちゃんおうえんかでしゅ。$W$R　いかがでしゅ？$W$P$F01「じゃ、　バトルしましゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02AEC",
+  "pool_off": 10988,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02B31",
+  "pool_off": 11057,
+  "raw_len": 386,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「やあ、　$A00君、$R　$B00のことでは$R　めいわくをかけてすまなかったのぅ。$W$P$F05「これからはホログラムに$R　人格〔じんかく〕をあたえるにしても$R　もっとかんがえにゃいかんな。$W$P「それにしても彼は$R　どこへ行ってしまったんだろうなぁ・・・。$W$P「どことも知れぬ、$R　バトルのたびに出てしまったのかのぅ。$W$P$F01「ともあれ、　ワシらもバトルと行くかの。$R　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02CB4",
+  "pool_off": 11444,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02CF9",
+  "pool_off": 11513,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「こんなところへよび出されるとは$R　ワタシもなかなかのものね。$W$P$F01「さあ、　世の中はひろいってことを$R　おしえてあげるわ、　勝負よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02D8E",
+  "pool_off": 11662,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02DD3",
+  "pool_off": 11731,
+  "raw_len": 496,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「$A00君ね。$R　ひさしぶり、　元気でやってる？$W$P「$S09・・・$S99といってもワタシのことなんか$R　おぼえてないかな。$W$P「アナタがいたころから$R　ずっとタクマ塾で修行してるのよ。$W$P「ナナセさんがいなくなった今、$R　塾の最強女性コマンダーはだれか、$R　ずっときそい合ってるのよ。$W$P「もちろん、$R　最強に男も女もかんけいないんだけど、$R　やっぱり気にしちゃうのよね。$W$P「ちなみに、$R　げんざいの最強はワタシだと思うわ、$R　ウフフ。$W$P$F01「うぬぼれだと思う？$R　ならさっそく勝負ね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_02FC4",
+  "pool_off": 12228,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_03009",
+  "pool_off": 12297,
+  "raw_len": 524,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「やあ、　$A00君、$W$R$F05　ユリエのことはなかせてないだろうね？$W$P$F00「$S09・・・$S99でも、$R　そろそろ妹のしんぱいするのも$R　やめた方がいいかな。$W$P「アイツもいつまでも子どもじゃないしな。$W$R$F05　ちょっとさびしいけど。$W$P$F00「・・・それはそうと、$R　グレート・ロボカップ優勝おめでとう。$W$P「まさにコマンダー界も$R　戦国時代といったところかな、　ふふふ。$W$P「そうそう、　ボクはぶじに$R　ポリス隊の試験に$R　合格することができたよ。$W$P$F01「合格いわいということで$R　１戦ぱぁっと行こうか、　ふふふ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_03216",
+  "pool_off": 12822,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0325B",
+  "pool_off": 12891,
+  "raw_len": 492,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ボクは$B00君によばれて$R　ここまで来たんだよ。$W$R　$S09・・・$S99なるほど、　キミとそっくりだね。$W$P「ウデを見こまれて、$R　$A00君のあいてを$R　してやってほしいとたのまれてね。$W$P「それにしても$S09・・・$S99$R　$B00君じしんは$R　どうしたんだろう？$W$P「ここに来るとちゅうでも見なかったし・・・。$R　かおくらい見せたっていいのにね。$W$P「まあ、　いいや。$W$R　ロボカップのチャンピオンと$R　バトルができるなんてこうえいだよ。$W$P$F01「試合をはじめよう。$R　じゅんびはいいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_03448",
+  "pool_off": 13384,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0348D",
+  "pool_off": 13453,
+  "raw_len": 388,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「キミがグレート・$R　ロボカップ・チャンピオンの$R　$A00君か。$W$P「さぞかし強いんだろうけど、$R　あの大会に出るコマンダーだけが$R　すべてだと思っちゃあまいぜ。$W$P「大会に出ないだけで、$R　すぐれたコマンダーはあちこちにいるのさ。$W$P「かくいうオレもその１人だ。$W$R　地元じゃ　“カリスマ・コマンダー”　と$R　よばれているんだぜ。$W$P$F01「今からその力を見せてやる！　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_03612",
+  "pool_off": 13842,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_03657",
+  "pool_off": 13911,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ファイナル３連戦その１！$R　近きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_036AE",
+  "pool_off": 13998,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０９．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_036F3",
+  "pool_off": 14067,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ファイナル３連戦その２！$R　中きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0374A",
+  "pool_off": 14154,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３５　「ゴールド・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿１０．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch78_0378F",
+  "pool_off": 14223,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「ファイナル３連戦その３！$R　遠きょり戦そうびのレイⅡダーク！$R　行くぞ！」$W",
+  "en": ""
+ }
+]

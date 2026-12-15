@@ -1,0 +1,903 @@
+[
+ {
+  "id": "ch75_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch75_000FF",
+  "pool_off": 255,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_0014C",
+  "pool_off": 332,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_001C4",
+  "pool_off": 452,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_001EA",
+  "pool_off": 490,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_0051A",
+  "pool_off": 1306,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「戦うかくごができたなら$R　デッキの前に立つのじゃ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0055D",
+  "pool_off": 1373,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「ふふふ、　$A00君、$R　また会ってしまったな・・・。$W$P「ワシも足をあらうつもりが、$R　また総統などに$R　まつりあげられてしまってのぅ。$W$P$F02「悪の巣の中でしか生きられない$R　どく虫のような人間が$R　たくさんいるということじゃな。$W$P$F01「では、　戦いのじゅんびはいいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_00690",
+  "pool_off": 1680,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロクドウ「行け、　ジェイムスン！$R　そのパワーですべてをやきつくすのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_006EB",
+  "pool_off": 1771,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「ワシの勝ちじゃ。$W$R　じゃが、　何か$S09・・・$S99$R　何かむなしい$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0075B",
+  "pool_off": 1883,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ロクドウ「ナナセ$S09・・・$S99$R　オ、　オマエのいないゴライアスなど・・・。$W$P「だから、　ワシは$R　ふっかつなどにははんたいだったのじゃ。$W$R　もうワシは年をとりすぎた・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00831",
+  "pool_off": 2097,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0086E",
+  "pool_off": 2158,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「アタシをたおさないと$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_008B8",
+  "pool_off": 2232,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいわよ！$W$R　だってアナタみたいな$R　かわいい子をいじめてもいいんだも〜ん！$W$P$F01「さあ、　行くわよ！$R　ハミハミハミーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_00951",
+  "pool_off": 2385,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ゴライアスにえいこうあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0097E",
+  "pool_off": 2430,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ホーッホッホッホ！$R　ゴライアスはふめつよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_009BD",
+  "pool_off": 2493,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「う$S09・・・$S99うぐぐ$S09・・・$S99、$R　またアンタに$R　メチャメチャにされるのか・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00A3A",
+  "pool_off": 2618,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（気をうしなってるみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00A66",
+  "pool_off": 2662,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「オレをたおさないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00AA1",
+  "pool_off": 2721,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　違法パーツであいてのロボを$R　ズタズタにしてもいいんだからな！$W$P$F01「さあ、　行くぞ！$R　メルメルメルーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_00B36",
+  "pool_off": 2870,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「わーっはっはっはっは！$R　ゴライアスはふめつだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00B79",
+  "pool_off": 2937,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「ゴ$S09・・・$S99ゴライアスは、$R　ぜったいに$S09・・・$S99ほろびん$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00BDC",
+  "pool_off": 3036,
+  "raw_len": 220,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　だって悪いことだけ$R　していればいいんだからな！$W$P「悪いことしてるって$R　自分でわかってるから、$R　オレたちはえらいのだ！$W$P$F01「さあ、　行くぞ！$R　チャブチャブチャブチャーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_00CCF",
+  "pool_off": 3279,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「戦うかくごができたなら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00D10",
+  "pool_off": 3344,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ボクをたおさなければ$R　先へはすすめないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00D4B",
+  "pool_off": 3403,
+  "raw_len": 530,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ホムラ「やあ、　$A00君、$R　ゴライアスふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「じつはボクも$R　ダイブの練習をつづけていてね。$W$P「けいけんぶそくをおぎなうのは$R　たいへんだったよ。$W$P「いろいろしらべたけっか、$R　ダイブよいのクスリを$R　のむといいということがわかった。$W$P「ほら、　ここにもってきてるぞ。$W$R$F05　ええと、　ん？$W$R　“シーザー用”　$S09・・・$S99？$W$P$F00「びょういんから$R　くすねてきたヤツだからな。$R　まあ、　もんだいはないだろう。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_00F5E",
+  "pool_off": 3934,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ムーブ・オン！$R　スティンガーヘッド！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00F95",
+  "pool_off": 3989,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ボクはダイブしても$R　パーフェクト・コマンダーなのさ、$R　あーっはははははっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_00FF4",
+  "pool_off": 4084,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04ホムラ「きょ、　$S06今日は$S09・・・$S99$W$R　$S06クスリのききが$S09・・・$S99$R　$S06悪いな$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01070",
+  "pool_off": 4208,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「戦うかくごができたなら$R　デッキの前に立てよー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_010B1",
+  "pool_off": 4273,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「オイラをたおさないと$R　先へはすすめないぜー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_010F0",
+  "pool_off": 4336,
+  "raw_len": 302,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「やい、　イモ$A00！$W$R　こんどのこんどこそ、$R　オイラはすげえぜ！$W$P$F00「カスタマイズからホロセウムから$R　ねりにねらせてもらったからな！$W$P$F01「びっくらこいて$R　ダイブしながらチビッても知らないぜ！$W$P「オイラだって、　いじがあるんだ！$R　ゆずれないぜ！$W$R　行くぞ！　勝負だ」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_0121F",
+  "pool_off": 4639,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「こんどこそ$R　だれにもやぶれないコテング殺法だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01262",
+  "pool_off": 4706,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「やーい、$R　おとぼけ$A00ざえもん！$R　おしり$A00のすけ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_012AD",
+  "pool_off": 4781,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「ま、　また負けた$S09・・・$S99。$W$R　チキショー！$R　天才児のオイラが何でどうしてぇ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01321",
+  "pool_off": 4897,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「戦うかくごができたなら$R　デッキの前に立つのじゃ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01364",
+  "pool_off": 4964,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「ワシをたおさなければ$R　先へはすすめないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_013A1",
+  "pool_off": 5025,
+  "raw_len": 358,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「まったく、$R　オヌシのしつこさにもあきれるのぅ。$W$P「だが、　しかし$S09・・・$S99$W$R　オヌシのその目・・・ふふふ、$R　すずしい目がひかっておるわ。$W$P「正義と悪との立場のちがいはあるが、$R　オヌシのバトル、$R　ワシはきらいではないぞ。$W$P「ふっ、　たわごとがすぎたかの。$W$R$F01　では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_01508",
+  "pool_off": 5384,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ボロンジ「こえはしわがれ、$R　かみは白くなろうとも、$R　まだまだわかい者に負けはせん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01567",
+  "pool_off": 5479,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ボロンジ「みじゅく者よ！$R　このジジイに勝てぬようでは$R　話にならんわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_015B8",
+  "pool_off": 5560,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ボロンジ「くっ$S09・・・$S99$R　みごとじゃ$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0160D",
+  "pool_off": 5645,
+  "raw_len": 366,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「ようこそ、　ゴライアスのやかたへ。$W$R　ここのルールは$R　“ノンリミット・バトル”　だ！$W$P「そして、　ここでは$R　違法パーツの転送もオンにしてやろう。$W$P「どうせここで出てくるパーツは$R　ほとんどがドレッドから$R　いただいてきたものだからな。$W$P「われわれはいたくもかゆくもないのだよ。$W$P「では、　オレも上の階でまたせてもらう！$R　ふははははっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0177C",
+  "pool_off": 6012,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「戦うかくごができたなら$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_017B9",
+  "pool_off": 6073,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「オレをたおさなければ$R　先へはすすめないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_017F4",
+  "pool_off": 6132,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「ひさしぶりだな、$R　$A00。$W$P「キサマには$R　いたい目に合わされてるからな。$R　けっしてゆだんする気はない！$W$P$F01「今こそこのロウガの$R　完ぺきな戦いを見せてやる！$R　はじめるぞ！　かくごはいいな！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_018CF",
+  "pool_off": 6351,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロウガ「$A00よ、　勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_018F2",
+  "pool_off": 6386,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロウガ「わがウルフェンに死角なし！$R　力なき者はさるがよい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01937",
+  "pool_off": 6455,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ロウガ「や、　やはり$S09・・・$S99$W$R　ナナセさまを$S09・・・$S99まつりあげねば$S09・・・$S99$W$R　ゴライアスに未来はないのか$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_019F9",
+  "pool_off": 6649,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ３２］「ゴライアスのやかた」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch75_01A2E",
+  "pool_off": 6702,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01A6D",
+  "pool_off": 6765,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01A90",
+  "pool_off": 6800,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01AFD",
+  "pool_off": 6909,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch75_01B18",
+  "pool_off": 6936,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch75_01B7B",
+  "pool_off": 7035,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01BB2",
+  "pool_off": 7090,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロクドウ「ふふふ、　$A00君、$R　また会ってしまったな・・・。$W$P「ワシも足をあらうつもりが、$R　また総統などに$R　まつりあげられてしまってのぅ。$W$P$F02「悪の巣の中でしか生きられない$R　どく虫のような人間が$R　たくさんいるということじゃな。$W$P$F01「では、　戦いのじゅんびはいいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01CD7",
+  "pool_off": 7383,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01D1C",
+  "pool_off": 7452,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいわよ！$W$R　だってアナタみたいな$R　かわいい子をいじめてもいいんだも〜ん！$W$P$F01「さあ、　行くわよ！$R　ハミハミハミーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01DB3",
+  "pool_off": 7603,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01DF8",
+  "pool_off": 7672,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　違法パーツであいてのロボを$R　ズタズタにしてもいいんだからな！$W$P$F01「さあ、　行くぞ！$R　メルメルメルーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01E8B",
+  "pool_off": 7819,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01ED0",
+  "pool_off": 7888,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　だって悪いことだけ$R　していればいいんだからな！$W$P「悪いことしてるって$R　自分でわかってるから、$R　オレたちはえらいのだ！$W$P$F01「さあ、　行くぞ！$R　チャブチャブチャブチャーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01FAB",
+  "pool_off": 8107,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_01FF0",
+  "pool_off": 8176,
+  "raw_len": 528,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ホムラ「やあ、　$A00君、$R　ゴライアスふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「じつはボクも$R　ダイブの練習をつづけていてね。$W$P「けいけんぶそくをおぎなうのは$R　たいへんだったよ。$W$P「いろいろしらべたけっか、$R　ダイブよいのクスリを$R　のむといいということがわかった。$W$P「ほら、　ここにもってきてるぞ。$W$R$F05　ええと、　ん？$W$R　“シーザー用”　$S09・・・$S99？$W$P$F00「びょういんから$R　くすねてきたヤツだからな。$R　まあ、　もんだいはないだろう。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_02201",
+  "pool_off": 8705,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_02246",
+  "pool_off": 8774,
+  "raw_len": 300,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「やい、　イモ$A00！$W$R　こんどのこんどこそ、$R　オイラはすげえぜ！$W$P$F00「カスタマイズからホロセウムから$R　ねりにねらせてもらったからな！$W$P$F01「びっくらこいて$R　ダイブしながらチビッても知らないぜ！$W$P「オイラだって、　いじがあるんだ！$R　ゆずれないぜ！$W$R　行くぞ！　勝負だ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_02373",
+  "pool_off": 9075,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_023B8",
+  "pool_off": 9144,
+  "raw_len": 356,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「まったく、$R　オヌシのしつこさにもあきれるのぅ。$W$P「だが、　しかし$S09・・・$S99$W$R　オヌシのその目・・・ふふふ、$R　すずしい目がひかっておるわ。$W$P「正義と悪との立場のちがいはあるが、$R　オヌシのバトル、$R　ワシはきらいではないぞ。$W$P「ふっ、　たわごとがすぎたかの。$W$R$F01　では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_0251D",
+  "pool_off": 9501,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３２　「ゴライアスのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch75_02562",
+  "pool_off": 9570,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロウガ「ひさしぶりだな、$R　$A00。$W$P「キサマには$R　いたい目に合わされてるからな。$R　けっしてゆだんする気はない！$W$P$F01「今こそこのロウガの$R　完ぺきな戦いを見せてやる！$R　はじめるぞ！　かくごはいいな！」$W",
+  "en": ""
+ }
+]

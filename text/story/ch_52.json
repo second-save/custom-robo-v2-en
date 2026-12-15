@@ -1,0 +1,669 @@
+[
+ {
+  "id": "ch52_00000",
+  "pool_off": 0,
+  "raw_len": 12,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ch52_000BD",
+  "pool_off": 189,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_00118",
+  "pool_off": 280,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_00190",
+  "pool_off": 400,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_001B6",
+  "pool_off": 438,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_003B9",
+  "pool_off": 953,
+  "raw_len": 790,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「よっしゃあぁぁぁっ！$R　フカシハウスへようこそなのだ！$V90　$W$P$F03「ここではオレさまが王様なのだ！$W$R　いわば　“キング・オブ・フカシハウス”。$R　そそうのないように気をつけるのだ！$W$P$F00「フカシハウスのルールは$R　“パーツレンタル・バトル”　なのだ。$W$P「レンタルするのは$S09・・・$S99$Wロボなのだ！$W$R　それも　“ファッティバイス型”$R　げんていなのだぁっ！$W$P「そもそもオマエら、$R　ファッティバイス型をジャケンに$R　あつかいすぎなのだ！$W$P「ファッティバイス型が弱いとかいう$R　ウワサがあるのは$R　じつにかなしいことなのだ。$W$P「それどころか、　“キング・オブ・$R　カスタムロボ”　といってもいいくらい、$R　すぐれたロボなのだ！$W$P「これを使いこなさずして$R　コマンダーを名のるべからずなのだ！$W$P$F04「・・・もう１回オレさまの$R　ありがたい説明をききたいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_006D0",
+  "pool_off": 1744,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「よっしゃあぁぁぁっ！$R　ではさっそくはじめるのだぁっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_0073D",
+  "pool_off": 1853,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「オレさまのじゅんばんは$R　まだなのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00794",
+  "pool_off": 1940,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「じゅんびがよければ$R　デッキの前に立つのだー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_007D3",
+  "pool_off": 2003,
+  "raw_len": 286,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「はうわうわ〜$S09・・・$S99$W$R$F01　あくびも高貴な$R　フカシさまの登場なのだ！$W$P$F00「４戦もまたされたおかげで、$R　のうみそのニューロンが$R　かつどうていしのいねむりしてたのだ！$W$P$F01「では、　バトルでわっしょい、$R　ディープなダイブで$R　ともにトリップするのだ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_00907",
+  "pool_off": 2311,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「よっしゃあぁぁ、$R　王様のバトルに$R　おそれいるがいいのだあぁぁっ！」$V40　$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_0096C",
+  "pool_off": 2412,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「ガハハハハーッ！$R　かく下あいてに$R　やりすぎてしまったかなーなのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_009D0",
+  "pool_off": 2512,
+  "raw_len": 332,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「ふふふ、　わがライバルよ、$R　オレさまのしれんを$R　みごとのりこえたようだな。$W$P$F00「こんごはファッティバイス型を$R　ドンドンバンバン$R　ドンバンバンと使うのだぞ。$W$P$F03「そうすれば、$R　ふだんからドデカンを使ってるオレさまの$R　いだいさもわかるというものだ。$W$P$F00「では、　さらばなのだ、$R　わがライバルよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00B26",
+  "pool_off": 2854,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「おしゃべりしてる$R　ばあいではないのだ！$R　早くバトルするのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00B87",
+  "pool_off": 2951,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00BC0",
+  "pool_off": 3008,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「よう、　$A00。$R　ファッティバイスげんていとは$R　たいへんだな。$W$P$F00「わかってると思うが、$R　ファッティバイス型しか使えないのは、$R　$A00だけだからな。$W$P「あいてをするオレたちは$R　いろいろなロボを出していくぜ。$W$R　そこのところ、　まちがえるなよ。$W$P$F01「さあ、　行くぜ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_00D01",
+  "pool_off": 3329,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「このゲンタさまが$R　バトルの何たるかをおしえてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00D48",
+  "pool_off": 3400,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「リトルレイダーにかき回される$R　ファッティバイスってのは$R　そのまんますぎるぜ、　$A00」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00DAF",
+  "pool_off": 3503,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「足の速いリトルレイダーをあいてに$R　これだけ戦えるとは大したヤツだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00E14",
+  "pool_off": 3604,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00E5B",
+  "pool_off": 3675,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00。$W$R　ワタシまでフカシ君に$R　よび出されちゃったよ。$W$P「ファッティバイスってコロコロふとって$R　何てかわいいのって感じよね。$W$R　ワタシ、　すきよ。$W$P$F05「でも、　自分で使うのはイヤ。$W$R　かわいいユリエちゃんの$R　イメージに合わないから。$W$P$F01「じゃ、　バトルしましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_00F9C",
+  "pool_off": 3996,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_00FD5",
+  "pool_off": 4053,
+  "raw_len": 190,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「プラネッタ　ロレッタ　オペレッタ！$R　ユリエッチな気分で勝利のブイッ！$W$P「$S09・・・$S99$W$R$F05　何よ、　その目$S09・・・$S99。$W$R$F02　いっしょうけんめいかんがえたのにぃ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01094",
+  "pool_off": 4244,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「んもー、$R　女の子にガンやボムをぶつけるなんて$R　ヤバンだと思わない？$W$P$F00「つぎから弾はポップコーンにしてね。$W$R　じゃないと、　ユリエ、$R　戦ってあげなーい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01159",
+  "pool_off": 4441,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「じゅんびがよければ$R　デッキの前に立つネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01196",
+  "pool_off": 4502,
+  "raw_len": 276,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ファッティバイス、$R　いいロボだと思いマス。$W$R　クセがありますが、　そこがみりょくネ。$W$P「ほかのコマンダーが$R　あまり使わないロボを使ってみるの、$R　とても楽しいデース、　フフフ。$W$P$F01「では、　バトル、　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_012AB",
+  "pool_off": 4779,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ヘイ、　レッツバトルネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_012D6",
+  "pool_off": 4822,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「いろんなロボを使えば$R　楽しみもひろがりマース！$W$R　これにこりずにチャレンジ・ワンスモア！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01345",
+  "pool_off": 4933,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ジェイク「オー！$R　ユー、　何と身軽なファッティバイス！$W$P$F00「つぎはまた、$R　ちがうタイプのロボをコマンドする$R　ユーが見たいネ、　フフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_013E3",
+  "pool_off": 5091,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01422",
+  "pool_off": 5154,
+  "raw_len": 344,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「お兄ちゃんはいいました。$W$R　フーちゃんより男の兄弟がいいと。$W$P「フーちゃん、$R　マリアナ海こうよりふかく$R　きずつきましたでしゅ。$W$P$F01「そこで、　フーちゃん、$R　ひみつへいきをもってきたでしゅよ！$W$P「ジロウちゃんからもらった$R　レイフォールガンで勝負でしゅよ、$R　うししでしゅ。$W$P「さあ、　じゅんびはいいでしゅか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_0157B",
+  "pool_off": 5499,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　ばくげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_015B0",
+  "pool_off": 5552,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「フーちゃんも、　お兄ちゃんより$R　お姉ちゃんがほしかったなー、$R　でしゅー。$W$P$F00「・・・エヘヘ、$R　これでおあいこでしゅね、　お兄ちゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_0164D",
+  "pool_off": 5709,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「むに〜、　フーちゃん、$R　ちっちゃなハートが$R　ツンツクいたいでしゅ〜。$W$P「フーちゃん、　お兄ちゃんの分まで$R　オヤツのチョコチップ・クッキー$R　たべちゃうでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01731",
+  "pool_off": 5937,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０９］「フカシハウス」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch52_01760",
+  "pool_off": 5984,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01799",
+  "pool_off": 6041,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_017BC",
+  "pool_off": 6076,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01829",
+  "pool_off": 6185,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch52_01844",
+  "pool_off": 6212,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch52_018A7",
+  "pool_off": 6311,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_018D8",
+  "pool_off": 6360,
+  "raw_len": 788,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「よっしゃあぁぁぁっ！$R　フカシハウスへようこそなのだ！$V90　$W$P$F03「ここではオレさまが王様なのだ！$W$R　いわば　“キング・オブ・フカシハウス”。$R　そそうのないように気をつけるのだ！$W$P$F00「フカシハウスのルールは$R　“パーツレンタル・バトル”　なのだ。$W$P「レンタルするのは$S09・・・$S99$Wロボなのだ！$W$R　それも　“ファッティバイス型”$R　げんていなのだぁっ！$W$P「そもそもオマエら、$R　ファッティバイス型をジャケンに$R　あつかいすぎなのだ！$W$P「ファッティバイス型が弱いとかいう$R　ウワサがあるのは$R　じつにかなしいことなのだ。$W$P「それどころか、　“キング・オブ・$R　カスタムロボ”　といってもいいくらい、$R　すぐれたロボなのだ！$W$P「これを使いこなさずして$R　コマンダーを名のるべからずなのだ！$W$P$F04「・・・もう１回オレさまの$R　ありがたい説明をききたいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01BED",
+  "pool_off": 7149,
+  "raw_len": 284,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「はうわうわ〜$S09・・・$S99$W$R$F01　あくびも高貴な$R　フカシさまの登場なのだ！$W$P$F00「４戦もまたされたおかげで、$R　のうみそのニューロンが$R　かつどうていしのいねむりしてたのだ！$W$P$F01「では、　バトルでわっしょい、$R　ディープなダイブで$R　ともにトリップするのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01D0A",
+  "pool_off": 7434,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01D49",
+  "pool_off": 7497,
+  "raw_len": 318,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「よう、　$A00。$R　ファッティバイスげんていとは$R　たいへんだな。$W$P$F00「わかってると思うが、$R　ファッティバイス型しか使えないのは、$R　$A00だけだからな。$W$P「あいてをするオレたちは$R　いろいろなロボを出していくぜ。$W$R　そこのところ、　まちがえるなよ。$W$P$F01「さあ、　行くぜ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01E88",
+  "pool_off": 7816,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_01EC7",
+  "pool_off": 7879,
+  "raw_len": 318,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00。$W$R　ワタシまでフカシ君に$R　よび出されちゃったよ。$W$P「ファッティバイスってコロコロふとって$R　何てかわいいのって感じよね。$W$R　ワタシ、　すきよ。$W$P$F05「でも、　自分で使うのはイヤ。$W$R　かわいいユリエちゃんの$R　イメージに合わないから。$W$P$F01「じゃ、　バトルしましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_02006",
+  "pool_off": 8198,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_02045",
+  "pool_off": 8261,
+  "raw_len": 274,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ファッティバイス、$R　いいロボだと思いマス。$W$R　クセがありますが、　そこがみりょくネ。$W$P「ほかのコマンダーが$R　あまり使わないロボを使ってみるの、$R　とても楽しいデース、　フフフ。$W$P$F01「では、　バトル、　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_02158",
+  "pool_off": 8536,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０９　「フカシハウス」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch52_02197",
+  "pool_off": 8599,
+  "raw_len": 342,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「お兄ちゃんはいいました。$W$R　フーちゃんより男の兄弟がいいと。$W$P「フーちゃん、$R　マリアナ海こうよりふかく$R　きずつきましたでしゅ。$W$P$F01「そこで、　フーちゃん、$R　ひみつへいきをもってきたでしゅよ！$W$P「ジロウちゃんからもらった$R　レイフォールガンで勝負でしゅよ、$R　うししでしゅ。$W$P「さあ、　じゅんびはいいでしゅか？」$W",
+  "en": ""
+ }
+]

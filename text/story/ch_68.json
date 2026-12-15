@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "ch68_00000",
+  "pool_off": 0,
+  "raw_len": 24,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ch68_0012B",
+  "pool_off": 299,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_00194",
+  "pool_off": 404,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_0020C",
+  "pool_off": 524,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_00232",
+  "pool_off": 562,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_0040A",
+  "pool_off": 1034,
+  "raw_len": 316,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ、　$A00！$W$R　アナタが１回戦のあいてとは$R　ビックリしちゃった。$W$P$F05「アナタ、　今回が初出場でしょ？$W$R　アタシもそうなんだ。$W$P「$S09・・・$S99こうしてアタシが$R　この場に立ってるなんて$R　今だにしんじられないよ。$W$P$F00「長年のゆめだったからね、　ヘヘヘ。$W$R　さ、　開会式がはじまるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00557",
+  "pool_off": 1367,
+  "raw_len": 412,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「$S09・・・$S99$W$R　あれ、　どうしたんだろう？$W$R　何だかウルウルしてきちゃった。$W$P「アハ$S09・・・$S99カッコ悪いな。$W$R　試合、　これからなのに、$R　何やってるんだろう、　アタシ・・・。$W$P「$S09・・・$S99$W$F00ゴメンね。　もうだいじょうぶ。$R　ゆめにまで見た本選なんで、$R　ちょっとグッと来ちゃった、　ハハ。$W$P$F01「さあ、　もういいよ。$R　バトル、　はじめようよ！$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00704",
+  "pool_off": 1796,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0073F",
+  "pool_off": 1855,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「今回ばかりは$R　ぜったい負けたくない気分だな・・・。$W$R$F01　さあ、　まったなしよ！　いいね！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_007BE",
+  "pool_off": 1982,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「アタシ$S09・・・$S99$R　くいをのこすようなバトルは$R　ぜったいしない！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0081F",
+  "pool_off": 2079,
+  "raw_len": 176,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「や、　やった$S09・・・$S99！$W$R　アタシ、　本選で１勝しちゃった・・・！$W$P$F00「シンちゃん、　アタシ、　やったよ！$W$R　・・・うえええん、　うれしいよ〜〜っ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_008D0",
+  "pool_off": 2256,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「いっしょうけんめい戦ったから$R　くいはないよ。$W$P$F00「$A00、　また来年も来いよ〜！$R　つぎはアタシがボコボコにしてやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00974",
+  "pool_off": 2420,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「１回戦のあいては$R　おザコさんですわね、　オホホのホ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_009C2",
+  "pool_off": 2498,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「ホロセウムのようせいは$R　いつでもゆうがに戦いますわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00A0B",
+  "pool_off": 2571,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「じゅんびがよろしければ$R　デッキの前にお立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00A50",
+  "pool_off": 2640,
+  "raw_len": 386,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　$A00さん、$R　ごきげんうるわしゅう。$W$P「さいしょくけんびでゴージャスむすめの$R　このワタクシに、$R　ゆいいつたりないもの・・・$W$P「それがグレート・ロボカップ・$R　チャンピオンの称号ですわ。$W$P「ロボメーカー・ラムダ社のむすめが$R　ロボバトルでいちばんになれないなんて$R　くつじょくもいいところですわ。$W$P$F01「では、　まいりますわよ、$R　よろしくって！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_00BD3",
+  "pool_off": 3027,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00C2C",
+  "pool_off": 3116,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「大ぶたいでの$R　けいけんの差が出たようですわね、$R　オーッホッホッホ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00C85",
+  "pool_off": 3205,
+  "raw_len": 396,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カトレア「$S09・・・$S99いいこと？$W$R　アナタはこのまま$R　無敗をつらぬきなさい！$W$P「そして、　チャンピオンになったアナタを$R　さいしょにまかすのはこのワタクシですわ！$W$P「・・・ワタクシはカトレア。$W$R　ラムダ社社長れいじょうにして$R　会長のまごむすめ。$W$P「ほこり高きレディ・コマンダー・・・$W$P$F00「負けたときだって、　むねをはって$R　さっそうと$R　たいじょうさせていただきますわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00E25",
+  "pool_off": 3621,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「$A00君か。$R　予選のかりはかえすぜ。$R　あたったときはかくごしな、　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00E80",
+  "pool_off": 3712,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ケンゴ「ホロセウムの貴公子$R　ジャベリンのきれあじを見よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00ECA",
+  "pool_off": 3786,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「おたがい１回戦はぶじに$R　とっぱできたようだな、　ふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00F11",
+  "pool_off": 3857,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_00F4E",
+  "pool_off": 3918,
+  "raw_len": 272,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「やあ、　$A00君、$R　さすがにあぶなげなく$R　ここまで勝ちぬいてきたようだな。$W$P「ボクもずっと特訓をつづけていた。$R　予選のときとおなじようには$R　行かないぜ。$W$P「この大かんしゅうの前で$R　けっちゃくをつけようじゃないか。$W$R$F01　さあ、　はじめるぞ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_0105F",
+  "pool_off": 4191,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「ふふ、　あぜんとしてるようだな。$W$R　いや、　それともむかついて$R　こえも出ないといったところか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_010D2",
+  "pool_off": 4306,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ケンゴ「$S09・・・$S99$A00君、$R　キミは大したコマンダーだよ。$W$R　３兄弟そろって完敗だな、　ふふ。$W$P$F00「がんばってくれ。　けんとうをいのる」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01179",
+  "pool_off": 4473,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「何だ、　$A00か？$W$R　オマエのデッキはここじゃねえだろ。$R　何、　ねぼけてんだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_011DC",
+  "pool_off": 4572,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「早いところ$R　ギブアップしちまいな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01211",
+  "pool_off": 4625,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「チャンピオンのヤロウに$R　ちょうせんするのはこのオレだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01261",
+  "pool_off": 4705,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「そのていどの攻撃じゃ$R　オレのソルには$R　きず一つつけられないぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_012B4",
+  "pool_off": 4788,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_012ED",
+  "pool_off": 4845,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ふん、$R　オマエも勝ちぬいてきやがったのか？$W$P$F00「オレはチャンピオンのヤロウを$R　たおすためにここまで来たんだ。$W$P$F01「オマエなんか$S09・・・$S99$W$R　けちらしてやるぜ！$R　かくごはいいな！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_013C6",
+  "pool_off": 5062,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_013DF",
+  "pool_off": 5087,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「戦いのねんきの差が$R　出たようだな！$W$R　まだまだオマエはけいけんぶそくさ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0143C",
+  "pool_off": 5180,
+  "raw_len": 290,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ハヤオ「チ$S09・・・$S99チックショー！！$W$P$F05「・・・オマエがタイトル戦まで$R　すすめるかどうか知らねえけど$R　おしえといてやる・・・。$W$P「チャンピオンは$R　オレとおなじシャイニングファイター型の$R　使い手だ。$W$P「$S09・・・$S99ヤツは強いぜ。$W$R$F00　せいぜいがんばるがいいさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0156D",
+  "pool_off": 5485,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「やあ、　$A00。$W$R　きいてると思うが、$R　すいせんをうけて出ることにしたよ。$W$P「じたいしようかとも思ったんだが、$R　タクマ塾のしょうらいをかんがえて、$R　せんでんもいいかと思ってな、　ふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01645",
+  "pool_off": 5701,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「・・・$R　（むごんで戦いに集中している）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0167E",
+  "pool_off": 5758,
+  "raw_len": 220,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「$A00、$R　やはりオマエが勝ち上がってきたか。$W$P「・・・こうしてると、$R　オマエがタクマ塾に$R　やってきた日のことを思い出すよ。$W$P「かなりの才能を$R　ひめているとは思っていたが、$R　これほどだったとはな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01766",
+  "pool_off": 5990,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_017A3",
+  "pool_off": 6051,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「$A00、　戦おう！$R　思いきりな！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_017D6",
+  "pool_off": 6102,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「いざ、　勝負！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_017F5",
+  "pool_off": 6133,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「いい試合だったな。$W$R　タイトル戦へは$R　オレがすすませてもらうぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01848",
+  "pool_off": 6216,
+  "raw_len": 236,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「オマエのじょうたつぶりには$R　ほんとうにおどろかされるぜ。$W$P「どうだ？$R　オレの塾をひきついでくれないか？$W$R　$S09・・・$S99ふふ、　じょうだんだよ。$W$P「タイトル戦、$R　とおくから見まもらせてもらうぜ。$R　がんばれよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01935",
+  "pool_off": 6453,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$A00よ、$R　オマエとこんな形で$R　また戦うことになるとはな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01980",
+  "pool_off": 6528,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「デュアル・ダイブを$R　こなせるコマンダーはほとんどいない。$W$R　兄弟やふたごでもそうらしいのだ。$W$P「そう、　これはオレたちにあたえられた$R　とくべつな才能だということがわかった」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01A43",
+  "pool_off": 6723,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「さあ、　じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01A84",
+  "pool_off": 6788,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01ABB",
+  "pool_off": 6843,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「見たか、　$A00！$W$R　これがオレたちの力だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01AF8",
+  "pool_off": 6904,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ふん、　今回はすなおに$R　オマエのタイトル戦を$R　おうえんさせてもらうぜ。$W$P「オレたちの地区の$R　レベルの高さを見せてやれ。$W$R　それがオマエのしめいだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01BAE",
+  "pool_off": 7086,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「話をきいたとき、$R　さいしょはおどろいたが、$R　これはいい機会だと思ったぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01C09",
+  "pool_off": 7177,
+  "raw_len": 188,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「なら、　これをきわめていくのも$R　おもしろいと思ったわけさ。$W$P「まずはベイオネットを使っていくが、$R　やがてふつうのロボでも、　かなりの$R　パワーを出せるようになるはずだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01CC6",
+  "pool_off": 7366,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01CFD",
+  "pool_off": 7421,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「このパワー$S09・・・$S99$R　やはりやみつきになるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01D42",
+  "pool_off": 7490,
+  "raw_len": 254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「$A00、$R　オマエというヤツは$R　どこまで強くなるんだ・・・。$W$P「ときどき、$R　もうおいつけないんじゃないかって$R　気がすることがあるぜ。$W$P$F05「$S09・・・$S99！　何をかんがえてるんだ！$W$R　オレとしたことが、$R　こんな弱気でどうする！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01E4E",
+  "pool_off": 7758,
+  "raw_len": 228,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「キミが今年の$R　ちょうせん者の$A00君だね。$R　よろしく。$W$P「ボクもはじめてのぼうえい戦で$R　ちょっときんちょうしてるんだ。$W$P「$S09・・・$S99$W$R　キミ、　もしかして$R　前にどこかで会ったことあるかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_01F47",
+  "pool_off": 8007,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「やっぱり、$R　どこかで会ってるんだね。$W$R　再会できてうれしいよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01FA9",
+  "pool_off": 8105,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「そう、$R　じゃ、　ボクの気のせいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_01FE4",
+  "pool_off": 8164,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「じゃ、$R　さっそくはじめようか。$W$P「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0204B",
+  "pool_off": 8267,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0208C",
+  "pool_off": 8332,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_020C5",
+  "pool_off": 8389,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「レイはいいロボだよね。$W$R　ボクはこのロボが$R　いちばん体になじむよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02127",
+  "pool_off": 8487,
+  "raw_len": 174,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「うーん、　やられたぁ！$W$R　早くも世代こうたいかな・・・。$W$P「でも、　いい試合だったね。$W$R　$A00君、　おめでとう！$R　キミが新しいチャンピオンだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_021E6",
+  "pool_off": 8678,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「かてえこというなよ！$R　新チャンピオンはオレさまの$R　弟子なんだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02244",
+  "pool_off": 8772,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「あ！$W$R$F02　ちょっとまてよ、　おい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02298",
+  "pool_off": 8856,
+  "raw_len": 330,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00会長「おめでとう、　$A00君！$W$R　すばらしい戦いをありがとう。$W$P「だが、　カスタムロボにおわりはない。$W$R　このくらいできわめたと$R　思っちゃいけないぞ。$W$P「くりかえしバトルすることで、$R　まだまだいろいろな新発見が$R　できるはずじゃ。$W$P「まあ、　これからは$R　気長にマイペースで楽しんでおくれ、$R　ふぉっふぉっふぉ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02400",
+  "pool_off": 9216,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「参加コマンダーの$R　$A00君ですね。$W$R　５番デッキへすすんでください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02451",
+  "pool_off": 9297,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「１回戦の対戦あいてが$R　まっていますので$R　あいさつをしてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_024A0",
+  "pool_off": 9376,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「５番デッキへすすんで、$R　対戦あいてと$R　あいさつをかわしてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02501",
+  "pool_off": 9473,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「指示されたばんごうの$R　デッキに行ってください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02545",
+  "pool_off": 9541,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「さあ、　試合をはじめてください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02577",
+  "pool_off": 9591,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「指示された番号の$R　デッキへ行ってください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_025AC",
+  "pool_off": 9644,
+  "raw_len": 726,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「たいへんおまたせしました！$R　これよりグレート・ロボカップ本選を$R　かいしいたします！$W$P「今年もまた、$R　地区予選をとっぱしてきたゆうしゅうな$R　コマンダーたちがここにつどいました。$W$P「今年の見どころの一つは、$R　あのタクマ塾リーダー・タクマ君の$R　とくべつさんかといえるでしょう。$W$P「そして、　彼らとともにゴライアスを$R　かいめつさせた$A00君も、$R　ここまでコマをすすめています。$W$P「もちろん、　ここ数年の$R　じょうれんコマンダーも$R　多数さんかしており、$W$P「だれがチャンピオンへの$R　ちょうせんけんをえることができるか、$R　まったくよそくふかのうです！$W$P「さあ、　みなさんおまちかねですね！？$W$R　それではいよいよ１回戦、$R　かいしいたしましょう！$W$P「レディーーー、　$S09　　　　$S99$R　ゴーッ！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_028A4",
+  "pool_off": 10404,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「試合をはじめてください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_028C5",
+  "pool_off": 10437,
+  "raw_len": 248,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「では、$R　これより決勝戦をかいしします。$W$P「このバトルの勝者に$R　ディフェンディング・チャンピオンへの$R　ちょうせんけんがあたえられます。$W$P「２人とも全力をつくして$R　さいごまで戦いぬいてください。$W$P「では、　決勝用デッキへどうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_029C5",
+  "pool_off": 10693,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「さあ、　試合をはじめてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02A03",
+  "pool_off": 10755,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「チャンピオンへの$R　ちょうせんけんかくとくおめでとう、$R　$A00君！$W$P「これよりいよいよタイトル戦なのですが$S09・・・$S99$W$P「その前に、　今年はとくべつに$R　エキシビション・マッチが$R　用意されています！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02ADC",
+  "pool_off": 10972,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「ツルギ君、　ヤイバ君、$R　どうぞご入場ください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02B17",
+  "pool_off": 11031,
+  "raw_len": 590,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「こちらのツルギ君とヤイバ君は$R　ふたごのコマンダーです。$W$P「彼らがデュアル・ダイブによって$R　コマンドするロボ、$R　“ベイオネット”　は、$W$P「レギュレーション上、$R　いはんのあつかいになります。$W$P「そのため、$R　このロボで公式の大会に出場することは$R　できませんが、$W$P「そのあっとうてきなパワー、$R　そして、$R　彼らのデュアル・ダイブのセンスは、$W$P「げんざい、　たいへんなちゅうもくを$R　あつめています。$W$P「そこで、　今回とくべつに$R　エキシビション・マッチを$R　もうけることになりました！$W$P「タイトル戦へのちょうせん者である$R　$A00君と$R　彼ら２人とのバトルです！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02D66",
+  "pool_off": 11622,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「たいへん見ごたえのある$R　エキシビション・マッチでした。$W$P「$A00君と、$R　たいじょうするツルギ＆ヤイバ君コンビに$R　せいだいなはくしゅをおねがいします！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02E1A",
+  "pool_off": 11802,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「では、　いよいよ$R　タイトル戦をかいししたいと思います！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02E5D",
+  "pool_off": 11869,
+  "raw_len": 186,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「みなさん、　おまちかね$S09・・・$S99$W$R　さくねん、　伝説のチャンピオン・$R　マモル君をやぶって王座についた$S09・・・$S99$W$P「ディフェンディング・チャンピオンの$R　入場です！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02F27",
+  "pool_off": 12071,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「たった今、$R　新チャンピオンがたんじょうしました！$W$P「グレート・ロボカップ新チャンピオン、$R　その名は$S09・・・$S99$W$R　$A00君です！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02FC3",
+  "pool_off": 12227,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「用意ができたら$R　デッキの前に立ってください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_02FFA",
+  "pool_off": 12282,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「準決勝戦とっぱおめでとう！$W$R　決勝のあいてには、$R　タクマ君がすでに勝ち上がっています。$W$P「さあ、　こちらへどうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0308A",
+  "pool_off": 12426,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「準々決勝戦とっぱおめでとう！$W$R　つぎは準決勝戦です。$R　２番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_030ED",
+  "pool_off": 12525,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「がんばってください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0310C",
+  "pool_off": 12556,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「つぎは準決勝戦です。$R　２番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0314D",
+  "pool_off": 12621,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「２回戦とっぱおめでとう！$W$R　つぎは準々決勝戦です。$R　３番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_031AE",
+  "pool_off": 12718,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「つぎは準々決勝戦です。$R　３番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_031F1",
+  "pool_off": 12785,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「対戦あいてがまっていますので$R　あいさつをしてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03234",
+  "pool_off": 12852,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「１回戦とっぱおめでとう！$W$R　つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03291",
+  "pool_off": 12945,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「つぎは２回戦です。$R　４番のデッキにすすんでください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_032D9",
+  "pool_off": 13017,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ぼうしをかぶっていたら$R　みんなザコだと思ってるな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03320",
+  "pool_off": 13088,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「うう、$R　オレはやはりおザコさんなのか・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0335B",
+  "pool_off": 13147,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「くおぉぉっ！$R　地元では敵なしのこのオレが$S09・・・$S99$R　負ける！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_033B0",
+  "pool_off": 13232,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「立ち上がってくれ、$R　オレの銀髪翁〜〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_033E7",
+  "pool_off": 13287,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「こ、　ここで勝てば決勝戦・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0341F",
+  "pool_off": 13343,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「ケンゴさんか、　強敵ね・・・。$W$R　ワタシの地区でも$R　その名は知られているわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0347C",
+  "pool_off": 13436,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「自分で　“貴公子”　って$R　いうなっつーの」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_034B5",
+  "pool_off": 13493,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「ワタシも地区だいひょう者！$R　あいてがだれであろうとひるまないわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03506",
+  "pool_off": 13574,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ハヤオか$S09・・・$S99。$W$R　きょねん、　決勝まで$R　すすんだヤツだな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03561",
+  "pool_off": 13665,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「うおお！$R　ウ、　ウワサどおり、　コイツ、　強ええ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_035A4",
+  "pool_off": 13732,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「これがタクマ塾リーダーの実力$S09・・・$S99！$R　な、　何てパワーだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03609",
+  "pool_off": 13833,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「何だ、　新がおか？$W$R　なれなれしくしないでもらいたいな。$W$P「オレは　“土佐の荒法師〔あらほうし〕”　！$R　今年で５年れんぞくの$R　本選出場コマンダーさ。$W$P「土佐のあらなみで$R　修行をつづけたオレの敵はただ一人、$R　チャンピオンだけだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03713",
+  "pool_off": 14099,
+  "raw_len": 272,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ウチは　“サイの目のお京”　や、$R　よろしゅうな。$W$P「ウチにはな、　ひでんのワザがあるんや。$W$R　キューブのうち出しで$R　あいてより悪い目はぜったい出さんのや。$W$P「アンタの変形がおわる前に、　ウチの$R　“スパイラル・クインビー・コンボ”　で$R　勝負はきまりや」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0383C",
+  "pool_off": 14396,
+  "raw_len": 230,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オイドンは$R　“南国の大モグラ”　の異名をもつ$R　コマンダーでごわす。$W$P「砂地〔すなじ〕のホロセウムを$R　とくいとしているでごわす。$W$P「オイドンの実家は$R　すなぶろおんせんでごわす。$R　そこで毎日特訓してるでごわす！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03930",
+  "pool_off": 14640,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「$S09・・・$S99$W$R　話しかけないでもらいたい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03974",
+  "pool_off": 14708,
+  "raw_len": 340,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オマエも$R　ウワサくらいきいてるだろう。$W$P「となりにいる無口なヤツが$R　“死神〔しにがみ〕のシオン”　だ。$W$P「何しろ予選でヤツとあたったコマンダーは$R　ことごとくなぞのびょうきや事故にあい、$W$P「ヤツは全試合を$R　不戦勝ですすんできたというんだからな。$W$P「何ともブキミな男だよ$S09・・・$S99$W$R　オマエも気をつけた方がいいぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03AD6",
+  "pool_off": 15062,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレは７年もの山ごもりの末、$R　ついにカスタムロボの$R　奥義〔おうぎ〕をきわめた！$W$P「よこくしてやろう。$W$R　オレはベーシックガンだけで$R　決勝まですすむつもりだ、　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03B9C",
+  "pool_off": 15260,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「はーい、　アタシ、$R　ルクス使いのミミよ。$W$P「アナタがゴライアスをかいめつさせた$R　$A00ね。$R　ウワサはきいてるよ。$W$P「アタシね、　ロボをキューブにして$R　はこぶのキライなの。$W$P「だって、　ロボはお友だちでしょ。$W$R　だからいつもロボのすがたのままで$R　だっこしてあるいてるのぉ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03CD0",
+  "pool_off": 15568,
+  "raw_len": 588,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレのロボは$R　“カスタム・レンジャー５”　と$R　よばれている！$W$P「オレはな、　あいてのレベルに合わせて$R　５体のロボを使いわけるのさ。$W$P「どうしようもなく弱いあいてなら$R　こちらもＥランクの弱いロボ・・・$W$P「ちょっとはまともに戦えるヤツなら$R　Ｄランクのロボを出す、$R　というぐあいさ、　ふふふ。$W$P「まあ、　ロボカップ本選なら$R　Ｃランクからはじめて$R　ちょうどいいくらいだな。$W$P「だが、　このオレにＡランクのロボを$R　使わせたヤツはいまだかつていない。$W$P「オレがＡランクのロボを出したとき$S09・・・$S99$R　そのときオマエらは$R　真のきょうふを見ることだろう・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_03F28",
+  "pool_off": 16168,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ワタシね、　おさないころ、$R　お母さんと生きわかれになったの・・・。$W$P「カスタムロボをはじめたのは、$R　ゆうめいになって$R　お母さんと再会するためなの。$W$P「グレート・ロボカップなら$R　テレビちゅうけいもされてるわ。$W$P「決勝まですすめば$R　インタビューのチャンスもできる。$W$R　お母さん、　まっててね・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04078",
+  "pool_off": 16504,
+  "raw_len": 314,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オマエが$A00だな。$W$R　あんまり強そうには見えんな、　わはは。$W$P「おっと自己紹介がおくれたな。$W$R　ワシの名は　“北海のシロクマ”　じゃ。$W$P「ワシの地区で$R　Ｖレーザー使いのポーラベアーといえば$R　知らんヤツはいない。$W$P「タクマ塾だか何だか知らんが、$R　オマエもタクマも$R　ぶちのめしてくれるわい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_041C4",
+  "pool_off": 16836,
+  "raw_len": 326,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ワタシは$R　“コメット使いのクミコ”　よ。$R　よろしくね。$W$P「姉も　“コメット使いのユミコ”　って$R　名前でゆうめいだったんだけど、$R　きょねん、　いんたいしちゃったの。$W$P「このコメットは$R　姉からゆずってもらったものなのよ。$W$P「ユミコ姉さんがはたせなかった$R　チャンピオンのゆめ、$R　ワタシがきっとはたすわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0430B",
+  "pool_off": 17163,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「あ、　こら！$R　ダメだよ！$R　試合場におりてきちゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0434A",
+  "pool_off": 17226,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「あー、　ダメダメ！$R　かんきゃくせきにもどりなさい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0439B",
+  "pool_off": 17307,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_043BE",
+  "pool_off": 17342,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ$R「デュアル・ダイブ・ゴー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_044AC",
+  "pool_off": 17580,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２５］「グレート・ロボカップ本選」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch68_044E7",
+  "pool_off": 17639,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0452C",
+  "pool_off": 17708,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0454F",
+  "pool_off": 17743,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_045BC",
+  "pool_off": 17852,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch68_045D7",
+  "pool_off": 17879,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch68_0463A",
+  "pool_off": 17978,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｋａｒｉｎ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04679",
+  "pool_off": 18041,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「今回ばかりは$R　ぜったい負けたくない気分だな・・・。$W$R$F01　さあ、　まったなしよ！　いいね！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_046EA",
+  "pool_off": 18154,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｃａｔｔｌｅｙａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0472F",
+  "pool_off": 18223,
+  "raw_len": 384,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　$A00さん、$R　ごきげんうるわしゅう。$W$P「さいしょくけんびでゴージャスむすめの$R　このワタクシに、$R　ゆいいつたりないもの・・・$W$P「それがグレート・ロボカップ・$R　チャンピオンの称号ですわ。$W$P「ロボメーカー・ラムダ社のむすめが$R　ロボバトルでいちばんになれないなんて$R　くつじょくもいいところですわ。$W$P$F01「では、　まいりますわよ、$R　よろしくって！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_048B0",
+  "pool_off": 18608,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｋｅｎｇｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_048EF",
+  "pool_off": 18671,
+  "raw_len": 270,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「やあ、　$A00君、$R　さすがにあぶなげなく$R　ここまで勝ちぬいてきたようだな。$W$P「ボクもずっと特訓をつづけていた。$R　予選のときとおなじようには$R　行かないぜ。$W$P「この大かんしゅうの前で$R　けっちゃくをつけようじゃないか。$W$R$F01　さあ、　はじめるぞ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_049FE",
+  "pool_off": 18942,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｈａｙａｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04A3D",
+  "pool_off": 19005,
+  "raw_len": 214,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ふん、$R　オマエも勝ちぬいてきやがったのか？$W$P$F00「オレはチャンピオンのヤロウを$R　たおすためにここまで来たんだ。$W$P$F01「オマエなんか$S09・・・$S99$W$R　けちらしてやるぜ！$R　かくごはいいな！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04B14",
+  "pool_off": 19220,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｔａｋｕｍａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04B55",
+  "pool_off": 19285,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「$A00、　戦おう！$R　思いきりな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04B86",
+  "pool_off": 19334,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｔｕｒｕｇｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04BC7",
+  "pool_off": 19399,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｙａｉｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04C06",
+  "pool_off": 19462,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｃｈａｍｐｉｏｎ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04C4B",
+  "pool_off": 19531,
+  "raw_len": 226,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00チャンピオン「キミが今年の$R　ちょうせん者の$A00君だね。$R　よろしく。$W$P「ボクもはじめてのぼうえい戦で$R　ちょっときんちょうしてるんだ。$W$P「$S09・・・$S99$W$R　キミ、　もしかして$R　前にどこかで会ったことあるかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04D2E",
+  "pool_off": 19758,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01チャンピオン「心のじゅんびは$R　できたんだね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04D65",
+  "pool_off": 19813,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｇｅｎｔａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04DA4",
+  "pool_off": 19876,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$Rｌａｍｂｄａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04DE5",
+  "pool_off": 19941,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿０．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04E34",
+  "pool_off": 20020,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04E83",
+  "pool_off": 20099,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04ED2",
+  "pool_off": 20178,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04F21",
+  "pool_off": 20257,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04F70",
+  "pool_off": 20336,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＳＴＡＦＦ／ｓｔａｆｆ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_04FBF",
+  "pool_off": 20415,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＣＯＭＭＡＮＤＥＲ／ｂｏｙ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_05012",
+  "pool_off": 20498,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＣＯＭＭＡＮＤＥＲ／ｇｉｒｌ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_05067",
+  "pool_off": 20583,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＣＯＭＭＡＮＤＥＲ／ｂｏｙ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_050BA",
+  "pool_off": 20666,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｔｏｓａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_05103",
+  "pool_off": 20739,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｓａｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0514A",
+  "pool_off": 20810,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｎａｎｇｏｋｕ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_05199",
+  "pool_off": 20889,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｓｉｏｎ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_051E2",
+  "pool_off": 20962,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｉｎｔｒｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0522D",
+  "pool_off": 21037,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｓｅｖｅｎ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_05278",
+  "pool_off": 21112,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｍｉｍｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_052C1",
+  "pool_off": 21185,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｒａｎｇｅｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0530E",
+  "pool_off": 21262,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｐａｒｔｉｎｇ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0535D",
+  "pool_off": 21341,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｐｏｌａｒｂｅａｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_053B0",
+  "pool_off": 21424,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｋｕｍｉｋｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_053FD",
+  "pool_off": 21501,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0544C",
+  "pool_off": 21580,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_0549B",
+  "pool_off": 21659,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２５　「グレート・ロボカップ本選」#t$RＧＨＯＳＴ／ｔｗｉｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch68_054E6",
+  "pool_off": 21734,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W",
+  "en": ""
+ }
+]

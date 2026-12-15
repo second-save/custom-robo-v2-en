@@ -1,0 +1,135 @@
+{
+ "story": {
+  "chapters": 80,
+  "total_pool_strings": 18168,
+  "display": 7454,
+  "dual_key": 1977
+ },
+ "credits": {
+  "slides": 16,
+  "lines": 84
+ },
+ "parts": {
+  "total": 231,
+  "with_ov10_info": 226
+ },
+ "stages": {
+  "total": 52
+ },
+ "battles": {
+  "opponents": 385
+ },
+ "overlays": {
+  "ov00": {
+   "total": 54,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov01": {
+   "total": 203,
+   "richtext": 89,
+   "dual_key": 88
+  },
+  "ov02": {
+   "total": 0,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov03": {
+   "total": 296,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov04": {
+   "total": 238,
+   "richtext": 0,
+   "dual_key": 56
+  },
+  "ov05": {
+   "total": 1,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov06": {
+   "total": 1,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov07": {
+   "total": 14,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov08": {
+   "total": 0,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov09": {
+   "total": 0,
+   "richtext": 0,
+   "dual_key": 0
+  },
+  "ov10": {
+   "total": 317,
+   "richtext": 8,
+   "dual_key": 6
+  },
+  "ov11": {
+   "total": 143,
+   "richtext": 35,
+   "dual_key": 108
+  },
+  "ov12": {
+   "total": 0,
+   "richtext": 0,
+   "dual_key": 0
+  }
+ },
+ "internal_keys_excluded": {
+  "battle_keys": 385,
+  "ov00_c_format_ascii": 15,
+  "ov00_debug_printf": 40,
+  "ov00_sfx_bgm_or_printf": 2,
+  "ov00_sfx_or_demo_key": 5,
+  "ov00_table_internal_key": 627,
+  "ov01_debug_printf": 8,
+  "ov01_internal_asset_or_bgm": 3,
+  "ov01_sfx_or_demo_key": 13,
+  "ov01_table_internal_key": 5,
+  "ov02_internal_asset_or_bgm": 9,
+  "ov02_sfx_or_demo_key": 2,
+  "ov02_table_internal_key": 1,
+  "ov03_debug_printf": 85,
+  "ov04_c_format_ascii": 5,
+  "ov04_debug_assert": 9,
+  "ov04_debug_printf": 25,
+  "ov04_internal_symbol": 1,
+  "ov04_sfx_bgm_or_printf": 12,
+  "ov04_sfx_or_demo_key": 34,
+  "ov04_table_internal_key": 1746,
+  "ov05_sfx_or_demo_key": 2,
+  "ov06_debug_printf": 9,
+  "ov06_internal_symbol": 3,
+  "ov06_ov6_internal_key": 68,
+  "ov06_sfx_bgm_or_printf": 1,
+  "ov06_table_internal_key": 783,
+  "ov07_ov7_internal_key": 85,
+  "ov07_sfx_bgm_or_printf": 3,
+  "ov07_table_internal_key": 196,
+  "ov08_ov8_ai_key": 102,
+  "ov08_table_internal_key": 5,
+  "ov09_ov9_vfx_key": 5,
+  "ov09_table_internal_key": 2,
+  "ov10_c_format_ascii": 13,
+  "ov10_sfx_bgm_or_printf": 25,
+  "ov10_sfx_or_demo_key": 68,
+  "ov10_table_internal_key": 2,
+  "ov11_debug_printf": 5,
+  "ov11_table_internal_key": 257,
+  "ov12_sfx_bgm_or_printf": 3,
+  "ov12_sfx_or_demo_key": 6,
+  "ov12_table_internal_key": 1,
+  "story_pool": 8737
+ }
+}

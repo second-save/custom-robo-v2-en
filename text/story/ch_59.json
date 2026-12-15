@@ -1,0 +1,760 @@
+[
+ {
+  "id": "ch59_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch59_000D1",
+  "pool_off": 209,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_00125",
+  "pool_off": 293,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_0019D",
+  "pool_off": 413,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_001C3",
+  "pool_off": 451,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_003BF",
+  "pool_off": 959,
+  "raw_len": 434,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ヌハハハハハハハッ！$R　ロボキチさんじょう！$W$P「・・・さて、　このコテージのルールは$R　“パーツとりあげバトル”　じゃ！$W$P「そして、　ここではホロセウムの$R　セレクションで$R　オリジナリティを出してみたぞい。$W$P「そのどれもが、　うごくもののある、$R　トリッキーな（ややこしい）$R　ホロセウムじゃ！$W$P「うごきのない$R　おとなしいホロセウムなんぞ$R　ヌルくていかんわ！$W$P「・・・今いちどの指南がひつようかの？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_00572",
+  "pool_off": 1394,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「でぇーーーはぁ$S09・・・$S99、$R　レディゴーじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_005DD",
+  "pool_off": 1501,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ワシのじゅんばんはまだじゃ！$R　回転しながらまっとるぞい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_0064A",
+  "pool_off": 1610,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「じゅんびがよければ$R　デッキの前に立つのじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_0068B",
+  "pool_off": 1675,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_00727",
+  "pool_off": 1831,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00776",
+  "pool_off": 1910,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「何と、　ひょうしぬけじゃのぅ！$W$R　もっと強い子どもと戦いたいものだのぅ、$R　ヌハハハハ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_007F0",
+  "pool_off": 2032,
+  "raw_len": 606,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ふふふ、$R　オヌシやるではないか！$W$P「だが、　カスタムロボ道は、$R　マリアナ海こうよりふかきふかき道じゃ！$R　さらなるしょうじんをせい！$W$P「$S09・・・$S99そこで、　海こうといえば海。$W$R　海といえばマリンパークじゃ！$W$P「このコテージの先にマリンパークがある。$R　そこへ行くがよい。$W$P$F01「イルカのクレオパトラちゃんをはじめとする$R　コマンダーたちがまちうけておるぞい！$W$P$F00「サザエのつぼやきは$R　うっておらんがの。$W$P$F01「それでは、　オヌシの$R　武運長久〔ぶうんちょうきゅう〕を$R　いのる！$W$P$F00「・・・ヌハハ、$R　チトむずかしいことばじゃったかの？$W$R　ではさらばじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00A58",
+  "pool_off": 2648,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「そんなところで$R　おしゃべりしてるヒマがあったら$R　バトルをするぞい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00AC1",
+  "pool_off": 2753,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「じゅんびができたら$R　デッキの前に立ちたまえ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00AFE",
+  "pool_off": 2814,
+  "raw_len": 330,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「いやあ、$R　キミはほんとうに強いねえ。$R　あちこちでウワサだよ。$W$P「でも、　そのゆうめいぶりが$R　ぼけつをほることになるのさ！$W$P「キミのバトルデータは$R　十分すぎるくらい$R　あつめさせてもらったよ。$W$P「もうキミに勝ち目はないよ。$R　今からそれをたしかめようじゃないか。$W$R$F01　さあ、　じゅんびはいいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_00C49",
+  "pool_off": 3145,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01リヒト「キミに勝ち目はないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00C70",
+  "pool_off": 3184,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01リヒト「もしかして$R　Ｖコマンダーってのは$R　だれでももらえる称号なのかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00CC5",
+  "pool_off": 3269,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02リヒト「むぅ、$R　こういうせわしないホロセウムは$R　ボクのセンスに合わないんだヨ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00D2E",
+  "pool_off": 3374,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00D67",
+  "pool_off": 3431,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「このところ、$R　ケンゴアニキとツルギと３人で$R　ずっと特訓をつづけている。$W$P「ハッキリいって$R　かなりじゅうじつしてるぜ。$R　力がみなぎってくるようだ。$W$P$F05「オマエにはちょっとばかり$R　先に行かれちまってたが、$R　そろそろつぶさせてもらう。$W$P$F01「まったなしだ、　行くぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_00E92",
+  "pool_off": 3730,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ヤイバ「われらコマンダー３兄弟の$R　上に立つことはゆるさん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00ED7",
+  "pool_off": 3799,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「ストライクバニッシャー３兄弟は$R　まだまだ上をめざす！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00F1E",
+  "pool_off": 3870,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ヤイバ「くぅ！$W$R　なぜ$S09・・・$S99$R　オマエはいつも一歩オレの前を行く！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00F85",
+  "pool_off": 3973,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_00FC0",
+  "pool_off": 4032,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_01091",
+  "pool_off": 4241,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_010A8",
+  "pool_off": 4264,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「カスタムロボのおくのふかさ、$R　あらためてわかってくれたかな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_010F3",
+  "pool_off": 4339,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「キミならカスタムロボを$R　きわめることができるかもしれないね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_0114C",
+  "pool_off": 4428,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01183",
+  "pool_off": 4483,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「よう、　$A00、$R　がんばってるか？$W$P「じつはオレもこのところ$R　自分なりに新しいことに$R　ちょうせんしてるんだ。$W$P「レイフォールガンばかりでもいかんと$R　思いはじめててな。$W$R　べつのガンをためしているところだ。$W$P「まあ、　ちょっとはビックリさせてやるよ。$W$R$F01　行くぜ、　じゅんびはいいか！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_012C4",
+  "pool_off": 4804,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジロウ「今やオマエはわがライバル！$R　本気で行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01301",
+  "pool_off": 4865,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「ふふふ、$R　どんなカスタマイズでも$R　じざいに使いこなすぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_0134E",
+  "pool_off": 4942,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「くっ・・・！　何てヤツだ。$R　ここまで実力をのばしていたか！$W$P$F02「やはりオレは$R　レイフォール・バカ一代で$R　行くしかないのか・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_013EE",
+  "pool_off": 5102,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01435",
+  "pool_off": 5173,
+  "raw_len": 366,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$W$R　ごきげんいかが？$W$P$F05「$S09・・・$S99と、　そういえば、$R　ドレッドがふっかつしたんだって？$W$P「ヤツらもゴライアスに負けずおとらず$R　おそろしいれんちゅうよ。$W$R　$A00君も気をつけてね。$W$P$F00「・・・ワタシもまた$R　つかまったりしないようにしなきゃ。$W$P$F01「じゃ、　バトルと行きましょうか。$R　さあ、　行くわよ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_015A4",
+  "pool_off": 5540,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_015DD",
+  "pool_off": 5597,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「やったぁ！$W$R　つぼみだったワタシが花ひらいたって$R　ところかな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01630",
+  "pool_off": 5680,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「$S09・・・$S99$W$R　クスン$S09・・・$S99もう$A00なんか$R　デートしてあげなーい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_016BE",
+  "pool_off": 5822,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１６］「ロボキチのコテージ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch59_016F3",
+  "pool_off": 5875,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01732",
+  "pool_off": 5938,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01755",
+  "pool_off": 5973,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_017C2",
+  "pool_off": 6082,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch59_017DD",
+  "pool_off": 6109,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch59_01840",
+  "pool_off": 6208,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01877",
+  "pool_off": 6263,
+  "raw_len": 432,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ヌハハハハハハハッ！$R　ロボキチさんじょう！$W$P「・・・さて、　このコテージのルールは$R　“パーツとりあげバトル”　じゃ！$W$P「そして、　ここではホロセウムの$R　セレクションで$R　オリジナリティを出してみたぞい。$W$P「そのどれもが、　うごくもののある、$R　トリッキーな（ややこしい）$R　ホロセウムじゃ！$W$P「うごきのない$R　おとなしいホロセウムなんぞ$R　ヌルくていかんわ！$W$P「・・・今いちどの指南がひつようかの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01A28",
+  "pool_off": 6696,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「さあ、　しんうち登場、$R　ロボキチじゃ！$W$P$F01「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01AAD",
+  "pool_off": 6829,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01AF2",
+  "pool_off": 6898,
+  "raw_len": 328,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「いやあ、$R　キミはほんとうに強いねえ。$R　あちこちでウワサだよ。$W$P「でも、　そのゆうめいぶりが$R　ぼけつをほることになるのさ！$W$P「キミのバトルデータは$R　十分すぎるくらい$R　あつめさせてもらったよ。$W$P「もうキミに勝ち目はないよ。$R　今からそれをたしかめようじゃないか。$W$R$F01　さあ、　じゅんびはいいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01C3B",
+  "pool_off": 7227,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01C80",
+  "pool_off": 7296,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「このところ、$R　ケンゴアニキとツルギと３人で$R　ずっと特訓をつづけている。$W$P「ハッキリいって$R　かなりじゅうじつしてるぜ。$R　力がみなぎってくるようだ。$W$P$F05「オマエにはちょっとばかり$R　先に行かれちまってたが、$R　そろそろつぶさせてもらう。$W$P$F01「まったなしだ、　行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01DA9",
+  "pool_off": 7593,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01DEE",
+  "pool_off": 7662,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01EBD",
+  "pool_off": 7869,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_01F02",
+  "pool_off": 7938,
+  "raw_len": 318,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「よう、　$A00、$R　がんばってるか？$W$P「じつはオレもこのところ$R　自分なりに新しいことに$R　ちょうせんしてるんだ。$W$P「レイフォールガンばかりでもいかんと$R　思いはじめててな。$W$R　べつのガンをためしているところだ。$W$P「まあ、　ちょっとはビックリさせてやるよ。$W$R$F01　行くぜ、　じゅんびはいいか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_02041",
+  "pool_off": 8257,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１６　「ロボキチのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch59_02086",
+  "pool_off": 8326,
+  "raw_len": 364,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$W$R　ごきげんいかが？$W$P$F05「$S09・・・$S99と、　そういえば、$R　ドレッドがふっかつしたんだって？$W$P「ヤツらもゴライアスに負けずおとらず$R　おそろしいれんちゅうよ。$W$R　$A00君も気をつけてね。$W$P$F00「・・・ワタシもまた$R　つかまったりしないようにしなきゃ。$W$P$F01「じゃ、　バトルと行きましょうか。$R　さあ、　行くわよ！」$W",
+  "en": ""
+ }
+]

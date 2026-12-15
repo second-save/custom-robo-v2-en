@@ -1,0 +1,1020 @@
+[
+ {
+  "id": "ch57_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ch57_000D1",
+  "pool_off": 209,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_00125",
+  "pool_off": 293,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_0019D",
+  "pool_off": 413,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_001C3",
+  "pool_off": 451,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_003C1",
+  "pool_off": 961,
+  "raw_len": 562,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ようこそタクマ塾へ！$W$R　課題をきっちりクリアしてきたようだな、$R　ふふふ。$W$P「では、　はじめるぞ。$W$R　ここのルールは$R　“パーツレンタル・バトル”　だ。$W$P「レンタルするのはガン$S09・・・$S99$R　弾の速度のおそいガンげんていだ！$W$P「バブル、　ホーネット、　ドラゴンなど、$R　こうしたガンを$R　うまく使えないコマンダーは多い。$W$P「ぎゃくにいえば、$R　これらを使いこなせれば、$R　あいてをあっとうすることができる。$W$P「ここをクリアすることで$R　コマンダーとしてさらに大きく$R　成長することができるだろう。$W$P「・・・もう１回説明するか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_005F4",
+  "pool_off": 1524,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「よし！　ポジションにつけ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00640",
+  "pool_off": 1600,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「オレのじゅんばんはまだだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00684",
+  "pool_off": 1668,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_006BD",
+  "pool_off": 1725,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ふふふ、$R　おそいガンだけの戦いには$R　けっこうくろうしたんじゃないか？$W$P$F01「さいごはオレがあいてだ。$R　さあ、　はじめるぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_00767",
+  "pool_off": 1895,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「いざ、　勝負！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00790",
+  "pool_off": 1936,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「どうした？$W$R　ここで修行した日々のことを$R　思い出してみろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_007EC",
+  "pool_off": 2028,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「うむ、　みごとだ。$R　よくぞこれだけのハードルを$R　のりこえたな。$W$P「つぎはタクマ塾のしあげだ。$R　となりの$R　“ジロウのバトルフォート”　へ行け。$W$P「では、　また会おう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_008CC",
+  "pool_off": 2252,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立って」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00903",
+  "pool_off": 2307,
+  "raw_len": 414,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「弾のおそいガンを使うときは$R　ボムやポッドをくみ合わせないとダメよ。$W$P「ガンだけで戦ったら、$R　それは速いガンに負けるにきまってるわ。$W$P「ボムやポッドと$R　くみ合わせることで強くなる。$W$R　だからおそいガンはおもしろいのよ。$W$P「それから、$R　オーバーロードに気をつけるのよ。$W$P「それには、　かべのカゲから$R　小ジャンプを使ってうつのもゆうこうよ。$W$R$F01　じゃ、　そろそろはじめましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_00AA2",
+  "pool_off": 2722,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「よろしくおねがいします！$W$R　$S09・・・$S99トテチテターーーッ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00AF7",
+  "pool_off": 2807,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「ありがとうございました！$W$R　・・・おそいガンはやっぱり苦手？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00B44",
+  "pool_off": 2884,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「ありがとうございました！$W$R　・・・また戦いましょうね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00B90",
+  "pool_off": 2960,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「また戦いましょうね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00BBD",
+  "pool_off": 3005,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ワシのじゅんばんはまだだぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00BE6",
+  "pool_off": 3046,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00C1F",
+  "pool_off": 3103,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_00CEE",
+  "pool_off": 3310,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00D4B",
+  "pool_off": 3403,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ワシ型ロボに勝てないのなら$R　スズメ型ロボでも出そうかの、　ムハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00D9C",
+  "pool_off": 3484,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「こう見えてもわかいころは$R　大型のうちゅうかいはつ用ロボを$R　そうさしてたこともあるのだが・・・。$W$P$F00「カスタムロボはかってがちがうわ、$R　ムハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00E48",
+  "pool_off": 3656,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「これからも気をぬくことなく$R　がんばるのじゃぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00E94",
+  "pool_off": 3732,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレのじゅんばんはまだだぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00EB9",
+  "pool_off": 3769,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00EEE",
+  "pool_off": 3822,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よけいなゴタクはぬきだ。$R　さっそくはじめるぞ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_00F2F",
+  "pool_off": 3887,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99てなもんやーーーっ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00F84",
+  "pool_off": 3972,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ありがとうございました！$W$R　・・・タクマ塾にもう一度$R　入門した方がいいんじゃないか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_00FEB",
+  "pool_off": 4075,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ありがとうございました！$W$R　・・・やっぱりキミは$R　りっぱなＶコマンダーだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_01051",
+  "pool_off": 4177,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「やっぱりキミは$R　りっぱなＶコマンダーだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0108F",
+  "pool_off": 4239,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「オレのじゅんばんはまだだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_010BA",
+  "pool_off": 4282,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_010F1",
+  "pool_off": 4337,
+  "raw_len": 1172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「また会ったな。$R　あちこち修行をつづけてる$R　みたいじゃねえか。$W$P$F05「・・・やい、　オマエ、$R　むかしのユリエのこととか$R　くわしいことは知らないだろう？$W$P$F00「オレは知ってるぞ。$W$R　アイツ、　前は体が弱くて$R　おとなしいヤツだったんだ。$W$P「１年前にけんこうになって$R　コマンダーになったんだ。$W$P$F05「せいかくがずいぶんかわって$R　おどろいたけど$S09・・・$S99$W$R　あれはあれで・・・。$W$P$F00「それからな、$R　マスコット人形づくりがすきなんだ。$W$P「オレももらったことあるぞ。$W$R$F05　$S09・・・$S99すげえヘタクソだけどな。$W$P$F00「すきな科目は、$R　音楽と算数と理科$S09・・・$S99$R　と、　さいきんは体育。$W$P「すきなたべものは$R　サザエのつぼやきと、　タケノコごはんと、$R　キムチなべだ。$W$P「ネットでのハンドル・ネームは$R　“ユリポン”　。$W$P「さいきんはカスタムロボのけいじばんで$R　『元チャンピオン・マモルの妹って$R　せいかく悪いっていうウワサ、　ホント？』$W$P「というはつげんにかみついて、$R　長いツリーをつくって$R　ネットバトルしていた。$W$P$F05「・・・$S06はぁはぁ$S09・・・$S99$W$R$F00　ど、　どうだ！？$R　オマエの知らないことばかりだろ！？$W$P$F01「さあ、　ついでにバトルでも$R　ボコボコにしてやる！$R　じゅんびはいいな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_01586",
+  "pool_off": 5510,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0159F",
+  "pool_off": 5535,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「ユリエがすきなのは$R　強いコマンダーなんだよ！$W$R　これでオマエはだつらくだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_01600",
+  "pool_off": 5632,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「オレはぜったいに$R　オマエのひきたてやくにはならないぜ！$R　おぼえてやがれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0165D",
+  "pool_off": 5725,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「・・・おぼえてやがれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0168D",
+  "pool_off": 5773,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「ワタクシのじゅんばんは$R　まだですことよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_016C8",
+  "pool_off": 5832,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「じゅんびがよければ$R　デッキの前にお立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_01709",
+  "pool_off": 5897,
+  "raw_len": 942,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　$A00さん、$R　またお会いできましたわね。$W$P「タクマ塾のレベルの高さは$R　上をめざすものとしては$R　たいへんみりょくてきですわ。$W$P$F05「ところで、　ここだけの話ですが、$R　タクマ塾のうんえいしきんについて$R　ごぞんじかしら？$W$P$F01「じつは、　わがラムダ社が$R　えんじょしてるんですのよ。$W$P$F00「数年前のこと、　タクマさんは$R　コマンダーの塾をひらきたいという$R　ゆめをもっていました。$W$P$F05「ですが、　とうぜんのことながら$R　それにはたくさんのお金がひつようです。$W$P「なやんだすえ、　タクマさんは$R　ワタクシのおじいさまに$R　しきんのえんじょをたのみました。$W$P$F00「ワタクシのおじいさまというのは$R　もちろんラムダ社会長のことですわ。$W$P$F05「おじいさまは、　タクマさんの$R　ロボにかける情熱に心うたれ、$R　えんじょをひきうけたのです。$W$P$F00「塾のせいきょうぶりを見るに、$R　おじいさまのがんりきは$R　たしかだったようですわね。$W$P$F01「さあ、　バトルをはじめましょうか。$R　じゅんびはよろしくって？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_01AB8",
+  "pool_off": 6840,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「　“ホロセウムのようせい”$R　ベルのかれいな舞を$R　とくとごらんあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_01B11",
+  "pool_off": 6929,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カトレア「オーッホッホッホ！$R　しゅくはいをあげましょう！$W$R　じい！　これ、　じい！$W$P$F05「$S09・・・$S99あ、$R　ここにはいないのでしたわね・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_01BB0",
+  "pool_off": 7088,
+  "raw_len": 712,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02カトレア「まあ、$R　すこしはやりますわね。$W$P$F00「ワタクシを楽しませてくれたおれいに$R　今使ったフェニックスガンについて$R　おおしえしましょう。$W$P「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_01EA3",
+  "pool_off": 7843,
+  "raw_len": 570,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_020DE",
+  "pool_off": 8414,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カトレア「ここは$R　訓練にはいいばしょですが$R　ちょっとほこりっぽいですわね。$W$P「今日は早くべっそうにもどって$R　シャワーをあびてやすむとしましょう。$W$P$F00「ええと、$R　ここからいちばん近いべっそうは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_021B9",
+  "pool_off": 8633,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「楽しいバトルでしたわ、$R　オホホホホホホ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0220D",
+  "pool_off": 8717,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「何でこんなに$R　人が少ないかというとだな、$R　ちょうきやすみ中なんだ。$W$P「ほとんどの塾生は$R　おやもとにかえってるんだよ。$W$P「・・・でも、$R　ねっしんなコマンダーは$R　こうしてのこってるんだけどな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_022E9",
+  "pool_off": 8937,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレはもうにげ出さないぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02317",
+  "pool_off": 8983,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「タイヘイ君、　元気にしてる？$W$R　たべすぎたりしてない？　ウフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0236B",
+  "pool_off": 9067,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「こんどこそがんばろうね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_023BB",
+  "pool_off": 9147,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１４］「タクマ塾ふたたび」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch57_023EE",
+  "pool_off": 9198,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0242B",
+  "pool_off": 9259,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0244E",
+  "pool_off": 9294,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_024BB",
+  "pool_off": 9403,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch57_024D6",
+  "pool_off": 9430,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch57_02539",
+  "pool_off": 9529,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0256E",
+  "pool_off": 9582,
+  "raw_len": 560,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ようこそタクマ塾へ！$W$R　課題をきっちりクリアしてきたようだな、$R　ふふふ。$W$P「では、　はじめるぞ。$W$R　ここのルールは$R　“パーツレンタル・バトル”　だ。$W$P「レンタルするのはガン$S09・・・$S99$R　弾の速度のおそいガンげんていだ！$W$P「バブル、　ホーネット、　ドラゴンなど、$R　こうしたガンを$R　うまく使えないコマンダーは多い。$W$P「ぎゃくにいえば、$R　これらを使いこなせれば、$R　あいてをあっとうすることができる。$W$P「ここをクリアすることで$R　コマンダーとしてさらに大きく$R　成長することができるだろう。$W$P「・・・もう１回説明するか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0279F",
+  "pool_off": 10143,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ふふふ、$R　おそいガンだけの戦いには$R　けっこうくろうしたんじゃないか？$W$P$F01「さいごはオレがあいてだ。$R　さあ、　はじめるぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02832",
+  "pool_off": 10290,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02875",
+  "pool_off": 10357,
+  "raw_len": 412,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「弾のおそいガンを使うときは$R　ボムやポッドをくみ合わせないとダメよ。$W$P「ガンだけで戦ったら、$R　それは速いガンに負けるにきまってるわ。$W$P「ボムやポッドと$R　くみ合わせることで強くなる。$W$R　だからおそいガンはおもしろいのよ。$W$P「それから、$R　オーバーロードに気をつけるのよ。$W$P「それには、　かべのカゲから$R　小ジャンプを使ってうつのもゆうこうよ。$W$R$F01　じゃ、　そろそろはじめましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02A12",
+  "pool_off": 10770,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02A55",
+  "pool_off": 10837,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　また会ったのぅ。$W$P「タクマ塾はゆうしゅうなコマンダーが$R　多いので、　ちょくちょく$R　よらせてもらっておるんだ。$W$P$F01「さあ、　バトルするぞい！$R　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02B22",
+  "pool_off": 11042,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02B65",
+  "pool_off": 11109,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よけいなゴタクはぬきだ。$R　さっそくはじめるぞ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02BA4",
+  "pool_off": 11172,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_02BE7",
+  "pool_off": 11239,
+  "raw_len": 1170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「また会ったな。$R　あちこち修行をつづけてる$R　みたいじゃねえか。$W$P$F05「・・・やい、　オマエ、$R　むかしのユリエのこととか$R　くわしいことは知らないだろう？$W$P$F00「オレは知ってるぞ。$W$R　アイツ、　前は体が弱くて$R　おとなしいヤツだったんだ。$W$P「１年前にけんこうになって$R　コマンダーになったんだ。$W$P$F05「せいかくがずいぶんかわって$R　おどろいたけど$S09・・・$S99$W$R　あれはあれで・・・。$W$P$F00「それからな、$R　マスコット人形づくりがすきなんだ。$W$P「オレももらったことあるぞ。$W$R$F05　$S09・・・$S99すげえヘタクソだけどな。$W$P$F00「すきな科目は、$R　音楽と算数と理科$S09・・・$S99$R　と、　さいきんは体育。$W$P「すきなたべものは$R　サザエのつぼやきと、　タケノコごはんと、$R　キムチなべだ。$W$P「ネットでのハンドル・ネームは$R　“ユリポン”　。$W$P「さいきんはカスタムロボのけいじばんで$R　『元チャンピオン・マモルの妹って$R　せいかく悪いっていうウワサ、　ホント？』$W$P「というはつげんにかみついて、$R　長いツリーをつくって$R　ネットバトルしていた。$W$P$F05「・・・$S06はぁはぁ$S09・・・$S99$W$R$F00　ど、　どうだ！？$R　オマエの知らないことばかりだろ！？$W$P$F01「さあ、　ついでにバトルでも$R　ボコボコにしてやる！$R　じゅんびはいいな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0307A",
+  "pool_off": 12410,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_030BD",
+  "pool_off": 12477,
+  "raw_len": 940,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「あら、　$A00さん、$R　またお会いできましたわね。$W$P「タクマ塾のレベルの高さは$R　上をめざすものとしては$R　たいへんみりょくてきですわ。$W$P$F05「ところで、　ここだけの話ですが、$R　タクマ塾のうんえいしきんについて$R　ごぞんじかしら？$W$P$F01「じつは、　わがラムダ社が$R　えんじょしてるんですのよ。$W$P$F00「数年前のこと、　タクマさんは$R　コマンダーの塾をひらきたいという$R　ゆめをもっていました。$W$P$F05「ですが、　とうぜんのことながら$R　それにはたくさんのお金がひつようです。$W$P「なやんだすえ、　タクマさんは$R　ワタクシのおじいさまに$R　しきんのえんじょをたのみました。$W$P$F00「ワタクシのおじいさまというのは$R　もちろんラムダ社会長のことですわ。$W$P$F05「おじいさまは、　タクマさんの$R　ロボにかける情熱に心うたれ、$R　えんじょをひきうけたのです。$W$P$F00「塾のせいきょうぶりを見るに、$R　おじいさまのがんりきは$R　たしかだったようですわね。$W$P$F01「さあ、　バトルをはじめましょうか。$R　じゅんびはよろしくって？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0346A",
+  "pool_off": 13418,
+  "raw_len": 710,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02カトレア「まあ、$R　すこしはやりますわね。$W$P$F00「ワタクシを楽しませてくれたおれいに$R　今使ったフェニックスガンについて$R　おおしえしましょう。$W$P「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_03731",
+  "pool_off": 14129,
+  "raw_len": 568,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カトレア「フェニックスガンは$R　遠くのあいてにあたりやすいので$R　遠きょり戦がよくってよ。$W$P「地上うちは$R　空中に長ぁいオビがのこります。$W$R　・・・これがどういうことか、　おわかり？$W$P「ジャンプするあいてに$R　あてやすいということですわ。$W$P$F01「サーカス団よろしく$R　やたらにはね回るあいては$R　これでジ・エンドですわね、　オホホホ。$W$P$F00「そして、　あいてが近よってきたら$R　すかさず空中うちですわ。$W$P「あたると遠くへふきとぶので、$R　それでまた遠きょり戦に$R　もちこめますことよ。$W$P$F01「・・・もういちどご説明してあげても$R　よろしくってよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_0396A",
+  "pool_off": 14698,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｂｏｙ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_039AD",
+  "pool_off": 14765,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｂｏｙ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_039F0",
+  "pool_off": 14832,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｇｉｒｌ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch57_03A35",
+  "pool_off": 14901,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１４　「タクマ塾ふたたび」#t$RＥＸＴＲＡ／ｇｉｒｌ＿２．ａｃｔ$W",
+  "en": ""
+ }
+]

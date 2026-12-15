@@ -1,0 +1,1306 @@
+[
+ {
+  "id": "ch56_00000",
+  "pool_off": 0,
+  "raw_len": 14,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch56_000C8",
+  "pool_off": 200,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_00123",
+  "pool_off": 291,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_0019B",
+  "pool_off": 411,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_001C1",
+  "pool_off": 449,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_003C9",
+  "pool_off": 969,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「$S09・・・$S99$Wムキ・・・$W$R　（とらえろ・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00423",
+  "pool_off": 1059,
+  "raw_len": 232,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウキャ$W$R　（ちょっとたてこんでいた。$R　またせてすまなかったな。$W$P「ボクたちはここに$R　“サルのコマンダー軍団”$R　けっせいをせんげんする！$W$P「サル・コマンダーの明日のため、$R　未来のため、　ボクらは戦う！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0050C",
+  "pool_off": 1292,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ヒッキー$W$R　（だまらないとひっかきますよ、$R　フカシさん）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00564",
+  "pool_off": 1380,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「キー$W$R　（・・・さて、　このやかたのルールは$R　おなじみ　“パーツとりあげバトル”　だ。$W$P「それから、　ここではすべてのロボが$R　“ジャイアント”　パーツを$R　かならずそうびしている。$W$P「なぜかって？$W$R　それはボクらがサルだからだ！$W$R　・・・もう１回説明するか？）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_0068B",
+  "pool_off": 1675,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シーザー「ウキャ！$W$R　（せいえいの四猿王〔しえんのう〕が$R　おあいてしよう！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00703",
+  "pool_off": 1795,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シーザー「マキャキャ$W$R　（ボクのじゅんばんはまだだよ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00766",
+  "pool_off": 1894,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0079D",
+  "pool_off": 1949,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウキャ$W$R　（四猿王もキミの手にかかれば$R　小ザルの手をひねるようなものか・・・。$W$P$F01「だが$S09・・・$S99$R　ボクたちは人間をこえる！$W$R　さあ、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_00869",
+  "pool_off": 2153,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シーザー「キシャーッ！$W$R　（野生の血がさわぐぜ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_008B0",
+  "pool_off": 2224,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ホワホワフヒ〜$W$R　（しょせんキミも$R　サル山のたいしょうだったのかな？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0091A",
+  "pool_off": 2330,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02シーザー「ムギャーナ$W$R　（ボクの負けだ。$R　サルも木からおちたようだな、　ははは）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00977",
+  "pool_off": 2423,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウ$S09・・・$S99ウキュ〜・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_009A4",
+  "pool_off": 2468,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウェップ、　ハァハァ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_009CD",
+  "pool_off": 2509,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウキー$S09・・・$S99$W$R　（フカシさん、　ボク$S09・・・$S99$R　ボク・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00A28",
+  "pool_off": 2600,
+  "raw_len": 406,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウキャ・・・$W$R　（さいきん、　サルの$R　コマンダーなかまがふえたでしょ・・・。$W$P「何だか、　フカシさんの気もちが$R　ボクいがいのサルたちに$R　行っちゃったような気がして・・・$W$P「だから、　だから、　さびしくて、$R　フカシさんにボクの気もち、$R　わかってほしくて$S09・・・$S99$W$P「それで、　みんなをそそのかして$R　こんなことを$S09・・・$S99。$W$R　フカシさん、　ゴ、　ゴメンなさ〜い！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00BBF",
+  "pool_off": 3007,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウギャアァァァ・・・！！$V60　$W$R　（うええん、　フカシさーーーん！！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00C16",
+  "pool_off": 3094,
+  "raw_len": 174,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シーザー「ウキウキ$W$R　（でもね、　フカシさん！$R　これだけはきいてほしいんだ！$W$P「サル・コマンダーの地位向上のために$R　戦いたいという気もちに$R　いつわりはないよ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00CC5",
+  "pool_off": 3269,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サルいちどう$R「ウキャアァァァ・・・！$W$R　（オオォーーーッ！）」$V90　$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00D10",
+  "pool_off": 3344,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウッキーナー$W$R　（おしゃれな会話を楽しみたいのは$R　わかるが、　今はバトルだ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00D7A",
+  "pool_off": 3450,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フカシ「シ、　シーザー！$W$R　オマエならわかってくれるだろ！？$W$P「こ、　これは、　ごかいなのだ！$W$R　話せばわかるのだ！$W$R　バナナチップたべるのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00E1B",
+  "pool_off": 3611,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フカシ「シ〜ザ〜〜〜ッ！$R　オレさまが悪かったのだぁ〜っ！」$V90　$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00E64",
+  "pool_off": 3684,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「オマエら、$R　どけどけどくのだぁーーーっ！」$V40　$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00EBB",
+  "pool_off": 3771,
+  "raw_len": 232,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「シーザーはときどき$R　“ダイブよい”　することがあるのだ！$W$P「そういうときは$R　このクスリをのませるよう、$R　びょういんからいわれてるのだ！$W$P「シーザー、　だいじょうぶなのだ！$R　何もしんぱいすることはないのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00FA4",
+  "pool_off": 4004,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「シーザー、$R　もうだいじょうぶそうなのだ。$R　なおってよかったのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_00FF7",
+  "pool_off": 4087,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「シーザー、$R　もう何もいわなくていいのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01030",
+  "pool_off": 4144,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「シ、　シーザー・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01055",
+  "pool_off": 4181,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「うおお、　シーザーーーッ！！」$V90　$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01088",
+  "pool_off": 4232,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「おお、　シーザーよ！$R　男いっぴきフカシさま、$R　体をはって協力してやるのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_010E7",
+  "pool_off": 4327,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「何をいっておるのだ！$W$R$F03　このフカシさま、$R　３歩あるいたら何でも水にながす男！$W$P$F00「そんなことはとっくに$R　わすれな草をアナタになのだ！$W$R$F01　さあ、　ともに戦おうぞ、　わが友よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_011B8",
+  "pool_off": 4536,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サル「ムギャムギャホイーッ！$W$R　（フカシさん、　アナタのおうぼうには$R　もうたえられません！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01226",
+  "pool_off": 4646,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00パンチ「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0125B",
+  "pool_off": 4699,
+  "raw_len": 418,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01パンチ「ウキャキッキー$W$R　（ふふふ、　われわれが何のさくもなしに$R　ここに来てると思うか？$W$P「われわれをあなどってはいけない。$R　そんなはずがなかろう！$W$P「われわれはそのきどう力を生かし$S09・・・$S99$W$R　一流コマンダーのロボを$R　こっそりコピーしてきた！$W$P「ふだんお目にかかれないような$R　フルコース・メニューを$R　お見せしようではないか。$W$P「では、　四猿王第１のしかく、$R　パンチ、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_013FE",
+  "pool_off": 5118,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01パンチ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0143D",
+  "pool_off": 5181,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00パンチ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0148A",
+  "pool_off": 5258,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02パンチ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_014EB",
+  "pool_off": 5355,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パンチ「？　キキッ？$W$R　（シーザー、　どうした？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01524",
+  "pool_off": 5412,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サル「ムギーッ！$W$R　（ワタシたちサル・コマンダーの$R　地位向上〔ちいこうじょう〕を$W$P「はかってくれるなんていって、$R　フカシさんは口ばっかりだ！！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_015CA",
+  "pool_off": 5578,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴロー「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_015FF",
+  "pool_off": 5631,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「ウキャ$W$R　（四猿王の２ばんて、　ゴローだ。$W$P「では、　サルサル$S09・・・$S99$R　もとい、　サクサク行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01682",
+  "pool_off": 5762,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「キシャーッ！$W$R　（人間なんかいじめてやれ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_016C1",
+  "pool_off": 5825,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴロー「ホホホイーーーッ$W$R　（キャーッ！　人間に勝ったぞぉーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01712",
+  "pool_off": 5906,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴロー「ムギャーナ$W$R　（人間に勝とうなんて、$R　しょせんサルぢえだったのか・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0176F",
+  "pool_off": 5999,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サル「ムゴーッ！$W$R　（アナタはワタシたちをしもべとして$R　こきつかってるだけじゃないか！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_017D0",
+  "pool_off": 6096,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「ウキャキッキー$W$R　（四猿王第２のしかく、$R　ゴロー、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01825",
+  "pool_off": 6181,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01864",
+  "pool_off": 6244,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴロー「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_018B1",
+  "pool_off": 6321,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴロー「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01919",
+  "pool_off": 6425,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ゴロー「キキャッ？$W$R　（何かようすがへんだぞ？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01950",
+  "pool_off": 6480,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ゴロー「ウイウイ・・・？$W$R　（フカシさん、$R　ワタシたちをゆるしてくれるのか・・・？$W$P「はんらんをおこして$R　アナタをひどいめにあわせた$R　ワタシたちを・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_019F9",
+  "pool_off": 6649,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サル「ムガーッ！$W$R　（はんらんだー！　かくめいをおこせー！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01A3C",
+  "pool_off": 6716,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01A6F",
+  "pool_off": 6767,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ウキャキッキー$W$R　（四猿王第４のしかく、$R　ペペ、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01AC0",
+  "pool_off": 6848,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ペペ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01AFD",
+  "pool_off": 6909,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01B48",
+  "pool_off": 6984,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ペペ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01BA7",
+  "pool_off": 7079,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロディ「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01BDC",
+  "pool_off": 7132,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロディ「ウキャキッキー$W$R　（四猿王第３のしかく、$R　ロディ、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01C31",
+  "pool_off": 7217,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロディ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01C70",
+  "pool_off": 7280,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロディ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01CBD",
+  "pool_off": 7357,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロディ「ムギャーナ$W$R　（ロボのせんたくをまちがえたか。$W$R　オオカミはイヌ科だからな・・・）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01D24",
+  "pool_off": 7460,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ロディ「キィキィ！$W$R　（気分が悪そうだぞ！？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01D59",
+  "pool_off": 7513,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ウキャキッキキー$W$R　（ぬーすんできたぞ、$R　ぬーすんできたぞ！$W$P「オイラも一流コマンダーのロボ、$R　ぬーすんできーたぞっ！$W$P「ロボのデータをぬすまれたことにも$R　気づかない$R　ウスノロ・コマンダーやーい！$W$P「ヒッヒー！$R　四猿王第４のしかく、　ペペ、$R　行くぞーっ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01E7E",
+  "pool_off": 7806,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ペペ「ムギョーナ$W$R　（しょせんはサルマネということか。$R　うひゃあ、　たいさん、　たいさん！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01EE7",
+  "pool_off": 7911,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ペペ「キキィ！$W$R　（シーザー！　シーザー！？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01F23",
+  "pool_off": 7971,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00サルムラ「ウッキニー$W$R　（デッキの前に立て）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01F5A",
+  "pool_off": 8026,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サルムラ「ウキャキッキー$W$R　（四猿王第７のしかく、$R　サルムラ、　行くぞ！）」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_01FB3",
+  "pool_off": 8115,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サルムラ「キシャーッ！$W$R　（人間ごとき何するものぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_01FF4",
+  "pool_off": 8180,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00サルムラ「ホホホイーーーッ$W$R　（われわれは人間をこえたぁーーーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02043",
+  "pool_off": 8259,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00サルムラ「ムギャーナ$W$R　（敵もさるもの、　ひっかくもの！$R　今回は負けをみとめてやるぜ）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_020B6",
+  "pool_off": 8374,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「シ、　シ〜ザァ〜〜〜ッ！$V60　$W$R　オマエもか？$R$F01　なのだあぁ$S09ぁぁぁ$F02・・・！」$R$F03　　　　$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0215A",
+  "pool_off": 8538,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１３］「おサルのやかた」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch56_0218B",
+  "pool_off": 8587,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_021C6",
+  "pool_off": 8646,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_021E9",
+  "pool_off": 8681,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02256",
+  "pool_off": 8790,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch56_02271",
+  "pool_off": 8817,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch56_022D4",
+  "pool_off": 8916,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02307",
+  "pool_off": 8967,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「キー$W$R　（・・・さて、　このやかたのルールは$R　おなじみ　“パーツとりあげバトル”　だ。$W$P「それから、　ここではすべてのロボが$R　“ジャイアント”　パーツを$R　かならずそうびしている。$W$P「なぜかって？$W$R　それはボクらがサルだからだ！$W$R　・・・もう１回説明するか？）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0242C",
+  "pool_off": 9260,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シーザー「ウキャ$W$R　（四猿王もキミの手にかかれば$R　小ザルの手をひねるようなものか・・・。$W$P$F01「だが$S09・・・$S99$R　ボクたちは人間をこえる！$W$R　さあ、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_024E1",
+  "pool_off": 9441,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$Rｈｕｋａｓｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02518",
+  "pool_off": 9496,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02559",
+  "pool_off": 9561,
+  "raw_len": 416,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01パンチ「ウキャキッキー$W$R　（ふふふ、　われわれが何のさくもなしに$R　ここに来てると思うか？$W$P「われわれをあなどってはいけない。$R　そんなはずがなかろう！$W$P「われわれはそのきどう力を生かし$S09・・・$S99$W$R　一流コマンダーのロボを$R　こっそりコピーしてきた！$W$P「ふだんお目にかかれないような$R　フルコース・メニューを$R　お見せしようではないか。$W$P「では、　四猿王第１のしかく、$R　パンチ、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_026FA",
+  "pool_off": 9978,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_0273B",
+  "pool_off": 10043,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「ウキャ$W$R　（四猿王の２ばんて、　ゴローだ。$W$P「では、　サルサル$S09・・・$S99$R　もとい、　サクサク行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_027BC",
+  "pool_off": 10172,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_027FD",
+  "pool_off": 10237,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴロー「ウキャキッキー$W$R　（四猿王第２のしかく、$R　ゴロー、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02850",
+  "pool_off": 10320,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02891",
+  "pool_off": 10385,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ウキャキッキー$W$R　（四猿王第４のしかく、$R　ペペ、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_028E0",
+  "pool_off": 10464,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02921",
+  "pool_off": 10529,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロディ「ウキャキッキー$W$R　（四猿王第３のしかく、$R　ロディ、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02974",
+  "pool_off": 10612,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_029B5",
+  "pool_off": 10677,
+  "raw_len": 290,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ペペ「ウキャキッキキー$W$R　（ぬーすんできたぞ、$R　ぬーすんできたぞ！$W$P「オイラも一流コマンダーのロボ、$R　ぬーすんできーたぞっ！$W$P「ロボのデータをぬすまれたことにも$R　気づかない$R　ウスノロ・コマンダーやーい！$W$P「ヒッヒー！$R　四猿王第４のしかく、　ペペ、$R　行くぞーっ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02AD8",
+  "pool_off": 10968,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02B19",
+  "pool_off": 11033,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01サルムラ「ウキャキッキー$W$R　（四猿王第７のしかく、$R　サルムラ、　行くぞ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch56_02B70",
+  "pool_off": 11120,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１３　「おサルのやかた」#t$RＥＸＴＲＡ／ｈｕｋａｓｉ＿ｆａｃｅ．ａｃｔ$W",
+  "en": ""
+ }
+]

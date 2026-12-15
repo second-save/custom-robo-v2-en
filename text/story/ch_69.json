@@ -1,0 +1,1280 @@
+[
+ {
+  "id": "ch69_00000",
+  "pool_off": 0,
+  "raw_len": 14,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ch69_000EB",
+  "pool_off": 235,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_0014E",
+  "pool_off": 334,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_001C6",
+  "pool_off": 454,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_001EC",
+  "pool_off": 492,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_00459",
+  "pool_off": 1113,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_005D5",
+  "pool_off": 1493,
+  "raw_len": 246,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ふふふ、$R　やってきましたでしゅね、　お兄ちゃん。$W$P「ここはフーちゃんが支配〔しはい〕する$R　きょーふの時計塔〔とけいとう〕でしゅ。$W$P「ここにまちうけるコマンダーは$R　みんなフーちゃんのいきのかかった$R　手だれの者たちでしゅよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_006CC",
+  "pool_off": 1740,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「フーちゃんは$R　かれいな女ボシュ〔ボス〕でしゅから$R　塔のてっぺんでまってるでしゅ！$W$P「みごと最上階まで$R　やってくることができたら$R　おあいてしたげるでしゅ！$W$P「ルールは$R　“パーツレンタル・バトル”　でしゅ。$R　こううんをいのるでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0081D",
+  "pool_off": 2077,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびができたら$R　デッキの前に立つでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0085A",
+  "pool_off": 2138,
+  "raw_len": 376,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「来ましたね、　お兄ちゃん！$R　最上階へようこそでしゅ。$W$P「お兄ちゃん、$R　フーちゃんをいつまでも$R　ちっちゃな子どもだと思ってましゅね。$W$P「子どもはせーちょーするものでしゅよ。$W$R　すぐに大きく強くなっちゃうのでしゅ。$W$P「　“パーミル使いのフタバ”　は$R　今やコマンダー・$A00に$R　おいつこうとしてましゅ。$W$P$F01「それでは行くでしゅ、　バトルでしゅ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_009DC",
+  "pool_off": 2524,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00A1D",
+  "pool_off": 2589,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「アサガオはフタバからはじまり、$R　やがてきれいな花をさかせましゅ。$W$P$F00「フーちゃんも夏のアサガオのような$R　コマンダーになりたいでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00AC5",
+  "pool_off": 2757,
+  "raw_len": 230,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「また負けちゃったでしゅー・・・。$W$P「お兄ちゃん、$R　どうしてそんなに強いんでしゅか？$W$R　フーちゃん、　わかんないでしゅ。$W$P$F00「こういう日は$R　ママにホットケーキつくってもらって$R　ハグハグたべてねるでしゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00BC0",
+  "pool_off": 3008,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「オレをたおさないと$R　上の階へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00BFB",
+  "pool_off": 3067,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00C32",
+  "pool_off": 3122,
+  "raw_len": 504,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「フタバちゃんって$R　$A00の妹だったのかぁ。$W$R　どうりで強いわけだ・・・。$W$P「この前バトルをいどまれて、$R　なあんだ、　こんな小さい子、$R　と思ってあいてをしたら・・・$W$P$F02「みごとにオレの１０れんぱい。$R　ううう$S09・・・$S99。$W$P「おかげでオレは$R　女王フタバさまのしもべということに$R　なってしまった、　とほほ。$W$P$F00「この子、　このまま行ったら$R　すごいコマンダーになるぞ。$W$P「$A00もおいぬかれる日が来る$R　$S09・・・$S99かもよ？$W$P$F01「さあ、　戦うぜ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_00E2B",
+  "pool_off": 3627,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「オマエをつかれさせるのが$R　オレのやくわりだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00E68",
+  "pool_off": 3688,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「おいおい、　妹の方が強いってのは$R　ちょっともんだいじゃないか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00EB7",
+  "pool_off": 3767,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「フタバさま$S09・・・$S99$W$R　もうしわけございません$S09・・・$S99$W$R$F00　ちょっとオレ、　なりきりすぎ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00F52",
+  "pool_off": 3922,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレをたおさないと$R　上の階へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00F89",
+  "pool_off": 3977,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_00FBC",
+  "pool_off": 4028,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「フタバちゃん、$R　いつもキミの話ばかりしてるんだよな。$W$P「よほど気になるそんざいらしいな、$R　ははは。$W$R$F01　さあ、　戦うぜ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_0105F",
+  "pool_off": 4191,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「悪いがここでは$R　フタバちゃんの味方をさせてもらうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_010A4",
+  "pool_off": 4260,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「おいおい、　ここはまだ２階だぜ。$R　カッコつかないなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_010E9",
+  "pool_off": 4329,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「最上階までたどりつけたら$R　フタバちゃんによろしくな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0113A",
+  "pool_off": 4410,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「オレをたおさないと$R　上の階へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01177",
+  "pool_off": 4471,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_011B0",
+  "pool_off": 4528,
+  "raw_len": 198,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「オマエの妹、　きたないぞ！$W$P「この階の番人をすれば、$R　ユリエの写真をくれるとか$R　いいやがって！$W$P「まったくオマエらは$R　兄妹そろってむかつくぜ！$W$R$F01　ええい、　勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_01277",
+  "pool_off": 4727,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「うおぉ、　行くぜぇ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0129C",
+  "pool_off": 4764,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「よし、　やくそくの写真を$R　うけとりに行くとするか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_012DF",
+  "pool_off": 4831,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ちっ、　やられたぜ！$W$R　あとで写真をうけとりに行くと$R　妹につたえておけ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01345",
+  "pool_off": 4933,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「あとで写真をうけとりに行くと$R　妹につたえておけ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_013A3",
+  "pool_off": 5027,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「ワタシをたおさないと$R　上の階へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_013E0",
+  "pool_off": 5088,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびができたら$R　デッキの前に立って」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01417",
+  "pool_off": 5143,
+  "raw_len": 238,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「フタバちゃんとは$R　この前はじめてバトルをしたんだけど、$R　うまいわねえ、　あの子。$W$P「すごくしょうらいせいがあるから$R　アタシたちのなかまにしちゃおうかしら、$R　ウフフ。$W$P$F01「さあ、　はじめるよ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_01506",
+  "pool_off": 5382,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01547",
+  "pool_off": 5447,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「お兄ちゃんがダウンしてる間に$R　フタバちゃん、$R　つれて行っちゃおうかなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_015A0",
+  "pool_off": 5536,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「やるね、　アンタ！$W$R　フタバちゃんと同じくらい$R　才能があるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_015FD",
+  "pool_off": 5629,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「ワタシをたおさないと$R　上の階へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0163C",
+  "pool_off": 5692,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01683",
+  "pool_off": 5763,
+  "raw_len": 396,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「ジャジャーン！$R　ごきげんいかが？　ユリエちゃんだよ。$W$P「やっぱりここは$R　フーちゃんの師匠〔ししょう〕である$R　ワタシが出るしかないでしょう！$W$P「フーちゃん、　すごいよね。$W$R　さすが$A00の妹だけあって$R　センスばつぐんだわ。$W$P「ま、　アニキの方に才能があると$R　妹にもセンスがあるってのはけいけん上、$R　わかってたからね、　テヘ。$W$P$F01「じゃ、　バトルしましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_01810",
+  "pool_off": 6160,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「ワタシに勝てたら$R　フーちゃんのところよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0184B",
+  "pool_off": 6219,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「あ〜らら、$R　お兄ちゃん、　だらしないでしゅねー、$R　ムフフー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0189A",
+  "pool_off": 6298,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「さすがは$A00ね。$R　今回は負けをみとめましょう。$W$P$F00「さあ、　この上にフーちゃんがまってるよ！$R　早く行きなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0191F",
+  "pool_off": 6431,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「さすがは$A00ね。$R　今回は負けをみとめましょう。$W$P「さあ、　この上にフーちゃんがまってるよ！$R　早く行きなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_019C0",
+  "pool_off": 6592,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「　“ふくらしこ”　のことよ。$W$R　これを入れると$R　ケーキがふっくらとやけるのよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01A2A",
+  "pool_off": 6698,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ママ「ありがとうね、　ユリエちゃん。$W$R　これでおかわりしてもだいじょうぶよ、$R　みんな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01AA7",
+  "pool_off": 6823,
+  "raw_len": 228,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ママ「$A00、$R　今日はお友だちに家中のホットケーキ$R　たべられちゃってゴメンね。$W$P$F00「明日の朝もういちど$R　ホットケーキつくりましょう、$R　$A00のために。$W$P「ママ、　早おきして$R　ざいりょうかっておくわね、　ウフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01B93",
+  "pool_off": 7059,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「いやー、$R　ママさんのホットケーキ、$R　やたらうまいですねー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01BE2",
+  "pool_off": 7138,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ひゃっほーい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01C0A",
+  "pool_off": 7178,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「いや、　ポイントはやっぱり$R　タマゴをふんだんに使うことだと思うよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01C68",
+  "pool_off": 7272,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「コレステロールって何・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01C97",
+  "pool_off": 7319,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「まだまだ行けるよ、　ボク！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01CCB",
+  "pool_off": 7371,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「何だよ$S09・・・$S99$R　ベーキング・パウダーって？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01D0E",
+  "pool_off": 7438,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「タマゴは$R　コレステロールがたまって$R　体によくないだろ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01D57",
+  "pool_off": 7511,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「ジロウ$S09・・・$S99$R　アンタ、　何でそんなことに$R　いろいろくわしいのよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01DB4",
+  "pool_off": 7604,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「ふうん・・・$R　ただの風来坊バカじゃないんだねぇ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01DFC",
+  "pool_off": 7676,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「ママさん、$R　これ、　ベーキング・パウダーが$R　ちがうでしょ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01E4B",
+  "pool_off": 7755,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「オマエ、$R　そんなことも知らないのかよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01E82",
+  "pool_off": 7810,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「最近の研究では$R　そんなことはないって話だぜ。$W$P「ふつうにけんこうな人が$R　タマゴを１日いくつかたべるのは$R　体にいいんだよ。$W$P「タマゴには$R　たんぱくしつやビタミンが$R　ほうふにふくまれてるしな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01F5B",
+  "pool_off": 8027,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「人の体の中にあるぶっしつで、$R　これが多すぎても少なすぎても$R　体によくないんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_01FBC",
+  "pool_off": 8124,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「武者修行に$R　しっかりしたけんこうかんりは$R　あたり前のことだろ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0200D",
+  "pool_off": 8205,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「オマエ・・・$R　オレを何だと思ってたんだ・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02057",
+  "pool_off": 8279,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ついにナナセお姉ちゃんまで$R　うちにいつくようになっちゃったでしゅ。$W$P「フーちゃんち、　ふーらいぼーの$R　たまり場になってるでしゅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_020F2",
+  "pool_off": 8434,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "フタバ「ムニャムニャ・・・$W$R　フーちゃんはきっと$R　花をさかせましゅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02143",
+  "pool_off": 8515,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「はい、　ママ、$R　バターかってきました」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0217A",
+  "pool_off": 8570,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「$A00、$R　何、　そんなとこにつっ立ってるのよ？$W$R　ジャマでしょ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02200",
+  "pool_off": 8704,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サンデー・マッチのトロフィー$R「日ようびは$R　かぞくでだんらんがいいわよね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0225A",
+  "pool_off": 8794,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "マリンパーク・フェスティバルのトロフィー$R「　“海”　という字をごらんなさい。$W$R　そこには　“母”　がいるのです」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_022F3",
+  "pool_off": 8947,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２６］「フタバの時計塔」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch69_02324",
+  "pool_off": 8996,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0235F",
+  "pool_off": 9055,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02382",
+  "pool_off": 9090,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_023EF",
+  "pool_off": 9199,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch69_0240A",
+  "pool_off": 9226,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch69_0246D",
+  "pool_off": 9325,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_024AC",
+  "pool_off": 9388,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02555",
+  "pool_off": 9557,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$Rｈｏｓｔｅｓｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0258E",
+  "pool_off": 9614,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「来ましたね、　お兄ちゃん！$R　最上階へようこそでしゅ。$W$P「お兄ちゃん、$R　フーちゃんをいつまでも$R　ちっちゃな子どもだと思ってましゅね。$W$P「子どもはせーちょーするものでしゅよ。$W$R　すぐに大きく強くなっちゃうのでしゅ。$W$P「　“パーミル使いのフタバ”　は$R　今やコマンダー・$A00に$R　おいつこうとしてましゅ。$W$P$F01「それでは行くでしゅ、　バトルでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02705",
+  "pool_off": 9989,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02746",
+  "pool_off": 10054,
+  "raw_len": 502,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「フタバちゃんって$R　$A00の妹だったのかぁ。$W$R　どうりで強いわけだ・・・。$W$P「この前バトルをいどまれて、$R　なあんだ、　こんな小さい子、$R　と思ってあいてをしたら・・・$W$P$F02「みごとにオレの１０れんぱい。$R　ううう$S09・・・$S99。$W$P「おかげでオレは$R　女王フタバさまのしもべということに$R　なってしまった、　とほほ。$W$P$F00「この子、　このまま行ったら$R　すごいコマンダーになるぞ。$W$P「$A00もおいぬかれる日が来る$R　$S09・・・$S99かもよ？$W$P$F01「さあ、　戦うぜ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0293D",
+  "pool_off": 10557,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_0297E",
+  "pool_off": 10622,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「フタバちゃん、$R　いつもキミの話ばかりしてるんだよな。$W$P「よほど気になるそんざいらしいな、$R　ははは。$W$R$F01　さあ、　戦うぜ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02A1F",
+  "pool_off": 10783,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02A60",
+  "pool_off": 10848,
+  "raw_len": 196,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「オマエの妹、　きたないぞ！$W$P「この階の番人をすれば、$R　ユリエの写真をくれるとか$R　いいやがって！$W$P「まったくオマエらは$R　兄妹そろってむかつくぜ！$W$R$F01　ええい、　勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02B25",
+  "pool_off": 11045,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02B66",
+  "pool_off": 11110,
+  "raw_len": 236,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「フタバちゃんとは$R　この前はじめてバトルをしたんだけど、$R　うまいわねえ、　あの子。$W$P「すごくしょうらいせいがあるから$R　アタシたちのなかまにしちゃおうかしら、$R　ウフフ。$W$P$F01「さあ、　はじめるよ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02C53",
+  "pool_off": 11347,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02C94",
+  "pool_off": 11412,
+  "raw_len": 394,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「ジャジャーン！$R　ごきげんいかが？　ユリエちゃんだよ。$W$P「やっぱりここは$R　フーちゃんの師匠〔ししょう〕である$R　ワタシが出るしかないでしょう！$W$P「フーちゃん、　すごいよね。$W$R　さすが$A00の妹だけあって$R　センスばつぐんだわ。$W$P「ま、　アニキの方に才能があると$R　妹にもセンスがあるってのはけいけん上、$R　わかってたからね、　テヘ。$W$P$F01「じゃ、　バトルしましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02E1F",
+  "pool_off": 11807,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｍａｍａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02E5E",
+  "pool_off": 11870,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｇｅｎｔａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02E9F",
+  "pool_off": 11935,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｔａｉｈｅｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02EE2",
+  "pool_off": 12002,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｎａｎａｓｅ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02F25",
+  "pool_off": 12069,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｊｉｒｏｕ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02F66",
+  "pool_off": 12134,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｈｕｔａｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02FA9",
+  "pool_off": 12201,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$RＥＸＴＲＡ／ｙｕｒｉｅ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_02FEA",
+  "pool_off": 12266,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｓｕｎｄａｙ＿Ｎ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch69_03045",
+  "pool_off": 12357,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２６　「フタバの時計塔」#t$R．．／ｃｏｍｍｏｎ／ＡＷＡＲＤ／ｍａｒｉｎｅ＿Ｎ．ａｃｔ$W",
+  "en": ""
+ }
+]

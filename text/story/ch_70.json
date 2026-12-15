@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "ch70_00000",
+  "pool_off": 0,
+  "raw_len": 20,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ch70_00103",
+  "pool_off": 259,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_00150",
+  "pool_off": 336,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_001C8",
+  "pool_off": 456,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_001EE",
+  "pool_off": 494,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_00441",
+  "pool_off": 1089,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_005C3",
+  "pool_off": 1475,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00600",
+  "pool_off": 1536,
+  "raw_len": 816,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_0093A",
+  "pool_off": 2362,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マモル「さあ、　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00965",
+  "pool_off": 2405,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05マモル「キミはゆうしゅうなコマンダーだよ。$W$R　ただ、　ちょっとだけつめがあまいな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_009CD",
+  "pool_off": 2509,
+  "raw_len": 236,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02マモル「うむ、　キミの真の力を$R　体感〔たいかん〕させてもらった$R　気がするよ。$W$P$F00「年々、　コマンダーのレベルも$R　上がってるってことなのかな。$W$P$F05「ポリス隊へ入隊できたあとも$R　きびしい訓練をつづけなくちゃな、　ふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00AD1",
+  "pool_off": 2769,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「ああ、　$A00君は$R　大したコマンダーだよ。$W$P「だいぶ、　カンがとりもどせた気がする。$W$R　みんな、　ありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00B52",
+  "pool_off": 2898,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02マモル「ユリエ$S09・・・$S99$W$R$F00　だいじょうぶだ。$R　そんなにしんぱいするな。$W$P「たまには家にかえることも$R　ゆるされてるんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00BE1",
+  "pool_off": 3041,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「ああ、　やくそくするって。$W$R　ウソついたらニードルガン千本のむよ、$R　ははは」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00C4C",
+  "pool_off": 3148,
+  "raw_len": 498,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ、　$A00。$W$R　いつでも元気じるしの$R　コマンダーむすめカリンよ。$W$P「きいてると思うけど、$R　おくでマモルさんが修行中なの。$W$P「マモルさんと戦いたければ$R　とちゅうの部屋にいるコマンダーを$R　ぜんいんたおすことね。$W$P$F05「このいみがわかる？$W$R　それだけの力をもった人としか$R　マモルさんは戦わないといってるのよ。$W$P「はんぱな実力のコマンダーがあいてじゃ$R　マモルさんの修行にならないからね。$W$P$F01「それじゃ、　はじめるね。$W$R　ルールは　“ノンリミット・バトル”　よ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00E44",
+  "pool_off": 3652,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「アタシに勝たないと$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00E7D",
+  "pool_off": 3709,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびができたら$R　デッキの前に立って」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_00EB6",
+  "pool_off": 3766,
+  "raw_len": 622,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「マモルさんはね、$R　グレート・ロボカップ３年れんぞく$R　チャンピオンだった人なの。$W$P「ポリス隊をめざすため、$R　競技バトルからは$R　いんたいしちゃったんだけどね。$W$P「ワタシ、　妹のユリエちゃんと親友で、$R　むかしからよく家へ$R　あそびに行ってたの。$W$P$F05「家にマモルさんがいると$R　いつもドキドキしてたな・・・。$W$P「いつの間にか、$R　ユリエちゃんに会いに行くんだか、$R　マモルさんに会いに行くんだか、$W$P「自分でもよくわからなくなったりして$R　・・・ハハ・・・。$W$P$F04「あ！$W$R　なな、　何で、　アナタにこんなこと$R　しゃべってるんだろ、　アタシ！？$W$P$F01「は、　はじめるよ、　バトルするよ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_01125",
+  "pool_off": 4389,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「マモルさんのあいてに$R　ふさわしいコマンダーかどうか、$R　アタシが見きわめてあげる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0118A",
+  "pool_off": 4490,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「ダメね。$R　アナタなんかマモルさんの足もとにも$R　およばないわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_011DB",
+  "pool_off": 4571,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「わかったわ。$W$R　やくそくどおり、　先へすすんでいいよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01234",
+  "pool_off": 4660,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「やくそくどおり、$R　先へすすんでいいよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0126B",
+  "pool_off": 4715,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「マモルさん、$R　もうすぐポリス隊の二次しけんですよね。$W$R　がんばってくださいね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_012CE",
+  "pool_off": 4814,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よかったじゃん、　ユリエちゃん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0130D",
+  "pool_off": 4877,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃんに勝たないと$R　先へはすすめないでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0134E",
+  "pool_off": 4942,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびができたら$R　デッキの前に立つでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0138B",
+  "pool_off": 5003,
+  "raw_len": 242,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「マモルちゃんは$R　とってもカッコイイでしゅ。$W$P「フーちゃん一発で$R　大ファンになりましたでしゅ。$W$P$F01「フーちゃんに負けるような$R　お兄ちゃんなら、$R　ここはとおせませんでしゅ！$W$P「それでは行くでしゅ、　バトルでしゅ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_0147E",
+  "pool_off": 5246,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_014B5",
+  "pool_off": 5301,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「いだいなるマモルちゃんは$R　遠そうでしゅね、　お兄ちゃん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01500",
+  "pool_off": 5376,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「お兄ちゃん、$R　マモルちゃんにも負けないくらい$R　強いかもしれないでしゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01562",
+  "pool_off": 5474,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「オレに勝たないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01599",
+  "pool_off": 5529,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「じゅんびができたら$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_015D2",
+  "pool_off": 5586,
+  "raw_len": 254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「ユリエから$R　マモルの修行に協力しろって$R　たのまれちまったよ。$W$P「マモルは強いぜ。$W$R　オマエなんかケチョンケチョンに$R　やられるだけさ。$W$P「行くだけムダだから$R　ここでオレがあきらめさせてやるよ。$W$R$F01　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_016D1",
+  "pool_off": 5841,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ハヤオ「行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_016EA",
+  "pool_off": 5866,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「もうマモル・ユリエ兄妹に$R　近づこうなんて思わないことだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01735",
+  "pool_off": 5941,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ハヤオ「ふん！$R　マモルと戦って自分の力のなさを$R　思い知るがいいさ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01792",
+  "pool_off": 6034,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「オレに勝たないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_017C9",
+  "pool_off": 6089,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「じゅんびができたら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01800",
+  "pool_off": 6144,
+  "raw_len": 376,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「オレはとうとう$R　いちどもマモルに$R　勝つことができなかった。$W$P「でも、　今思いかえすと$R　負けつづけたこともいい思い出さ、$R　ふふふ。$W$P「マモルは強いだけの男じゃない。$W$R　人間的にもしっかりしたいいヤツだ。$W$P$F05「・・妹のことになると$R　われをうしなうことがあるけどな、　はは。$W$P$F01「オレに勝てれば先へすすませてやる。$R　さあ、　はじめようか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_01979",
+  "pool_off": 6521,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジロウ「オマエの実力、$R　今いちどためさせてもらう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_019B6",
+  "pool_off": 6582,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「オレはかつて$R　マモルのライバルといわれた男。$R　その名のおもさを知るがいい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01A15",
+  "pool_off": 6677,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「マモルに対して$R　つまらない戦いをするんじゃないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01A5F",
+  "pool_off": 6751,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「こんなところに$R　オレたちがいるなんておどろいたかな、$R　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01AB0",
+  "pool_off": 6832,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「オレたちに勝たないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01AEB",
+  "pool_off": 6891,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「じゅんびができたら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01B22",
+  "pool_off": 6946,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ここではデュアル・ダイブで$R　勝負させてもらうぞ、　いいな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01B6F",
+  "pool_off": 7023,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ふふふ、　手ごたえを感じるぜ！$R　ベイオネットはやはりすばらしい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01BC2",
+  "pool_off": 7106,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「今回は負けをみとめよう$S09・・・$S99。$W$R　やくそくだ、　先へすすめ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01C17",
+  "pool_off": 7191,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「今回は負けをみとめよう・・・。$W$R　やくそくだ、　先へすすめ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01C6B",
+  "pool_off": 7275,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「オレたちはな、$R　伝説の男マモルさんに$R　けいこをつけてもらいにきてるのさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01CC6",
+  "pool_off": 7366,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「オレたちに勝たないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01D01",
+  "pool_off": 7425,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびができたら$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01D3A",
+  "pool_off": 7482,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「マモルさんのところに$R　特訓に来たかいが$R　あったというものだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01D8D",
+  "pool_off": 7565,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ヤイバ「チキショウ！$R　あとひといきだったのに・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01DCC",
+  "pool_off": 7628,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ヤイバ「チキショウ！$R　あとひといきだったのに・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01E19",
+  "pool_off": 7705,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「アタシに勝たないと$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01E52",
+  "pool_off": 7762,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_01E8B",
+  "pool_off": 7819,
+  "raw_len": 456,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「修行をつづけて$R　あちこちフラフラしてるうちに、$R　マモルさんと出会ってね。$W$P「しばらくけいこをつけてもらってたよ。$W$R　いい人だね、　マモルさん。$W$P「実力的にもウワサどおり・・・$W$R　タクマと互角〔ごかく〕ってところかも$R　しれないね。$W$P「ただ、　まだ完全には$R　ちょうしがもどってないようだけどね。$W$P「メイジェルを使った練習にも$R　つき合ってもらったよ。$W$P$F01「アンタともこのロボで戦ってみたいんだ。$W$R　勝負してくれるね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_02054",
+  "pool_off": 8276,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「メイジェル、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02081",
+  "pool_off": 8321,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「世間はひろいね。$W$R　あの男と出会って$R　何かをつかめた気がするよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_020D4",
+  "pool_off": 8404,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「あいかわらずやるな。$W$R　だが、　いつまでもこのままで$R　すます気はないよ。$W$P「さあ、　先へすすみな。$W$R　うるさいおじょうちゃんがまってるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0217C",
+  "pool_off": 8572,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「ワタシに勝たないと$R　お兄ちゃんのところへは行けないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_021C3",
+  "pool_off": 8643,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「じゅんびがよければ$R　デッキの前に立ちなさい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02202",
+  "pool_off": 8706,
+  "raw_len": 380,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「やっぱりここまで$R　たどりついたわね。$R　さすがは$A00。$W$P$F05「マモルお兄ちゃんは$R　ワタシにとってだれよりもたいせつな人。$W$P「ワタシに何かあったら$R　どんなところにもかけつけてくれる$R　ステキな王子さま、　テヘ。$W$P「お兄ちゃんの修行のためなら$S09・・・$S99$W$R$F01　ワタシはイヤな$R　小じゅうとめにだってなるわ！$W$P「さあ、　行くわよ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_0237F",
+  "pool_off": 9087,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタとマモルお兄ちゃん、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_023C8",
+  "pool_off": 9160,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「エヘヘ、　マモル＆ユリエは$R　世界最強のコマンダー兄妹よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02413",
+  "pool_off": 9235,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「もう〜、　$A00、$R　ぜったいユリエのこと$R　勝たせてくれないからキライ！$W$P$F01「お兄ちゃんに$R　コテンパンにされるといいわ！$R　フーンだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_024B0",
+  "pool_off": 9392,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「もう〜、　$A00、$R　ぜったいユリエのこと$R　勝たせてくれないからキライ！$W$P$F01「お兄ちゃんに$R　コテンパンにされるといいわ！$R　フーンだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0254D",
+  "pool_off": 9549,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「お兄ちゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02568",
+  "pool_off": 9576,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「お兄ちゃん、　どうだった？$R　いい練習になった？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_025A9",
+  "pool_off": 9641,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ユリエ「ポリス隊に入隊しちゃうと$R　しばらく寮生活〔りょうせいかつ〕$R　なんだよね。$W$P$F02「お兄ちゃんに会えなくなると$R　さびしいな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0263E",
+  "pool_off": 9790,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「ホント？$W$R　ぜったいぜったいかえってくるね？$R　やくそくだよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0268F",
+  "pool_off": 9871,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「あぁ、$R　ちょっとだけ安心したよ、　テヘ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_026C8",
+  "pool_off": 9928,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「そうだ、　お兄ちゃん、$R　ワタシね$S09・・・$S99$W$R　プレゼントがあるの！$W$P「しけんのときのおまもりよ。$W$R　はい、　新しいマスコット人形！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02767",
+  "pool_off": 10087,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「マモルさんなら$R　じつぎしけんにうからないはずないよ。$W$P「なんたって元グレート・ロボカップ・$R　チャンピオンなんだから」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02800",
+  "pool_off": 10240,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_02823",
+  "pool_off": 10275,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ$R「デュアル・ダイブ・ゴー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0287C",
+  "pool_off": 10364,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２７］「マモルの修行どうくつ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch70_028B3",
+  "pool_off": 10419,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_028F4",
+  "pool_off": 10484,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02917",
+  "pool_off": 10519,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02984",
+  "pool_off": 10628,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch70_0299F",
+  "pool_off": 10655,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch70_02A02",
+  "pool_off": 10754,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02A47",
+  "pool_off": 10823,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはどうくつの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02AF0",
+  "pool_off": 10992,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02B29",
+  "pool_off": 11049,
+  "raw_len": 814,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マモル「さすがだね、　$A00君。$R　あの強豪をあいてに$R　ここまでたどりつくとは。$W$P「キミのウワサはあちこちできいてるよ。$R　ゆうしゅうなコマンダーらしいね。$W$P「・・・そういえば、$R　いつぞやはバトル・スクウェアで$R　すまなかったね。$W$P$F05「ユリエのことでは$R　どうしてもしんけいしつになっちゃってね。$W$P「体が弱かったころのイメージが$R　とれないんだ。$W$R$F00　今はあんなに元気なのにね、　ははは。$W$P$F05「・・でも、$W$R　あんなに元気になっちゃうと$R　もうボクはいなくてもいいのかな。$W$P$F02「ちょっとさびしいなぁ$S09・・・$S99グスン。$W$R　ユリエ、　どう思ってるんだろう・・・。$W$P$F05「あっ、　と・・・$W$R$F00　せっかく来てくれたんだ。$R　さっそくバトルと行こうか。$W$P「この前よりは$R　ボクもちょうしがもどってきてる。$R　いい戦いができそうだ。$W$P$F01「さあ、　行くぞ、　じゅんびはいいかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02E58",
+  "pool_off": 11864,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_02E9F",
+  "pool_off": 11935,
+  "raw_len": 620,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「マモルさんはね、$R　グレート・ロボカップ３年れんぞく$R　チャンピオンだった人なの。$W$P「ポリス隊をめざすため、$R　競技バトルからは$R　いんたいしちゃったんだけどね。$W$P「ワタシ、　妹のユリエちゃんと親友で、$R　むかしからよく家へ$R　あそびに行ってたの。$W$P$F05「家にマモルさんがいると$R　いつもドキドキしてたな・・・。$W$P「いつの間にか、$R　ユリエちゃんに会いに行くんだか、$R　マモルさんに会いに行くんだか、$W$P「自分でもよくわからなくなったりして$R　・・・ハハ・・・。$W$P$F04「あ！$W$R　なな、　何で、　アナタにこんなこと$R　しゃべってるんだろ、　アタシ！？$W$P$F01「は、　はじめるよ、　バトルするよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0310C",
+  "pool_off": 12556,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_03153",
+  "pool_off": 12627,
+  "raw_len": 240,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「マモルちゃんは$R　とってもカッコイイでしゅ。$W$P「フーちゃん一発で$R　大ファンになりましたでしゅ。$W$P$F01「フーちゃんに負けるような$R　お兄ちゃんなら、$R　ここはとおせませんでしゅ！$W$P「それでは行くでしゅ、　バトルでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_03244",
+  "pool_off": 12868,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0328B",
+  "pool_off": 12939,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ハヤオ「ユリエから$R　マモルの修行に協力しろって$R　たのまれちまったよ。$W$P「マモルは強いぜ。$W$R　オマエなんかケチョンケチョンに$R　やられるだけさ。$W$P「行くだけムダだから$R　ここでオレがあきらめさせてやるよ。$W$R$F01　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_03388",
+  "pool_off": 13192,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_033CF",
+  "pool_off": 13263,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「オレはとうとう$R　いちどもマモルに$R　勝つことができなかった。$W$P「でも、　今思いかえすと$R　負けつづけたこともいい思い出さ、$R　ふふふ。$W$P「マモルは強いだけの男じゃない。$W$R　人間的にもしっかりしたいいヤツだ。$W$P$F05「・・妹のことになると$R　われをうしなうことがあるけどな、　はは。$W$P$F01「オレに勝てれば先へすすませてやる。$R　さあ、　はじめようか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_03546",
+  "pool_off": 13638,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0358D",
+  "pool_off": 13709,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿５ｂ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_035D6",
+  "pool_off": 13782,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0361D",
+  "pool_off": 13853,
+  "raw_len": 454,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「修行をつづけて$R　あちこちフラフラしてるうちに、$R　マモルさんと出会ってね。$W$P「しばらくけいこをつけてもらってたよ。$W$R　いい人だね、　マモルさん。$W$P「実力的にもウワサどおり・・・$W$R　タクマと互角〔ごかく〕ってところかも$R　しれないね。$W$P「ただ、　まだ完全には$R　ちょうしがもどってないようだけどね。$W$P「メイジェルを使った練習にも$R　つき合ってもらったよ。$W$P$F01「アンタともこのロボで戦ってみたいんだ。$W$R　勝負してくれるね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_037E4",
+  "pool_off": 14308,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_0382B",
+  "pool_off": 14379,
+  "raw_len": 378,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「やっぱりここまで$R　たどりついたわね。$R　さすがは$A00。$W$P$F05「マモルお兄ちゃんは$R　ワタシにとってだれよりもたいせつな人。$W$P「ワタシに何かあったら$R　どんなところにもかけつけてくれる$R　ステキな王子さま、　テヘ。$W$P「お兄ちゃんの修行のためなら$S09・・・$S99$W$R$F01　ワタシはイヤな$R　小じゅうとめにだってなるわ！$W$P「さあ、　行くわよ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_039A6",
+  "pool_off": 14758,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＥＸＴＲＡ／ｓｈｉｎｉｃｈｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_039F3",
+  "pool_off": 14835,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２７　「マモルの修行どうくつ」#t$RＧＨＯＳＴ／ｔｗｉｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch70_03A3A",
+  "pool_off": 14906,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W",
+  "en": ""
+ }
+]

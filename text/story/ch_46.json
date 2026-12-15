@@ -1,0 +1,695 @@
+[
+ {
+  "id": "ch46_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch46_000C1",
+  "pool_off": 193,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_0011C",
+  "pool_off": 284,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_00194",
+  "pool_off": 404,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_001C1",
+  "pool_off": 449,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_003B6",
+  "pool_off": 950,
+  "raw_len": 12,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ノルマスコア",
+  "en": ""
+ },
+ {
+  "id": "ch46_003CC",
+  "pool_off": 972,
+  "raw_len": 1390,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「やあ、　$A00。$R　ボクがこのコテージのガイドなんだ、$R　よろしくね。$W$P「ここのルールも$R　“パーツとりあげバトル”　だよ。$W$R　もう説明はいらないよね？$W$P「ところで、　たてものごとに$R　ハイスコアがきろくされるということは$R　わかったよね？$W$P「ここでは、$R　“ノルマスコア”　について$R　おしえてあげるね。$W$P「ノルマスコアというのは$R　たてものごとに３つずつ用意された$R　もくひょうのスコアさ。$W$P「これは、　トロフィーをかくとくするために$R　ひつようなスコアなんだよ。$W$P「トロフィーは金・銀・銅の３しゅるい。$R　だから、　ノルマスコアも３つあるんだ。$W$P「たとえば、$R　この　“タイヘイのコテージ”　だったら・・・$W$P「銅のトロフィーのノルマ・・・６００００点$W$R　銀のトロフィーのノルマ・・・８５０００点$W$R　金のトロフィーのノルマ・・・１０００００点$W$P「このノルマスコアをこえると$R　それぞれのトロフィーがもらえるんだ！$W$P「トロフィーをあつめると$R　何かいいことがあるらしいんだけど、$R　それが何かはボクも知らないんだ・・・。$W$P「まあ、　とりあえず$R　トロフィーのことは気にせずに$R　先へすすんでもいいんじゃないかな？$W$P「ロボやパーツを$R　あつめることの方が先だよね。$W$P「ノルマスコアを見たいときは$R　バトル前のメニューの$R　“スコア情報”　か・・・$W$P「自由行動のときの$R　#sボタン・メニューで　“ジャンプ”　を$R　ひらいてごらん。$W$P「あ、　“ジャンプ”　は$R　たてものの外でないと$R　見られないからね$W$P「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_0093B",
+  "pool_off": 2363,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゃ、　さっそく行くね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_0098C",
+  "pool_off": 2444,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「ボクのじゅんばんはまだだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_009DB",
+  "pool_off": 2523,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00A18",
+  "pool_off": 2584,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タイヘイ「ボクは$A00の前に$R　立ちふさがるかべになるよ！$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_00A8C",
+  "pool_off": 2700,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タイヘイ「ものいわぬかべが、$R　ときとしていちばんおそろしいことを$R　おしえてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00AF7",
+  "pool_off": 2807,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんと朝ごはん、　たべてないね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00B4D",
+  "pool_off": 2893,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$A00、　おめでとう！$R　やっぱりボクじゃとても勝てないや。$W$P「$S09・・・$S99あ、　そうだ。$R　すぐにとなりの$R　バトル・スクウェアに行ってみるといいよ。$W$P「　“ユリエちゃんとのデートけん$R　そうだつ勝ちぬきバトル”　というのを$R　やってるらしいよ。$W$P「じゃ、　またね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00C7B",
+  "pool_off": 3195,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「あ、　じゅんばん前の$R　コマンダーとのおしゃべりは禁止だよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00CC8",
+  "pool_off": 3272,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「ねえ、　早くはじめようよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00D05",
+  "pool_off": 3333,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00D40",
+  "pool_off": 3392,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_00DAF",
+  "pool_off": 3503,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00DC6",
+  "pool_off": 3526,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よーし、　今日はちょうしがいいぞぉ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00DF9",
+  "pool_off": 3577,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うーむ、$R　ちょうしはよかったんだけど・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00E3B",
+  "pool_off": 3643,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00E7A",
+  "pool_off": 3706,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_00ECF",
+  "pool_off": 3791,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「ラッシュ！　ラッシュ！！　ラッシュ！！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00F06",
+  "pool_off": 3846,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「うおおっ！$R　このままつきすすむぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00F39",
+  "pool_off": 3897,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うおおっ！？$W$R　き、　気合い負けかぁ・・・！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00F84",
+  "pool_off": 3972,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_00FC1",
+  "pool_off": 4033,
+  "raw_len": 454,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「やあ、　$A00君。$W$R$F02　$S09・・・$S99ゴライアスのことでは$R　みんなにめいわくをかけてしまったな。$W$P「ボクら兄弟は、　もう二度と$R　おなじあやまちはくりかえさない。$R　やくそくするよ。$W$P$F00「・・・キミにはこのことを$R　つたえておきたかったんだ。$W$P「これからは、　弟たちといっしょに$R　おもての世界でコツコツと$R　上をめざすつもりだ。$W$P「キミとちょくせつ戦うのは$R　これがはじめてだったな。$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_01188",
+  "pool_off": 4488,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ケンゴ「ホロセウムの貴公子〔きこうし〕$R　ジャベリンのきれあじを見よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_011D7",
+  "pool_off": 4567,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「ジャベリンを使いこなすとは$R　こういうことだ。$R　わかったかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01228",
+  "pool_off": 4648,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「なかなかのウデだな。$W$R　次回はもう少しパワーを$R　全開に近づけるとしよう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_0128A",
+  "pool_off": 4746,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「じゅんびがよければ$R　デッキの前に立つでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_012C9",
+  "pool_off": 4809,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「イエーイ！$W$R　フーちゃん、　何度でも$R　ちょうせんするでしゅよ！$W$P$F01「こんどこそ$A00お兄ちゃんを$R　こえてみせましゅ！$W$R　さあ、　じゅんびはいいでしゅか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_0137E",
+  "pool_off": 4990,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　しゅつげきしまーしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_013B5",
+  "pool_off": 5045,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「お兄ちゃん、$R　ちょっと先に生まれたくらいで$R　大きなかおしちゃダメでしゅね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01412",
+  "pool_off": 5138,
+  "raw_len": 174,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フタバ「フーちゃん、$R　お兄ちゃんがつくえにかくしてるもの、$R　ママにバラしちゃうでしゅ！$W$P$F00「ムフフー。$W$R　今ドキッとしましたでしゅね、$R　しましたでしゅね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_014EE",
+  "pool_off": 5358,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０３］「タイヘイのコテージ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch46_01523",
+  "pool_off": 5411,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01562",
+  "pool_off": 5474,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01585",
+  "pool_off": 5509,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_015F2",
+  "pool_off": 5618,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch46_0160D",
+  "pool_off": 5645,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch46_01670",
+  "pool_off": 5744,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_016A7",
+  "pool_off": 5799,
+  "raw_len": 1388,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「やあ、　$A00。$R　ボクがこのコテージのガイドなんだ、$R　よろしくね。$W$P「ここのルールも$R　“パーツとりあげバトル”　だよ。$W$R　もう説明はいらないよね？$W$P「ところで、　たてものごとに$R　ハイスコアがきろくされるということは$R　わかったよね？$W$P「ここでは、$R　“ノルマスコア”　について$R　おしえてあげるね。$W$P「ノルマスコアというのは$R　たてものごとに３つずつ用意された$R　もくひょうのスコアさ。$W$P「これは、　トロフィーをかくとくするために$R　ひつようなスコアなんだよ。$W$P「トロフィーは金・銀・銅の３しゅるい。$R　だから、　ノルマスコアも３つあるんだ。$W$P「たとえば、$R　この　“タイヘイのコテージ”　だったら・・・$W$P「銅のトロフィーのノルマ・・・６００００点$W$R　銀のトロフィーのノルマ・・・８５０００点$W$R　金のトロフィーのノルマ・・・１０００００点$W$P「このノルマスコアをこえると$R　それぞれのトロフィーがもらえるんだ！$W$P「トロフィーをあつめると$R　何かいいことがあるらしいんだけど、$R　それが何かはボクも知らないんだ・・・。$W$P「まあ、　とりあえず$R　トロフィーのことは気にせずに$R　先へすすんでもいいんじゃないかな？$W$P「ロボやパーツを$R　あつめることの方が先だよね。$W$P「ノルマスコアを見たいときは$R　バトル前のメニューの$R　“スコア情報”　か・・・$W$P「自由行動のときの$R　#sボタン・メニューで　“ジャンプ”　を$R　ひらいてごらん。$W$P「あ、　“ジャンプ”　は$R　たてものの外でないと$R　見られないからね$W$P「・・・もういっぺん説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01C14",
+  "pool_off": 7188,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タイヘイ「ボクは$A00の前に$R　立ちふさがるかべになるよ！$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01C71",
+  "pool_off": 7281,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01CB6",
+  "pool_off": 7350,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01D23",
+  "pool_off": 7459,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01D68",
+  "pool_off": 7528,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01DBB",
+  "pool_off": 7611,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01E00",
+  "pool_off": 7680,
+  "raw_len": 452,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「やあ、　$A00君。$W$R$F02　$S09・・・$S99ゴライアスのことでは$R　みんなにめいわくをかけてしまったな。$W$P「ボクら兄弟は、　もう二度と$R　おなじあやまちはくりかえさない。$R　やくそくするよ。$W$P$F00「・・・キミにはこのことを$R　つたえておきたかったんだ。$W$P「これからは、　弟たちといっしょに$R　おもての世界でコツコツと$R　上をめざすつもりだ。$W$P「キミとちょくせつ戦うのは$R　これがはじめてだったな。$W$R$F01　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_01FC5",
+  "pool_off": 8133,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０３　「タイヘイのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch46_0200A",
+  "pool_off": 8202,
+  "raw_len": 178,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「イエーイ！$W$R　フーちゃん、　何度でも$R　ちょうせんするでしゅよ！$W$P$F01「こんどこそ$A00お兄ちゃんを$R　こえてみせましゅ！$W$R　さあ、　じゅんびはいいでしゅか？」$W",
+  "en": ""
+ }
+]

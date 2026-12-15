@@ -1,0 +1,4918 @@
+[
+ {
+  "id": "ov04_80178B24",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178B24",
+  "rom_off": "0x0A9A04",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 449188,
+    "lo_rom": 449192,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "カギがかかっています",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178B3C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178B3C",
+  "rom_off": "0x0A9A1C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 449544,
+    "lo_rom": 449548,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178B50",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178B50",
+  "rom_off": "0x0A9A30",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 449564,
+    "lo_rom": 449576,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178B64",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178B64",
+  "rom_off": "0x0A9A44",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 449584,
+    "lo_rom": 449596,
+    "mode": "ADDIU",
+    "jal": "0x8003C7C8"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178B9C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178B9C",
+  "rom_off": "0x0A9A7C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 451956,
+    "lo_rom": 451964,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178BB0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178BB0",
+  "rom_off": "0x0A9A90",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 451984,
+    "lo_rom": 451992,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178BC4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178BC4",
+  "rom_off": "0x0A9AA4",
+  "slot_cap": 28,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 452004,
+    "lo_rom": 452012,
+    "mode": "ADDIU",
+    "jal": "0x80279260"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178C08",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178C08",
+  "rom_off": "0x0A9AE8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 452972,
+    "lo_rom": 452988,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178C10",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178C10",
+  "rom_off": "0x0A9AF0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 452976,
+    "lo_rom": 452992,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178E2C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178E2C",
+  "rom_off": "0x0A9D0C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 459976,
+    "lo_rom": 459980,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "なし",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178E90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178E90",
+  "rom_off": "0x0A9D70",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461480,
+    "lo_rom": 461488,
+    "mode": "ADDIU",
+    "jal": "0x80278F54"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178EA4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178EA4",
+  "rom_off": "0x0A9D84",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461492,
+    "lo_rom": 461504,
+    "mode": "ADDIU",
+    "jal": "0x80278F54"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178EB8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178EB8",
+  "rom_off": "0x0A9D98",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461508,
+    "lo_rom": 461520,
+    "mode": "ADDIU",
+    "jal": "0x80278DF8"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178ECC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178ECC",
+  "rom_off": "0x0A9DAC",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461608,
+    "lo_rom": 461616,
+    "mode": "ADDIU",
+    "jal": "0x80278F54"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178EE0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178EE0",
+  "rom_off": "0x0A9DC0",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461644,
+    "lo_rom": 461652,
+    "mode": "ADDIU",
+    "jal": "0x80278F54"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80178EF4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80178EF4",
+  "rom_off": "0x0A9DD4",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 461680,
+    "lo_rom": 461688,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179388",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179388",
+  "rom_off": "0x0AA268",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087E94"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_801793A0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801793A0",
+  "rom_off": "0x0AA280",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087E98"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801793B4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801793B4",
+  "rom_off": "0x0AA294",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087E9C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801793C8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801793C8",
+  "rom_off": "0x0AA2A8",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x087EA0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ov04_801793E4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801793E4",
+  "rom_off": "0x0AA2C4",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EA4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801793F8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801793F8",
+  "rom_off": "0x0AA2D8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EA8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017940C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017940C",
+  "rom_off": "0x0AA2EC",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x087EAC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179428",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179428",
+  "rom_off": "0x0AA308",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EB0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017943C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017943C",
+  "rom_off": "0x0AA31C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x087EB4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017944C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017944C",
+  "rom_off": "0x0AA32C",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x087EB8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017946C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017946C",
+  "rom_off": "0x0AA34C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x087EBC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017947C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017947C",
+  "rom_off": "0x0AA35C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x087EC0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017948C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017948C",
+  "rom_off": "0x0AA36C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x087EC4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017949C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017949C",
+  "rom_off": "0x0AA37C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EC8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ov04_801794B0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801794B0",
+  "rom_off": "0x0AA390",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087ECC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_801794C8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801794C8",
+  "rom_off": "0x0AA3A8",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087ED0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801794DC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801794DC",
+  "rom_off": "0x0AA3BC",
+  "slot_cap": 32,
+  "ptr_sites": [
+   "0x087ED4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ov04_801794FC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801794FC",
+  "rom_off": "0x0AA3DC",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087ED8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ユリエのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179514",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179514",
+  "rom_off": "0x0AA3F4",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EDC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179528",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179528",
+  "rom_off": "0x0AA408",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087EE0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179540",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179540",
+  "rom_off": "0x0AA420",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x087EE4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ予選",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017955C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017955C",
+  "rom_off": "0x0AA43C",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087EE8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179574",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179574",
+  "rom_off": "0x0AA454",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087EEC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ケンゴのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017958C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017958C",
+  "rom_off": "0x0AA46C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087EF0"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドッペルゲンガー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801795A0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801795A0",
+  "rom_off": "0x0AA480",
+  "slot_cap": 28,
+  "ptr_sites": [
+   "0x087EF4"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ov04_801795BC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801795BC",
+  "rom_off": "0x0AA49C",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x087EF8"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ov04_801795CC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801795CC",
+  "rom_off": "0x0AA4AC",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087EFC"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801795E4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801795E4",
+  "rom_off": "0x0AA4C4",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F00"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "はいビルにひそむ悪",
+  "en": ""
+ },
+ {
+  "id": "ov04_801795F8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801795F8",
+  "rom_off": "0x0AA4D8",
+  "slot_cap": 24,
+  "ptr_sites": [
+   "0x087F04"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179610",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179610",
+  "rom_off": "0x0AA4F0",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F08"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179624",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179624",
+  "rom_off": "0x0AA504",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F0C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179638",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179638",
+  "rom_off": "0x0AA518",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F10"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017964C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017964C",
+  "rom_off": "0x0AA52C",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F14"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179660",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179660",
+  "rom_off": "0x0AA540",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F18"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80179674",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80179674",
+  "rom_off": "0x0AA554",
+  "slot_cap": 20,
+  "ptr_sites": [
+   "0x087F1C"
+  ],
+  "text_refs": [],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FB40",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FB40",
+  "rom_off": "0x0B0A20",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528528,
+    "lo_rom": 528536,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "アンチエイリアス",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FB54",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FB54",
+  "rom_off": "0x0B0A34",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528572,
+    "lo_rom": 528576,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "Ｚバッファ無視　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FB68",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FB68",
+  "rom_off": "0x0B0A48",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528612,
+    "lo_rom": 528616,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "Ｚバッファ更新　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FB7C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FB7C",
+  "rom_off": "0x0B0A5C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528652,
+    "lo_rom": 528656,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ＰＳ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FB90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FB90",
+  "rom_off": "0x0B0A70",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528692,
+    "lo_rom": 528696,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "半とうめい　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FBA4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FBA4",
+  "rom_off": "0x0B0A84",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528732,
+    "lo_rom": 528736,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ぬき　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FBB8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FBB8",
+  "rom_off": "0x0B0A98",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528772,
+    "lo_rom": 528776,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "表示なし　　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FBCC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FBCC",
+  "rom_off": "0x0B0AAC",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528820,
+    "lo_rom": 528832,
+    "mode": "ADDIU",
+    "jal": "0x800427FC"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "プライオリティ　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FBE0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FBE0",
+  "rom_off": "0x0B0AC0",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528872,
+    "lo_rom": 528876,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "両面　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FBF4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FBF4",
+  "rom_off": "0x0B0AD4",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528908,
+    "lo_rom": 528912,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "３２ビット　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC08",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC08",
+  "rom_off": "0x0B0AE8",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528944,
+    "lo_rom": 528948,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ライティングなし",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC1C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC1C",
+  "rom_off": "0x0B0AFC",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 528980,
+    "lo_rom": 528984,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ヒットなし　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC30",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC30",
+  "rom_off": "0x0B0B10",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529016,
+    "lo_rom": 529020,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC44",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC44",
+  "rom_off": "0x0B0B24",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529052,
+    "lo_rom": 529056,
+    "mode": "ADDIU",
+    "jal": "0x80040D38"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "スプライト　　　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC58",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC58",
+  "rom_off": "0x0B0B38",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529156,
+    "lo_rom": 529160,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "TEXTURE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC60",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC60",
+  "rom_off": "0x0B0B40",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529420,
+    "lo_rom": 529424,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "TEXTURE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC68",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC68",
+  "rom_off": "0x0B0B48",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529544,
+    "lo_rom": 529552,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "移動アニメ　：%d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC7C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC7C",
+  "rom_off": "0x0B0B5C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529580,
+    "lo_rom": 529584,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ふだんアニメ：%d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FC90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FC90",
+  "rom_off": "0x0B0B70",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529616,
+    "lo_rom": 529620,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "アクション　：%d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCA4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCA4",
+  "rom_off": "0x0B0B84",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x0A96F0"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "移動アニメ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCB0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCB0",
+  "rom_off": "0x0B0B90",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0A96F4"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ふだんアニメ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCC0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCC0",
+  "rom_off": "0x0B0BA0",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x0A96F8"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "アクション",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCCC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCCC",
+  "rom_off": "0x0B0BAC",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A96FC"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCD0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCD0",
+  "rom_off": "0x0B0BB0",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9700"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "２",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCD4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCD4",
+  "rom_off": "0x0B0BB4",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9704"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "３",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCD8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCD8",
+  "rom_off": "0x0B0BB8",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9708"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "４",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCDC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCDC",
+  "rom_off": "0x0B0BBC",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A970C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "５",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCE0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCE0",
+  "rom_off": "0x0B0BC0",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9710"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "６",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCE4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCE4",
+  "rom_off": "0x0B0BC4",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9714"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "７",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCE8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCE8",
+  "rom_off": "0x0B0BC8",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9718"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "８",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCEC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCEC",
+  "rom_off": "0x0B0BCC",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A971C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "９",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCF0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCF0",
+  "rom_off": "0x0B0BD0",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9720"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１０",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FCF8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FCF8",
+  "rom_off": "0x0B0BD8",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9724"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１１",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD00",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD00",
+  "rom_off": "0x0B0BE0",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9728"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１２",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD08",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD08",
+  "rom_off": "0x0B0BE8",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A972C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１３",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD10",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD10",
+  "rom_off": "0x0B0BF0",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9730"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１４",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD18",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD18",
+  "rom_off": "0x0B0BF8",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9734"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１５",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD20",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD20",
+  "rom_off": "0x0B0C00",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9738"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１６",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD28",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD28",
+  "rom_off": "0x0B0C08",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 529972,
+    "lo_rom": 529992,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "再生種別",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD34",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD34",
+  "rom_off": "0x0B0C14",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 530088,
+    "lo_rom": 530108,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "移動アニメ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD40",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD40",
+  "rom_off": "0x0B0C20",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 530204,
+    "lo_rom": 530224,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "普段アニメ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD4C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD4C",
+  "rom_off": "0x0B0C2C",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 530320,
+    "lo_rom": 530340,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "アクション",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD58",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD58",
+  "rom_off": "0x0B0C38",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 530488,
+    "lo_rom": 530492,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ANIME",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD60",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD60",
+  "rom_off": "0x0B0C40",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 531176,
+    "lo_rom": 531180,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "FACE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD68",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD68",
+  "rom_off": "0x0B0C48",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 531468,
+    "lo_rom": 531472,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "FACE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD70",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD70",
+  "rom_off": "0x0B0C50",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532016,
+    "lo_rom": 532020,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア０",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD78",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD78",
+  "rom_off": "0x0B0C58",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532072,
+    "lo_rom": 532076,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア１",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD80",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD80",
+  "rom_off": "0x0B0C60",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532128,
+    "lo_rom": 532132,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア２",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD88",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD88",
+  "rom_off": "0x0B0C68",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532184,
+    "lo_rom": 532188,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア３",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD90",
+  "rom_off": "0x0B0C70",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532240,
+    "lo_rom": 532244,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア４",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FD98",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FD98",
+  "rom_off": "0x0B0C78",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532296,
+    "lo_rom": 532300,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア５",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDA0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDA0",
+  "rom_off": "0x0B0C80",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532352,
+    "lo_rom": 532356,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア６",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDA8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDA8",
+  "rom_off": "0x0B0C88",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532408,
+    "lo_rom": 532412,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア７",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDB0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDB0",
+  "rom_off": "0x0B0C90",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532508,
+    "lo_rom": 532512,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "DOOR",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDC8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDC8",
+  "rom_off": "0x0B0CA8",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532880,
+    "lo_rom": 532884,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "場所　　：%s",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDD8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDD8",
+  "rom_off": "0x0B0CB8",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 532984,
+    "lo_rom": 532996,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "座標　　：%d %d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDE8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDE8",
+  "rom_off": "0x0B0CC8",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 533072,
+    "lo_rom": 533076,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "シーン　：%s",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FDF8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FDF8",
+  "rom_off": "0x0B0CD8",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 533132,
+    "lo_rom": 533144,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ブロック：%d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE08",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE08",
+  "rom_off": "0x0B0CE8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 533256,
+    "lo_rom": 533260,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ACTOR",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE10",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE10",
+  "rom_off": "0x0B0CF0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 533640,
+    "lo_rom": 533644,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ACTOR",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE18",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE18",
+  "rom_off": "0x0B0CF8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 533932,
+    "lo_rom": 533936,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ACTOR",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE20",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE20",
+  "rom_off": "0x0B0D00",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 534364,
+    "lo_rom": 534368,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "CHAPTER",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE28",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE28",
+  "rom_off": "0x0B0D08",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 534672,
+    "lo_rom": 534680,
+    "mode": "ADDIU",
+    "jal": "0x800428D8"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "Ｒ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE2C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE2C",
+  "rom_off": "0x0B0D0C",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 534732,
+    "lo_rom": 534736,
+    "mode": "ADDIU",
+    "jal": "0x800428D8"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "Ｇ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE30",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE30",
+  "rom_off": "0x0B0D10",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 534788,
+    "lo_rom": 534792,
+    "mode": "ADDIU",
+    "jal": "0x800428D8"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "Ｂ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE34",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE34",
+  "rom_off": "0x0B0D14",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 534904,
+    "lo_rom": 534908,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "BACK",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE3C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE3C",
+  "rom_off": "0x0B0D1C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 535996,
+    "lo_rom": 536012,
+    "mode": "ADDIU",
+    "jal": "0x80042298"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ワークメータ表示",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE50",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE50",
+  "rom_off": "0x0B0D30",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536040,
+    "lo_rom": 536052,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "顔絵",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE58",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE58",
+  "rom_off": "0x0B0D38",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536156,
+    "lo_rom": 536176,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ＳＥ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE60",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE60",
+  "rom_off": "0x0B0D40",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536160,
+    "lo_rom": 536172,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "SE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE64",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE64",
+  "rom_off": "0x0B0D44",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536444,
+    "lo_rom": 536464,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ＢＧＭ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE6C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE6C",
+  "rom_off": "0x0B0D4C",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536448,
+    "lo_rom": 536460,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "BGM",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE70",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE70",
+  "rom_off": "0x0B0D50",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536612,
+    "lo_rom": 536624,
+    "mode": "ADDIU",
+    "jal": "0x800427FC"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "BGM音量(%)",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE7C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE7C",
+  "rom_off": "0x0B0D5C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536668,
+    "lo_rom": 536680,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "マックス状態に変身",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FE90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FE90",
+  "rom_off": "0x0B0D70",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536704,
+    "lo_rom": 536716,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "マックスデータ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEA0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEA0",
+  "rom_off": "0x0B0D80",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536740,
+    "lo_rom": 536752,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "全館で#kをゲット",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEB4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEB4",
+  "rom_off": "0x0B0D94",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536776,
+    "lo_rom": 536788,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "全館で#gをゲット",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEC8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEC8",
+  "rom_off": "0x0B0DA8",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536812,
+    "lo_rom": 536824,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "全館で#dをゲット",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEDC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEDC",
+  "rom_off": "0x0B0DBC",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536852,
+    "lo_rom": 536864,
+    "mode": "ADDIU",
+    "jal": "0x800427FC"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "シナリオ回数",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEEC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEEC",
+  "rom_off": "0x0B0DCC",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 536976,
+    "lo_rom": 536980,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ETC",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEF0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEF0",
+  "rom_off": "0x0B0DD0",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A973C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "０",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEF4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEF4",
+  "rom_off": "0x0B0DD4",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9740"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "１",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEF8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEF8",
+  "rom_off": "0x0B0DD8",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9744"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "２",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FEFC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FEFC",
+  "rom_off": "0x0B0DDC",
+  "slot_cap": 4,
+  "ptr_sites": [
+   "0x0A9748"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "３",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF00",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF00",
+  "rom_off": "0x0B0DE0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537168,
+    "lo_rom": 537196,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "モデル",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF08",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF08",
+  "rom_off": "0x0B0DE8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537172,
+    "lo_rom": 537192,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "MODEL",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF10",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF10",
+  "rom_off": "0x0B0DF0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537296,
+    "lo_rom": 537324,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "観客　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF18",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF18",
+  "rom_off": "0x0B0DF8",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537300,
+    "lo_rom": 537320,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "AUDIENCE",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF24",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF24",
+  "rom_off": "0x0B0E04",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537404,
+    "lo_rom": 537416,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ドア開閉",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF30",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF30",
+  "rom_off": "0x0B0E10",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537440,
+    "lo_rom": 537452,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "背景色",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF38",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF38",
+  "rom_off": "0x0B0E18",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537540,
+    "lo_rom": 537544,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "MAPMODEL",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF44",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF44",
+  "rom_off": "0x0B0E24",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537632,
+    "lo_rom": 537652,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "ゲームにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF54",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF54",
+  "rom_off": "0x0B0E34",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537776,
+    "lo_rom": 537796,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "場所　",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF5C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF5C",
+  "rom_off": "0x0B0E3C",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537780,
+    "lo_rom": 537792,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "MAP",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF60",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF60",
+  "rom_off": "0x0B0E40",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537992,
+    "lo_rom": 538012,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "マップ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF68",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF68",
+  "rom_off": "0x0B0E48",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 537996,
+    "lo_rom": 538008,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "MAP MODEL",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF74",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF74",
+  "rom_off": "0x0B0E54",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538108,
+    "lo_rom": 538120,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "マップ関連",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF80",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF80",
+  "rom_off": "0x0B0E60",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538144,
+    "lo_rom": 538156,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "テクスチャ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF8C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF8C",
+  "rom_off": "0x0B0E6C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538268,
+    "lo_rom": 538288,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "キャラ",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF94",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF94",
+  "rom_off": "0x0B0E74",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538272,
+    "lo_rom": 538284,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "CHAR",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FF9C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FF9C",
+  "rom_off": "0x0B0E7C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538520,
+    "lo_rom": 538540,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "巻変更",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFA4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFA4",
+  "rom_off": "0x0B0E84",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538524,
+    "lo_rom": 538536,
+    "mode": "ADDIU",
+    "jal": "0x80041548"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "VOLUME",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFAC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFAC",
+  "rom_off": "0x0B0E8C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538632,
+    "lo_rom": 538644,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "章変更",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFCC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFCC",
+  "rom_off": "0x0B0EAC",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538740,
+    "lo_rom": 538752,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "その他",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFD4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFD4",
+  "rom_off": "0x0B0EB4",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538776,
+    "lo_rom": 538788,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "トップにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFD8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFD8",
+  "rom_off": "0x0B0EB8",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555304,
+    "lo_rom": 555360,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "プにもどる",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFE4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFE4",
+  "rom_off": "0x0B0EC4",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 538860,
+    "lo_rom": 538864,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "MAIN",
+  "en": ""
+ },
+ {
+  "id": "ov04_8017FFEC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8017FFEC",
+  "rom_off": "0x0B0ECC",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540116,
+    "lo_rom": 540128,
+    "mode": "ADDIU",
+    "jal": "0x80042100"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": true,
+  "jp": "カメラ",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180010",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180010",
+  "rom_off": "0x0B0EF0",
+  "slot_cap": 36,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540344,
+    "lo_rom": 540356,
+    "mode": "ADDIU",
+    "jal": "0x80040564"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ここまでのデータをセーブしますか？",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180034",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180034",
+  "rom_off": "0x0B0F14",
+  "slot_cap": 27,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540440,
+    "lo_rom": 540448,
+    "mode": "ADDIU",
+    "jal": "0x80041028"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "            セーブ中です。",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180084",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180084",
+  "rom_off": "0x0B0F64",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540668,
+    "lo_rom": 540676,
+    "mode": "ADDIU",
+    "jal": "0x80041028"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "セーブがおわりました",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018009C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018009C",
+  "rom_off": "0x0B0F7C",
+  "slot_cap": 52,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540868,
+    "lo_rom": 540904,
+    "mode": "ADDIU",
+    "jal": "0x800407CC"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ＶＳ、２ｏｎ２、フリーバトルモードがふえました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_801800D0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801800D0",
+  "rom_off": "0x0B0FB0",
+  "slot_cap": 32,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 540960,
+    "lo_rom": 540968,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ゴールド・タワーが開きました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_801800F0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801800F0",
+  "rom_off": "0x0B0FD0",
+  "slot_cap": 32,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 541032,
+    "lo_rom": 541040,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "シルバー・タワーが開きました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180110",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180110",
+  "rom_off": "0x0B0FF0",
+  "slot_cap": 32,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 541100,
+    "lo_rom": 541108,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ブロンズ・タワーが開きました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180584",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180584",
+  "rom_off": "0x0B1464",
+  "slot_cap": 48,
+  "ptr_sites": [
+   "0x0A9850"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "激闘編をあそぶ（いちどタイトルにもどります）",
+  "en": ""
+ },
+ {
+  "id": "ov04_801805B4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801805B4",
+  "rom_off": "0x0B1494",
+  "slot_cap": 44,
+  "ptr_sites": [
+   "0x0A9854"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "このパーツをもって旅立ち編を最初からあそぶ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801805F4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801805F4",
+  "rom_off": "0x0B14D4",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 546480,
+    "lo_rom": 546484,
+    "mode": "ADDIU",
+    "jal": "0x80154234"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "次は激闘編に挑戦だ！",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018060C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018060C",
+  "rom_off": "0x0B14EC",
+  "slot_cap": 52,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 546464,
+    "lo_rom": 546468,
+    "mode": "ADDIU",
+    "jal": "0x80154234"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "Ｔｈａｎｋ ｙｏｕ ｆｏｒ ｙｏｕｒ ｐｌａｙｉｎｇ．",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180674",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180674",
+  "rom_off": "0x0B1554",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547312,
+    "lo_rom": 547324,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトル %d",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180680",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180680",
+  "rom_off": "0x0B1560",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547612,
+    "lo_rom": 547636,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180694",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180694",
+  "rom_off": "0x0B1574",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547656,
+    "lo_rom": 547676,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806A8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806A8",
+  "rom_off": "0x0B1588",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547696,
+    "lo_rom": 547716,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806BC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806BC",
+  "rom_off": "0x0B159C",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547728,
+    "lo_rom": 547732,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ハイスコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806C8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806C8",
+  "rom_off": "0x0B15A8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547768,
+    "lo_rom": 547772,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "=%7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806D8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806D8",
+  "rom_off": "0x0B15B8",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547876,
+    "lo_rom": 547884,
+    "mode": "ADDIU",
+    "jal": "0x80279260"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#k",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806E0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806E0",
+  "rom_off": "0x0B15C0",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 547948,
+    "lo_rom": 547956,
+    "mode": "ADDIU",
+    "jal": "0x80279260"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#g",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806E8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806E8",
+  "rom_off": "0x0B15C8",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548024,
+    "lo_rom": 548032,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#d",
+  "en": ""
+ },
+ {
+  "id": "ov04_801806F0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801806F0",
+  "rom_off": "0x0B15D0",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548096,
+    "lo_rom": 548100,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "[ ノルマスコア ]",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180704",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180704",
+  "rom_off": "0x0B15E4",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548128,
+    "lo_rom": 548132,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "金のトロフィー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180714",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180714",
+  "rom_off": "0x0B15F4",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548196,
+    "lo_rom": 548200,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "=%7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018071C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018071C",
+  "rom_off": "0x0B15FC",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548248,
+    "lo_rom": 548252,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "銀のトロフィー",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018072C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018072C",
+  "rom_off": "0x0B160C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548316,
+    "lo_rom": 548320,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "=%7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180734",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180734",
+  "rom_off": "0x0B1614",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548368,
+    "lo_rom": 548372,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "銅のトロフィー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180744",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180744",
+  "rom_off": "0x0B1624",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548436,
+    "lo_rom": 548440,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "=%7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018074C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018074C",
+  "rom_off": "0x0B162C",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548496,
+    "lo_rom": 548500,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ハイスコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180758",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180758",
+  "rom_off": "0x0B1638",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 548540,
+    "lo_rom": 548544,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "=%7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180784",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180784",
+  "rom_off": "0x0B1664",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 549172,
+    "lo_rom": 549176,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "TRAINING",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807A4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807A4",
+  "rom_off": "0x0B1684",
+  "slot_cap": 16,
+  "ptr_sites": [
+   "0x0A9948"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ジャンプする",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807B4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807B4",
+  "rom_off": "0x0B1694",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x0A994C"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "練習する",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807C0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807C0",
+  "rom_off": "0x0B16A0",
+  "slot_cap": 12,
+  "ptr_sites": [
+   "0x0A9950"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "情報をみる",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807CC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807CC",
+  "rom_off": "0x0B16AC",
+  "slot_cap": 8,
+  "ptr_sites": [
+   "0x0A9954"
+  ],
+  "text_refs": [],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "もどる",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807D4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807D4",
+  "rom_off": "0x0B16B4",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 549744,
+    "lo_rom": 549748,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807E8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807E8",
+  "rom_off": "0x0B16C8",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 549772,
+    "lo_rom": 549776,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801807FC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801807FC",
+  "rom_off": "0x0B16DC",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 549808,
+    "lo_rom": 549812,
+    "mode": "ADDIU",
+    "jal": "0x8005F130"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180810",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180810",
+  "rom_off": "0x0B16F0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 550240,
+    "lo_rom": 550244,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "JUMP",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018082C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018082C",
+  "rom_off": "0x0B170C",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 550324,
+    "lo_rom": 550336,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "どこにジャンプしますか",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180868",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180868",
+  "rom_off": "0x0B1748",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 550808,
+    "lo_rom": 550820,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018087C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018087C",
+  "rom_off": "0x0B175C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 550804,
+    "lo_rom": 550824,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180890",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180890",
+  "rom_off": "0x0B1770",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 550800,
+    "lo_rom": 550828,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "dev_only": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ov04_801808A4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801808A4",
+  "rom_off": "0x0B1784",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 551760,
+    "lo_rom": 551764,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "JUMP",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180910",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180910",
+  "rom_off": "0x0B17F0",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552296,
+    "lo_rom": 552316,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトル %d",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018091C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018091C",
+  "rom_off": "0x0B17FC",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552392,
+    "lo_rom": 552396,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "エネルギー",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180928",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180928",
+  "rom_off": "0x0B1808",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552452,
+    "lo_rom": 552456,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "%3d.%1d％ = %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018093C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018093C",
+  "rom_off": "0x0B181C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552544,
+    "lo_rom": 552548,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "タイム",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180944",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180944",
+  "rom_off": "0x0B1824",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552604,
+    "lo_rom": 552608,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "%3d.%1d秒 = %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180958",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180958",
+  "rom_off": "0x0B1838",
+  "slot_cap": 24,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552728,
+    "lo_rom": 552732,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "パーフェクトボーナス",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180970",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180970",
+  "rom_off": "0x0B1850",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552752,
+    "lo_rom": 552756,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": ": スコア ＋ ",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180980",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180980",
+  "rom_off": "0x0B1860",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552788,
+    "lo_rom": 552792,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "%d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180988",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180988",
+  "rom_off": "0x0B1868",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552868,
+    "lo_rom": 552872,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "負け回数",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180994",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180994",
+  "rom_off": "0x0B1874",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552900,
+    "lo_rom": 552912,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "%3d回",
+  "en": ""
+ },
+ {
+  "id": "ov04_8018099C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x8018099C",
+  "rom_off": "0x0B187C",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 552956,
+    "lo_rom": 552960,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": ": スコア × ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809B4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809B4",
+  "rom_off": "0x0B1894",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553124,
+    "lo_rom": 553128,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "ハンディ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809C0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809C0",
+  "rom_off": "0x0B18A0",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553192,
+    "lo_rom": 553196,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "なし",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809C8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809C8",
+  "rom_off": "0x0B18A8",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553240,
+    "lo_rom": 553248,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "%2d％",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809D0",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809D0",
+  "rom_off": "0x0B18B0",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553304,
+    "lo_rom": 553308,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": ": スコア × ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809E8",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809E8",
+  "rom_off": "0x0B18C8",
+  "slot_cap": 12,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553412,
+    "lo_rom": 553416,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "違法パーツ",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809F4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809F4",
+  "rom_off": "0x0B18D4",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553472,
+    "lo_rom": 553476,
+    "mode": "ADDIU",
+    "jal": "0x8002FDF0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "使用",
+  "en": ""
+ },
+ {
+  "id": "ov04_801809FC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x801809FC",
+  "rom_off": "0x0B18DC",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553512,
+    "lo_rom": 553516,
+    "mode": "ADDIU",
+    "jal": "0x8002FDF0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "不使用",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A04",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A04",
+  "rom_off": "0x0B18E4",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553532,
+    "lo_rom": 553536,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": ": スコア × ",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A14",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A14",
+  "rom_off": "0x0B18F4",
+  "slot_cap": 16,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553564,
+    "lo_rom": 553568,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": ": スコア × ",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A2C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A2C",
+  "rom_off": "0x0B190C",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553736,
+    "lo_rom": 553740,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "このバトルのスコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A40",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A40",
+  "rom_off": "0x0B1920",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553780,
+    "lo_rom": 553784,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "= %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A48",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A48",
+  "rom_off": "0x0B1928",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553836,
+    "lo_rom": 553840,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "トータル・スコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A5C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A5C",
+  "rom_off": "0x0B193C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553888,
+    "lo_rom": 553892,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "= %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A64",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A64",
+  "rom_off": "0x0B1944",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 553964,
+    "lo_rom": 553968,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#a",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180A68",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180A68",
+  "rom_off": "0x0B1948",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 554188,
+    "lo_rom": 554192,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "RESULT",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180AB4",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180AB4",
+  "rom_off": "0x0B1994",
+  "slot_cap": 40,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 554912,
+    "lo_rom": 554916,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "銅のトロフィー#dをかくとくしました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180ADC",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180ADC",
+  "rom_off": "0x0B19BC",
+  "slot_cap": 40,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555012,
+    "lo_rom": 555016,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "銀のトロフィー#gをかくとくしました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B04",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B04",
+  "rom_off": "0x0B19E4",
+  "slot_cap": 40,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555096,
+    "lo_rom": 555100,
+    "mode": "ADDIU",
+    "jal": "0x80042D5C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "金のトロフィー#kをかくとくしました！",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B40",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B40",
+  "rom_off": "0x0B1A20",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555204,
+    "lo_rom": 555232,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "そうごうせいせき",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B54",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B54",
+  "rom_off": "0x0B1A34",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555344,
+    "lo_rom": 555356,
+    "mode": "ADDIU",
+    "jal": null
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "バトル   のスコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B6C",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B6C",
+  "rom_off": "0x0B1A4C",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555496,
+    "lo_rom": 555500,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "= %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B74",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B74",
+  "rom_off": "0x0B1A54",
+  "slot_cap": 20,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555652,
+    "lo_rom": 555656,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "トータル・スコア",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B88",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B88",
+  "rom_off": "0x0B1A68",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555692,
+    "lo_rom": 555696,
+    "mode": "ADDIU",
+    "jal": "0x800580A0"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "= %7d点",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B90",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B90",
+  "rom_off": "0x0B1A70",
+  "slot_cap": 4,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 555792,
+    "lo_rom": 555796,
+    "mode": "ADDIU",
+    "jal": "0x8002FD6C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "#a",
+  "en": ""
+ },
+ {
+  "id": "ov04_80180B94",
+  "overlay": 4,
+  "format": "cstr",
+  "ram_addr": "0x80180B94",
+  "rom_off": "0x0B1A74",
+  "slot_cap": 8,
+  "ptr_sites": [],
+  "text_refs": [
+   {
+    "hi_rom": 556044,
+    "lo_rom": 556048,
+    "mode": "ADDIU",
+    "jal": "0x8002F02C"
+   }
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "dev_only": false,
+  "jp": "RESULT",
+  "en": ""
+ }
+]

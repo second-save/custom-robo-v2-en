@@ -1,0 +1,847 @@
+[
+ {
+  "id": "ch39_00039",
+  "pool_off": 57,
+  "raw_len": 338,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ここでは$C06２ｏｎ２バトル$C07の$R　ことだけを説明〔せつめい〕します。$W$P「カスタムロボの$R　きほんてきなあそび方を$R　まだ知らない人は、$W$P「シナリオモードの$R　“旅立ち編”　を少しだけあそんでから、$R　ここに来てね。$W$P「$S09・・・$S99それでははじめます。$W$R　ボクは説明役〔せつめいやく〕のシンイチ。$R　よろしくね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00193",
+  "pool_off": 403,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「あ、　これは$R　“$C06ツーオンツー$C07”　ってよむんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_001DE",
+  "pool_off": 478,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「２ｏｎ２というのは、$R　２人でチームをくんで戦うバトルなんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0022D",
+  "pool_off": 557,
+  "raw_len": 254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "シンイチ「そうだよ、　カリン。$R　とっても楽しそうだろ？$W$P「でもね、　じつは４人だけじゃなくて$R　$C06２人でも３人でも$R　あそぶことができる$C07んだよ。$W$P「そのことは、　またあとで説明するね。$W$R　まずはじっさいに$R　バトルのながれを見てみよう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0034C",
+  "pool_off": 844,
+  "raw_len": 126,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「バトルは一対一で行われるんだ。$W$P「パートナーが戦ってる間、$R　もう１人はホロセウムの外で$R　まってるんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_003CB",
+  "pool_off": 971,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「それははじまるまでの$R　お楽しみなんだ。$W$P「毎回、$R　どっちが先に出てくるかわからない」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00436",
+  "pool_off": 1078,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「さあ、　バトルがはじまるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00465",
+  "pool_off": 1125,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ここからが$R　２ｏｎ２のオリジナル・ルールだよ。$W$P「あぶなくなったら$C06#cボタン・上か$R　#eトリガーをおせば$R　パートナーとチェンジ$C07ができるんだ。$W$P「今、　チェンジするから見ててごらん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00538",
+  "pool_off": 1336,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「ただし、　ボタンをおして$R　チェンジできるのは、$R　$C06今戦ってる人だけ$C07なんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0059D",
+  "pool_off": 1437,
+  "raw_len": 430,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「まあ、　ちょっとまってよ。$W$R　このルールにはまだつづきがあるんだよ。$W$P「今のチェンジは$R　“$C06ノーマル・チェンジ$C07”　とよぶんだけど、$W$P「もう一つ、　例外〔れいがい〕として、$R　“$C06ダウン中チェンジ$C07”　があるんだ。$W$P「どういうことかというと、$R　$C06戦ってるロボがダウンしたときだけは$C07、$W$P「$C06今までとはぎゃくに$C07、$R　$C06外でまってる人がチェンジのボタンを$R　おすことができる$C07んだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0074C",
+  "pool_off": 1868,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「この２つのチェンジには、$R　ほかにもちがいがあるんだけど、$R　それはまたあとで説明するね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_007C2",
+  "pool_off": 1986,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「それはまだできないんだよ、$R　カリン」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_007F9",
+  "pool_off": 2041,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「いちどチェンジすると、$R　$C06７秒間〔びょうかん〕は$R　つぎのチェンジができない$C07んだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0086B",
+  "pool_off": 2155,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「でも、　このとおり、$R　あいてのチームは$R　とうぜんチェンジできるわけだね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_008D6",
+  "pool_off": 2262,
+  "raw_len": 258,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「つぎにエネルギー・ゲージと$R　勝ち負けについて説明するね。$W$P「おなじチームのロボでも$R　エネルギー・ゲージはべつべつなんだよ。$W$P「そして、　２人のうち、$R　$C06どちらかのエネルギーがなくなると$C07、$R　$C06そのチームの負けになる$C07んだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_009D9",
+  "pool_off": 2521,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「１人でばかり戦ってると$R　負けちゃうってことだよね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00A1E",
+  "pool_off": 2590,
+  "raw_len": 174,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「それは安心〔あんしん〕して。$R　とくべつルールがあるんだ。$W$P「$C06まってる人は自動的〔じどうてき〕に$R　エネルギーが$R　回復〔かいふく〕していく$C07んだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00ACD",
+  "pool_off": 2765,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「でも、　エネルギー１０００のうち$R　$C06１５０まで$C07しか回復しないんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00B2A",
+  "pool_off": 2858,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「いやいや、$R　１５０でもかなりねばることができるよ。$R　じっさいに戦ってみるとわかるはずだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00B99",
+  "pool_off": 2969,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「さいしょは$R　１０秒で１５０回復するよ。$W$P「でも、　$C06何度も回復させてると$C07、$R　$C06回復にかかる時間が$R　だんだん長くなっていく$C07んだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00C3C",
+  "pool_off": 3132,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「これでだいたい説明したかな？$R　これだけおぼえれば$R　もうあそべると思うよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00C99",
+  "pool_off": 3225,
+  "raw_len": 278,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04シンイチ「いっけない。$R　わすれるところだったよ。$W$P$F00「そうなんだ。$R　２ｏｎ２は４人そろってなくても$R　楽しむことができるのさ。$W$P「$C06メンバーが２人のときは$R　『１Ｐｖｓ２Ｐ』$C07　をえらんでね。$W$P「このばあい、　どっちも１人で$R　２体のロボを使って戦うんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00DB0",
+  "pool_off": 3504,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「そういうこと。$R　でも、　ルールは$R　今まで説明したのとかわらないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00E07",
+  "pool_off": 3591,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「それから、$R　$C06メンバーが３人のときは$R　『１Ｐｖｓ２Ｐ３Ｐ』　$C07をえらんでね。$W$P「このばあいは、$R　１Ｐがわは１人で２体を使い、$R　２Ｐと３Ｐはチームをくんで戦うんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00EC8",
+  "pool_off": 3784,
+  "raw_len": 176,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「あとはテクニックを$R　ちょっとだけ紹介〔しょうかい〕しておくね。$W$P「さっき、　チェンジには$R　ノーマル・チェンジとダウン中チェンジが$R　あるっていったよね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_00F79",
+  "pool_off": 3961,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じつは、　$C06ダウン中チェンジで$R　入れかわって出てきたロボは$C07、$R　$C06しばらくの間$C07、　$C06無敵〔むてき〕なんだ$C07！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0100A",
+  "pool_off": 4106,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「そう、$R　だいじなことだからくりかえすね。$W$P「$C06ダウン中チェンジのときだけは$R　チェンジして出てきたロボは$R　しばらく無敵$C07なんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_010A5",
+  "pool_off": 4261,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「そうだね。$W$R　でも、　ムリにチェンジするひつようも$R　ないんだよ。$W$P「いちばんだいじなのは$R　状況判断〔じょうきょうはんだん〕って$R　ことさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01148",
+  "pool_off": 4424,
+  "raw_len": 232,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「チームワークといえば、$R　さいごにもう一つ。$W$P「さいしょにカスタマイズをきめるときに$R　パートナーと話し合っておくと$R　いいかもね。$W$P「１人が近きょり用のカスタマイズをしたら、$R　もう１人は遠きょり用にするとか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01231",
+  "pool_off": 4657,
+  "raw_len": 116,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゃ、$R　これでボクらの説明はおしまい。$W$P「あとは実戦〔じっせん〕で$R　いろいろためしてみてね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_012A6",
+  "pool_off": 4774,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04シンイチ「いや、$R　そこまであつめなくても$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_012E7",
+  "pool_off": 4839,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「アタシはきき役のカリン。$W$R　元気じるしのコマンダーむすめよ。$R　よろしく。$W$P$F04「シンちゃん、　さっそくだけど$R　“２ｏｎ２”　ってどうよむの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0138C",
+  "pool_off": 5004,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「なるほど　“ツーオンツー”　ね。$W$R　りょうかいオッケーよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_013D7",
+  "pool_off": 5079,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「へぇ〜、　ということは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01404",
+  "pool_off": 5124,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「こっちのチームに２人・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0142F",
+  "pool_off": 5167,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「こっちのチームにも２人・・・$W$R$F00　つまり、　$C06２人ずつチームをくんで$R　４人で対戦する$C07のね！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_014A8",
+  "pool_off": 5288,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「ペアの２人のうち、$R　どっちのロボが先にしゅつげきするの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_014F3",
+  "pool_off": 5363,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「わぁ、　ドキドキしちゃうね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0151E",
+  "pool_off": 5406,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「ここまでは$R　ほかのバトルとかわらないね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01557",
+  "pool_off": 5463,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「なるほど、$R　$C06#cボタン・上か#eトリガー$C07をおせば$R　戦う人がいっしゅんで入れかわるのね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_015C4",
+  "pool_off": 5572,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「えっ？$R　外でまってる人はボタンをおせないの？$W$P$F05「そんなのズルイよ。$W$R　まってる方だって$R　自分から戦いに入りたいよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01653",
+  "pool_off": 5715,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「なるほど。$R　それはだいじなルールね。$W$P「$C06パートナーがダウンしてるときだけは$C07、$R　$C06まってる方がチェンジできる$C07のね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_016E6",
+  "pool_off": 5862,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「あっ！$R　今チェンジしたばかりのロボが負けそう！$W$R　早くまたチェンジしなきゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01747",
+  "pool_off": 5959,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「えっ？　どうして？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0176A",
+  "pool_off": 5994,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「そうかぁ。$R　チェンジしほうだい$R　というわけじゃないのね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_017B5",
+  "pool_off": 6069,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「なーるほど、$R　このへんにいろいろ$R　かけひきがありそうね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01800",
+  "pool_off": 6144,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「エネルギーがへってきたら$R　ぜったいにチェンジしなくちゃ$R　ダメってことね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0185B",
+  "pool_off": 6235,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「でも、$R　エネルギーがゼロに近くなっちゃうと$R　戦いに出にくくなるね。$W$P「　『あとちょっとダメージをうけたら$R　おわりだー！』　って思うと$R　こわいもんね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01908",
+  "pool_off": 6408,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「$C06エネルギーの自動回復$C07？$W$R$F00　へぇ、　それ、　うれしいじゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_0195F",
+  "pool_off": 6495,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「たった１５０なの？$R　それいじょうは元にもどらないの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_019A6",
+  "pool_off": 6566,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「ふうん、　おもしろそうね。$W$R$F00　それで、$R　どのくらいの時間で回復するの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01A05",
+  "pool_off": 6661,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ワオッ！　スリリングゥ！$W$R　$C06戦いが長びくほどエネルギーが$R　回復しにくくなっていく$C07のね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01A76",
+  "pool_off": 6774,
+  "raw_len": 120,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「あ、　そうだ、　シンちゃん！$W$P「さっき、　２ｏｎ２が$R　２人や３人でもあそべるとか$R　いってなかった？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01AEF",
+  "pool_off": 6895,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「つまり、$R　ロボを２体ずつあやつって戦う、$R　１Ｐと２Ｐの対戦ってことね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01B4A",
+  "pool_off": 6986,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「１人で２体をあやつるなんて、$R　なれるまで、　あたまが$R　こんらんしちゃいそうだね、　ヘヘ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01BB5",
+  "pool_off": 7093,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「１Ｐ対２Ｐ＋３Ｐチームの$R　対戦ってことね。$W$P「シンちゃん、　アタシ、$R　ルールかんぺきわかっちゃったよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01C32",
+  "pool_off": 7218,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「戦ってる人がチェンジできるのが$R　ノーマル・チェンジ、$W$P「まってる人がチェンジできるのが$R　ダウン中チェンジよね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01CB7",
+  "pool_off": 7351,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「えっ？$R　無敵って、　あいての攻撃〔こうげき〕を$R　うけないってこと？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01D0E",
+  "pool_off": 7438,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「へえ〜、　それってうまく使えば$R　ピンチをチャンスにかえることが$R　できるかもしれないね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01D77",
+  "pool_off": 7543,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「チームワークが$R　勝負のきめ手って感じだね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01DB2",
+  "pool_off": 7602,
+  "raw_len": 234,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「なるほど！$R　$C06弱点をカバーし合うカスタマイズに$R　しておいて$C07、$W$P「$C06あいてに合わせて$R　ゆうりなロボを出したりする$C07んだね！$W$P「１体のロボを使ってたときより$R　かんがえることがふえて$R　おもしろそうね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01E9D",
+  "pool_off": 7837,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「よーし！$R　友だち１００人あつめてこなくちゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01F31",
+  "pool_off": 7985,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｔｗｏｎｔｗｏ］「２ｏｎ２解説」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch39_01F68",
+  "pool_off": 8040,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｔｗｏｎｔｗｏ　「２ｏｎ２解説」#t$Rｓｈｉｎｉｃｈｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch39_01FA9",
+  "pool_off": 8105,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｔｗｏｎｔｗｏ　「２ｏｎ２解説」#t$Rｋａｒｉｎ．ａｃｔ$W",
+  "en": ""
+ }
+]

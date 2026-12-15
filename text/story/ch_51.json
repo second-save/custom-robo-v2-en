@@ -1,0 +1,1072 @@
+[
+ {
+  "id": "ch51_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ch51_000DD",
+  "pool_off": 221,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_0014D",
+  "pool_off": 333,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_001C5",
+  "pool_off": 453,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_001EB",
+  "pool_off": 491,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_00461",
+  "pool_off": 1121,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_00598",
+  "pool_off": 1432,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「何ということだ！$R　まさかドレッドがふっかつしたとは・・・！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_005E5",
+  "pool_off": 1509,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「ま、　まて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00600",
+  "pool_off": 1536,
+  "raw_len": 318,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$A00君！$R　見ていたのか！？$W$R　たいへんなことがおこってしまった！$W$P「１年前にかいめつしたはずの$R　悪の組織　“ドレッド”　が$R　ふっかつしたらしいのだ！$W$P「ヤツらめ、$R　メインコンピュータ・ルームから$R　きみつデータをぬすみ出すつもりだ！$W$P「$A00君、　たのむ！$R　ヤツらの悪事をくいとめてくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00783",
+  "pool_off": 1923,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「$A00君、　たのんだぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_007A8",
+  "pool_off": 1960,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「そうか。$R　ドレッドのれんちゅうはとりにがしたが、$R　データはぶじというわけか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00807",
+  "pool_off": 2055,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「ドレッドがふっかつとは$R　たいへんなことになってしまったのぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00858",
+  "pool_off": 2136,
+  "raw_len": 402,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「それはそうと、　$A00君、$R　だいじな話をわすれるところだった。$W$P「キミをここによんだのはな、$R　またバトルのデータを$R　とらせてもらおうと思っていたんだよ。$W$P「だが、　ここはじけんのあとで$R　ゴタゴタしとるし、　めいわくだろう。$W$R　ばしょをかえよう。$W$P「すまないが、$R　この先のエリアにあるワシの研究所まで$R　来てくれないか。$W$P「　“ロボ博士の課題パート１”$R　というたてものだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_009EB",
+  "pool_off": 2539,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「は、　博士、　まずいぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00A14",
+  "pool_off": 2580,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「ヤツらはすべての部屋を$R　せんきょしているようじゃ。$W$P「とちゅうの部屋の$R　やみコマンダーをたおさんと$R　先へはすすめない！$W$P「気をつけていくんじゃぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00AC1",
+  "pool_off": 2753,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「$A00君、$R　キミのかつやくはきいておる。$R　キミならできるはずじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00B16",
+  "pool_off": 2838,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「$A00君、$R　ほんとうにありがとう、$R　ふぉっふぉっふぉ。$W$P「キミのおかげで$R　だいじなロボの研究データを$R　悪用されなくてすんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00BAB",
+  "pool_off": 2987,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「ポリス隊には$R　すでにれんらくずみですじゃ。$R　すぐにちょうさが入ることでしょう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00C0C",
+  "pool_off": 3084,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ラムダ会長「$A00君、$R　ワタシからもおれいをさせてほしい。$W$P「今いるエリアから$R　ちょくせつ移動できるエリアには$R　すべて行けるようにしておこう。$W$P「これで、　行動できるはんいが$R　いっきにふえるぞ。$W$P「あちこち行ってみるとよい、$R　ふぉっふぉっふぉ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00D1E",
+  "pool_off": 3358,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00女「ロボメーカー・ラムダ社の$R　セキュリティも大したことないね、$R　フフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00D71",
+  "pool_off": 3441,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00女「ゴウセツ！$R　きみつデータをコピーしに行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00DB5",
+  "pool_off": 3509,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「クソッ！$W$R　さっきからきみつデータのコピーを$R　こころみてるんだけど・・・$W$P$F02「プロテクトが$S09・・・$S99$R　どうしてもはずれないんだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00E56",
+  "pool_off": 3670,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「コンピュータから$R　ひみつをとり出せないように$R　カギがかけられてるってことさ！$W$P$F02「まさか、　こんなに何重にも$R　げんじゅうにかけられてるとは$R　思わなかったよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00F0F",
+  "pool_off": 3855,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「何だって・・・！？$W$R　こんなガキがオマエを$R　たおしたっていうのかい！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_00F6A",
+  "pool_off": 3946,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ミナモ「くっ・・・！$W$R　コマンダーってのはこれだから$R　こわいんだよ。$W$P$F05「年れいにかんけいなく、$R　ときどき天才的な才能を$R　もったヤツがあらわれるんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0102E",
+  "pool_off": 4142,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ミナモ「戦うんだろ？$R　デッキの前に立ちな。$R　それともにがしてくれるのかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01085",
+  "pool_off": 4229,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「今回のさくせんはしっぱいだ！$W$R$F01　オマエをたおしてにげる！$R　さあ、　勝負よ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_010F3",
+  "pool_off": 4339,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミナモ「アタシはゴウセツほど$R　たんじゅんじゃないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0113C",
+  "pool_off": 4412,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミナモ「ア〜ラ、　ボクちゃん、$R　お姉さんのみりょくにダウンかな〜？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01190",
+  "pool_off": 4496,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ミナモ「くっ！　なるほど$S09・・・$S99$W$R　やるね、　アンタ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_011D5",
+  "pool_off": 4565,
+  "raw_len": 272,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「もうアタシたちは戦えない・・・。$W$R　かんねんするから$R　もうロボをしまっておくれよ・・・。$W$P「違法パーツをつけて戦うと$R　パワーのしょうひもはげしいんだ。$W$P「ほら$S09・・・$S99さわってごらん。$W$R　お姉さんのしんぞう、$R　バクバクいってるだろ・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_012F5",
+  "pool_off": 4853,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミナモ「バカが！　ひっかかったね！$W$P「あのていどのバトルで$R　うごけなくなるほど$R　ヤワなきたえ方はしてないよ！$W$P$F00「さあ、　ゴウセツ、　にげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_013AC",
+  "pool_off": 5036,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00大男「ムッシッシ！$R　この研究所はワシら　“ドレッド”　が$R　せんきょしたズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01405",
+  "pool_off": 5125,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴウセツ「はいズラ、　ミナモのアネさん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0143B",
+  "pool_off": 5179,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「おっと$R　ワシをたおさないかぎり、$R　先へはすすめないズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0148A",
+  "pool_off": 5258,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「戦うかくごができたなら$R　デッキの前に立つズラ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_014CB",
+  "pool_off": 5323,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「フガーッ！？$R　もうここまでたどりついたズラか！？$W$P「今、　おくでミナモのアネさんが$R　データをコピーするところズラ！$W$P「その間、　ワシが時間かせぎをするズラ！$W$R$F01　だから勝負ズラ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_0159E",
+  "pool_off": 5534,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴウセツ「ワシのパワーバトルに$R　おどろくズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_015D7",
+  "pool_off": 5591,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ムッシッシ！$R　これが　“ドレッド四天王”$R　ゴウセツさまの実力ズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01630",
+  "pool_off": 5680,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴウセツ「グェェッ！$R　こ、　こんなバカなズラ！$W$R　ズラかるズラズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01681",
+  "pool_off": 5761,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ミナモのアネさん、$R　も、　もうしわけないズラ！$W$P「ワシ、　負けちまったズラ！$W$R　おっ手をくいとめられなかったズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0170C",
+  "pool_off": 5900,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴウセツ「ア、　アネさん、$R　ワシにもわかるように$R　説明してほしいズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0175F",
+  "pool_off": 5983,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴウセツ「アネさん！$W$R　もうそこにおっ手が・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0179C",
+  "pool_off": 6044,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「アネさん、$R　コイツ、　けっこうやるズラよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_017E9",
+  "pool_off": 6121,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「せめて違法パーツを$R　ひとそろいもってきてれば・・・$R　『こうかい先に立たず』　ズラ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0185E",
+  "pool_off": 6238,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「おっと$R　オレをたおさないかぎり、$R　先へはすすめないぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_018AB",
+  "pool_off": 6315,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_018E8",
+  "pool_off": 6376,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ドレッドを立てなおすため、$R　われわれには$R　さいしんの研究データがひつようなのだ！$W$P「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_01985",
+  "pool_off": 6533,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッつぶしてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_019AC",
+  "pool_off": 6572,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ドレッドふっかつの$R　ジャマをする者は、$R　ようしゃなくたたきつぶす！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01A05",
+  "pool_off": 6661,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「ぐ$S09・・・$S99$R　ミ、　ミナモさま、　ゴウセツさま、$R　も、　もうしわけございません・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01A86",
+  "pool_off": 6790,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（気をうしなってるみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01AAE",
+  "pool_off": 6830,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_01B0A",
+  "pool_off": 6922,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「おっと$R　アタシをたおさないかぎり、$R　先へはすすめないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01B59",
+  "pool_off": 7001,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01B98",
+  "pool_off": 7064,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ここをとおすわけには$R　いかないよ！　アタシと勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_01BE3",
+  "pool_off": 7139,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッつぶしてやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01C37",
+  "pool_off": 7223,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "研究員「ドレッドが$R　ふっかつしていたとは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01C77",
+  "pool_off": 7287,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "研究員「おくの部屋には$R　カスタムロボにかんする$R　さいしんの研究データがあるんだ。$W$P「これをぬすまれたら$R　たいへんなことになるぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01D2F",
+  "pool_off": 7471,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０８］「研究所をねらうカゲ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch51_01D64",
+  "pool_off": 7524,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01DA3",
+  "pool_off": 7587,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01DC6",
+  "pool_off": 7622,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01E33",
+  "pool_off": 7731,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch51_01E4E",
+  "pool_off": 7758,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch51_01EB1",
+  "pool_off": 7857,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01EF4",
+  "pool_off": 7924,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01F9D",
+  "pool_off": 8093,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_01FD8",
+  "pool_off": 8152,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｌａｍｂｄａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_02013",
+  "pool_off": 8211,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｍｉｎａｍｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0204E",
+  "pool_off": 8270,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「今回のさくせんはしっぱいだ！$W$R$F01　オマエをたおしてにげる！$R　さあ、　勝負よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_020B1",
+  "pool_off": 8369,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$Rｇｏｓｅｔｓｕ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_020EE",
+  "pool_off": 8430,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「フガーッ！？$R　もうここまでたどりついたズラか！？$W$P「今、　おくでミナモのアネさんが$R　データをコピーするところズラ！$W$P「その間、　ワシが時間かせぎをするズラ！$W$R$F01　だから勝負ズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_021BF",
+  "pool_off": 8639,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_02204",
+  "pool_off": 8708,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ドレッドを立てなおすため、$R　われわれには$R　さいしんの研究データがひつようなのだ！$W$P「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0229F",
+  "pool_off": 8863,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_022E4",
+  "pool_off": 8932,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ここをとおすわけにはいかん！$R　オレと勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_02325",
+  "pool_off": 8997,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_0236A",
+  "pool_off": 9066,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_023AF",
+  "pool_off": 9135,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ここをとおすわけには$R　いかないよ！　アタシと勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_023F8",
+  "pool_off": 9208,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch51_02441",
+  "pool_off": 9281,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０８　「研究所をねらうカゲ」#t$RＥＸＴＲＡ／ｓｔａｆｆ＿３．ａｃｔ$W",
+  "en": ""
+ }
+]

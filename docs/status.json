@@ -29,8 +29,8 @@
     {
       "phase": 4,
       "name": "Extract",
-      "check": "<roundtrip test command>",
-      "passes": false
+      "check": "/opt/homebrew/bin/python3.14 -X utf8 -m unittest tests/test_roundtrip.py",
+      "passes": true
     },
     {
       "phase": 5,

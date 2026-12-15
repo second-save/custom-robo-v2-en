@@ -1,0 +1,695 @@
+[
+ {
+  "id": "ch50_00000",
+  "pool_off": 0,
+  "raw_len": 24,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch50_000C7",
+  "pool_off": 199,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00122",
+  "pool_off": 290,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_0019A",
+  "pool_off": 410,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_001C7",
+  "pool_off": 455,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_003BC",
+  "pool_off": 956,
+  "raw_len": 214,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ハーイ、　$A00、$R　また会いマシタネ！$R　ボクがこのフォートのガイドネ！$W$P「ここのルールは$R　“ノンリミット・バトル”　デース！$W$P$F01「思いっきり戦うがいいネ！$R　それじゃ、　さっそく行くネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_004B9",
+  "pool_off": 1209,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ボクのじゅんばんはまだデース」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_0050A",
+  "pool_off": 1290,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「じゅんびがよければ$R　デッキの前に立つネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00545",
+  "pool_off": 1349,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「では、　ラストバトル、$R　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_005B5",
+  "pool_off": 1461,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ヘイ、　レッツバトルネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_005EA",
+  "pool_off": 1514,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ユー、$R　もっとファイティング・スピリット$R　高めないとダメね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00653",
+  "pool_off": 1619,
+  "raw_len": 390,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ジェイク「オー！$R　ユー、　ナイス・コマンダーネ！$W$P$F00「ホットなバトルのおかえしに$R　今ボクが使ってたイーグルガンについて$R　おしえてあげるネ。$W$P「イーグルガンは空中うちでばらまいて$R　地上うちであいてのうごきを$R　とめるように使うネ。$W$P$F05「でも、　空中でばらまきすぎてると$R　ねらいうちされるネ。$R　気をつけまショー。$W$P$F00「・・・もういちど説明テルユーしマスカァ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_007F0",
+  "pool_off": 2032,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「イーグルガンについて$R　おしえてあげるネ。$W$P「イーグルガンは空中うちでばらまいて$R　地上うちであいてのうごきを$R　とめるように使うネ。$W$P$F05「でも、　空中でばらまきすぎてると$R　ねらいうちされるネ。$R　気をつけまショー。$W$P$F00「・・・もういちど説明テルユーしマスカァ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00917",
+  "pool_off": 2327,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「では、　もうひとつ$R　プレゼント・フォーユー！$W$P「となりの研究所へ$R　行ってみるといいネ！$W$P「ロボ博士がキミのこと、$R　まってるそうデース！$R　何かいいことあると思うヨ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_009E1",
+  "pool_off": 2529,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジェイク「おしゃべりよりも$R　バトルでコミュニケーション！$R　これ、　コマンダーのじょうしきネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00A5C",
+  "pool_off": 2652,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00A97",
+  "pool_off": 2711,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「おら、　あまえてるんじゃないぞ！$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00B00",
+  "pool_off": 2816,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「にがい敗北をあじわわせてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00B2F",
+  "pool_off": 2863,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あまい、　あますぎる！$R　まるでココアにさとう３ばいだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00B76",
+  "pool_off": 2934,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「負けのあじはしょっぱいねえ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00BB5",
+  "pool_off": 2997,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立ってください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00BF4",
+  "pool_off": 3060,
+  "raw_len": 212,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「はじめまして、　どうぞよろしく。$W$P「カスタムロボっておもしろいですね。$W$R　しばらく前にはじめたんですけど、$R　すっかりハマッちゃいました。$W$P「じゃ、　さっそくお手合わせ$R　ねがいましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00CC9",
+  "pool_off": 3273,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「いざ、　じんじょうに！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00CEE",
+  "pool_off": 3310,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「ワタシの一本勝ちですね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00D15",
+  "pool_off": 3349,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「おあいて、$R　どうもありがとうございました！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00D57",
+  "pool_off": 3415,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00D90",
+  "pool_off": 3472,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「つぎはワタシの番よ。$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00DD1",
+  "pool_off": 3537,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「しなやかな戦いを見せてあげる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00DFE",
+  "pool_off": 3582,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「アナタには$R　のびやかさがたりないわね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00E33",
+  "pool_off": 3635,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「アナタのバトルって$R　とってもかろやかでステキね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00E7B",
+  "pool_off": 3707,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00EBA",
+  "pool_off": 3770,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_00F0F",
+  "pool_off": 3855,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「ラッシュ！　ラッシュ！！　ラッシュ！！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00F46",
+  "pool_off": 3910,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「うおおっ！$R　このままつきすすむぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00F79",
+  "pool_off": 3961,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うおおっ！？$W$R　き、　気合い負けかぁ・・・！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_00FE5",
+  "pool_off": 4069,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０７］「ジェイクのバトルフォート」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch50_01020",
+  "pool_off": 4128,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01065",
+  "pool_off": 4197,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01088",
+  "pool_off": 4232,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_010F5",
+  "pool_off": 4341,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch50_01110",
+  "pool_off": 4368,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch50_01173",
+  "pool_off": 4467,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_011B0",
+  "pool_off": 4528,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「では、　ラストバトル、$R　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01209",
+  "pool_off": 4617,
+  "raw_len": 388,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ジェイク「オー！$R　ユー、　ナイス・コマンダーネ！$W$P$F00「ホットなバトルのおかえしに$R　今ボクが使ってたイーグルガンについて$R　おしえてあげるネ。$W$P「イーグルガンは空中うちでばらまいて$R　地上うちであいてのうごきを$R　とめるように使うネ。$W$P$F05「でも、　空中でばらまきすぎてると$R　ねらいうちされるネ。$R　気をつけまショー。$W$P$F00「・・・もういちど説明テルユーしマスカァ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_0138E",
+  "pool_off": 5006,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「イーグルガンについて$R　おしえてあげるネ。$W$P「イーグルガンは空中うちでばらまいて$R　地上うちであいてのうごきを$R　とめるように使うネ。$W$P$F05「でも、　空中でばらまきすぎてると$R　ねらいうちされるネ。$R　気をつけまショー。$W$P$F00「・・・もういちど説明テルユーしマスカァ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_014B3",
+  "pool_off": 5299,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_014FE",
+  "pool_off": 5374,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「おら、　あまえてるんじゃないぞ！$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01565",
+  "pool_off": 5477,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_015B0",
+  "pool_off": 5552,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「はじめまして、　どうぞよろしく。$W$P「カスタムロボっておもしろいですね。$W$R　しばらく前にはじめたんですけど、$R　すっかりハマッちゃいました。$W$P「じゃ、　さっそくお手合わせ$R　ねがいましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01683",
+  "pool_off": 5763,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_016CE",
+  "pool_off": 5838,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「つぎはワタシの番よ。$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_0170D",
+  "pool_off": 5901,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０７　「ジェイクのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch50_01758",
+  "pool_off": 5976,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「バトルは気合いだ！$R　ひたすらつきすすむぜ！$R　おらぁ、　戦うぞ！！」$W",
+  "en": ""
+ }
+]

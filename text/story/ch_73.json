@@ -1,0 +1,1033 @@
+[
+ {
+  "id": "ch73_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch73_000FB",
+  "pool_off": 251,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_00148",
+  "pool_off": 328,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_001C0",
+  "pool_off": 448,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_001E6",
+  "pool_off": 486,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_0043E",
+  "pool_off": 1086,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_005B3",
+  "pool_off": 1459,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シノノメ「戦うかくごができたなら$R　デッキの前に立つがよい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_005F6",
+  "pool_off": 1526,
+  "raw_len": 570,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シノノメ「ここまでやってくるとは$R　みごとなものだな、$R　$A00君。$W$P「ワタシがドレッドの総帥、$R　シノノメだ。$W$P「$S09・・・$S99ここまでの道のりは長かった。$W$P「けいむしょからだっそうし、$R　ちりぢりばらばらになった$R　なかまをあつめ・・・$W$P「ようやくここまで$R　組織をさいけんすることができた。$W$P「われわれがいない間にゴライアスが$R　せいりょくをかくだいするなど、$R　はがゆい思いもしてきた。$W$P「だが、　もうそれもおわりだ。$R　ドレッドふっかつのときは来た！$W$P$F01「リハビリもかねて$R　キミをひねりつぶしてあげよう。$W$R　さあ、　用意はいいかね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_0083A",
+  "pool_off": 2106,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シノノメ「しんのやみを見せてやろうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00873",
+  "pool_off": 2163,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シノノメ「ふふふ、$R　ワタシにたてついたそのどきょう、$R　悪くはないな。$W$P「オマエのその力、$R　ドレッドにあずけてはみないか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00909",
+  "pool_off": 2313,
+  "raw_len": 228,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02シノノメ「うがあぁぁぁ・・・、$W$R　こ、　こんな$S09・・・$S99バカな$S09・・・$S99$W$P$F04「世界せいふくのゆめは$S09・・・$S99$W$R　ここで$S09・・・$S99$Wまたも$S09・・・$S99$W$R　ついえる$S09・・・$S99のか$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00A14",
+  "pool_off": 2580,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「おくには$R　地獄のコマンダーたちが$R　まちうけているよ！$W$P「とくに四天王は手ごわいよ！$W$R　そこまでたどりつければいいけどね、$R　ホーッホッホッホ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00ABE",
+  "pool_off": 2750,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「アタシをたおさないと$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00AFB",
+  "pool_off": 2811,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00B38",
+  "pool_off": 2872,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ドレッドふっかつのため、$R　アタシは戦う！$R　さあ、　行くよ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_00B8B",
+  "pool_off": 2955,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッちぎりで行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00BB2",
+  "pool_off": 2994,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「これがドレッドの$R　やみコマンダーの力よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00BEF",
+  "pool_off": 3055,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「ぐっ$S09・・・$S99$R　シノノメさま、$R　も、　もうしわけございません」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00C58",
+  "pool_off": 3160,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（気をうしなってるみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00C80",
+  "pool_off": 3200,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「アタシをたおさないと$R先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00CB7",
+  "pool_off": 3255,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00CF0",
+  "pool_off": 3312,
+  "raw_len": 392,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ワタシたちドレッドと$R　ゴライアスは、$R　むかしからライバルどうしなのよ。$W$P「ワタシ、　ホントは$R　どっちに入団してもよかったんだけど$S09・・・$S99$R　きめ手はユニフォームね。$W$P「ゴライアスのユニフォーム、$R　あれだけはちょっと・・・。$W$P「でも、　ああいうのが$R　すきな子もいるのよねぇ。$W$P$F01「・・・まあ、　そんな話はどうでもいいわ。$R　バトルと行きましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_00E79",
+  "pool_off": 3705,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッたくってやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00EA0",
+  "pool_off": 3744,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「これがドレッドの$R　やみコマンダーの力よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00EE0",
+  "pool_off": 3808,
+  "raw_len": 124,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ドレッドのやかたへようこそ！$W$P「さっそく説明といこうか。$R　ここのルールは$R　“ノンリミット・バトル”　だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_00F5D",
+  "pool_off": 3933,
+  "raw_len": 406,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「それと、$R　総帥〔そうすい〕シノノメさまから$R　ことづてが一つある。$W$P「ここではパーツ転送を$R　すべてオンにしてやるそうだ。$W$P「つまり、　オマエが勝ったばあい、$R　われわれの使っていた違法パーツも$R　手に入れることができるのだ。$W$P「ここまで１人でやってきた$R　オマエへのごほうびというわけだ。$W$P「違法パーツはいいぞ、　ふふふ。$W$R　オマエも違法パーツの$R　みりょくにとりつかれるがいい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_010F4",
+  "pool_off": 4340,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「オレをたおさないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0112F",
+  "pool_off": 4399,
+  "raw_len": 280,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ビルの地下などにある$R　やみのかけバトル会場を$R　見たことがあるかもしれないが、$W$P「あれはわれわれ$R　ドレッドがかいさいしていたものなのだ。$W$P「今はやすんでいるが、　もう少ししたら$R　またはじめたいものだ、　ふふふ。$W$P$F01「さて、　バトルをはじめようか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_01248",
+  "pool_off": 4680,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッちらかしてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01271",
+  "pool_off": 4721,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「これがドレッドの$R　やみコマンダーの力だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_012C0",
+  "pool_off": 4800,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ワシをたおさないと$R　先へはすすめないズラ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_012FD",
+  "pool_off": 4861,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴウセツ「戦うかくごができたなら$R　デッキの前に立つズラ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0133E",
+  "pool_off": 4926,
+  "raw_len": 330,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ドレッドのやかたに$R　よう来たズラ！$W$P「ドレッド四天王の１人$R　“あらぶる鬼神”$R　ゴウセツズラ！$W$P「いっておくが、　ほんとうは$R　ドレッドの基地はこんなひんじゃくじゃ$R　なかったズラぞ。$W$P「むかしはもっと$R　りっぱな基地があったけど、$R　今はこんなところでがまんしてるズラ。$W$P$F01「さあ、　勝負ズラ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_01489",
+  "pool_off": 5257,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゴウセツ「行くズラ！$R　ワシのパワーバトルにおどろくズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_014CC",
+  "pool_off": 5324,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0151F",
+  "pool_off": 5407,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゴウセツ「グハアァーッツ！$R　ズラズラズラの・・・$W$R　ズララララアァッ・・・！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0158E",
+  "pool_off": 5518,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ミナモ「アタシをたおさなきゃ$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_015C9",
+  "pool_off": 5577,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ミナモ「戦うかくごができたなら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01606",
+  "pool_off": 5638,
+  "raw_len": 468,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「おっと、　あせっちゃダメよ、$R　ぼうや。$W$P「今、　アタシのバネッサに$R　アイシャドーしてる$S04と・こ・な・の$S99。$W$P$F00「$S09・・・$S99$Wさあ、　できたわ。$W$R　バネッサ$S09・・・$S99アナタ、$R　アタシににて、　ホントにキレイだねぇ。$W$P「さて、　アナタとは$R　いちど研究所で会ってたわね。$W$P「あらためて自己紹介するわね。$W$R　“妖艶〔ようえん〕の女戦士”$R　ミナモよ！$W$P$F01「さあ、　はじめましょうか。$W$R　お姉さんがかわいがってあげるよ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_017DB",
+  "pool_off": 6107,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミナモ「お姉さんが天国に$R　つれてって$S09あ・げ・る$S99！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0181E",
+  "pool_off": 6174,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ミナモ「アラ〜、　お姉さん、$R　ちょっとせめすぎちゃったかしらン？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01869",
+  "pool_off": 6249,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ミナモ「アンタ、　やるわね・・・！$W$R$F05　お子ちゃまあつかいしたことだけは$R　わびておくわ。$W$P$F00「・・・アンタ、　よく見るとカワイイね。$R　お姉さんのタイプかも、　ウフフ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01930",
+  "pool_off": 6448,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ボクをたおさなければ$R　先へはすすめないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0196B",
+  "pool_off": 6507,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「戦うかくごができたなら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_019AC",
+  "pool_off": 6572,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ホムラ「やあ、　$A00君、$R　ドレッドふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「あらためて自己紹介しておこうか。$W$R　“異端〔いたん〕のやみ軍師〔ぐんし〕”$R　ホムラだ。$W$P「ボクはもともとドレッドの人間でね。$R　古巣〔ふるす〕へもどってきたわけさ。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_01AED",
+  "pool_off": 6893,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ムーブ・オン！$R　オラクルヘッド！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01B20",
+  "pool_off": 6944,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ホムラ「ボクの自律機動型ロボは$R　パーフェクトなのさ、$R　あーっはははははっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01B77",
+  "pool_off": 7031,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ホムラ「ぐっ$S09・・・$S99、$R　ボクのプログラムが$R　またしてもやぶれるとは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01BD2",
+  "pool_off": 7122,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（もはや戦意を$R　うしなっているみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01C13",
+  "pool_off": 7187,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「ボクをたおさなければ$R　先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01C4E",
+  "pool_off": 7246,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「戦うかくごができたなら$R　デッキの前に立ちなよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01C8D",
+  "pool_off": 7309,
+  "raw_len": 482,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「やあ、　$A00君、$R　また会えたね。$W$P「あらためて自己紹介しよう。$R　“伝説のカマイタチ”　スバルさ。$W$R　いい異名〔いみょう〕だろ、　ふふふ。$W$P「ボクはね、　キミのような$R　強いコマンダーに会えると$R　ゾクゾクしてくるんだ。$W$P「それも、　おもての世界で正義づらして、$R　けんぜんにバトルしてるような$R　ヤツなら、　なおさらね。$W$P「そういうコマンダーを$R　立ちなおれないほどにたたきつぶすのが$R　かいかんなのさ！$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_01E70",
+  "pool_off": 7792,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01スバル「ふふふ、$R　たっぷりあそんであげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01EA7",
+  "pool_off": 7847,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05スバル「キミ、　まさかそれでおわりかい？$W$R　$S09・・・$S99チェッ、　ガッカリだよ！$W$P$F00「あとはせいぜい$R　“正義の心”　と　“勇気”　を$R　おもちなぐらいかな、　ははは」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01F5E",
+  "pool_off": 8030,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02スバル「やみ戦士のエリートと$R　よばれたこのボクが$S09・・・$S99$R　ま、　またしても$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_01FF6",
+  "pool_off": 8182,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ３０］「ドレッドのやかた」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch73_02029",
+  "pool_off": 8233,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02066",
+  "pool_off": 8294,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02089",
+  "pool_off": 8329,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_020F6",
+  "pool_off": 8438,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch73_02111",
+  "pool_off": 8465,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch73_02174",
+  "pool_off": 8564,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_021B5",
+  "pool_off": 8629,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0225E",
+  "pool_off": 8798,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02293",
+  "pool_off": 8851,
+  "raw_len": 568,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シノノメ「ここまでやってくるとは$R　みごとなものだな、$R　$A00君。$W$P「ワタシがドレッドの総帥、$R　シノノメだ。$W$P「$S09・・・$S99ここまでの道のりは長かった。$W$P「けいむしょからだっそうし、$R　ちりぢりばらばらになった$R　なかまをあつめ・・・$W$P「ようやくここまで$R　組織をさいけんすることができた。$W$P「われわれがいない間にゴライアスが$R　せいりょくをかくだいするなど、$R　はがゆい思いもしてきた。$W$P「だが、　もうそれもおわりだ。$R　ドレッドふっかつのときは来た！$W$P$F01「リハビリもかねて$R　キミをひねりつぶしてあげよう。$W$R　さあ、　用意はいいかね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_024CC",
+  "pool_off": 9420,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0250F",
+  "pool_off": 9487,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ドレッドふっかつのため、$R　アタシは戦う！$R　さあ、　行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02560",
+  "pool_off": 9568,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_025A3",
+  "pool_off": 9635,
+  "raw_len": 390,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ワタシたちドレッドと$R　ゴライアスは、$R　むかしからライバルどうしなのよ。$W$P「ワタシ、　ホントは$R　どっちに入団してもよかったんだけど$S09・・・$S99$R　きめ手はユニフォームね。$W$P「ゴライアスのユニフォーム、$R　あれだけはちょっと・・・。$W$P「でも、　ああいうのが$R　すきな子もいるのよねぇ。$W$P$F01「・・・まあ、　そんな話はどうでもいいわ。$R　バトルと行きましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0272A",
+  "pool_off": 10026,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_0276D",
+  "pool_off": 10093,
+  "raw_len": 278,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ビルの地下などにある$R　やみのかけバトル会場を$R　見たことがあるかもしれないが、$W$P「あれはわれわれ$R　ドレッドがかいさいしていたものなのだ。$W$P「今はやすんでいるが、　もう少ししたら$R　またはじめたいものだ、　ふふふ。$W$P$F01「さて、　バトルをはじめようか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02884",
+  "pool_off": 10372,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_028C7",
+  "pool_off": 10439,
+  "raw_len": 328,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゴウセツ「ドレッドのやかたに$R　よう来たズラ！$W$P「ドレッド四天王の１人$R　“あらぶる鬼神”$R　ゴウセツズラ！$W$P「いっておくが、　ほんとうは$R　ドレッドの基地はこんなひんじゃくじゃ$R　なかったズラぞ。$W$P「むかしはもっと$R　りっぱな基地があったけど、$R　今はこんなところでがまんしてるズラ。$W$P$F01「さあ、　勝負ズラ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02A10",
+  "pool_off": 10768,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02A53",
+  "pool_off": 10835,
+  "raw_len": 466,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ミナモ「おっと、　あせっちゃダメよ、$R　ぼうや。$W$P「今、　アタシのバネッサに$R　アイシャドーしてる$S04と・こ・な・の$S99。$W$P$F00「$S09・・・$S99$Wさあ、　できたわ。$W$R　バネッサ$S09・・・$S99アナタ、$R　アタシににて、　ホントにキレイだねぇ。$W$P「さて、　アナタとは$R　いちど研究所で会ってたわね。$W$P「あらためて自己紹介するわね。$W$R　“妖艶〔ようえん〕の女戦士”$R　ミナモよ！$W$P$F01「さあ、　はじめましょうか。$W$R　お姉さんがかわいがってあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02C26",
+  "pool_off": 11302,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02C69",
+  "pool_off": 11369,
+  "raw_len": 318,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ホムラ「やあ、　$A00君、$R　ドレッドふっかつのおいわいに$R　来てくれたのかな、　ふふふ？$W$P「あらためて自己紹介しておこうか。$W$R　“異端〔いたん〕のやみ軍師〔ぐんし〕”$R　ホムラだ。$W$P「ボクはもともとドレッドの人間でね。$R　古巣〔ふるす〕へもどってきたわけさ。$W$P$F01「さて、　じゅんびの方はよろしいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02DA8",
+  "pool_off": 11688,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３０　「ドレッドのやかた」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch73_02DEB",
+  "pool_off": 11755,
+  "raw_len": 480,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「やあ、　$A00君、$R　また会えたね。$W$P「あらためて自己紹介しよう。$R　“伝説のカマイタチ”　スバルさ。$W$R　いい異名〔いみょう〕だろ、　ふふふ。$W$P「ボクはね、　キミのような$R　強いコマンダーに会えると$R　ゾクゾクしてくるんだ。$W$P「それも、　おもての世界で正義づらして、$R　けんぜんにバトルしてるような$R　ヤツなら、　なおさらね。$W$P「そういうコマンダーを$R　立ちなおれないほどにたたきつぶすのが$R　かいかんなのさ！$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W",
+  "en": ""
+ }
+]

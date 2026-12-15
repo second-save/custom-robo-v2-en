@@ -1,0 +1,955 @@
+[
+ {
+  "id": "ch49_00000",
+  "pool_off": 0,
+  "raw_len": 18,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ch49_000DC",
+  "pool_off": 220,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_00138",
+  "pool_off": 312,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_001BC",
+  "pool_off": 444,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_001E9",
+  "pool_off": 489,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_003DC",
+  "pool_off": 988,
+  "raw_len": 22,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "パーツレンタル・バトル",
+  "en": ""
+ },
+ {
+  "id": "ch49_003FC",
+  "pool_off": 1020,
+  "raw_len": 1254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「やあ、　はじめまして。$R　ボクの名はリヒトだ。$R　いごよろしく。$W$P「・・・といっても、$R　ボクらはみんなライバルどうし。$W$P「ひつよういじょうに$R　ベタベタなかよくする気はないから$R　そのつもりで。$W$P「・・・さて、$R　このコテージのルールは新登場$R　“パーツレンタル・バトル”　だ。$W$P「ここでは、　こちらから用意した$R　ガンを使って戦ってもらう。$W$P「しかも、　そのガンも、$R　バトルに勝つごとにへっていくぞ。$W$P「ガンいがいのパーツについては$R　“パーツとりあげバトル”　と$R　おなじルールになる。$W$P「つまり、　ロボ、　ボム、　ポッドは$R　自分のもってるものを使えるが、$R　使って勝つたびにへっていくのさ。$W$P「レッグだけは例外で、$R　何回でも自由に使える。$W$P「このルールのもくてきは、$R　ふだん使わないパーツを使って$R　いろいろな戦法を学んでもらうことさ。$W$P「今回はとくに$R　遠きょり戦にむいたガンばかりを$R　用意したよ。$W$P「これらをうまく生かすような$R　カスタマイズをして、$R　みごとバトルを勝ちぬいてごらん。$W$P$F05「$A00君といったっけ？$W$R　ゴライアスをつぶしたとかで$R　テングになってるみたいだけど、$W$P「これくらいのせいげんで$R　ツライとかいってるようじゃ、$R　キミの実力もしれたもんだね。$W$P$F00「きっちりクリアして$R　ボクらを感心させてほしいものだね、$R　えへへ。$W$P「・・・もう１回説明してあげようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_008E3",
+  "pool_off": 2275,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01リヒト「よーし、$R　ではさっそくスタートだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0093E",
+  "pool_off": 2366,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05リヒト「ボクのじゅんばんはまださ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00989",
+  "pool_off": 2441,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「じゅんびがよければ$R　デッキの前に立ちたまえ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_009C6",
+  "pool_off": 2502,
+  "raw_len": 300,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「うんうん、　なるほどねぇ。$W$R　ウワサどおり、$R　なかなかやるねぇ、　キミ。$W$P「では、　その実力にけいいをひょうして、$R　ボクが２戦れんぞくで$R　あいてしてあげるよ。$W$P$F00「でも、　けっかはキミの２れんぱいが$R　まってるだけだと思うけどね。$W$R$F01　さあ、　じゅんびはいいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_00B08",
+  "pool_off": 2824,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01リヒト「キミに勝ち目はないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00B39",
+  "pool_off": 2873,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「あれあれ、$R　このていどのコマンダーにつぶされた$R　ゴライアスってどんな組織なんだい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00BA3",
+  "pool_off": 2979,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02リヒト「むぅ、　そ、　そんな・・・$R　なっとくがいかないヨ！$W$P$F01「よし、　２戦目、　行くゾ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00C0C",
+  "pool_off": 3084,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05リヒト「な、　何だ、　キミたち！？$W$R　・・・ふ、　ふたごだったのか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00C5D",
+  "pool_off": 3165,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05リヒト「し、　しつれいなヤツめ！$W$R$F01　ゆるさん！　ブッつぶしてやる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00CAE",
+  "pool_off": 3246,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02リヒト「ひぃ$S09・・・$S99さ、　さすが、　ふたご。$R　おなじくらい強いヨ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00D17",
+  "pool_off": 3351,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05リヒト「ま・・・まったく、$R　めいわくなヤツだな！$W$P「ふたごだかニセモノだか知らないが、$R　キミのせきにんで何とかするんだな！$W$P「でなきゃ、　キミのひょうばんも$R　おちていくことになるぞ！$W$P「ああ、　もう、　ふゆかいだから$R　早くつぎの　“ジェイクのバトルフォート”$R　に行ってくれ。$W$P「ボクもこのままじゃすまないからね。$R　つぎに会ったときはかくごしなヨ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00E97",
+  "pool_off": 3735,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「そんなところで$R　おしゃべりしてないで$R　早くバトルしようよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00EE4",
+  "pool_off": 3812,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "？？？「へへへ、$R　おもしろそうなことやってるじゃねえか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00F25",
+  "pool_off": 3877,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「ふたごなら$R　どっちと戦ってもいっしょだろ、　ふはは！$W$P「オレがかわりにあいてするぜ。$W$R　さあ、　かかってこいよ、$R　目つきの悪いぼうや！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_00FBE",
+  "pool_off": 4030,
+  "raw_len": 400,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「$S09・・・$S99$W$R　$A00、　じつは$S09・・・$S99$R　ヤツのいうとおりなんだ。$W$P「オレたちは赤んぼうのときに$R　生きわかれたふたごの兄弟なんだ・・・。$W$P「$S09・・・$S99$Wなーんてね！$W$R　ははは、　ははは！$R　ちょっとビックリしたか！？$W$P「・・・オレをほうっておけば、$R　オマエになりすまして$R　どんどん悪いことするぜ、　へっへっへ！$W$P「それがイヤなら$R　オレをたおしてとめてみせな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0114F",
+  "pool_off": 4431,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「戦う気があるなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01182",
+  "pool_off": 4482,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「さあ、　どうする。$R　ちょうせんをうけるか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_011BF",
+  "pool_off": 4543,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「ウカウカしてると$R　入れかわっちゃうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_011F6",
+  "pool_off": 4598,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「ははははは！$R　“$A00”　の名はもらった！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0123C",
+  "pool_off": 4668,
+  "raw_len": 222,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「まあ、$R　今回はこんなところか。$W$P「だが、$R　オレの力がこんなものだと思ってると$R　ヤケドをするぞ。$W$P「強くなっていくのはオマエだけじゃないぜ。$W$R　オレも強くなっていくのさ！$W$R　じゃあな！　また会おうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0131B",
+  "pool_off": 4891,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$B00「おーい、$R　早くはじめようぜ、　へへへ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01365",
+  "pool_off": 4965,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ママ「ええーっ？$W$R　『ボクにふたごの兄弟がいることを$R　かくしてないか？』　ですって？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_013C6",
+  "pool_off": 5062,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ママ「もう、　いったい$R　どこで何をきいてきたのやら・・・。$W$P$F00「うちの子は$R　しょうしんしょうめい$A00と$R　フタバの２人だけです。$W$P「ましてや、　アナタそっくりの$R　イトコやハトコなんてのもいないわよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0149F",
+  "pool_off": 5279,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「$A00お兄ちゃん、$R　トートツに何をいってるのでしゅか・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_014EC",
+  "pool_off": 5356,
+  "raw_len": 486,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「フーちゃん、$R　ピンと来ましたでしゅ。$W$P「お兄ちゃん、$R　きょうだいがフーちゃんだけじゃ$R　つまんないんでしゅね！？$W$P「うぅ$S09・・・$S99男と女のきょうだいは$R　しょせんわかり合えないもの$R　なんでしゅね・・・。$W$P$F01「お兄ちゃんがそういう気なら$R　フーちゃんプンスカおこりましたでしゅ。$W$P「なかよくなれないきょうだいならば、$R　いっそライバルとして$R　立ちふさがるでしゅ！$W$P「つぎのバトルこそ$R　お兄ちゃんを負かしてやるでしゅ！$W$R　かくごするがよいでしゅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_016F0",
+  "pool_off": 5872,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01725",
+  "pool_off": 5925,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「友だちのリヒトによばれてきたぜ。$R　よろしくな。$W$P「・・・何？$R　オレのカッコが気になる？$W$R　かってだろ、　どんなファッションしたって？$W$P「さあ、　戦うぜ。　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_017E8",
+  "pool_off": 6120,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「ブッつぶしてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0180B",
+  "pool_off": 6155,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ははは、$R　オレさまのはげしいバトルに$R　ビビッちまったようだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0185C",
+  "pool_off": 6236,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ケッ、　ちょうしが出なかったぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0189B",
+  "pool_off": 6299,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_018D6",
+  "pool_off": 6358,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「おら、　あまえてるんじゃないぞ！$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_0193F",
+  "pool_off": 6463,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「にがい敗北をあじわわせてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0196E",
+  "pool_off": 6510,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あまい、　あますぎる！$R　まるでココアにさとう３ばいだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_019B5",
+  "pool_off": 6581,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「負けのあじはしょっぱいんだねえ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_019F8",
+  "pool_off": 6648,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01A31",
+  "pool_off": 6705,
+  "raw_len": 284,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「カスタムロボってステキよね。$R　ホロセウムの中では$R　もう１人の自分になれるんだもの！$W$P「どうせだったら、$R　ウェディングドレス・ロボとか、$R　スーパーモデル・ロボとかもほしいよね。$W$P「$S09・・・$S99ちょっとヘン？$W$R　さあ、　戦いましょうか。$R　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_01B4E",
+  "pool_off": 6990,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「女の子はステキなゆめを見るのよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01B7D",
+  "pool_off": 7037,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「ウフフ、$R　ゆめ見る少女の力をあまく見たわね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01BB8",
+  "pool_off": 7096,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「ゆめやぶれてさって行くワタシも$R　またカワイイわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01C02",
+  "pool_off": 7170,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「じゅんびがよければ$R　デッキの前に立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01C3D",
+  "pool_off": 7229,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「友だちのリヒトによばれてきたの。$R　よろしくね。$W$P「・・・何？$R　アタシのカッコが気になる？$W$R　いいでしょ、　どんなファッションしたって？$W$P「さあ、　戦うよ。　用意はいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_01D00",
+  "pool_off": 7424,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少女「ブッつぶしてやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01D23",
+  "pool_off": 7459,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「アタシのいきおいに$R　ビビッちまったようだね、　アハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01D68",
+  "pool_off": 7528,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少女「フン！　ちょうしが出なかったわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01DC4",
+  "pool_off": 7620,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０６］「リヒトのちょうせん」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch49_01DF9",
+  "pool_off": 7673,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01E38",
+  "pool_off": 7736,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01E5B",
+  "pool_off": 7771,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01EC8",
+  "pool_off": 7880,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch49_01EE3",
+  "pool_off": 7907,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch49_01F46",
+  "pool_off": 8006,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_01F7D",
+  "pool_off": 8061,
+  "raw_len": 1252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「やあ、　はじめまして。$R　ボクの名はリヒトだ。$R　いごよろしく。$W$P「・・・といっても、$R　ボクらはみんなライバルどうし。$W$P「ひつよういじょうに$R　ベタベタなかよくする気はないから$R　そのつもりで。$W$P「・・・さて、$R　このコテージのルールは新登場$R　“パーツレンタル・バトル”　だ。$W$P「ここでは、　こちらから用意した$R　ガンを使って戦ってもらう。$W$P「しかも、　そのガンも、$R　バトルに勝つごとにへっていくぞ。$W$P「ガンいがいのパーツについては$R　“パーツとりあげバトル”　と$R　おなじルールになる。$W$P「つまり、　ロボ、　ボム、　ポッドは$R　自分のもってるものを使えるが、$R　使って勝つたびにへっていくのさ。$W$P「レッグだけは例外で、$R　何回でも自由に使える。$W$P「このルールのもくてきは、$R　ふだん使わないパーツを使って$R　いろいろな戦法を学んでもらうことさ。$W$P「今回はとくに$R　遠きょり戦にむいたガンばかりを$R　用意したよ。$W$P「これらをうまく生かすような$R　カスタマイズをして、$R　みごとバトルを勝ちぬいてごらん。$W$P$F05「$A00君といったっけ？$W$R　ゴライアスをつぶしたとかで$R　テングになってるみたいだけど、$W$P「これくらいのせいげんで$R　ツライとかいってるようじゃ、$R　キミの実力もしれたもんだね。$W$P$F00「きっちりクリアして$R　ボクらを感心させてほしいものだね、$R　えへへ。$W$P「・・・もう１回説明してあげようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02462",
+  "pool_off": 9314,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「うんうん、　なるほどねぇ。$W$R　ウワサどおり、$R　なかなかやるねぇ、　キミ。$W$P「では、　その実力にけいいをひょうして、$R　ボクが２戦れんぞくで$R　あいてしてあげるよ。$W$P$F00「でも、　けっかはキミの２れんぱいが$R　まってるだけだと思うけどね。$W$R$F01　さあ、　じゅんびはいいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0258D",
+  "pool_off": 9613,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$Rｂｌａｃｋ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_025C6",
+  "pool_off": 9670,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「さあ、　どうする。$R　ちょうせんをうけるか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02601",
+  "pool_off": 9729,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$Rｍａｍａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02638",
+  "pool_off": 9784,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$Rｈｕｔａｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02673",
+  "pool_off": 9843,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_026B8",
+  "pool_off": 9912,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「友だちのリヒトによばれてきたぜ。$R　よろしくな。$W$P「・・・何？$R　オレのカッコが気になる？$W$R　かってだろ、　どんなファッションしたって？$W$P「さあ、　戦うぜ。　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02779",
+  "pool_off": 10105,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_027BE",
+  "pool_off": 10174,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「おら、　あまえてるんじゃないぞ！$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02825",
+  "pool_off": 10277,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_0286A",
+  "pool_off": 10346,
+  "raw_len": 282,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「カスタムロボってステキよね。$R　ホロセウムの中では$R　もう１人の自分になれるんだもの！$W$P「どうせだったら、$R　ウェディングドレス・ロボとか、$R　スーパーモデル・ロボとかもほしいよね。$W$P「$S09・・・$S99ちょっとヘン？$W$R　さあ、　戦いましょうか。$R　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_02985",
+  "pool_off": 10629,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０６　「リヒトのちょうせん」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch49_029CA",
+  "pool_off": 10698,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少女「友だちのリヒトによばれてきたの。$R　よろしくね。$W$P「・・・何？$R　アタシのカッコが気になる？$W$R　いいでしょ、　どんなファッションしたって？$W$P「さあ、　戦うよ。　用意はいい？」$W",
+  "en": ""
+ }
+]

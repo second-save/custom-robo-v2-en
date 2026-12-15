@@ -1,0 +1,734 @@
+[
+ {
+  "id": "ch48_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch48_000CF",
+  "pool_off": 207,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_00123",
+  "pool_off": 291,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_0019B",
+  "pool_off": 411,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_001C8",
+  "pool_off": 456,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_003BB",
+  "pool_off": 955,
+  "raw_len": 610,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_0061E",
+  "pool_off": 1566,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「じゃ、　さっそく行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_0066D",
+  "pool_off": 1645,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「アタシのじゅんばんはまだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_006BA",
+  "pool_off": 1722,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_006F5",
+  "pool_off": 1781,
+  "raw_len": 192,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヘヘ〜、$R　かわいいラストボス登場〜！$W$R$F04　・・・って自分でいうなって？$W$P$F00「はつちょうせんのドリルガンで$R　ツンツン行っちゃうよ！$W$P$F01「じゃ、　バトルしよっか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_007CB",
+  "pool_off": 1995,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_0080C",
+  "pool_off": 2060,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「フレアっていいロボでしょ？$R　アタシはこの子ひとすじよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00862",
+  "pool_off": 2146,
+  "raw_len": 420,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「うーん、$R　もうひといきだったのにな！$W$R$F00　アンタのバトルってテンポがいいね。$W$P「近きょりカスタマイズあいてのバトル、$R　どうだった？$W$R　おもしろかったでしょ？$W$P「つぎはとなりのたてものに行ってごらん。$W$R　“リヒトのちょうせん”　って$R　かんばんが出てるはずよ。$W$P「リヒトって$R　ちょっとひねくれてるヤツだから、$R　へんなルールでしかけてくると思うよ。$W$P「けんとうをいのるよ！　じゃあね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00A10",
+  "pool_off": 2576,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ほらほら、$R　そんなところでおしゃべりしてないで$R　早くバトルよ、　バトル！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00A7F",
+  "pool_off": 2687,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00ABA",
+  "pool_off": 2746,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_00B8B",
+  "pool_off": 2955,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00BA2",
+  "pool_off": 2978,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「カスタムロボのおくのふかさ、$R　あらためてわかってくれたかな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00BED",
+  "pool_off": 3053,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「キミならカスタムロボを$R　きわめることができるかもしれないね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00C3F",
+  "pool_off": 3135,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_00CAE",
+  "pool_off": 3246,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00CC5",
+  "pool_off": 3269,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よーし、$R　今日はちょうしがいいぞぉ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00CFA",
+  "pool_off": 3322,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うーむ、$R　ちょうしはよかったんだけど・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00D45",
+  "pool_off": 3397,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00D7E",
+  "pool_off": 3454,
+  "raw_len": 502,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_00F75",
+  "pool_off": 3957,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_00FD2",
+  "pool_off": 4050,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ワシのような$R　オヤジに勝てないのか？$R　だらしないのぉ、　ムハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01023",
+  "pool_off": 4131,
+  "raw_len": 246,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02博士「ムフ〜ッ、　やるのお！$W$R　じつはけっこう気合を入れて$R　のぞんだのだが・・・。$W$P$F05「・・・$A00君、$R　新たなライバルというものは、$R　いつ何どきあらわれるかわからんぞ。$W$P$F00「これからも気をぬくことなく$R　がんばるのじゃぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01121",
+  "pool_off": 4385,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よし、　あまいかんがえはすてて$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_01188",
+  "pool_off": 4488,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「にがい敗北をあじわわせてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_011B7",
+  "pool_off": 4535,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あまい、　あますぎる！$W$R　まるでココアにさとう３ばいだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01200",
+  "pool_off": 4608,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「負けのあじはしょっぱいんだねえ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_0123C",
+  "pool_off": 4668,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゅんびがよければ$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01279",
+  "pool_off": 4729,
+  "raw_len": 286,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04シンイチ「$A00君、$R　もしかしてボクのことを・・・$W$P$F05「　“りくつはいうけど実力はイマイチの$R　メガネくんタイプ”　だとか$R　思ってるでしょ？$W$P$F00「ふふふ・・・$W$R　じつはそのとおりなんだけどね。$W$P「でも、　かんたんには負けないよ。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_01398",
+  "pool_off": 5016,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「ボクの理論派バトル、$R　見せてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_013D3",
+  "pool_off": 5075,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「回りにスーパー・コマンダーが$R　多いと、$R　自分もきたえられていくものだね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01430",
+  "pool_off": 5168,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02シンイチ「バトル中に$R　メガネがおちかけて$S09・・・$S99$R　それが気になって$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_014B9",
+  "pool_off": 5305,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ０５］「カリンのコテージ」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch48_014EC",
+  "pool_off": 5356,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01529",
+  "pool_off": 5417,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_0154C",
+  "pool_off": 5452,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_015B9",
+  "pool_off": 5561,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch48_015D4",
+  "pool_off": 5588,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch48_01637",
+  "pool_off": 5687,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$Rｈｏｓｔｅｓｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01672",
+  "pool_off": 5746,
+  "raw_len": 608,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ、　また会ったね！$R　元気じるしのコマンダーむすめ$R　カリンだよ。$W$P「アンタ、　ユリエちゃんとも$R　知り合いなんだってね。$R　話はきいてるよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だよ。$W$P「くわしい説明はもういらないよね？$R　もう何回もけいけんしてるものね。$W$P「それと、　ここの対戦あいては、$R　ぜんいん　“近きょり戦用の$R　カスタマイズ”　なんだよ。$W$P「みんながみんな、$R　ショットガンとかドリルガンとかの$R　そうびでかためているんだ。$W$P「あいてのカスタマイズを研究して、$R　近きょり戦をバッチリ学んじゃおう！$W$P「・・・もう１回説明する？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_018D3",
+  "pool_off": 6355,
+  "raw_len": 190,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヘヘ〜、$R　かわいいラストボス登場〜！$W$R$F04　・・・って自分でいうなって？$W$P$F00「はつちょうせんのドリルガンで$R　ツンツン行っちゃうよ！$W$P$F01「じゃ、　バトルしよっか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01992",
+  "pool_off": 6546,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_019D5",
+  "pool_off": 6613,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「カスタムロボ・ワールドの$R　おくはふかい。$W$P「まだまだキミの知らない$R　すごいカスタマイズや戦略をもった$R　コマンダーがいるのだ。$W$P「今からそれを見せてやるぞ。$W$R　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01AA4",
+  "pool_off": 6820,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01AE7",
+  "pool_off": 6887,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01B54",
+  "pool_off": 6996,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01B97",
+  "pool_off": 7063,
+  "raw_len": 500,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ひさしぶりだな、$R　$A00君！$W$P「ゴライアスのじけんでは$R　大かつやくだったらしいのう！$W$P「きいとるぞ、　きいとるぞ。$W$R　さいきん、$R　ニセモノまであらわれてるんだって？$W$P「それだけキミも$R　ゆうめいになったということだな、$R　ムハハ。$W$P「さあて、　ぼちぼちバトルと行くかの！$W$P「ワシのロボはあいかわらずホークマン。$W$R　$C04ワシ$C07が使うのに$C04ホーク$C07とは$R　これいかに？$W$P$F02「$S09・・・$S99このギャグ、　もうききたくない・・・？$W$P$F01「さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01D8C",
+  "pool_off": 7564,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01DCF",
+  "pool_off": 7631,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よし、　あまいかんがえはすてて$R　ひたすら特訓だ、　特訓。$W$R　さあ、　用意はいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01E34",
+  "pool_off": 7732,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ０５　「カリンのコテージ」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch48_01E77",
+  "pool_off": 7799,
+  "raw_len": 284,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04シンイチ「$A00君、$R　もしかしてボクのことを・・・$W$P$F05「　“りくつはいうけど実力はイマイチの$R　メガネくんタイプ”　だとか$R　思ってるでしょ？$W$P$F00「ふふふ・・・$W$R　じつはそのとおりなんだけどね。$W$P「でも、　かんたんには負けないよ。$W$R$F01　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ }
+]

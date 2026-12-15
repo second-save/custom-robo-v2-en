@@ -1,0 +1,171 @@
+[
+ {
+  "id": "ch40_00049",
+  "pool_off": 73,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「スクロール速度を$R　チェックするのだ〜！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch40_00089",
+  "pool_off": 137,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フカシ「そ、　それはないのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_000B0",
+  "pool_off": 176,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04フカシ「速度５０で行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_000D3",
+  "pool_off": 211,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04フカシ「帰りは速度４５なのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_000FA",
+  "pool_off": 250,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「以上だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_00171",
+  "pool_off": 369,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "フカシ水着「マリンパーク中央広場に$R　行くのだー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_001D0",
+  "pool_off": 464,
+  "raw_len": 18,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "サル「去るキー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_00217",
+  "pool_off": 535,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "陸イルカ「マリンパークへ移動します。$R　向こうのイルカに話しかけると戻ります」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_00273",
+  "pool_off": 627,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "イルカ「広場に戻ります」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_00423",
+  "pool_off": 1059,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ママ「リビングへ移動します。$R　フタバに話しかけると戻ります」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_004B0",
+  "pool_off": 1200,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "フタバ「さらばでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_00569",
+  "pool_off": 1385,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "主人公２「ぼくの部屋２に移動します」$W",
+  "en": ""
+ },
+ {
+  "id": "ch40_005F0",
+  "pool_off": 1520,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "黒ネコ「帰るニャー」$W",
+  "en": ""
+ }
+]

@@ -1,0 +1,3192 @@
+[
+ {
+  "id": "ch43_0006D",
+  "pool_off": 109,
+  "raw_len": 14,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "激闘編について",
+  "en": ""
+ },
+ {
+  "id": "ch43_0007C",
+  "pool_off": 124,
+  "raw_len": 20,
+  "opcodes": [
+   "op_15"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "旅立ち編とのかんけい",
+  "en": ""
+ },
+ {
+  "id": "ch43_000C7",
+  "pool_off": 199,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ゲンタのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_00114",
+  "pool_off": 276,
+  "raw_len": 1542,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ。$W$P「・・・もういちど説明するか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_0071B",
+  "pool_off": 1819,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「よし、　じゃあ、$R　データのままのパーツがあったら$R　ここで実体化してやろう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0078E",
+  "pool_off": 1934,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「よし、　これでじゅんびＯＫだな。$W$R　じゃ、　行ってこい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_007E4",
+  "pool_off": 2020,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「実体化してないパーツは$R　なかったようだな。$W$R　よし！　じゃ、　行ってこい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0084C",
+  "pool_off": 2124,
+  "raw_len": 1504,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_00E64",
+  "pool_off": 3684,
+  "raw_len": 20,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$R＊　入場可能です$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_00E79",
+  "pool_off": 3705,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$R＊　入場できません$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_00EA4",
+  "pool_off": 3748,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "シンイチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch43_00EB7",
+  "pool_off": 3767,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないよ。$R　“ゲンタのバトルフォート”　を$R　クリアしてから出なおしてきてね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_00F31",
+  "pool_off": 3889,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "タイヘイのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch43_00F44",
+  "pool_off": 3908,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないよ。$R　“シンイチのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_00FBA",
+  "pool_off": 4026,
+  "raw_len": 24,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "決戦！　バトルスクウェア",
+  "en": ""
+ },
+ {
+  "id": "ch43_00FD3",
+  "pool_off": 4051,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「ここにはまだ入れないよ。$R　“タイヘイのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01048",
+  "pool_off": 4168,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "カリンのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch43_01062",
+  "pool_off": 4194,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないよ。$R　“決戦！　バトルスクウェア”　を$R　クリアしてから出なおしてきてね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_010DE",
+  "pool_off": 4318,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "リヒトのちょうせん",
+  "en": ""
+ },
+ {
+  "id": "ch43_010F1",
+  "pool_off": 4337,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないよ。$R　“カリンのコテージ”　を$R　クリアしてから出なおしてきてね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01165",
+  "pool_off": 4453,
+  "raw_len": 24,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ジェイクのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_0117E",
+  "pool_off": 4478,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_011BF",
+  "pool_off": 4543,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "研究所をねらうカゲ",
+  "en": ""
+ },
+ {
+  "id": "ch43_011D2",
+  "pool_off": 4562,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「きょかのない人を$R　とおすわけにはいかないよ。　ごめんね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01220",
+  "pool_off": 4640,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ロボキチのコテージ",
+  "en": ""
+ },
+ {
+  "id": "ch43_01252",
+  "pool_off": 4690,
+  "raw_len": 28,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ch43_0126F",
+  "pool_off": 4719,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「ここにはまだ入れないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_012A4",
+  "pool_off": 4772,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ユリエのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_012BB",
+  "pool_off": 4795,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_012F4",
+  "pool_off": 4852,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "カトレアの園遊会",
+  "en": ""
+ },
+ {
+  "id": "ch43_01305",
+  "pool_off": 4869,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0133E",
+  "pool_off": 4926,
+  "raw_len": 14,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "フタバの時計塔",
+  "en": ""
+ },
+ {
+  "id": "ch43_0134D",
+  "pool_off": 4941,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "小さな子「フーちゃんがね、$R　『お兄ちゃんはまだ入っちゃダメ！』$W$R　・・・だって」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_013BA",
+  "pool_off": 5050,
+  "raw_len": 20,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "マモルの修行どうくつ",
+  "en": ""
+ },
+ {
+  "id": "ch43_013CF",
+  "pool_off": 5071,
+  "raw_len": 360,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "番人「おおっと、$R　マモルさんはおくで修行中だ！$R　ジャマはゆるさん！$W$P「・・・オレは少し前まで悪の団員だった。$W$R　だが、　マモルさんのバトルを見て感動し、$R　弟子入りすることにしたんだ！$W$P「オレは一生マモルさんについていく！$W$R　にもつはこびでもクツみがきでも$R　何でもするぜ！$W$P「・・・でもマモルさん、$R　弟子はとらないっていうんだよなぁ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01543",
+  "pool_off": 5443,
+  "raw_len": 12,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "フカシハウス",
+  "en": ""
+ },
+ {
+  "id": "ch43_0155B",
+  "pool_off": 5467,
+  "raw_len": 30,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_01585",
+  "pool_off": 5509,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ch43_0159C",
+  "pool_off": 5532,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_015D7",
+  "pool_off": 5591,
+  "raw_len": 24,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "グレート・ロボカップ予選",
+  "en": ""
+ },
+ {
+  "id": "ch43_01602",
+  "pool_off": 5634,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "はいビルにひそむ悪",
+  "en": ""
+ },
+ {
+  "id": "ch43_01615",
+  "pool_off": 5653,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "工事人「ここは古い工場あとだよ。$R　あぶないから入っちゃダメ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0166C",
+  "pool_off": 5740,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ch43_01686",
+  "pool_off": 5766,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れぬよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_016B8",
+  "pool_off": 5816,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0B",
+   "ev_0C",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ゴライアスのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch43_016CB",
+  "pool_off": 5835,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「部外者を$R　ここに入れるわけにはいかん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01718",
+  "pool_off": 5912,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_01745",
+  "pool_off": 5957,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ドレッドのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch43_01756",
+  "pool_off": 5974,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ここはアンタにはまだムリだよ。$R　ケガしないうちにかえりな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_017AD",
+  "pool_off": 6061,
+  "raw_len": 14,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "おサルのやかた",
+  "en": ""
+ },
+ {
+  "id": "ch43_017C5",
+  "pool_off": 6085,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「キャキャ！　（去れ！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_017F1",
+  "pool_off": 6129,
+  "raw_len": 14,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ch43_01816",
+  "pool_off": 6166,
+  "raw_len": 14,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ch43_01825",
+  "pool_off": 6181,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れませんわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01868",
+  "pool_off": 6248,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "タクマ塾ふたたび",
+  "en": ""
+ },
+ {
+  "id": "ch43_01879",
+  "pool_off": 6265,
+  "raw_len": 356,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「やあ、　$A00だな。$R　タクマ塾へようこそ！$W$P「・・・といいたいところだが、$R　リーダー・タクマからのでんごんだ。$W$P「　『タクマ塾へ足をふみ入れたくば、$R　トラジとナナセがまつ、$R　２つの修行場をクリアしてこい！』$W$P「・・・トラジさんとナナセさんの修行場は$R　おくの坂をさらにのぼったところにある。$W$R　けんとうをいのる！　がんばってこいよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_019E9",
+  "pool_off": 6633,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ジロウのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_01A0B",
+  "pool_off": 6667,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ロボ博士の課題パート２",
+  "en": ""
+ },
+ {
+  "id": "ch43_01A36",
+  "pool_off": 6710,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ケンゴのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch43_01A58",
+  "pool_off": 6744,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ドッペルゲンガー",
+  "en": ""
+ },
+ {
+  "id": "ch43_01A81",
+  "pool_off": 6785,
+  "raw_len": 24,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "グレート・ロボカップ本選",
+  "en": ""
+ },
+ {
+  "id": "ch43_01A9A",
+  "pool_off": 6810,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「グレート・ロボカップ本選の$R　かいさいはまだですよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01AE7",
+  "pool_off": 6887,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ch43_01B01",
+  "pool_off": 6913,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "門番「このたてものにはまだ入れんよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01B33",
+  "pool_off": 6963,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "シルバー・タワー",
+  "en": ""
+ },
+ {
+  "id": "ch43_01B44",
+  "pool_off": 6980,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「オマエはまだ$R　ここに入ることはできない！$W$P「銀のトロフィーをぜんぶとり、$R　ブロンズ・タワーもクリアしてから$R　出なおしてこい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01BE2",
+  "pool_off": 7138,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0B",
+   "op_0D"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": false,
+  "jp": "ゴールド・タワー",
+  "en": ""
+ },
+ {
+  "id": "ch43_01BF3",
+  "pool_off": 7155,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "係員「キミはまだ$R　ここに入ることはできないよ。$W$P「金のトロフィーをぜんぶとって、$R　シルバー・タワーもクリアしてから$R　出なおしてきなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01C98",
+  "pool_off": 7320,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "番人「まだとおすわけにはいかないな。$R　ひつようなたてものをクリアしてから$R　出なおしてくるのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01D54",
+  "pool_off": 7508,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "番人「ここをとおすわけにはいかないよ。$R　ひつようなたてものをクリアしてから$R　出なおしてきなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01DE7",
+  "pool_off": 7655,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ここにいると$R　何かいいことがおきそうな気がするの」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01E9E",
+  "pool_off": 7838,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「まきがいに耳をあてると、$R　ホラ、　海の音がきこえるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01EDF",
+  "pool_off": 7903,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ロボバトルでつかれたときは$R　海を見に来るのがいちばんね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01F22",
+  "pool_off": 7970,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ロボバトルでつかれたときは$R　海を見に来るのがいちばんよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_01F6C",
+  "pool_off": 8044,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「$S09・・・$S99$W$R　何よ、　アナタ？　しつこいわね。$W$R　ワタシと戦おうっての？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_01FCE",
+  "pool_off": 8142,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ひたってる$R　おとめのジャマをしないでね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02001",
+  "pool_off": 8193,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「まったくもー！$R　どーして男ってデリカシーがないの！？$R　人がポエムな少女にひたってるときに！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0208C",
+  "pool_off": 8332,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ガハハ、$R　ポエムな少女をなめちゃいかんぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_020C3",
+  "pool_off": 8387,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「きー、　ムカツクー！$W$P「とっととどこか行ってよ！$W$R　ホロセウムのデータあげるからさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02124",
+  "pool_off": 8484,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「あいたっ！$W$R　ここはボクだけのいばしょなのネ！$W$P「このばしょをとられちゃイヤだから$R　戦うのネ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_02195",
+  "pool_off": 8597,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ここネ、　とってもおちつくのネ。$R　だれにもわたさないのネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_021DA",
+  "pool_off": 8666,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ボクが勝ったら$R　キミはどっか行くのネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0221E",
+  "pool_off": 8734,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「さあ、　早くここからはなれるネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02249",
+  "pool_off": 8777,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「負けたけど$R　ボクはここからはどかないのネ。$W$P「かわりにホロセウムのデータあげるのネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_022AA",
+  "pool_off": 8874,
+  "raw_len": 190,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「むっ！？$R　よくこのばしょを見つけたな。$W$P「オレは１人しずかになれるばしょで$R　修行するのがすきなのだ。$W$P「まあ、　せっかくのおきゃくさまだ。$W$R　いいだろう！　勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_02369",
+  "pool_off": 9065,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「戦わないなら、　され！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0238E",
+  "pool_off": 9102,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_023B6",
+  "pool_off": 9142,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「修行にならんぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_023D5",
+  "pool_off": 9173,
+  "raw_len": 116,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「キサマ、　なかなかのウデだな。$W$P「戦ったあかしに$R　ホロセウムのデータをやろう。$R　みやげにとっとけ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02461",
+  "pool_off": 9313,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ほら、$R　たてものの上を見てごらん。$W$P「　“ゲンタのバトルフォート”　と$R　かかれたカンバンの下に$R　スコアが表示されてるだろ？$W$P「あれが今のキミのハイスコアさ。$W$R　ハイスコアはたてものごとに$R　きろくされるんだよ。$W$P「つまり、　たてものの数だけ$R　ハイスコアがあるということさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02593",
+  "pool_off": 9619,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「あら・・・？$W$R　アナタ、　さっきもここをとおらなかった？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_025E1",
+  "pool_off": 9697,
+  "raw_len": 122,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「そうよね、$R　さっきもとおったよね？$W$P「しかも、　ふくまできがえて・・・。$W$R　アンタ、　何やってんの・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0265C",
+  "pool_off": 9820,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「えっ、　ウッソー。$R　さっきもここ、　とおったじゃないの？$W$P「へんな人ねえ。$R　何回もおなじところ$R　行ったり来たりして・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_026F4",
+  "pool_off": 9972,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「激闘編では$R　パーツ・ジェネレータは使わないんだ。$W$P「パーツの実体化は$R　たてもののさいごで$R　自動的にやってくれるからね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02786",
+  "pool_off": 10118,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「あ、　$A00じゃねえか？$W$R　オマエ・・・さいきん、　たいど悪いよな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_027DE",
+  "pool_off": 10206,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「強いコマンダーなら$R　何をやってもゆるされるんだなぁ〜。$R　いいなぁ〜」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0283A",
+  "pool_off": 10298,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「行きづまったら#sボタン・メニューの$R　“攻略アドバイス”　を$R　よみなおすといいわよ。$W$P「前によんだときにはわからなかったことが$R　今よむとよくりかいできたりするかもよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_028FA",
+  "pool_off": 10490,
+  "raw_len": 178,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「高いスコアを出すための３かじょう。$W$P「１．　エネルギーやタイムを$R　　　たくさんのこして勝つ。$W$P「２．　負けの回数は少なくおさえる$W$P「３．　ハンディ設定は使わない」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_029BA",
+  "pool_off": 10682,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「#sメニューの　“ジャンプ”$R　使ってる？$W$P「いちどでもクリアしたたてものなら$R　いっしゅんで移動できるからべんりだよ。$W$P「ただし、　たてものの中では$R　このコマンドは使えないんだ。$W$R　もう知ってたかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02AA2",
+  "pool_off": 10914,
+  "raw_len": 400,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「コンボの研究をしたいときは$R　“試し撃ち”　か$R　“フリーバトル”　がいいよ。$W$P「れんぞくヒット数と、$R　そのときにあたえた総ダメージが$R　表示されるからね。$W$P「どんな強力なコンボがつくれるか$R　ちょうせんしてみるのもおもしろいぜ！$W$P「　“フリーバトル”　は$R　激闘編からいちど外へ出ないと$R　あそべないぞ。$W$P「#sメニューで$R　“ゲームをやめる”　をえらんで$R　タイトルから入るんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02C40",
+  "pool_off": 11328,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「　“パーツとりあげバトル”　や$R　“パーツレンタル・バトル”　って$R　楽しいかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_02C9F",
+  "pool_off": 11423,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「それはよかった。$W$R　カスタマイズする楽しさが$R　わかってきてるようだね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02CF4",
+  "pool_off": 11508,
+  "raw_len": 126,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「くろうしてるようだね。$W$P「カスタマイズがめんの$R　パーツの説明をよんでみたかい？$R　ためになることがかいてあるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02D7E",
+  "pool_off": 11646,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ロボ博士にむすこがいるんだってね。$W$R　やっぱりコマンダーらしいんだけど$R　強いのかしら？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02DF0",
+  "pool_off": 11760,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「もしかして、$R　金・銀・銅のトロフィーがそろわなくて$R　くやしい思いをしてる？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_02E4B",
+  "pool_off": 11851,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「トロフィーのことは気にしないで$R　先へすすんだ方がいいよ。$W$P「さいごまで行って、$R　もっとがんばりたいと思ったとき、$R　またチャレンジすればいいのよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02EEC",
+  "pool_off": 12012,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「すっごーい。$W$R　トロフィーがバンバンそろうなんて$R　スーパー・コマンダーなのね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_02F5F",
+  "pool_off": 12127,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "オヤジ「オレは$R　ワイルドソルジャー使いの$R　強いコマンダーがすきでな。$W$P「あのタクマってのは$R　かなりイカしたコマンダーだな！$W$R　もうバッチリ、　オレごのみだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0301E",
+  "pool_off": 12318,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "女の人「この人、　前は$R　マモルさんの大ファンだったんだけど、$W$P「彼がいんたいしてから$R　さびしい思いしてたのよ。$W$P「でも、　また新しい$R　おうえんあいてが見つかったみたいね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_030E2",
+  "pool_off": 12514,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ロボキチって$R　ふつうのホロセウムがキライなんだよ。$W$P「ダイナミックなホロセウムで$R　戦ってこそのカスタムロボだって$R　思いがあるみたい。$W$P「まあ、　ボクは$R　いろいろあった方が$R　おもしろいと思うけどね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_031CA",
+  "pool_off": 12746,
+  "raw_len": 188,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ロボキチさんって$R　へんなオジさんよね。$W$P「大人なのに$R　子どものコマンダーと戦う方が$R　すきみたいなんだもの。$W$P「・・・でも、　あやしいけど$R　何だかにくめない人なのよねぇ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03294",
+  "pool_off": 12948,
+  "raw_len": 166,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「伝説の男・マモルか$S09・・・$S99。$W$R　いちどでいいから$R　ちょくせつ戦ってみたいもんだなぁ・・・。$W$P「ホログラムとなら$R　戦ったことあるんだけどな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03348",
+  "pool_off": 13128,
+  "raw_len": 442,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレ、　マモルさんの$R　公式試合〔こうしきじあい〕は$R　ぜんぶ見てるぜ！$W$P「おととしの、$R　ジロウさんとのロボカップ・タイトル戦は$R　れきしにのこる試合だったなぁ・・・。$W$P「メタルベアーのレイフォールをかいくぐって$R　カーライルがふところに入る！$W$P「マグナムガンが出るとよんで$R　アタックをかけるメタルベアー！$W$P「うらをかき、$R　回りこんでマグナムをはなつカーライル！$W$P「・・・ああ、$R　思い出すだけで体中がゾクゾクするよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03510",
+  "pool_off": 13584,
+  "raw_len": 180,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オマエ、$R　そりゃ勝てなくもなってくるさ。$W$P「いつもいつも、　おなじように$R　ガトリングガンばかり使ってるなんて。$W$P「しかも、$R　ボムやポッドもあまり使わないで・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_035D2",
+  "pool_off": 13778,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「どんなあいてにも$R　ガトリングガンなら楽勝だと$R　思っていたのに・・・。$W$P「相性が悪いことも多いんだね。$W$R　さいきん、　ようやくわかってきたよ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03682",
+  "pool_off": 13954,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「アナタ、$R　ニセモノさんがいるんだって？$W$R　たいへんねぇ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_036D4",
+  "pool_off": 14036,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ニセモノの方が$R　カッコイイってウワサ、　ホント？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03720",
+  "pool_off": 14112,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ひひひ、$R　やみのエリアへようこそ。$W$R　こっちはゴライアスのゾーンだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03786",
+  "pool_off": 14214,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ゴライアスふっかつは$R　近ーーーいっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_037D5",
+  "pool_off": 14293,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「また、$R　はでにあばれてやるわよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0381C",
+  "pool_off": 14364,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ふふふ、$R　やみのエリアへようこそ。$W$R　こっちはドレッドのゾーンさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0387E",
+  "pool_off": 14462,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「スバルさまは強いぞ、　強いぞ。$R　ホントに戦う気かい、　へっへっへ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_038DE",
+  "pool_off": 14558,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ドレッドに$R　戦いをいどもうってのかい？$W$P「ふはは、　いのちしらずを$R　絵にかいたようなヤツだね。$W$P「四天王とシノノメさまをあいてに$R　どれだけ戦えるものか、$R　まあ見ものだね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_039AE",
+  "pool_off": 14766,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "小ザル「ホイーホイー！$R　（わーいわーい、$R　ボクらのおしろだーい！）」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03A04",
+  "pool_off": 14852,
+  "raw_len": 244,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「うらぐちで$R　ナナセさんが出てくるのまってるの。$W$R　おしゃしんとろうと思って。$W$P「大きなこえじゃいえないけど、$R　ナナセさんがゴライアスの出身だと$R　知ってから・・・$W$P「ますますみりょくてきに思えちゃって$R　しかたがないの・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03B0A",
+  "pool_off": 15114,
+  "raw_len": 104,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「トラジさんとナナセさん$S09・・・$S99、$W$R　どっちの修行場へ行っても$R　地獄って感じだな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03B84",
+  "pool_off": 15236,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「こ、　このキツイさかみちを$R　全力で１００おうふくダッシュ中なんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03BE2",
+  "pool_off": 15330,
+  "raw_len": 326,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「よう、　$A00、$R　ちょうしはどうだい？$W$P「そういや、　ジロウさんって$R　タクマ塾のそつぎょう生だったらしいな。$W$P「といっても、　入門してたのは$R　みじかい間だったらしいけどな。$W$P「$S09・・・$S99あ、$R　それって$A00、$R　オマエといっしょじゃないか？$W$P「そうか、　ジロウさんも$R　さいしょから強かったから・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03D3A",
+  "pool_off": 15674,
+  "raw_len": 128,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「さいきん、　タクマ塾も$R　ゆうめいになってきたみたいね。$W$P「何のようじだか、$R　リーダーに会いに来る人もふえたものね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03DC8",
+  "pool_off": 15816,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「うーん、　うーん、　うーん・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03E00",
+  "pool_off": 15872,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレたちタクマ塾に$R　入門したいんだけど$S09・・・$S99$W$R　けっしんがつかないんだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03E6C",
+  "pool_off": 15980,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「この先にまつもの$S09・・・$S99$W$R　それはグレート・ロボカップ大会ドーム！$W$P「あ〜、　一生にいちどでいいから$R　出場してみたいよぅ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_03F0A",
+  "pool_off": 16138,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ときどき、　違法ロボを使って$R　戦ってみたいって思うことがあるよ。$W$P「キミはどう？$W$R　違法ロボを使ってみたいって$R　思ったことない？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_03F9F",
+  "pool_off": 16287,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「そう、　やっぱり$S09・・・$S99。$R　みんなそう思ってるんだね。$W$R　使ってみたいなぁ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04004",
+  "pool_off": 16388,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「違法ロボのみりょくに$R　とりつかれるのがこわいってクチだね。$W$R　その気もちもわかるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04072",
+  "pool_off": 16498,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "小さな子「グレート・ロボカップの$R　チャンピオンって、$R　いっちばんだれよりも強いんだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_040E3",
+  "pool_off": 16611,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "父おや「ボクら、$R　家がドームから近いこともあって$R　毎年大会を見に行ってるんだ。$W$P「おかげで子どもがカスタムロボの$R　大ファンになっちゃって」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04183",
+  "pool_off": 16771,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "母おや「ホントにみんなすきねぇ、$R　カステラロボ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_041CE",
+  "pool_off": 16846,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00記者「グレート・ロボカップの$R　しゅざいに来てるんだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04223",
+  "pool_off": 16931,
+  "raw_len": 212,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00女の人「あら？$W$R　アナタ、　コマンダーね。$W$P「それも　『ボクは強いです！』　って$R　オーラが体中から出てるわよ、　ウフフ。$W$P「ワタシ、　コマンダーの子は$R　たくさん見てきてるから$R　すぐにわかるのよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04319",
+  "pool_off": 17177,
+  "raw_len": 366,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "キャップ「やあ、　ワタシは$R　タワーエリアの管理人〔かんりにん〕だ。$W$P「みんなからはキャップとよばれておるよ、$R　よろしく。$W$P「さあ、　このかいだんの上に$R　３つのタワーがまっているぞ。$W$P「右はしがブロンズ・タワー、$R　左はしがシルバー・タワー、$R　そして、　まん中がゴールド・タワーだ。$W$P「これがさいごのチャレンジだ。$R　全力をつくしてがんばってくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04488",
+  "pool_off": 17544,
+  "raw_len": 694,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "キャップ「戦いにむかうキミに$R　ワタシからおくり物がある。$W$P「それは$S09・・・$S99$W$R　３つの　“Ｑ”　だ！$W$P「１つ目は序破急〔じょはきゅう〕$W$R　$S09・・・$S99ちょっとむずかしいことばかな？$W$P「かんたんにいうと、$R　バトルにメリハリ、　つまり$R　へんかをつけなさいということだ。$W$P「たんちょうな戦いでは$R　あいてによまれてしまうぞ。$W$P「２つ目は休息〔きゅうそく〕$W$R　・・・１時間あそんだらやすもう。$W$R　キャップとキミとのやくそくだ。$W$P「３つ目はキュート〔ＣＵＴＥ〕$W$R　・・・キュートには$R　“かわいい”　といういみがある。$W$P「負けてむかついたときほど$R　かわいいえがおを心がけよう。$W$P「気もちよくつぎのバトルができるぞ。$W$R　$S09・・・$S99え？$R　気もち悪い・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04765",
+  "pool_off": 18277,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ００］「道場全体街」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch43_04792",
+  "pool_off": 18322,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＩＮＴＲＯ／ｊｉｒｏｕ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_047CF",
+  "pool_off": 18383,
+  "raw_len": 1540,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「$A00よ、$R　これまでよくがんばってきたな。$W$P「今や、　オマエの実力はかなりのものだ。$W$R　このオレがいうんだから$R　まちがいない。$W$P「とうぜん、　つぎのもくひょうは$R　“グレート・ロボカップ”　ということに$R　なるだろう。$W$P「そこで、　これからオマエに$R　新たなしれんをあたえる。$W$P「名づけて$R　“激闘編〔げきとうへん〕”　だ！$W$P「今から入るたてものには、$R　オマエと戦おうと、$R　いく人ものコマンダーがまちうけている。$W$P「ヤツらぜんいんに勝つことができれば、$R　つぎはべつのたてもののとびらがひらく。$W$P「こうしてバトルをくりかえすことで、$R　先へすすんでいくんだ。$W$P「この世界には、$R　オマエが見たこともないロボやパーツが$R　まだまだある。$W$P「それらを手に入れることで、$R　オマエのカスタムロボ・ワールドを$R　ひろげていくんだ！$W$P「戦いをつづけていくうちに、$R　やがてロボカップの予選がはじまる。$W$P「予選を勝ちぬくことができれば、$R　つぎはいよいよ本選だ。$W$P「ほかのコマンダーれんちゅうも$R　ロボカップをめざしているのはいっしょだ。$W$P「みんなの熱気〔ねっき〕に$R　あっとうされるなよ、　ふふ。$W$P「・・・さいごに、$R　もう一つだいじなことを$R　おしえておいてやる。$W$P「じつは、　この　“激闘編”　には、$R　今までとはちがうバトル・ルールが$R　いくつか出てくる。$W$P「どんなルールが出てくるかは、$R　そこまですすんでみての$R　お楽しみだ。$W$P「ちゃんと、　ひつようなところで$R　だれかが説明してくれる。$R　しんぱいするな。$W$P「もうオマエは、$R　いぜんの初心者だった$R　$A00とはちがう。$W$P「それなりのハードルを用意してやらなきゃ$R　しつれいだものな、　ふふふ。$W$P「・・・もういちど説明するか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04DD4",
+  "pool_off": 19924,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ１＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04E0F",
+  "pool_off": 19983,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ１＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04E4A",
+  "pool_off": 20042,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ１＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04E85",
+  "pool_off": 20101,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ１＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04EC0",
+  "pool_off": 20160,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ２＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04EFB",
+  "pool_off": 20219,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ２＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04F36",
+  "pool_off": 20278,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ２＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04F71",
+  "pool_off": 20337,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ２＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04FAC",
+  "pool_off": 20396,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ３＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_04FE7",
+  "pool_off": 20455,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ３＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05022",
+  "pool_off": 20514,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ３＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0505D",
+  "pool_off": 20573,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ３＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05098",
+  "pool_off": 20632,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ４＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_050D3",
+  "pool_off": 20691,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ４＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0510E",
+  "pool_off": 20750,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ５＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05149",
+  "pool_off": 20809,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ５＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05184",
+  "pool_off": 20868,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ５＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_051BF",
+  "pool_off": 20927,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ５＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_051FA",
+  "pool_off": 20986,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ５＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05235",
+  "pool_off": 21045,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ６＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05270",
+  "pool_off": 21104,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ６＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_052AB",
+  "pool_off": 21163,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ６＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_052E6",
+  "pool_off": 21222,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ６＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05321",
+  "pool_off": 21281,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0535C",
+  "pool_off": 21340,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ７＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05397",
+  "pool_off": 21399,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ７＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_053D2",
+  "pool_off": 21458,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ７＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0540D",
+  "pool_off": 21517,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ７＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05448",
+  "pool_off": 21576,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05483",
+  "pool_off": 21635,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ８＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_054BE",
+  "pool_off": 21694,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ８＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_054F9",
+  "pool_off": 21753,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ８＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05534",
+  "pool_off": 21812,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ９＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0556F",
+  "pool_off": 21871,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ９＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_055AA",
+  "pool_off": 21930,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＥＮＴＲＹ／ｍ９＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_055E5",
+  "pool_off": 21989,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ１２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0561C",
+  "pool_off": 22044,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ２３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05653",
+  "pool_off": 22099,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ２４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0568A",
+  "pool_off": 22154,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ２５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_056C1",
+  "pool_off": 22209,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ５６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_056F8",
+  "pool_off": 22264,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ５７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0572F",
+  "pool_off": 22319,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ５８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05766",
+  "pool_off": 22374,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＧＡＴＥ／ｍ８９．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0579D",
+  "pool_off": 22429,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＳＴＡＧＥ／ｓｔａｇｅ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_057DE",
+  "pool_off": 22494,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「$S09・・・$S99$W$R　何よ、　アナタ？　しつこいわね。$W$R　ワタシと戦おうっての？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05839",
+  "pool_off": 22585,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＳＴＡＧＥ／ｓｔａｇｅ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0587A",
+  "pool_off": 22650,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「あいたっ！$W$R　ここはボクだけのいばしょなのネ！$W$P「このばしょをとられちゃイヤだから$R　戦うのネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_058E9",
+  "pool_off": 22761,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＳＴＡＧＥ／ｓｔａｇｅ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0592A",
+  "pool_off": 22826,
+  "raw_len": 188,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「むっ！？$R　よくこのばしょを見つけたな。$W$P「オレは１人しずかになれるばしょで$R　修行するのがすきなのだ。$W$P「まあ、　せっかくのおきゃくさまだ。$W$R　いいだろう！　勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_059E7",
+  "pool_off": 23015,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ１＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05A20",
+  "pool_off": 23072,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ１＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05A59",
+  "pool_off": 23129,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「あら・・・？$W$R　アナタ、　さっきもここをとおらなかった？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05A9E",
+  "pool_off": 23198,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ１＿４＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05ADB",
+  "pool_off": 23259,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ２＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05B14",
+  "pool_off": 23316,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ２＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05B4D",
+  "pool_off": 23373,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ２＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05B86",
+  "pool_off": 23430,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＭＩＳＣ／ｍ２＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05BBF",
+  "pool_off": 23487,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｄｅｂ５＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05BFA",
+  "pool_off": 23546,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ５＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05C35",
+  "pool_off": 23605,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ５＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05C70",
+  "pool_off": 23664,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「　“パーツとりあげバトル”　や$R　“パーツレンタル・バトル”　って$R　楽しいかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05CCD",
+  "pool_off": 23757,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｌａｄｙ５＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05D0A",
+  "pool_off": 23818,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｉｒｌ５＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05D47",
+  "pool_off": 23879,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「もしかして、$R　金・銀・銅のトロフィーがそろわなくて$R　くやしい思いをしてる？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05DA0",
+  "pool_off": 23968,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｏｙａｊｉ３＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05DDF",
+  "pool_off": 24031,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｆｅｍａｌｅ３＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05E20",
+  "pool_off": 24096,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ３＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05E5B",
+  "pool_off": 24155,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｉｒｌ３＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05E98",
+  "pool_off": 24216,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ４＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05ED3",
+  "pool_off": 24275,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ４＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05F0E",
+  "pool_off": 24334,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ５＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05F49",
+  "pool_off": 24393,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ５＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05F84",
+  "pool_off": 24452,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｉｒｌ５＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05FC1",
+  "pool_off": 24513,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｉｒｌ５＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_05FFE",
+  "pool_off": 24574,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｂｏｙ６＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0603B",
+  "pool_off": 24635,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｂｏｙ６＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06078",
+  "pool_off": 24696,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｇｇｉｒｌ６＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_060B7",
+  "pool_off": 24759,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｄｂｏｙ６＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_060F4",
+  "pool_off": 24820,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｄｂｏｙ６＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06131",
+  "pool_off": 24881,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｄｇｉｒｌ６＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06170",
+  "pool_off": 24944,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ａｐｅ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_061AB",
+  "pool_off": 25003,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｌａｄｙ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_061E8",
+  "pool_off": 25064,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｔｂｏｙ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06225",
+  "pool_off": 25125,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｔｂｏｙ７＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06262",
+  "pool_off": 25186,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｔｂｏｙ７＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0629F",
+  "pool_off": 25247,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｔｇｉｒｌ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_062DE",
+  "pool_off": 25310,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ７＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06319",
+  "pool_off": 25369,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ７＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_06354",
+  "pool_off": 25428,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0638F",
+  "pool_off": 25487,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｂｏｙ８＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_063CA",
+  "pool_off": 25546,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ときどき、　違法ロボを使って$R　戦ってみたいって思うことがあるよ。$W$P「キミはどう？$W$R　違法ロボを使ってみたいって$R　思ったことない？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0645D",
+  "pool_off": 25693,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｉｎｆａｎｔ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0649E",
+  "pool_off": 25758,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｍａｌｅ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_064DB",
+  "pool_off": 25819,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｆｅｍａｌｅ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0651C",
+  "pool_off": 25884,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ａｋｉｒａ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0655B",
+  "pool_off": 25947,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｓａｔｕｋｉ８＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch43_0659C",
+  "pool_off": 26012,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ００　「道場全体街」#t$RＡＤＤ／ｃａｐ９＿１．ａｃｔ$W",
+  "en": ""
+ }
+]

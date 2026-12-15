@@ -1,0 +1,171 @@
+[
+ {
+  "id": "ch38_00043",
+  "pool_off": 67,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「いやあ、$R　すげえ戦いだったな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_0007D",
+  "pool_off": 125,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「あ、　いや、$R　この１戦だけは$R　見のがせないと思いまして・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_000CE",
+  "pool_off": 206,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「へへ、　ナナセさん、$R　オレたち、　たしかに見ましたよ！$W$R　$A00のみごとな勝利を！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_00133",
+  "pool_off": 307,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$A00、$R　ボク、　かんげきしたよぉ〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_00179",
+  "pool_off": 377,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「まったく、$R　木からおりられなくなるなんて$R　マヌケな子ギツネだね。$W$P「早く母さんのところにかえりな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_001F7",
+  "pool_off": 503,
+  "raw_len": 314,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「うん？$W$R　$A00・・・、　もう来てたのか。$W$P「今のは、　まよいギツネだね。$W$R　ほんとうはこの先の山に$R　すんでるれんちゅうだね。$W$P「おやもとをはなれて$R　場ちがいなところに来た$R　おきゃくさまってところだな$S09・・・$S99。$W$P「・・・さて、$R　もう１人のおきゃくさまも$R　かたづけるとするかね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_00332",
+  "pool_off": 818,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「こうえいに思いな。$W$R　入門してこんなすぐに、$R　このアタシと戦えるんだからね。$W$P$F01「さあ、　さっそく行くよ。$R　用意はいいね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch38_003D7",
+  "pool_off": 983,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「行くよ、　用意はいいね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch38_00409",
+  "pool_off": 1033,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「アタシと戦いたくて$R　ここまで来たんじゃなかったのかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_0045D",
+  "pool_off": 1117,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_004A7",
+  "pool_off": 1191,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「そのていどか？$R　修行をやりなおした方がよさげだね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_004FF",
+  "pool_off": 1279,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「・・・アンタたち、$R　何でここにいるのよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch38_0053A",
+  "pool_off": 1338,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「しょうがないれんちゅうだね、$R　まったく」$W",
+  "en": ""
+ }
+]

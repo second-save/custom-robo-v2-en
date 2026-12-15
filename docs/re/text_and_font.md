@@ -98,3 +98,36 @@
 | **3D Models / VFX / Stage Asset keys** (`標準大砲`, `ミサイル１`, `爆発タイプＡ`, `ゴキブリ`, `ベーシックステージＶ２`) | `ov6_stage_3d`, `ov7_tex`, `ov7_*_fx`, `ov10_menu_3d`, `battle[] +0xA0/+0xC0`, `ov4_story_scripts` | Internal stage/VFX asset keys! Keep stage keys synchronized OR translate `ov6`/`ov10` display names cleanly separately from internal lookup keys (audit every consumer in Phase 2!). |
 | **Maps / Scenes / Animations / Portraits** (`控室`, `リビング`, `道場街１`, portrait names, field textures) | `ov4_story_scripts`, `ov4_field_maps`, `ov4_portraits`, `ov1` room checks | **DO NOT TRANSLATE** internal map/scene/animation IDs! (Display location titles shown to player are separate strings — extract with structural context!). |
 | **Dual-Use: Part Names (`0x3FAE70` / `0x418880` / `battle[]` / `ov1` / `ov4_story`)** | Parts table `+0x00` (`レイＩＩ`), `battle[] +0x104..+0x194`, `ov1`, story rewards (`$19`/`$1A`/debug) | **Translate identically across ALL tables** via glossary/ID lookup so part `strcmp` calls (`FUN_8014b358` etc.) continue matching seamlessly! |
+
+---
+
+## 7. Rich-Text Format (`ov0` `FUN_80040e88` @ `0x80040E88`)
+
+Used by Glossary / Strategy Advice / Grand Battle Rule bodies (`ov1`), Customize Part Info (`ov10`), and Stage / Arena Info (`ov6` / `ov11`).
+
+- **Encoding**: Null-delimited C-string segments followed immediately by a 1-byte control tag after `\x00`, terminated by `\x00\x00`:
+  - `\x00\x00` -> End of rich-text block (`{end}`)
+  - `\x00\x5A` (`'Z'`) -> Line break (`y += 12`, decoded as `{br}`)
+  - `\x00<b>` (`b >= 0x47`, e.g. `M`/`N`/`L`) -> Palette color index `b - 0x47` (`0x8006FC00 + (b - 0x47)*3`, decoded as `{col:X}`)
+- **Measured Consumer Tables**:
+  - `ov1`: Glossary titles `0x8012F3A0` (`33`) + rich-text bodies `0x8012F424` (`33`); Strategy Advice titles `0x8012F4B0` (`49`) + bodies `0x8012F574` (`49`); Grand Battle Rules titles `0x8012F640` (`7`) + bodies `0x8012F65C` (`7`).
+  - `ov6`: **Stage Info Table (`0x801623C0..0x801627D0`)** — `52 × 20` B (`+0x00` stage name `dual_key`, `+0x04` BG key `internal_key` `'Ｖ２ベーシック'`, `+0x08` cannon key `internal_key` `'標準大砲'`, `+0x0C` rich-text Stage Description `display`).
+  - `ov10`: **Part Info Table (`0x801B4F90..0x801B6F58`)** — `226 × 36` B (`9 × uint32`, `+0x00` Part Name `dual_key`, `+0x04..+0x18` rich-text descriptions & compatible Robo lists `FUN_801b1918`/`FUN_801b1954`). (5 `デク` training parts in `PARTS_TABLES` are omitted.)
+  - **Battle Configs (`0x980340..0x9B5978`)**: `FUN_800452d8` loops `< 0x181` (**`385` records**, stride `0x238`), NOT `388`:
+    - `+0x000` battle key (`internal_key`, matched by `PTR_DAT_8006fd70`), `+0x0A0` stage (`dual_key`), `+0x0C0` cannon (`internal_key`), `+0x0E4` opponent name (`display`, 32 B cap), and **`0x24`-byte stride** part slots (`+0x104` Robo, `+0x128` Gun, `+0x14C` Bomb, `+0x170` Pod, `+0x194` Legs; max 35 B before flag byte).
+    - Followed at `0x9B5980..0x9B6600` by **5 Demo Battle records** (`stride 0x280`: `+0x00` key, `+0x20` stage `dual_key`, `+0x40..+0xC0` 1P parts, `+0xE0..+0x160` 2P parts).
+
+---
+
+## 8. Verified `dual_key` Sync Groups & Story Opcodes
+
+Audited across all 13 overlays (`ov0..ov12`), 3D compressed archives (`ov6_stage_3d` [45], `ov10_menu_3d` [46], `ov4_field_maps` [115] -> **0 string keys inside**), and `80 / 80` `ov4_story_scripts` (`18,168 / 18,168` `str_pool` entries, `0` unreferenced).
+
+1. **`parts` (`231`)**: `PARTS_TABLES` (`+0x00` ONLY — never alter internal projectile/SFX strings at `+0x88`/`+0xCC`!), `ROBO_ANIM_KEYS` (`0x3FF390` `+0x00`, `66/66`), `ov10:0x801B4F90` (`226`), `battle[]` (`385`), `demo_battles[]` (`5`), and literal part strings in `ov0`/`ov1`/`ov4`/`ov6`/`ov7`/`ov11`. **CRITICAL**: `ov1:FUN_8012c29c` checks `*name == '#' && name[1] == 'I'` to flag Illegal Parts (`違法パーツ`) — preserve all `#X` prefixes/suffixes (`#I`, `#Y`, `#P`, `#D`, `#F`, `#G`, `#H`, `#S`, `#B`, `#U`) verbatim.
+2. **`stages` (`52` / `46`)**: `ov0:0x8006EBFC`, `ov6:0x8015C428`, `ov6:0x801623C0 +0x00`, `ov8:0x8029E7C0` & `FUN_8029d4d8` prefix checks, `ov10:0x801B3DE4`, `battle[] +0xA0`, `demo_battles[] +0x20`.
+3. **`ov1_topics` (`89`)**: `ov1` Glossary (`33`), Advice (`49`), and Grand Battle Rules (`7`) title tables (`0x8012F3A0`, `0x8012F4B0`, `0x8012F640`) matched by `strcmp` in `ov4_story_scripts` `op_13`/`ev_0D`, `op_14`/`ev_0E`, and `op_15`/`ev_0F`. Note `26` `op_13` refs share a `pool_off` with `op_06` SFX (`'ダイブ'`, `'ホログラム'`, `'簡易ホロセ'` — confirmed present in `ov0`/`ov7`/`ov9` SFX/VFX tables, so mark `shared_with_internal: true` and deduplicate/split in `str_pool` when translating!).
+4. **`ov11_arenas` (`35`)**: `ov11` (`0x80278DF8`, `0x80279480..`, `0x8027D990..B8` Towers) matched by `strcmp` in `ov4` (`0x80178B3C..`, `0x801806A8`), `ov10` (`0x801B70A0..C8`), and `ov4_story_scripts` (`op_0D`, `op_2F`, `op_30`, `ev_0B`, `ev_0C`, `hdr_map`).
+5. **Additional Verified Table Layouts & Internal Matchers**:
+   - `ov4:0x80156F04`: 80-entry chapter-key pointer table (`35` arena entries synced with `ov11_arenas`; `45` non-arena keys such as `'旅立ち編'`, `'レイＩＩきたる'`, `'ＥＤ激闘編'` kept internal).
+   - `ov11`: `0x80279480` (`35 × 0x20` arena entries; `+0x00`/`+0x08` arena names, `+0x0C` internal map keys `'道場街１..９'`), `0x802798E0` (`222` `battle[].key` pointers `'ＮＬ１＿１..ＭＰ１２＿２'`), `0x80279C58` (`134` part reward pointers), `0x8027A088` (`35 × 0x3C` arena entries; `+0x00` name, `+0x38` rich-text description).
+   - `ov8` (`0x802A0260..0x802A0890`): AI `strstr` part/stage substring matchers (kept internal for now; must be synced against translated stage/part substrings during Phases 5 & 7).

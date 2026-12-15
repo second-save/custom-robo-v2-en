@@ -1,0 +1,578 @@
+[
+ {
+  "id": "ch72_00000",
+  "pool_off": 0,
+  "raw_len": 22,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "スバルのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch72_000C5",
+  "pool_off": 197,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00120",
+  "pool_off": 288,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00198",
+  "pool_off": 408,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_001C5",
+  "pool_off": 453,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_003BC",
+  "pool_off": 956,
+  "raw_len": 644,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「やあ、　キミがウワサの$R　$A00君だね。$W$P「キミのことは$R　ミナモとゴウセツからきいてるよ。$W$R　お会いできてこうえいだ。$W$P「ボクはドレッド四天王の１人、　スバルさ。$R　よろしく。$W$P「それにしても、　こんなところに$R　１人でのりこんでくるとは$R　いいどきょうだね、　気に入ったよ。$W$P「では、　さっそく$R　キミの実力を見せてもらおうか。$W$P「ここのルールは$R　“ノンリミット・バトル”　だ。$W$P「とうぜん、　ぜんいんが$R　違法パーツをそうびしてるよ。$W$P「中にはボクらのライバルでもある$R　ゴライアスからいただいてきた$R　パーツもあるんだ、　ふふふ。$W$P「じゃ、　ゲームのかいしだね。$R　ボクらを楽しませてくれよ、$R　$A00君」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00667",
+  "pool_off": 1639,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「ボクのじゅんばんはまださ。$W$R　そうあせるなよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_006C8",
+  "pool_off": 1736,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「戦うかくごができたなら$R　デッキの前に立ちなよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00707",
+  "pool_off": 1799,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「ボクは$R　やみ戦士のエリートとよばれた男。$W$R　ようしゃはしないよ。$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_007A1",
+  "pool_off": 1953,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01スバル「ふふふ、$R　たっぷりあそんであげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_007E2",
+  "pool_off": 2018,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「あれあれ、　もうおわりかい。$W$R　もろいなぁ。$R　もろすぎるよ、　キミ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00846",
+  "pool_off": 2118,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02スバル「やみ戦士のエリートと$R　よばれたこのボクが$S09・・・$S99$W$P$F05「ふん、　なかなかやるな！$R　ではドレッドの基地へ来たまえ！$W$P$F00「四天王をはじめとする$R　せいえいがおあいてしようじゃないか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00922",
+  "pool_off": 2338,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「何だ？$W$R　キミもドレッドのなかまになりたいのか、$R　ふふふ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00985",
+  "pool_off": 2437,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_009C2",
+  "pool_off": 2498,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「キサマが$R　ゴライアスをつぶしたという$R　ウワサのコマンダーか。$W$P「われわれドレッドも$R　１年前に少年のコマンダーたちによって$R　かいめつにおいやられた。$W$P「だが、　のこされたメンバーの$R　どりょくのかいあって、$R　ふっかつももくぜんだ！$W$P$F01「さあ、　戦え！　勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00AEB",
+  "pool_off": 2795,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッこわしてやるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00B12",
+  "pool_off": 2834,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ドレッドふっかつの$R　ジャマをする者は$R　ようしゃなくたたきつぶす！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00B69",
+  "pool_off": 2921,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「ぐっ$S09・・・$S99$R　シノノメさま、$R　も、　もうしわけございません」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00BCE",
+  "pool_off": 3022,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「オレたちと戦うなら$R　いのちがけでかかってきな！$R　さあ、　行くぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00C27",
+  "pool_off": 3111,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッたおしてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00C4E",
+  "pool_off": 3150,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ぐっ$S09・・・$S99$R　シノノメさま、$R　も、　もうしわけございません」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00CAC",
+  "pool_off": 3244,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「オレたちと戦うなら$R　いのちがけでかかってきな！$R　さあ、　行くぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00D05",
+  "pool_off": 3333,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッぱなしてやるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00D2C",
+  "pool_off": 3372,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ドレッドふっかつの$R　ジャマをする者は$R　ようしゃなくたたきつぶす！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00D83",
+  "pool_off": 3459,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「それなりにできるようだな。$W$R　だが、　キサマごときに$R　スバルさまが出るまでもない！$W$P$F01「ここでおわりにしてくれるわ！$R　さあ、　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00E28",
+  "pool_off": 3624,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ブッかきごおりがくいたいぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00E57",
+  "pool_off": 3671,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「スバルさまが出るまでも$R　なかったようだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00E96",
+  "pool_off": 3734,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「みごとだな。$W$R　しかし、　スバルさまは$R　われわれとはレベルがちがう。$W$P「そのカマイタチのごとき戦いに$R　せいぜいきょうふするがよい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00F60",
+  "pool_off": 3936,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２９］「スバルのバトルフォート」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch72_00F99",
+  "pool_off": 3993,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00FDC",
+  "pool_off": 4060,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_00FFF",
+  "pool_off": 4095,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_0106C",
+  "pool_off": 4204,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch72_01087",
+  "pool_off": 4231,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch72_010EA",
+  "pool_off": 4330,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_01125",
+  "pool_off": 4389,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00スバル「ボクは$R　やみ戦士のエリートとよばれた男。$W$R　ようしゃはしないよ。$W$P$F01「さあ、　ゲームを楽しもうじゃないか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_011A8",
+  "pool_off": 4520,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_011F1",
+  "pool_off": 4593,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「キサマが$R　ゴライアスをつぶしたという$R　ウワサのコマンダーか。$W$P「われわれドレッドも$R　１年前に少年のコマンダーたちによって$R　かいめつにおいやられた。$W$P「だが、　のこされたメンバーの$R　どりょくのかいあって、$R　ふっかつももくぜんだ！$W$P$F01「さあ、　戦え！　勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_01318",
+  "pool_off": 4888,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_01361",
+  "pool_off": 4961,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「オレたちと戦うなら$R　いのちがけでかかってきな！$R　さあ、　行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_013B8",
+  "pool_off": 5048,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_01401",
+  "pool_off": 5121,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「オレたちと戦うなら$R　いのちがけでかかってきな！$R　さあ、　行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_01458",
+  "pool_off": 5208,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２９　「スバルのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch72_014A1",
+  "pool_off": 5281,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「それなりにできるようだな。$W$R　だが、　キサマごときに$R　スバルさまが出るまでもない！$W$P$F01「ここでおわりにしてくれるわ！$R　さあ、　行くぞ！」$W",
+  "en": ""
+ }
+]

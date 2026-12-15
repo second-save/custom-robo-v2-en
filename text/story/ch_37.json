@@ -1,0 +1,472 @@
+[
+ {
+  "id": "ch37_0004E",
+  "pool_off": 78,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「このマシン、　はじめて見るな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_0007B",
+  "pool_off": 123,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ゲッ！？$R　な、　何だ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_000A6",
+  "pool_off": 166,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「・・・ってことは、$R　こ、　このホログラムと$R　じっさいに戦うことができるのかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00109",
+  "pool_off": 265,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「こりゃおもしろそうだ！$W$R　$A00、　行け行け、$R　やってみろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_0016E",
+  "pool_off": 366,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「う〜ん、$R　スゲェ技術〔ぎじゅつ〕だなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_001A7",
+  "pool_off": 423,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「おぉっ、　すげえ！$R　ホログラムがしゃべったぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00200",
+  "pool_off": 512,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「博士！？$W$R　今・・・、　あいてのロボのデータが・・・$W$P「$A00のキューブに$R　転送〔てんそう〕されたって$R　アナウンスがあったぜ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00297",
+  "pool_off": 663,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「す、　すげえ！$W$R　じゃ、　$A00は今戦った$R　ロビンが使えるようになるんだな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_002F6",
+  "pool_off": 758,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「へぇ、　ふとっぱらじゃん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00321",
+  "pool_off": 801,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「ホロセウム・デッキ$R　みたいだけど、$R　ちょっとちがう感じだね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00374",
+  "pool_off": 884,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「・・・ひ、　人があらわれた！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_003A5",
+  "pool_off": 933,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「ホログラム・・・$W$R　“立体映像〔りったいえいぞう〕”　の$R　ことだね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00400",
+  "pool_off": 1024,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「へえ〜、$R　カーッコイイ〜〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00431",
+  "pool_off": 1073,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$A00君、$R　またボクがアドバイスしてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_0049C",
+  "pool_off": 1180,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「$A00君、$R　博士の部屋でバトルのさいちゅうだろ？$R　とおくに行くのはよそうよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00508",
+  "pool_off": 1288,
+  "raw_len": 18,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "はしりはじめの加速",
+  "en": ""
+ },
+ {
+  "id": "ch37_00524",
+  "pool_off": 1316,
+  "raw_len": 246,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02ロボはいちど$R　うごきをとめると、　はしりはじめは$R　加速〔かそく〕に時間がかかるんだ。$W$P$C07「$C02だから、$R　うごきをとめるということは、$R　とてもあぶないことでもあるんだよ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch37_0061B",
+  "pool_off": 1563,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「でも、$R　このシンイチ君って子に$R　悪いような気がするけど・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_0066E",
+  "pool_off": 1646,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「リトルレイダー型は、$R　足が速いから人気が高いんだよ。$R　よかったね、　$A00君！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_006DA",
+  "pool_off": 1754,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「いや、$R　ホロセウム・デッキにはちがいないぞ。$W$R　では$S09・・・$S99、　スイッチオン！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00741",
+  "pool_off": 1857,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　おどろいただろ。$W$R　これは$C06ホログラム$C07だ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_0078A",
+  "pool_off": 1930,
+  "raw_len": 10,
+  "opcodes": [
+   "op_06",
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": true,
+  "jp": "ホログラム",
+  "en": ""
+ },
+ {
+  "id": "ch37_00795",
+  "pool_off": 1941,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「そのとおり！$W$P「このデッキには、$R　たくさんのコマンダーのデータが$R　きろくされておるのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00800",
+  "pool_off": 2048,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　そういうことだ！$W$R　どうだ！　すごいだろ、　すごいだろ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00855",
+  "pool_off": 2133,
+  "raw_len": 316,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「いろいろなタイプの$R　コマンダーのきろくがあるぞ。$W$P「どうだ、　$A00君、$R　戦ってみたいだろう？$W$R　強豪〔きょうごう〕ぞろいだぞ。$W$P「とはいえ、　さすがに$R　ほんものとおなじ強さでは$R　まだ$A00君もツライだろう。$W$P「だから安心〔あんしん〕せい。$W$R　今の$A00君の力に合わせた$R　強さにしてやろう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00992",
+  "pool_off": 2450,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「よし、　$A00君、$R　デッキの前に立ちたまえ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_009CD",
+  "pool_off": 2509,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「さあ、　デッキの前に立ちたまえ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_009FC",
+  "pool_off": 2556,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　ワシからのプレゼントだ。$R　よかったらうけとってくれ。$W$P「そのかわり、　わたすのはロボだけだ。$R　ほかのパーツは転送オフにしてあるぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00A9B",
+  "pool_off": 2715,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「そうだ。$R　パーツ・ジェネレータで実体化すれば$R　ＯＫだぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00AE4",
+  "pool_off": 2788,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「だいじょうぶだ。$W$R　もちぬしのコマンダーには、$R　ワシがりょうかいをとってある」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00B4C",
+  "pool_off": 2892,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「$S09・・・$S99やあ、$R　ボクの名前はシンイチ。$R　よろしくね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00BAC",
+  "pool_off": 2988,
+  "raw_len": 264,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクが使うロボは、$R　リトルレイダー型の$R　“ロビン”。$W$P「地上での移動がすごく速くて、$R　あいての攻撃をかわしやすいんだ。$W$P「そのかわり、$R　防御力〔ぼうぎょりょく〕が低くて、$R　すぐにダウンしちゃうけどね。$W$P「・・・もう１回説明する？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch37_00CB5",
+  "pool_off": 3253,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゃ、　戦う？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch37_00CDD",
+  "pool_off": 3293,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00D19",
+  "pool_off": 3353,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクの勝ちだね。$W$R　もっとかんがえて戦わなきゃ$R　勝てないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch37_00D71",
+  "pool_off": 3441,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「いい試合〔しあい〕だったよ。$R　またこんど戦おうね！」$W",
+  "en": ""
+ }
+]

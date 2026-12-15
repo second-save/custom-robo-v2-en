@@ -1,0 +1,15 @@
+[
+ {
+  "id": "ch00_00025",
+  "pool_off": 37,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタムロボ",
+  "en": ""
+ }
+]

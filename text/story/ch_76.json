@@ -1,0 +1,1254 @@
+[
+ {
+  "id": "ch76_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ブロンズ・タワー",
+  "en": ""
+ },
+ {
+  "id": "ch76_0010B",
+  "pool_off": 267,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_00153",
+  "pool_off": 339,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_001CB",
+  "pool_off": 459,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_001F1",
+  "pool_off": 497,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_00465",
+  "pool_off": 1125,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_005A5",
+  "pool_off": 1445,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「ウェルカム・トゥ・ブロンズ・タワー！$W$R　$A00君、$R　よくぞここまでやってきましたね！$W$P「ここには$R　今までで最強のコマンダーたちが$R　せいぞろいしています。$W$P「まさに、　カスタムロボ・バトルの$R　集大成〔しゅうたいせい〕といって$R　いいでしょう！$W$P「ルールは　“パーツとりあげバトル”　です！$W$P「キミのもてる力をすべてそそいで$R　がんばってください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0073C",
+  "pool_off": 1852,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「キミのもてる力をすべてそそいで$R　がんばってください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00781",
+  "pool_off": 1921,
+  "raw_len": 132,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00係員「ブロンズ・タワー・クリア、$R　おめでとうございます！$W$P「のこるシルバーとゴールドにも$R　ぜひチャレンジしてください！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00841",
+  "pool_off": 2113,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「じゅんびがよければ$R　デッキの前に立つのだー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00880",
+  "pool_off": 2176,
+  "raw_len": 298,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F01「うおおっ！$R　何か力がみなぎってくるのだぁ！$W$P$F03「もともと天才のオレさまが$R　天天才になった感じなのだーっ！$W$P$F01「さあ、　勝負なのだ！$R　えんりょせずに　『はい』　といえ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_009B4",
+  "pool_off": 2484,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01フカシ「よっしゃあぁぁ！$R　天天天才のバトルに$R　おそれいるがいいのだあぁぁっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00A17",
+  "pool_off": 2583,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F03フカシ「ガハハハハーッ。$R　１００万ＦＫＳのパワーを見たかなのだー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00A64",
+  "pool_off": 2660,
+  "raw_len": 594,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「$A00よ、$R　オレさまが格言を一つのこしてやろう。$W$P$F01「　『人生、　これカスタマイズ』　！！$W$P$F00「一つのカスタマイズにしっぱいしたら、$R　べつのカスタマイズをさがす。$W$P「そうやって自分に合った$R　カスタマイズをさがしていく。$W$R　カスタムロボとはそういう競技なのだ。$W$P「そして人生も$S09・・・$S99$W$R$F01　まったくおなじなのだーーーっ！$V60　$W$P$F00「何度でもしっぱいしながら、$R　自分に合ったこと、　すきなことを$R　見つけ出して生きていく。$W$P$F03「それが、　しあわせハッピーな$R　人生というものなのだ！$W$P$F04「いいか？$W$R　『人生、　これカスタマイズ』　なのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00CC5",
+  "pool_off": 3269,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「じゅんびができたら$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00CFE",
+  "pool_off": 3326,
+  "raw_len": 200,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$A00よ、$R　オマエと会えてからホント、$R　おもしろいことばかりだぜ。$W$P「そのお返しに、$R　今こそオレさまの$R　さいこうのバトルを見せてやるぜ！$W$P$F01「行くぞ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_00DC7",
+  "pool_off": 3527,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「これがオマエにおしえてやれる$R　さいごのワザだ！$W$R　$S09・・・$S99このセリフ、　き、　きまったぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00E3A",
+  "pool_off": 3642,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ゲンタ「　『敵を知り、　おのれを知れば$R　百戦あやうからず』　ってな。$W$R$F00　オレもやるもんだろ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00EA7",
+  "pool_off": 3751,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ここまですぐれた弟子をもって$R　オレはしあわせ者だぜ、$R　うしゃしゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00F0E",
+  "pool_off": 3854,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_00F4B",
+  "pool_off": 3915,
+  "raw_len": 186,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ。$W$P「今回はボクのもてる力の$R　すべてを使ってがんばってみるつもりさ。$W$P$F01「じゃ、　さっそく戦おうか。$R　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_01006",
+  "pool_off": 4102,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「ボクの理論派バトル、$R　見せてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01041",
+  "pool_off": 4161,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「どこまで行っても$R　おくがふかいよね、　カスタムロボって！$R　うふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01098",
+  "pool_off": 4248,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「ボクのロビンにできる$R　さいこうの戦いをしたつもりだよ。$W$P「これで勝てないのなら$R　もうしかたがないね。$W$R　いい試合だったよ、　$A00君」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01143",
+  "pool_off": 4419,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0117E",
+  "pool_off": 4478,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ！$R　ロボカップの本選いらいだったかな？$W$P「アタシね、$R　もう来年にむけて練習をはじめてるの。$W$P$F05「$A00、　アンタはみんなから$R　おわれる立場なのよ。$R　気ぃ、　ぬいちゃダメだよ、　ヘヘ。$W$P$F01「じゃ、　バトルしよっか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_01279",
+  "pool_off": 4729,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_012B0",
+  "pool_off": 4784,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F04カリン「ナンとっ！？$W$R$F00　チャンピオンをたおしちゃったぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_012F7",
+  "pool_off": 4855,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「アンタ、　やっぱり強いわ。$R　また来年の大会で会おうね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0134E",
+  "pool_off": 4942,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「じゅんびがよければ$R　デッキの前に立って、$S06　$S99ネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01395",
+  "pool_off": 5013,
+  "raw_len": 248,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P$F05「サザエのつぼやきでもたべたいね。$W$R$F00　あ、　ウソウソ、$R　さがしに行かなくていいのよ。$W$P$F01「じゃ、　チャンピオンさんと$R　一戦まじえさせてもらいましょうか。$R　行くわよ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_0148E",
+  "pool_off": 5262,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「プラネッタよ、$R　ワタシに力をあたえて！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_014C7",
+  "pool_off": 5319,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ユリエ「もう！$R　それでもチャンピオンなの？$W$R　マモルお兄ちゃんの方がずっと強いよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01524",
+  "pool_off": 5412,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ユリエ「$S09・・・$S99$W$R　クスン$S09・・・$S99女の子に花をもたせられない$R　男の子なんかキラーイ！$V60　$W$P$F05「$S09・・・$S99でも、　しょうがない。$W$R$F00　$A00だけは$R　ゆるしてあげる、　エヘ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01603",
+  "pool_off": 5635,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「じゅんびがよければ$R　デッキの前に立つネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01640",
+  "pool_off": 5696,
+  "raw_len": 164,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ボク、$R　まもなくアメリカかえりマース。$R　さいごにホットなバトルしていきたいネ。$W$P$F01「では、　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_016E5",
+  "pool_off": 5861,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「ヘイ、　レッツバトルネ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01710",
+  "pool_off": 5904,
+  "raw_len": 130,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジェイク「Ｏｈ！$R　ニッポンのチャンピオン、$R　たおしマーシタ！$W$P「アメリカへのみやげ話ができマシタネ、$R　ハッハッハ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01793",
+  "pool_off": 6035,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジェイク「さすがチャンピオン。$R　かんたんには勝たせてくれませんネ。$W$P$F00「ユー、　ジーニアス・コマンダー！$W$R　“ジーニアス”、$R　天才といういみね。$W$P「ボクもアメリカへかえって、$R　ニッポンのレベルの高さ、$R　みんなにおしえてあげるネ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0189C",
+  "pool_off": 6300,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_018D3",
+  "pool_off": 6355,
+  "raw_len": 374,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「ふっ$S09・・・$S99$R　とうとうオマエには$R　おいぬかれちまったな。$W$P「オレにもなしえなかった$R　ロボカップ・チャンピオンの座〔ざ〕を$R　その手にするとはな。$W$P「だが、　カスタムロボってのは$R　そんなにおくのあさいものじゃない。$W$P$F00「ウカウカしてるとその王座、$R　すぐにひっくりかえされるぜ、　ふふふ！$W$P$F01「さあ、　勝負だ、　じゅんびはいいか！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_01A4A",
+  "pool_off": 6730,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジロウ「チャンピオンよ、$R　むねをかりるぜ、　ふふ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01A87",
+  "pool_off": 6791,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ジロウ「見ろ！$R　カスタムロボとはこういうものだ！$W$P$F00「ぜったいてきに強いという$R　カスタマイズはないんだよ。$R　わかったか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01B12",
+  "pool_off": 6930,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジロウ「くやしいがオマエの勝ちだ。$W$R　そのちょうしで$R　これからもがんばるんだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01B7B",
+  "pool_off": 7035,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01BB4",
+  "pool_off": 7092,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「つぎはオレがあいてだ！$W$R$F01　さあ、　はじめるぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_01BFB",
+  "pool_off": 7163,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タクマ「いざ、　勝負！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01C1A",
+  "pool_off": 7194,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ゴライアスでオレをたおした、$R　あの$A00は$R　どこへ行ったんだ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01C6B",
+  "pool_off": 7275,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「ふふ、　オマエとはこれから先、$R　しょうがいをつうじての$R　ライバルになれそうだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01CDA",
+  "pool_off": 7386,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01D17",
+  "pool_off": 7447,
+  "raw_len": 206,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「あらためていわせてくれ。$W$R　ロボカップ優勝おめでとう。$W$P「だが、$R　たいへんなのはこれからだな、　ふふ。$W$P$F01「もうつぎの戦いははじまっているんだぞ！$W$R　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_01DE6",
+  "pool_off": 7654,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ケンゴ「ホロセウムの貴公子$R　ジャベリンのきれあじを見よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01E29",
+  "pool_off": 7721,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ケンゴ「一度勝ったあいてに$R　つぎもまた勝てるとはかぎらない！$R　それがカスタムロボの世界だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01E90",
+  "pool_off": 7824,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ケンゴ「$A00君、$R　キミは大したコマンダーだよ。$W$R　しょうじき、　おどろいている。$W$P$F00「ツルギ、　ヤイバとともに$R　もういちどタクマ塾へでもいくかな、$R　ふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01F44",
+  "pool_off": 8004,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01F7B",
+  "pool_off": 8059,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「よう、　チャンピオンさま、$R　ぜっこうちょうって感じだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_01FC4",
+  "pool_off": 8132,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「そう$S09・・・$S99$R　デュアル・ダイブで勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02005",
+  "pool_off": 8197,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「見たか、　$A00！$R　これがオレたちの力だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02040",
+  "pool_off": 8256,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99オレたちの$R　デュアル・ダイブは$R　まだはってんだんかいだ。$W$P「これでおわるわけではない！$R　$A00、$R　クビをあらってまってろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_020E8",
+  "pool_off": 8424,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0211F",
+  "pool_off": 8479,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「オレたちが$R　２人で来たということは$S09・・・$S99$R　わかってるな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02174",
+  "pool_off": 8564,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「このパワー$S09・・・$S99$R　やはりやみつきになるぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_021B9",
+  "pool_off": 8633,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ヤイバ「くっ！$R　前よりはいい感じだと$R　思ったんだが・・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0220B",
+  "pool_off": 8715,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_0222E",
+  "pool_off": 8750,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ$R「デュアル・ダイブ・ゴー！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02287",
+  "pool_off": 8839,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ３３］「ブロンズ・タワー」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch76_022BA",
+  "pool_off": 8890,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_022F7",
+  "pool_off": 8951,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0231A",
+  "pool_off": 8986,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02387",
+  "pool_off": 9095,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch76_023A2",
+  "pool_off": 9122,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch76_02405",
+  "pool_off": 9221,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02446",
+  "pool_off": 9286,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_024EF",
+  "pool_off": 9455,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$Rｍａｎａｇｅｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0252A",
+  "pool_off": 9514,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_0256F",
+  "pool_off": 9583,
+  "raw_len": 296,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フカシ「うおりゃあぁぁ！！$W$R　キング・オブ・コマンダー・$R　フカシさまの登場なのだーっ！！$V90　$W$P$F01「うおおっ！$R　何か力がみなぎってくるのだぁ！$W$P$F03「もともと天才のオレさまが$R　天天才になった感じなのだーっ！$W$P$F01「さあ、　勝負なのだ！$R　えんりょせずに　『はい』　といえ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02698",
+  "pool_off": 9880,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_026DD",
+  "pool_off": 9949,
+  "raw_len": 198,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$A00よ、$R　オマエと会えてからホント、$R　おもしろいことばかりだぜ。$W$P「そのお返しに、$R　今こそオレさまの$R　さいこうのバトルを見せてやるぜ！$W$P$F01「行くぞ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_027A4",
+  "pool_off": 10148,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_027E9",
+  "pool_off": 10217,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ。$W$P「今回はボクのもてる力の$R　すべてを使ってがんばってみるつもりさ。$W$P$F01「じゃ、　さっそく戦おうか。$R　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_028A2",
+  "pool_off": 10402,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_028E7",
+  "pool_off": 10471,
+  "raw_len": 248,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「よっ！$R　ロボカップの本選いらいだったかな？$W$P「アタシね、$R　もう来年にむけて練習をはじめてるの。$W$P$F05「$A00、　アンタはみんなから$R　おわれる立場なのよ。$R　気ぃ、　ぬいちゃダメだよ、　ヘヘ。$W$P$F01「じゃ、　バトルしよっか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_029E0",
+  "pool_off": 10720,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02A25",
+  "pool_off": 10789,
+  "raw_len": 246,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ユリエ「こんにちは、　$A00君。$R　ごきげんいかが？$W$P$F05「サザエのつぼやきでもたべたいね。$W$R$F00　あ、　ウソウソ、$R　さがしに行かなくていいのよ。$W$P$F01「じゃ、　チャンピオンさんと$R　一戦まじえさせてもらいましょうか。$R　行くわよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02B1C",
+  "pool_off": 11036,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02B61",
+  "pool_off": 11105,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ジェイク「ボク、$R　まもなくアメリカかえりマース。$R　さいごにホットなバトルしていきたいネ。$W$P$F01「では、　さっそくはじめマショー！$R　じゅんびＯＫネ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02C04",
+  "pool_off": 11268,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02C49",
+  "pool_off": 11337,
+  "raw_len": 372,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ジロウ「ふっ$S09・・・$S99$R　とうとうオマエには$R　おいぬかれちまったな。$W$P「オレにもなしえなかった$R　ロボカップ・チャンピオンの座〔ざ〕を$R　その手にするとはな。$W$P「だが、　カスタムロボってのは$R　そんなにおくのあさいものじゃない。$W$P$F00「ウカウカしてるとその王座、$R　すぐにひっくりかえされるぜ、　ふふふ！$W$P$F01「さあ、　勝負だ、　じゅんびはいいか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02DBE",
+  "pool_off": 11710,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02E03",
+  "pool_off": 11779,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タクマ「つぎはオレがあいてだ！$W$R$F01　さあ、　はじめるぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02E48",
+  "pool_off": 11848,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿０９．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02E8D",
+  "pool_off": 11917,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ケンゴ「あらためていわせてくれ。$W$R　ロボカップ優勝おめでとう。$W$P「だが、$R　たいへんなのはこれからだな、　ふふ。$W$P$F01「もうつぎの戦いははじまっているんだぞ！$W$R　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02F5A",
+  "pool_off": 12122,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿１０．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02F9F",
+  "pool_off": 12191,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＺＡＫＯ／ｚａｋｏ＿１０ｂ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_02FE6",
+  "pool_off": 12262,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３３　「ブロンズ・タワー」#t$RＧＨＯＳＴ／ｔｗｉｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch76_03029",
+  "pool_off": 12329,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ「行くぞ！」$W",
+  "en": ""
+ }
+]

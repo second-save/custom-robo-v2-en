@@ -1,0 +1,851 @@
+[
+ {
+  "id": "ch55_00000",
+  "pool_off": 0,
+  "raw_len": 14,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ナナセの修行場",
+  "en": ""
+ },
+ {
+  "id": "ch55_000CD",
+  "pool_off": 205,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_00121",
+  "pool_off": 289,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_00199",
+  "pool_off": 409,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_001C6",
+  "pool_off": 454,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_003BD",
+  "pool_off": 957,
+  "raw_len": 750,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「やあ、　また会ったな。$R　そろそろ来るころだと思ってたよ。$W$P「アタシね、$R　しばらくあちこち回ってたんだけど、$R　今はここで修行してるんだよ。$W$P「タクマ塾の近くってことで$R　ちょっと気がひけたんだけど、$R　山の中でおちつきたくてね。$W$P「そうしたらサ、　何だか知らないけど、$R　いろんなヤツらが$R　出入りするようになっちゃってね。$W$P「まあ、　修行でバトルのあいてが$R　ほしいところだったから、$R　たすかってるんだけどサ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　今回はぜんいん、$R　遠きょり戦用のカスタマイズで$R　とういつしてもらった。$W$P「みんな、　きょりを大きくとって$R　せめてくるから、$R　そのつもりで心して戦いな。$W$P「・・・ききのがしたなら$R　もう１回説明するぞ？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_006AC",
+  "pool_off": 1708,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「よし！　さっそくはじめるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_006FF",
+  "pool_off": 1791,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「アタシのじゅんばんはまだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_00756",
+  "pool_off": 1878,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「じゅんびがよければ$R　デッキの前に立ちな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0078F",
+  "pool_off": 1935,
+  "raw_len": 210,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フン、　みんなものずきだよねぇ。$R　アタシのところなんかに来て$R　何がおもしろいんだか。$W$P「じゃ、　さっそく行こうか。$W$R$F01　さいごはアタシと２連戦してもらうよ！$R　さあ、　用意はいいね？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_0087D",
+  "pool_off": 2173,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナナセ「アニー、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_008B4",
+  "pool_off": 2228,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フン、　そのていどかい？$W$R　アンタがアタシのメイジェルを$R　たおしたなんてしんじられないよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_00928",
+  "pool_off": 2344,
+  "raw_len": 588,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フフ、　ひさしぶりに$R　$A00のあついバトルに$R　ふれることができたよ。$W$P「・・・さて、　今アタシが使った$R　グライダーガンの使い方を$R　おしえといてやるよ。$W$P「ちょっとクセのあるガンだからな。$R　きいといてそんはないよ。$W$P「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_00B93",
+  "pool_off": 2963,
+  "raw_len": 358,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_00CFA",
+  "pool_off": 3322,
+  "raw_len": 266,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「・・・それでサ、$R　アドバイスのかわりといっちゃ$R　何だけど・・・$W$P「$A00、$R　一つおねがいがあるんだ。$W$P「つぎはアニーじゃなくて$R　メイジェルで戦わせてくれ。$W$P「だいじょうぶ、$R　おたがいきけんはない。$W$R　そのために博士に来てもらってるんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_00E0C",
+  "pool_off": 3596,
+  "raw_len": 412,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「それでも、　性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_00FCF",
+  "pool_off": 4047,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「戦う気があるなら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0100A",
+  "pool_off": 4106,
+  "raw_len": 400,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_011AF",
+  "pool_off": 4527,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「ありがとう、　$A00。$W$R　思いきり戦わせてもらうよ。$W$R$F01　・・・メイジェル、　戦いのときよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0122E",
+  "pool_off": 4654,
+  "raw_len": 112,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「す、　すごい・・・。$W$R　アタシ、　いぜんよりメイジェルの力を$R　ひき出せるようになってる・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_012AC",
+  "pool_off": 4780,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「アタシもまだまだ$R　メイジェルのパワーをひき出せてるとは$R　いいがたいね。$W$P「・・・$A00、　ありがとう。$W$R　対戦あいてをひきうけてくれて。$W$P「タクマにはアンタがここをクリアしたこと、$R　つたえておいてやるよ。$W$R　じゃあな。　また会おうぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_013BA",
+  "pool_off": 5050,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「おしゃべりしてるヒマがあったら$R　バトルだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_013F9",
+  "pool_off": 5113,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「$A00、　たのむよ！$R　アタシと戦ってくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0145F",
+  "pool_off": 5215,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「じゅんびができたら$R　デッキの前に立ちたまえ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0149C",
+  "pool_off": 5276,
+  "raw_len": 768,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「やあ、　$A00君か。$R　こんなところで会うとはきぐうだね。$W$P「なぜボクがこんなところに$R　いるんだろうと思ってるね？$W$P「それはね、　あのナナセという人に$R　きょうみをもったのさ。$W$P「おもての世界とうらの世界を$R　行ったり来たりしてる人なんて$R　あまりいないからね。$W$P$F05「キミは、　うらの世界の人間なんて$R　悪いヤツばかりでゆるせないと$R　思ってるかもしれないけど、$W$P「ボクにいわせれば、$R　おもての世界できれいごとばかり$R　いってる人間の方が信用できないね。$W$P「世の中のうらのじじょうが$R　わからない人間は、$R　いつかどこかで大きなしっぱいをする。$W$P「おぼえておいた方がいい。$W$R　だから人間はちょっと悪いぐらいが$R　ちょうどいいのさ。$W$P$F00「さて、　そんなわけで、$R　ボクもナナセさんに協力するよ。$W$R$F01　バトルの用意はいいかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_017B2",
+  "pool_off": 6066,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01リヒト「こんどこそボクの勝ちさ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_017E5",
+  "pool_off": 6117,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「キミ、　やみコマンダーの$R　戦い方もちょっと学ぶと$R　いいんじゃないかな、　ふふふ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0184A",
+  "pool_off": 6218,
+  "raw_len": 118,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02リヒト「くっ、$R　こ、　このガンこわれてるんじゃないか！？$W$P「いつもよりホーミング性能が$R　悪い気がするヨ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_018CA",
+  "pool_off": 6346,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「じゅんびがよければ$R　デッキの前に立つのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01903",
+  "pool_off": 6403,
+  "raw_len": 322,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_01A46",
+  "pool_off": 6726,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「プロフェッサー・クサマの$R　本気を見せてやろうぞ！$W$R　$S09・・・$S99ムハッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01AA3",
+  "pool_off": 6819,
+  "raw_len": 220,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「もしかして、　$A00君、$R　スランプというやつではないかの？$W$P「そういうときは$R　しばらくロボバトルから$R　はなれてみるといいぞ。$W$P$F00「本をよむとか、$R　ほかのスポーツをするとか$R　気分をかえてみるのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01B80",
+  "pool_off": 7040,
+  "raw_len": 126,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「$A00、$R　キミの才能はすばらしいものだ。$W$P「けっしてその力を$R　おかしなほうこうに$R　使わないようにするのだぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01C06",
+  "pool_off": 7174,
+  "raw_len": 188,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「そうなんだよ、　$A00君。$W$R　ナナセ君がどうしても$R　メイジェルを使いたいというんだよ。$W$P「それで、　いろいろしらべて$R　コマンダーのふたんがへるよう、$R　なおしていたのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01CD0",
+  "pool_off": 7376,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01D0B",
+  "pool_off": 7435,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「オレ、　タクマ塾では$R　ナナセさんにずいぶんせわになったんだ。$W$P「ナナセさんはけっして悪い人じゃない。$R　また塾にむかえ入れてあげたいと$R　思うんだ。$W$P「・・・まあ、$R　今日は練習試合でもしていってよ。$R　さあ、　じゅんびはいいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_01E08",
+  "pool_off": 7688,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ビィーーート！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01E57",
+  "pool_off": 7767,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ありがとうございました！$W$R　・・・ナナセさんと修行するうちに$R　ウデを上げたかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01EBA",
+  "pool_off": 7866,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ありがとうございました！$W$R　・・・ナナセさんはまたウデを上げてるよ。$R　キミもゆだんしないで！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01F29",
+  "pool_off": 7977,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_01F64",
+  "pool_off": 8036,
+  "raw_len": 370,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ナナセさんのバトルには$R　見ならうところも多い。$W$P「しかも、　ナナセさんはまだまだ$R　これからのびる人だと思う。$W$P「だからボクは、$R　タクマさんやトラジさんからだけでなく、$R　ナナセさんからもバトルを学びたい。$W$P「かこがどうであれ、$R　今は悪とのかんけいをたちきってるんだ。$R　どうこういわれるすじ合いはない。$W$P$F01「さあ、　バトルをはじめるぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_020D7",
+  "pool_off": 8407,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ストラーーーイクッ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0212C",
+  "pool_off": 8492,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ありがとうございました！$W$R　・・・ナナセさんから学んだものは$R　たしかに大きかったようだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02197",
+  "pool_off": 8599,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ありがとうございました！$W$R　・・・キミとナナセさんとのバトル、$R　楽しみだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02221",
+  "pool_off": 8737,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１２］「ナナセの修行場」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch55_02252",
+  "pool_off": 8786,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0228D",
+  "pool_off": 8845,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_022B0",
+  "pool_off": 8880,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0231D",
+  "pool_off": 8989,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch55_02338",
+  "pool_off": 9016,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch55_0239B",
+  "pool_off": 9115,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$Rｈｏｓｔｅｓｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_023D4",
+  "pool_off": 9172,
+  "raw_len": 748,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「やあ、　また会ったな。$R　そろそろ来るころだと思ってたよ。$W$P「アタシね、$R　しばらくあちこち回ってたんだけど、$R　今はここで修行してるんだよ。$W$P「タクマ塾の近くってことで$R　ちょっと気がひけたんだけど、$R　山の中でおちつきたくてね。$W$P「そうしたらサ、　何だか知らないけど、$R　いろんなヤツらが$R　出入りするようになっちゃってね。$W$P「まあ、　修行でバトルのあいてが$R　ほしいところだったから、$R　たすかってるんだけどサ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　今回はぜんいん、$R　遠きょり戦用のカスタマイズで$R　とういつしてもらった。$W$P「みんな、　きょりを大きくとって$R　せめてくるから、$R　そのつもりで心して戦いな。$W$P「・・・ききのがしたなら$R　もう１回説明するぞ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_026C1",
+  "pool_off": 9921,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フン、　みんなものずきだよねぇ。$R　アタシのところなんかに来て$R　何がおもしろいんだか。$W$P「じゃ、　さっそく行こうか。$W$R$F01　さいごはアタシと２連戦してもらうよ！$R　さあ、　用意はいいね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02792",
+  "pool_off": 10130,
+  "raw_len": 586,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「フフ、　ひさしぶりに$R　$A00のあついバトルに$R　ふれることができたよ。$W$P「・・・さて、　今アタシが使った$R　グライダーガンの使い方を$R　おしえといてやるよ。$W$P「ちょっとクセのあるガンだからな。$R　きいといてそんはないよ。$W$P「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_029DD",
+  "pool_off": 10717,
+  "raw_len": 356,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「グライダーガンは$R　空中うちを遠きょりで使うと強いんだ。$W$P「だから、　つねにあいてから$R　はなれて戦わなきゃダメだよ。$W$P「もしもあいてに近づかれたら$S09・・・$S99$R　そのときは地上うちで対応するのさ。$W$P「空中うちのとび方がかわってるから$R　“試し撃ち”　で$R　うごきをじっくり見てみるといいよ。$W$P「・・・もういちど説明してやろうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02B42",
+  "pool_off": 11074,
+  "raw_len": 410,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「それでも、　性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02CDD",
+  "pool_off": 11485,
+  "raw_len": 398,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナナセ「性能的に$R　レギュレーションいはんなのは$R　わかってる。$W$P「でも・・・$W$R　このロボだけはちゃんと$R　使いこなせるようになりたいんだ。$W$P「コマンダーの意地でもあるし、　それに・・・$W$R　いや、　なんでもない。$R　とにかく戦ってくれよ。$W$P「パーツは合法パーツを使う。$R　違法ものは使わない。$R　ただし、　転送はすべてオフだ。$W$P「そのじょうけんでたのみたい。$R　戦ってくれるか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02E6C",
+  "pool_off": 11884,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_02EAD",
+  "pool_off": 11949,
+  "raw_len": 766,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00リヒト「やあ、　$A00君か。$R　こんなところで会うとはきぐうだね。$W$P「なぜボクがこんなところに$R　いるんだろうと思ってるね？$W$P「それはね、　あのナナセという人に$R　きょうみをもったのさ。$W$P「おもての世界とうらの世界を$R　行ったり来たりしてる人なんて$R　あまりいないからね。$W$P$F05「キミは、　うらの世界の人間なんて$R　悪いヤツばかりでゆるせないと$R　思ってるかもしれないけど、$W$P「ボクにいわせれば、$R　おもての世界できれいごとばかり$R　いってる人間の方が信用できないね。$W$P「世の中のうらのじじょうが$R　わからない人間は、$R　いつかどこかで大きなしっぱいをする。$W$P「おぼえておいた方がいい。$W$R　だから人間はちょっと悪いぐらいが$R　ちょうどいいのさ。$W$P$F00「さて、　そんなわけで、$R　ボクもナナセさんに協力するよ。$W$R$F01　バトルの用意はいいかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_031AC",
+  "pool_off": 12716,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_031ED",
+  "pool_off": 12781,
+  "raw_len": 320,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　こんなところで会うとはのぅ。$W$P$F05「じつはナナセ君から$R　あることでそうだんを$R　うけてるところでな。$W$P「ワシも彼女のことは気になっていたので、$R　協力してやることにしたのだ。$W$P$F00「まあ、　その話はおいといて、$R　今日はワシもバトルするぞい！$W$R$F01　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0332E",
+  "pool_off": 13102,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0336F",
+  "pool_off": 13167,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「オレ、　タクマ塾では$R　ナナセさんにずいぶんせわになったんだ。$W$P「ナナセさんはけっして悪い人じゃない。$R　また塾にむかえ入れてあげたいと$R　思うんだ。$W$P「・・・まあ、$R　今日は練習試合でもしていってよ。$R　さあ、　じゅんびはいいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_0346A",
+  "pool_off": 13418,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１２　「ナナセの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch55_034AB",
+  "pool_off": 13483,
+  "raw_len": 368,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ナナセさんのバトルには$R　見ならうところも多い。$W$P「しかも、　ナナセさんはまだまだ$R　これからのびる人だと思う。$W$P「だからボクは、$R　タクマさんやトラジさんからだけでなく、$R　ナナセさんからもバトルを学びたい。$W$P「かこがどうであれ、$R　今は悪とのかんけいをたちきってるんだ。$R　どうこういわれるすじ合いはない。$W$P$F01「さあ、　バトルをはじめるぞ！」$W",
+  "en": ""
+ }
+]

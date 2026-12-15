@@ -1,0 +1,747 @@
+[
+ {
+  "id": "ch54_00000",
+  "pool_off": 0,
+  "raw_len": 14,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "トラジの修行場",
+  "en": ""
+ },
+ {
+  "id": "ch54_000CD",
+  "pool_off": 205,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_00121",
+  "pool_off": 289,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_00199",
+  "pool_off": 409,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_001BF",
+  "pool_off": 447,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_003B9",
+  "pool_off": 953,
+  "raw_len": 464,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクはしじゅう元気だよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　ここのロボは、$R　ぜんぶ重量級〔じゅうりょうきゅう〕で$R　かためてみたぞ。$W$P「つまり、$R　メタルグラップラー型と$R　ファッティバイス型ということだ。$W$P「耐久〔たいきゅう〕性にすぐれ、$R　ダウンしにくいロボのこわさを$R　知ってもらおうと思ってね。$W$P「・・・もう１回説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_0058A",
+  "pool_off": 1418,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01トラジ「では、　さっそく！$R　強$V30　力$V30　無$V30　$W$R$F02　・・・ボクのじゅんばんはまだだったね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_0061D",
+  "pool_off": 1565,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「ボクのじゅんばんはまだだ。$R　ヒンズー・スクワットをしながら$R　まってるよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_0069A",
+  "pool_off": 1690,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「じゅんびがよければ$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_006D7",
+  "pool_off": 1751,
+  "raw_len": 230,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02トラジ「何だか、$R　今回はへんな感じのコマンダーが多いね。$W$P「前より入門きぼう者を$R　ひろくうけ入れるようにしたせいかな・・・。$W$P$F01「さて、　重量級バトル、$R　ラストはもちろん、　ボクだ。$W$R　じゅんびはいいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_007D3",
+  "pool_off": 2003,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01トラジ「　強$V30　力$V30　無$V30　双ッ$V30　！$W$R　ゴォホオォォォーーーッ！！」$V99　$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_0083A",
+  "pool_off": 2106,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「ふはーーーっ！！$W$R　ごっつあんです！！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00880",
+  "pool_off": 2176,
+  "raw_len": 262,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02トラジ「ふはーーーっ！！$W$R　ごっつあんです！！$W$P$F00「やるな！　$A00君！$W$R　キミがここをクリアしたこと、$R　リーダーにつたえておくよ。$W$P「でも、　重量級ロボを敵に回すと$R　こわいということもわかったろう？$W$R　よかったらいろいろ使ってみてくれよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00987",
+  "pool_off": 2439,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「さあ、$R　みんなはまた訓練のつづきだ！$W$P$F00「ヒンズー・スクワット５００本、$R　行くぞ！$W$R　ゴォホオォォォーーーッ！！」$V40　$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00A21",
+  "pool_off": 2593,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05トラジ「おしゃべりしてないで$R　バトルをはじめよう！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00A74",
+  "pool_off": 2676,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00AA9",
+  "pool_off": 2729,
+  "raw_len": 416,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「ゴライアスのじけんがあってから、$R　ボクらもかんがえるところがあった。$W$P「タクマ塾は礼儀や心をおもんじると$R　いいながら、$R　それが形だけになってなかったか？$W$P「ほんとうにだいじなのは、$R　バトルをつうじてあいてと$R　心のこうりゅうをはかること・・・。$W$P「カスタムロボはそういうことのできる$R　武道〔ぶどう〕のようなものだと$R　思うんだよ。$W$P「では、　お手なみはいけん！$R　バトルと行こうか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_00C4A",
+  "pool_off": 3146,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「よろしくおねがいします！$W$R　$S09・・・$S99ナマステーーーッ！」$V60　$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00C9D",
+  "pool_off": 3229,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ありがとうございました！$W$R　・・・心のこうりゅうができたな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00CEA",
+  "pool_off": 3306,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「ありがとうございました！$W$R　・・・負けていっぺんのくいなし。$W$R　$S09・・・$S99でもないけどね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00D69",
+  "pool_off": 3433,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00DA6",
+  "pool_off": 3494,
+  "raw_len": 186,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「重量級ロボを$R　あつめたいとかで、$R　トラジさんによばれてきたよ。$W$P「うふふ、　ボクの実力も$R　みとめられつつあるということかな。$W$R$F01　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_00E61",
+  "pool_off": 3681,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01タイヘイ「ボクの新たなちょうせんに$R　ちゅうもくしてね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00EA2",
+  "pool_off": 3746,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「もしかして$A00、$R　ちゃんとオヤツ、　たべてないね？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00EE9",
+  "pool_off": 3817,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$A00は$R　重量級ロボあいてだって敵なしだね！$W$P「だって、$R　ふだんからボクやジロウさんとも$R　戦っているんだから！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00F87",
+  "pool_off": 3975,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびができたら$R　デッキの前に立ってくれ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_00FC2",
+  "pool_off": 4034,
+  "raw_len": 260,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あ、$R　ボクはタクマ塾のメンバーじゃないよ。$W$P「タクマ塾のウワサをきいて$R　はるばるやってきたんだ。$W$P「いやー、　ここは$R　ねっしんでゆうしゅうなコマンダーが$R　多いねえ。$W$P「いろいろ見せてもらってるよ、　へへへ。$W$R　じゃ、　戦おうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_010C7",
+  "pool_off": 4295,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「行くぞ、　このヤロー！$W$R　・・・あ、　ゴメン。$R　ちょっとこうふんしちゃって」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01124",
+  "pool_off": 4388,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05少年「ふはは、　表の世界の$R　コマンダーのウデもおちたものだな。$W$R　・・・あ、　いや、　何でもない」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01191",
+  "pool_off": 4497,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ケッ！　ホロセウムが悪いぜ。$R　ケリ入れたろか！$W$R　・・・あ、　何でもないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_011F5",
+  "pool_off": 4597,
+  "raw_len": 162,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ボクもタクマ塾の$R　メンバーじゃないんだ。$W$P「いやー、$R　ここはいろいろと勉強になるねぇ、$R　ふふふ。$W$P「じゃ、　戦おうか、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_01298",
+  "pool_off": 4760,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ふはは、　表の世界の$R　コマンダーのウデもおちたものだな。$W$R　・・・あ、　いや、　何でもない」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01305",
+  "pool_off": 4869,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「チッ！$R　こんな使えんロボはゴミばこ行きだぜ！$W$R　・・・あ、　何でもないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01374",
+  "pool_off": 4980,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「じゅんびができたら$R　デッキの前に立つズ$S06・・・$S99$R　立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_013C1",
+  "pool_off": 5057,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "いように大きな男$R「このタクマ塾ってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　修行にさんかさせてもらってるズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_014BE",
+  "pool_off": 5310,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「ワシのパワーバトルにおどろくズラ！$W$R　$S06・・・$S99ズラ$S06・・・$S99$W$P「・・・$C04スズメ$C07のくれた$C04つズラ$C07、$R　ボクなら大きい方をもらいますね、$R　ははは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01577",
+  "pool_off": 5495,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00大男「ムッシッシ！$R　これがドレッド四天王$R　ゴウセツさまの実力ズラ！$W$P「$S09・・・$S99$W$R$F02　はうーっ！$R　ぜんぶしゃべっちゃったズラ！」$V90　$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01614",
+  "pool_off": 5652,
+  "raw_len": 116,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "大男「グェェッ！$R　ま、　また負けたズラ！$W$P「・・・い、　いえ、　はじめてですよね、$R　ボクらが会うのは・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_016B6",
+  "pool_off": 5814,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１１］「トラジの修行場」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch54_016E7",
+  "pool_off": 5863,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01722",
+  "pool_off": 5922,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01745",
+  "pool_off": 5957,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_017B2",
+  "pool_off": 6066,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch54_017CD",
+  "pool_off": 6093,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch54_01830",
+  "pool_off": 6192,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01863",
+  "pool_off": 6243,
+  "raw_len": 462,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00トラジ「やあ、　$A00君、$R　元気でやってるかい？$W$R　ボクはしじゅう元気だよ。$W$P「・・・さて、$R　このコテージのルールは$R　“パーツとりあげバトル”　だ。$W$P「それと、　ここのロボは、$R　ぜんぶ重量級〔じゅうりょうきゅう〕で$R　かためてみたぞ。$W$P「つまり、$R　メタルグラップラー型と$R　ファッティバイス型ということだ。$W$P「耐久〔たいきゅう〕性にすぐれ、$R　ダウンしにくいロボのこわさを$R　知ってもらおうと思ってね。$W$P「・・・もう１回説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01A32",
+  "pool_off": 6706,
+  "raw_len": 228,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02トラジ「何だか、$R　今回はへんな感じのコマンダーが多いね。$W$P「前より入門きぼう者を$R　ひろくうけ入れるようにしたせいかな・・・。$W$P$F01「さて、　重量級バトル、$R　ラストはもちろん、　ボクだ。$W$R　じゅんびはいいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01B17",
+  "pool_off": 6935,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01B58",
+  "pool_off": 7000,
+  "raw_len": 414,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「ゴライアスのじけんがあってから、$R　ボクらもかんがえるところがあった。$W$P「タクマ塾は礼儀や心をおもんじると$R　いいながら、$R　それが形だけになってなかったか？$W$P「ほんとうにだいじなのは、$R　バトルをつうじてあいてと$R　心のこうりゅうをはかること・・・。$W$P「カスタムロボはそういうことのできる$R　武道〔ぶどう〕のようなものだと$R　思うんだよ。$W$P「では、　お手なみはいけん！$R　バトルと行こうか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01CF7",
+  "pool_off": 7415,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01D38",
+  "pool_off": 7480,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「重量級ロボを$R　あつめたいとかで、$R　トラジさんによばれてきたよ。$W$P「うふふ、　ボクの実力も$R　みとめられつつあるということかな。$W$R$F01　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01DF1",
+  "pool_off": 7665,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01E32",
+  "pool_off": 7730,
+  "raw_len": 258,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あ、$R　ボクはタクマ塾のメンバーじゃないよ。$W$P「タクマ塾のウワサをきいて$R　はるばるやってきたんだ。$W$P「いやー、　ここは$R　ねっしんでゆうしゅうなコマンダーが$R　多いねえ。$W$P「いろいろ見せてもらってるよ、　へへへ。$W$R　じゃ、　戦おうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01F35",
+  "pool_off": 7989,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_01F76",
+  "pool_off": 8054,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ボクもタクマ塾の$R　メンバーじゃないんだ。$W$P「いやー、$R　ここはいろいろと勉強になるねぇ、$R　ふふふ。$W$P「じゃ、　戦おうか、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_02017",
+  "pool_off": 8215,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１１　「トラジの修行場」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch54_02058",
+  "pool_off": 8280,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "いように大きな男$R「このタクマ塾ってところは$R　いいところズ$S06・・・$S99ですね。$W$P「ワシ$S06・・・$S99ボクもウワサをきいて$R　修行にさんかさせてもらってるズ$S06・・・$S99$R　ですよ。$W$P「じゃ、　勝負と行くズ$S06・・・$S99$R　行きましょうか！」$W",
+  "en": ""
+ }
+]

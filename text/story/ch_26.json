@@ -1,0 +1,1996 @@
+[
+ {
+  "id": "ch26_001B4",
+  "pool_off": 436,
+  "raw_len": 12,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ゲームルール",
+  "en": ""
+ },
+ {
+  "id": "ch26_001C1",
+  "pool_off": 449,
+  "raw_len": 10,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "そうさ方法",
+  "en": ""
+ },
+ {
+  "id": "ch26_001CC",
+  "pool_off": 460,
+  "raw_len": 20,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キューブのうち出し１",
+  "en": ""
+ },
+ {
+  "id": "ch26_001E1",
+  "pool_off": 481,
+  "raw_len": 20,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キューブのうち出し２",
+  "en": ""
+ },
+ {
+  "id": "ch26_001F6",
+  "pool_off": 502,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ポッドがうち出される方向",
+  "en": ""
+ },
+ {
+  "id": "ch26_0020F",
+  "pool_off": 527,
+  "raw_len": 14,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "パーツの実体化",
+  "en": ""
+ },
+ {
+  "id": "ch26_0021E",
+  "pool_off": 542,
+  "raw_len": 16,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ダウン・システム",
+  "en": ""
+ },
+ {
+  "id": "ch26_0022F",
+  "pool_off": 559,
+  "raw_len": 28,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ダウンから早くおき上がるワザ",
+  "en": ""
+ },
+ {
+  "id": "ch26_0024C",
+  "pool_off": 588,
+  "raw_len": 28,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ガンのはっしゃあとにスキあり",
+  "en": ""
+ },
+ {
+  "id": "ch26_00269",
+  "pool_off": 617,
+  "raw_len": 18,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "はしりはじめの加速",
+  "en": ""
+ },
+ {
+  "id": "ch26_0027C",
+  "pool_off": 636,
+  "raw_len": 22,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "かべ・障害物の使い方１",
+  "en": ""
+ },
+ {
+  "id": "ch26_00293",
+  "pool_off": 659,
+  "raw_len": 18,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "スライド・ショット",
+  "en": ""
+ },
+ {
+  "id": "ch26_002A6",
+  "pool_off": 678,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について１",
+  "en": ""
+ },
+ {
+  "id": "ch26_002C9",
+  "pool_off": 713,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について２",
+  "en": ""
+ },
+ {
+  "id": "ch26_002EC",
+  "pool_off": 748,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について３",
+  "en": ""
+ },
+ {
+  "id": "ch26_0030F",
+  "pool_off": 783,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について４",
+  "en": ""
+ },
+ {
+  "id": "ch26_00332",
+  "pool_off": 818,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について５",
+  "en": ""
+ },
+ {
+  "id": "ch26_00355",
+  "pool_off": 853,
+  "raw_len": 34,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズのパーツ説明について６",
+  "en": ""
+ },
+ {
+  "id": "ch26_00378",
+  "pool_off": 888,
+  "raw_len": 26,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ジャンプの高さのちょうせい",
+  "en": ""
+ },
+ {
+  "id": "ch26_00393",
+  "pool_off": 915,
+  "raw_len": 26,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ポッドのはっしゃにスキなし",
+  "en": ""
+ },
+ {
+  "id": "ch26_003AE",
+  "pool_off": 942,
+  "raw_len": 26,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "高いジャンプはスキが大きい",
+  "en": ""
+ },
+ {
+  "id": "ch26_003C9",
+  "pool_off": 969,
+  "raw_len": 26,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ポッドであいての道をふさげ",
+  "en": ""
+ },
+ {
+  "id": "ch26_003E4",
+  "pool_off": 996,
+  "raw_len": 28,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "空中ダッシュの使い方いろいろ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00401",
+  "pool_off": 1025,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタマイズへの心がまえ",
+  "en": ""
+ },
+ {
+  "id": "ch26_0041A",
+  "pool_off": 1050,
+  "raw_len": 20,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボのタイプについて",
+  "en": ""
+ },
+ {
+  "id": "ch26_0042F",
+  "pool_off": 1071,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボのスタイルについて１",
+  "en": ""
+ },
+ {
+  "id": "ch26_00448",
+  "pool_off": 1096,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボのスタイルについて２",
+  "en": ""
+ },
+ {
+  "id": "ch26_00461",
+  "pool_off": 1121,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "アタックで赤いときは無敵",
+  "en": ""
+ },
+ {
+  "id": "ch26_0047A",
+  "pool_off": 1146,
+  "raw_len": 30,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ボムをおとすばしょのちょうせい",
+  "en": ""
+ },
+ {
+  "id": "ch26_00499",
+  "pool_off": 1177,
+  "raw_len": 22,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ボムを遠くへおとすワザ",
+  "en": ""
+ },
+ {
+  "id": "ch26_004B0",
+  "pool_off": 1200,
+  "raw_len": 38,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ガン、　ボム、　ポッドを合わせて使え１",
+  "en": ""
+ },
+ {
+  "id": "ch26_004D7",
+  "pool_off": 1239,
+  "raw_len": 38,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ガン、　ボム、　ポッドを合わせて使え２",
+  "en": ""
+ },
+ {
+  "id": "ch26_004FE",
+  "pool_off": 1278,
+  "raw_len": 26,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ホーミングの強い弾のよけ方",
+  "en": ""
+ },
+ {
+  "id": "ch26_00519",
+  "pool_off": 1305,
+  "raw_len": 22,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "かべ・障害物の使い方２",
+  "en": ""
+ },
+ {
+  "id": "ch26_00530",
+  "pool_off": 1328,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "オーバーロード・システム",
+  "en": ""
+ },
+ {
+  "id": "ch26_00549",
+  "pool_off": 1353,
+  "raw_len": 28,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "アタックはロボごとにことなる",
+  "en": ""
+ },
+ {
+  "id": "ch26_00566",
+  "pool_off": 1382,
+  "raw_len": 30,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ボムとポッドの爆風のしゅるい１",
+  "en": ""
+ },
+ {
+  "id": "ch26_00585",
+  "pool_off": 1413,
+  "raw_len": 30,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ボムとポッドの爆風のしゅるい２",
+  "en": ""
+ },
+ {
+  "id": "ch26_005A4",
+  "pool_off": 1444,
+  "raw_len": 12,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "コンボのれい",
+  "en": ""
+ },
+ {
+  "id": "ch26_005B1",
+  "pool_off": 1457,
+  "raw_len": 24,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "空中で性能のかわる武器１",
+  "en": ""
+ },
+ {
+  "id": "ch26_005DC",
+  "pool_off": 1500,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "カスタムロボ",
+  "en": ""
+ },
+ {
+  "id": "ch26_005E9",
+  "pool_off": 1513,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボキューブ",
+  "en": ""
+ },
+ {
+  "id": "ch26_005F6",
+  "pool_off": 1526,
+  "raw_len": 16,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボステーション",
+  "en": ""
+ },
+ {
+  "id": "ch26_00607",
+  "pool_off": 1543,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ロボバトル",
+  "en": ""
+ },
+ {
+  "id": "ch26_00612",
+  "pool_off": 1554,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "コマンダー",
+  "en": ""
+ },
+ {
+  "id": "ch26_0061D",
+  "pool_off": 1565,
+  "raw_len": 6,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "レイⅡ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00624",
+  "pool_off": 1572,
+  "raw_len": 6,
+  "opcodes": [
+   "op_06",
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": true,
+  "jp": "ダイブ",
+  "en": ""
+ },
+ {
+  "id": "ch26_0062B",
+  "pool_off": 1579,
+  "raw_len": 28,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "アイ・コンタクト・レジスター",
+  "en": ""
+ },
+ {
+  "id": "ch26_00648",
+  "pool_off": 1608,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キャノボット",
+  "en": ""
+ },
+ {
+  "id": "ch26_00655",
+  "pool_off": 1621,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ホログラム",
+  "en": ""
+ },
+ {
+  "id": "ch26_00660",
+  "pool_off": 1632,
+  "raw_len": 6,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "パーツ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00667",
+  "pool_off": 1639,
+  "raw_len": 20,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ",
+  "en": ""
+ },
+ {
+  "id": "ch26_0067C",
+  "pool_off": 1660,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ホロセウム",
+  "en": ""
+ },
+ {
+  "id": "ch26_00687",
+  "pool_off": 1671,
+  "raw_len": 8,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "タクマ塾",
+  "en": ""
+ },
+ {
+  "id": "ch26_00690",
+  "pool_off": 1680,
+  "raw_len": 20,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "グレート・ロボカップ",
+  "en": ""
+ },
+ {
+  "id": "ch26_006A5",
+  "pool_off": 1701,
+  "raw_len": 16,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "サンデー・マッチ",
+  "en": ""
+ },
+ {
+  "id": "ch26_006B6",
+  "pool_off": 1718,
+  "raw_len": 16,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "やみ組織ドレッド",
+  "en": ""
+ },
+ {
+  "id": "ch26_006C7",
+  "pool_off": 1735,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "やみバトル",
+  "en": ""
+ },
+ {
+  "id": "ch26_006D2",
+  "pool_off": 1746,
+  "raw_len": 8,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ポリス隊",
+  "en": ""
+ },
+ {
+  "id": "ch26_006DB",
+  "pool_off": 1755,
+  "raw_len": 8,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "コマンド",
+  "en": ""
+ },
+ {
+  "id": "ch26_006E4",
+  "pool_off": 1764,
+  "raw_len": 22,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ポータブル・ホロセウム",
+  "en": ""
+ },
+ {
+  "id": "ch26_006FB",
+  "pool_off": 1787,
+  "raw_len": 14,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ステルスきのう",
+  "en": ""
+ },
+ {
+  "id": "ch26_0070A",
+  "pool_off": 1802,
+  "raw_len": 6,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "マモル",
+  "en": ""
+ },
+ {
+  "id": "ch26_00711",
+  "pool_off": 1809,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "Ｖコマンダー",
+  "en": ""
+ },
+ {
+  "id": "ch26_0071E",
+  "pool_off": 1822,
+  "raw_len": 28,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "マリンパーク・フェスティバル",
+  "en": ""
+ },
+ {
+  "id": "ch26_0073B",
+  "pool_off": 1851,
+  "raw_len": 14,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "マスコット人形",
+  "en": ""
+ },
+ {
+  "id": "ch26_0074A",
+  "pool_off": 1866,
+  "raw_len": 16,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "デュアル・ダイブ",
+  "en": ""
+ },
+ {
+  "id": "ch26_0075B",
+  "pool_off": 1883,
+  "raw_len": 24,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ラムダ・コーポレーション",
+  "en": ""
+ },
+ {
+  "id": "ch26_00774",
+  "pool_off": 1908,
+  "raw_len": 14,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "さいみんチップ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00783",
+  "pool_off": 1923,
+  "raw_len": 24,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ひみつけっしゃゴライアス",
+  "en": ""
+ },
+ {
+  "id": "ch26_0079C",
+  "pool_off": 1948,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "違法パーツ",
+  "en": ""
+ },
+ {
+  "id": "ch26_007A7",
+  "pool_off": 1959,
+  "raw_len": 26,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "やみ戦士（やみコマンダー）",
+  "en": ""
+ },
+ {
+  "id": "ch26_007DA",
+  "pool_off": 2010,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ゲンタ「と、　とても勝てねえ・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00807",
+  "pool_off": 2055,
+  "raw_len": 350,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「おおっ、　$A00か！$R　ヤ、　ヤツを見てくれ！$R　タクマ塾のコマンダーだ！$W$P$F05「さいみんにかけられて、$R　ここにつれてこられた$R　メンバーの１人のようだぜ！$W$P「何をいっても話がつうじなくて、$R　ただ　『戦え』　って、$R　せまってくるばかりなんだよ！$W$P「しかも・・・、　かなり強い！$R　$A00、　たのむ！$W$R　コイツをたおしてくれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00981",
+  "pool_off": 2433,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「つらいかもしれないが、$R　たおすしかねえんだ。$R　たのむ、　$A00！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_009DD",
+  "pool_off": 2525,
+  "raw_len": 188,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$A00、$R　オレも何とか力になりたい！$W$P「今さらかもしれんが、$R　オレの知ってるかぎりのテクニックを$R　オマエにおしえるぜ！$W$P「少しでもいい。$R　やくに立つことをいのる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00AA1",
+  "pool_off": 2721,
+  "raw_len": 24,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "空中で性能のかわる武器２",
+  "en": ""
+ },
+ {
+  "id": "ch26_00AC3",
+  "pool_off": 2755,
+  "raw_len": 338,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02地上と空中とで性能がかわる$R　ガンやボムもあるってのは$R　前にきいてるよな。$W$P$C07「$C02空中用の攻撃を出したいとき、$R　#iをチョコンとおす小ジャンプと$R　くみ合わせて使うといいぞ。$W$P$C07「$C02これを使えば、$R　いっしゅんで地上と空中の攻撃を$R　使いわけることができるからな！$W$P$C07「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_00C24",
+  "pool_off": 3108,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「$A00、　がんばってくれ！$R　オマエだけがたよりなんだ！！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00C6F",
+  "pool_off": 3183,
+  "raw_len": 280,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$A00、　ぶじだったか？$W$R　おとしあなでみんなバラバラのばしょに$R　おとされちまったようだな。$W$P「ほかのれんちゅうはともかく、$R　タイヘイのことがしんぱいだぜ・・・。$W$P「あと、　ユリエもずいぶん$R　体力がおちてたようだし・・・。$W$P「とにかく早く先へすすもうぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00DCF",
+  "pool_off": 3535,
+  "raw_len": 16,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ていくうダッシュ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00DE0",
+  "pool_off": 3552,
+  "raw_len": 280,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02空中ダッシュの$R　うまい使い方をおしえてやるぜ。$W$P$C07「$C02地上で#iトリガーを$R　す早くれんぞくでおすと、$R　ていくうダッシュができるんだ。$W$P$C07「$C02これを使えば、$R　かべからかべへ弾をよけながら$R　移動できるぞ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_00F07",
+  "pool_off": 3847,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「$A00、　がんばってくれ！$R　オマエだけがたよりなんだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_00F95",
+  "pool_off": 3989,
+  "raw_len": 22,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "オーバーロードをねらえ",
+  "en": ""
+ },
+ {
+  "id": "ch26_00FAC",
+  "pool_off": 4012,
+  "raw_len": 346,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02あいてのロボが、$R　弾〔たま〕がすぐにむかってこない$R　ガンを使ってるときは、$W$P$C07「$C02思いきってあいてに近づいて$R　オーバーロードを$R　ねらってみるのもいいぞ。$W$P$C07「$C02たとえば、　ホーネットガン、$R　バブルガン、　レイフォールガンなどを$R　あいてにするときはねらいやすいぜ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_0115C",
+  "pool_off": 4444,
+  "raw_len": 26,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "速い弾は円をえがいてよけろ",
+  "en": ""
+ },
+ {
+  "id": "ch26_01177",
+  "pool_off": 4471,
+  "raw_len": 338,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02ガトリングガンみたいな、$R　たくさん速い弾がはっしゃされる武器は、$R　ズバリ、　こうやってよけるのさ！$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように$R　回りこんでかわす！$W$P$C07「$C02れんしゃ系の弾は$R　ホーミング力が弱いから、$R　こうすると、　おってこられないんだ。$W$P$C07「・・・もう１回説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_012EE",
+  "pool_off": 4846,
+  "raw_len": 224,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ゲンタ「うん？　このマシンは・・・？$W$P$F00「おい、　$A00！$R　さっきバリアが張られてて$R　すすめない道があったろ？$W$P「これ、　きっとあのバリアを$R　きるスイッチじゃないか？$W$R　“バリアＯＦＦ”　ってかいてあるぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_013CF",
+  "pool_off": 5071,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ものはためしだ！$R　きりかえてみるか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01413",
+  "pool_off": 5139,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「・・・わかんないけど、$R　さっきのところへ行ってみようぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01465",
+  "pool_off": 5221,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ほら、$R　やっぱりバリアがなくなってる！$R　どうやら下へつづく階段みたいだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_014DA",
+  "pool_off": 5338,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ひーっひっひ！$W$R　ワナにかかったな、$R　このボンクラ・コマンダーが！$W$P「オマエらはぜんいん、$R　ちりぢりバラバラさ、$R　ひぃーっひっひっひ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01590",
+  "pool_off": 5520,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「弱っちょろいぞ〜、$R　ひーっひっひっひ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_015C7",
+  "pool_off": 5575,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ぐ、　ぐえっ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_015F3",
+  "pool_off": 5619,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（気をうしなってるみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01619",
+  "pool_off": 5657,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「おらおら、　やすませないぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01651",
+  "pool_off": 5713,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「そのていどの力で$R　ゴライアスにのりこむとは$R　わらわせるわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0169E",
+  "pool_off": 5790,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「うがぁっ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_016C6",
+  "pool_off": 5830,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「つぎはアタシのばんよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_016F8",
+  "pool_off": 5880,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「キャハハハッ！$R　もうつぶれちゃったのぉ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01733",
+  "pool_off": 5939,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「はうぅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0175B",
+  "pool_off": 5979,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・ワタシと戦いなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01793",
+  "pool_off": 6035,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「デッキの前に立ちなさい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_017B4",
+  "pool_off": 6068,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・戦わずに先へすすむことは$R　ゆるさないわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_017ED",
+  "pool_off": 6125,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・ワタシと戦いなさい」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_0181E",
+  "pool_off": 6174,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・にげることはゆるさないわ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01847",
+  "pool_off": 6215,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・ワタシの勝ちね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01866",
+  "pool_off": 6246,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「・・・う、　ううん$S09・・・$S99$W$R　ワ、　ワタシは$S09・・・$S99$R　い、　いったい$S09・・・$S99？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_018D5",
+  "pool_off": 6357,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少女「ワ、　ワタシは・・・$R　もうだいじょうぶ・・・。$R　自力で何とかするわ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01939",
+  "pool_off": 6457,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0195A",
+  "pool_off": 6490,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・ダメだよ。$R　オレと戦わないでどこに行く？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01995",
+  "pool_off": 6549,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・オレと戦え」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_019B2",
+  "pool_off": 6578,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・にげるな。　ゆるさん・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_019DD",
+  "pool_off": 6621,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・オレの勝ちだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_019FA",
+  "pool_off": 6650,
+  "raw_len": 350,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「ううん$S09・・・$S99こ、　ここは$S09・・・$S99？$W$R　そ、　そうか・・・、$R　オレは・・・さいみんに・・・。$W$P「ハッ・・・！$W$R　ナナセさんは・・・？$W$R　ナナセさんはどこだ！？$W$P「かすかにおぼえてるんだ・・・。$W$R　ナナセさんだけが$R　べつのところへつれて行かれたのを・・・。$W$P「たのむ・・・$R　ナナセさんを・・・たすけてくれ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01B59",
+  "pool_off": 7001,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「オレなら・・・$R　自力で何とかできる・・・。$R　先へ行って・・・くれ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01BAE",
+  "pool_off": 7086,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「デッキの前に立ちなさい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01BD5",
+  "pool_off": 7125,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「アタシをたおさなければ$R　先へはすすめないわよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01C14",
+  "pool_off": 7188,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ホホホ、　町のコマンダーが$R　まぎれこんできたようね。$W$P「おのぞみとあらば、$R　メッタメタにしてあげるわよ！$W$R　さあ、　やるの！？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_01CAB",
+  "pool_off": 7339,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ア〜ラ、　にげるの、　ホホホ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01CD8",
+  "pool_off": 7384,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「メッタメタにしてあげるーっ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01D03",
+  "pool_off": 7427,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ホホホ、　なさけないわね！$R　さりなさい！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01D3C",
+  "pool_off": 7484,
+  "raw_len": 222,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ぐっ、　そ、　そんな・・・！？$W$P「$S09・・・$S99しかし、$R　そのていどのウデじゃ・・・$R　ゴライアス三人衆には勝てないよ・・・。$W$P「あのかたがたは$S09・・・$S99$R　とくべつさ$S09・・・$S99$R　フフフ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01E1B",
+  "pool_off": 7707,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「デッキの前に立て〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01E3E",
+  "pool_off": 7742,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ボクと戦わなくちゃ$R　先へはすすめないよ〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01E79",
+  "pool_off": 7801,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「オマエも$R　ボクたちのなかまになるのだ〜！$R　さあ、　行くぞ〜！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_01ECA",
+  "pool_off": 7882,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「にげるばしょなどあるものか〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01EF7",
+  "pool_off": 7927,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「お友だちになろうよ〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01F1C",
+  "pool_off": 7964,
+  "raw_len": 48,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「うへへ〜、$R　お友だちがふえたよ〜」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_01F4D",
+  "pool_off": 8013,
+  "raw_len": 268,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「グフッ・・・$W$R　ゴ、　ゴライアスを敵に回すとは$S09・・・$S99$R　バカなヤツらめ・・・。$W$P「ケ、　ケンゴに$S09・・・$S99$R　ツルギだったか$S09・・・$S99$W$P「あの兄弟のように$S09・・・$S99$R　悪に身をそめれば$S09・・・$S99$R　よかったものを・・・ぐふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02099",
+  "pool_off": 8345,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_020E2",
+  "pool_off": 8418,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02133",
+  "pool_off": 8499,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0216E",
+  "pool_off": 8558,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02220",
+  "pool_off": 8736,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｖ２１］「基地Ｂ１」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch26_0224B",
+  "pool_off": 8779,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$Rｇｅｎｔａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0227A",
+  "pool_off": 8826,
+  "raw_len": 336,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02地上と空中とで性能がかわる$R　ガンやボムもあるってのは$R　前にきいてるよな。$W$P$C07「$C02空中用の攻撃を出したいとき、$R　#iをチョコンとおす小ジャンプと$R　くみ合わせて使うといいぞ。$W$P$C07「$C02これを使えば、$R　いっしゅんで地上と空中の攻撃を$R　使いわけることができるからな！$W$P$C07「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_023CB",
+  "pool_off": 9163,
+  "raw_len": 278,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02空中ダッシュの$R　うまい使い方をおしえてやるぜ。$W$P$C07「$C02地上で#iトリガーを$R　す早くれんぞくでおすと、$R　ていくうダッシュができるんだ。$W$P$C07「$C02これを使えば、$R　かべからかべへ弾をよけながら$R　移動できるぞ。$W$P$C07「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_024E2",
+  "pool_off": 9442,
+  "raw_len": 344,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02あいてのロボが、$R　弾〔たま〕がすぐにむかってこない$R　ガンを使ってるときは、$W$P$C07「$C02思いきってあいてに近づいて$R　オーバーロードを$R　ねらってみるのもいいぞ。$W$P$C07「$C02たとえば、　ホーネットガン、$R　バブルガン、　レイフォールガンなどを$R　あいてにするときはねらいやすいぜ。$W$P$C07「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0263B",
+  "pool_off": 9787,
+  "raw_len": 336,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02ガトリングガンみたいな、$R　たくさん速い弾がはっしゃされる武器は、$R　ズバリ、　こうやってよけるのさ！$W$P$C07「$C02あいてを中心に、$R　大きく円をえがくように$R　回りこんでかわす！$W$P$C07「$C02れんしゃ系の弾は$R　ホーミング力が弱いから、$R　こうすると、　おってこられないんだ。$W$P$C07「・・・もう１回説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_0278C",
+  "pool_off": 10124,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_027C5",
+  "pool_off": 10181,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_027FE",
+  "pool_off": 10238,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｂｉｇ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02837",
+  "pool_off": 10295,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02872",
+  "pool_off": 10354,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_028AD",
+  "pool_off": 10413,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「・・・オレと戦え」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_028C8",
+  "pool_off": 10440,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02903",
+  "pool_off": 10499,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「ホホホ、　町のコマンダーが$R　まぎれこんできたようね。$W$P「おのぞみとあらば、$R　メッタメタにしてあげるわよ！$W$R　さあ、　やるの！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02998",
+  "pool_off": 10648,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$RＺＡＫＯ／ｒｏｏｍ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_029D3",
+  "pool_off": 10707,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「オマエも$R　ボクたちのなかまになるのだ〜！$R　さあ、　行くぞ〜！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02A22",
+  "pool_off": 10786,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ１＿ｗｅｒｅ＿Ｌ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02A89",
+  "pool_off": 10889,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch26_02AD0",
+  "pool_off": 10960,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ２１　「基地Ｂ１」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｂａｓｅ＿Ｂ１＿ｗｅｒｅ＿Ｒ．ａｃｔ$W",
+  "en": ""
+ }
+]

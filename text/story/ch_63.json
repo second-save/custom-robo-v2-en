@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "ch63_00000",
+  "pool_off": 0,
+  "raw_len": 22,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ロボ博士の課題パート１",
+  "en": ""
+ },
+ {
+  "id": "ch63_000D9",
+  "pool_off": 217,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_0012D",
+  "pool_off": 301,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_001A5",
+  "pool_off": 421,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_001CB",
+  "pool_off": 459,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_003D6",
+  "pool_off": 982,
+  "raw_len": 1196,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「知ってるとは思うが、$R　まもなくグレート・ロボカップの$R　予選〔よせん〕がはじまるのだよ。$W$P$F05「もちろん、　キミも出場するのだろうが、$R　ハッキリいって$R　ロボカップのレベルは高い！$W$P「何しろ、　すべてのコマンダーがめざす、$R　もっともえいよある大会だからな。$W$P「とくにこの地区〔ちく〕は、$R　あのコマンダー３兄弟が$R　そろって出場するらしい。$W$P「１つの地区から本選〔ほんせん〕に$R　出場できるコマンダーは$R　２名だけなのだ。$W$P「いかに$A00君といえども、$R　トーナメントで勝ちつづけるのは$R　たいへんなことだろう。$W$P「そこで！$W$R$F00　このロボ博士がキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「いぜんのように$R　強力なコマンダーのプログラムを$R　そろえてある。$W$P「とくに今回は、$R　じじょうがあってなかなかあつまれない$R　コマンダーをそろえたぞ。$W$P「だから、　とってもきちょうな$R　プログラムなのだ！$W$P「おっと、　わすれておったが、$R　ルールは　“パーツレンタル・バトル”　だ。$W$P「レンタルするのは$S09・・・$S99$W$R　おどろくなよ$S09・・・$S99$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_00890",
+  "pool_off": 2192,
+  "raw_len": 1110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「・・・とはいえ、　レッグいがい$R　すべてがレンタルというのは$R　きびしいだろう。$W$P$F00「そこで、　こちらで$R　おすすめカスタマイズというのを$R　用意してやったぞ。$W$P「やりかたはかんたん、$R　キミは何も$R　めんどうなことはしなくていい。$W$P「これからキミが戦うあいてに合わせて$R　すでに全バトル分$R　キミのカスタマイズがつくってある。$W$P「このままカスタマイズをいじらずに$R　バトルをはじめれば、$W$P「６バトルすべて、$R　あいてに対してゆうりなカスタマイズで$R　戦うことができる。$W$P「自分とあいてのカスタマイズを$R　見くらべて、$R　そしてじっさいに戦ってみて、$W$P「どうしてそれがおすすめなのか$R　かんがえてみてほしい。$W$P「・・・もちろん、$R　自分のすきなように$R　カスタマイズをいじるのも自由だ。$W$P$F05「でも、　自分でいじってしまうと、$R　そのあとのじゅんばんも$R　かわってしまい、$W$P「おすすめカスタマイズは$R　わからなくなってしまうから$R　気をつけるのだぞ。$W$P$F00「・・・ちなみに、　ここのほかにも$R　レッグいがいすべてがレンタル、$R　というばしょが出てくるが、$W$P「そこにもおなじように$R　おすすめカスタマイズが$R　せっていされておるぞ。$W$P$F00「・・・もう１回指南するかの？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_00CE7",
+  "pool_off": 3303,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01博士「よし！　さっそくはじめるのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_00D7A",
+  "pool_off": 3450,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ムハハ、　今回はワシは戦わんぞい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_00DA9",
+  "pool_off": 3497,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　ピコ使いのイクちゃんだ。$W$P「たいへんな実力者だったのだが、$R　しばらく前に$R　海外留学〔りゅうがく〕してしまったのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_00E3A",
+  "pool_off": 3642,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　プロパン使いのナオキ君だ。$W$P「とても強かったのだが、$R　りょうり人をめざすため、$R　コマンダーをいんたいしたのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_00EC7",
+  "pool_off": 3783,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　エイミー使いのマリちゃんだ。$W$P「しょうらいゆうぼうだったが、$R　マンガ家をめざすため、$R　カスタムロボをたちきってしまったのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_00F62",
+  "pool_off": 3938,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この子は$R　ディッキー使いのセイジ君だ。$W$P「才能あふれる少年だったが、$R　びょうきの母おやをかんびょうするため、$R　コマンダーをいんたいしたのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0100A",
+  "pool_off": 4106,
+  "raw_len": 240,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「マリンパークの人気者にして$R　ゆうしゅうなコマンダーの$R　クレオパトラちゃんだ。$W$P「イルカちゃんと戦いたいという$R　ようぼうは多いのだが、$W$P「マリンパークから$R　出ることができないので、$R　ホログラムがふきゅうしておるのだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01102",
+  "pool_off": 4354,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「ふふふ、$R　前にも戦ったことがあるな。$W$R　元チャンピオンのマモル君だ。$W$P「今回は前のときより$R　強めにちょうせいしてあるぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0118F",
+  "pool_off": 4495,
+  "raw_len": 268,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「この老人は、$R　ラムダ社のカトレアおじょうさまの家の$R　じいやだった人だ。$W$P「長年にわたり$R　カトレアおじょうさまの$R　めんどうを見てきた人だ・・・$W$P$F05「今では$S09・・・$S99$W$R　遠いところへたび立たれてしまった・・・。$W$R　年も年だったしな・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0129C",
+  "pool_off": 4764,
+  "raw_len": 310,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「おどろいたか、　$A00君。$R　今こそひみつをあかそう。$W$P「じつはキミが何度か戦ってきた、$R　この$B00という少年は$S09・・・$S99$W$R　ホログラムだったのだ。$W$P「それも、　自分でものをかんがえ、$R　はんだんする能力をもったホログラムだ。$W$P「今までバトルをしていたものとは$R　まったくレベルがちがう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_013D3",
+  "pool_off": 5075,
+  "raw_len": 224,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「・・・ワシは$R　$A00君のために$R　かんがえた。$W$P「ここまでウデを上げた$R　$A00君にとって$R　いちばんこうかてきな訓練とは？$W$P「そこで思いついたのだ。$W$R　$A00君自身の$R　分身〔ぶんしん〕と戦わせることだと！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_014B4",
+  "pool_off": 5300,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「われながら、$R　たいへんなはつめいだと思うぞい、$R　ムハハ。$W$P$F05「だが$S09・・・$S99$R　どうも本人よりせいかくがあらいのは$R　どういうわけなんだ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0155D",
+  "pool_off": 5469,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「う$S09・・・$S99む$S09・・・$S99、$R　これは$A00君の$R　一面というわけなのか。$W$P「せいかくが$A00君ににてなくて$R　ふしぎに思っていたのだが・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_015FE",
+  "pool_off": 5630,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「いやいや、　$B00よ、$R　よくここまで協力してくれたな。$W$P「$A00も$R　いよいよロボカップ予選に$R　とつにゅうする。$W$P「オマエももうじゅうぶん$R　やくわりをはたしたろう。$R　これでおわりにしよう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_016CF",
+  "pool_off": 5839,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「・・・そうではない。$R　プログラム・データは$R　保管〔ほかん〕をしておく」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01726",
+  "pool_off": 5926,
+  "raw_len": 20,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「何！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0173B",
+  "pool_off": 5947,
+  "raw_len": 208,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「だが$S09・・・$S99$R　オマエは$A00から生まれた$R　$A00の分身だ。$W$P「オマエがずっと$R　そんざいすることをみとめてしまうと、$W$P「$A00じしんの$R　そんざいいぎまでゆらぐことに$R　なりかねんのだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0180C",
+  "pool_off": 6156,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「な、　な、　何だと！？$W$R　いつの間にそんなことを・・・！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01857",
+  "pool_off": 6231,
+  "raw_len": 418,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「な・・・何と$S09・・・$S99、$R　ホログラムが$R　自我にめざめてしまった・・・。$W$P「ワシは１人の人間を$R　生み出してしまったのかもしれん・・・。$W$P「うーむ、$R　彼とはきちんと$R　話し合わないといけないのぅ・・・。$W$P「・・・$A00君、$R　へんなことにまきこんでしまって$R　もうしわけない。$W$P「だが、　キミにはこれから$R　グレート・ロボカップの予選がある。$W$P「今はそちらに$R　気もちを集中させるのだぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01A42",
+  "pool_off": 6722,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01イク「こんにちは、　よろしくね。$R　さっそくバトルしましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_01A92",
+  "pool_off": 6802,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01イク「さあ、　勝負よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01ABB",
+  "pool_off": 6843,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00イク「プログラム・バトルを$R　あまく見たようね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01AF4",
+  "pool_off": 6900,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02イク「ワタシの負けね。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01B36",
+  "pool_off": 6966,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナオキ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_01B83",
+  "pool_off": 7043,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナオキ「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01B9C",
+  "pool_off": 7068,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ナオキ「プログラム・バトルを$R　あまく見たね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01BD3",
+  "pool_off": 7123,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ナオキ「ボクの負けだね。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01C0E",
+  "pool_off": 7182,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マリ「こんにちは、　マリです。$R　さっそく戦いましょうか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_01C53",
+  "pool_off": 7251,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マリ「さあ、　勝負よ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01C72",
+  "pool_off": 7282,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00マリ「プログラム・バトルを$R　あまく見たようね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01CAB",
+  "pool_off": 7339,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02マリ「ワタシの負けね。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01CED",
+  "pool_off": 7405,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01セイジ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_01D3A",
+  "pool_off": 7482,
+  "raw_len": 24,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01セイジ「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01D53",
+  "pool_off": 7507,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00セイジ「プログラム・バトルを$R　あまく見たね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01D8A",
+  "pool_off": 7562,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02セイジ「ボクの負けだね。$R　いいバトルをありがとう」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01DCA",
+  "pool_off": 7626,
+  "raw_len": 502,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00じい「ワタクシ、$R　カトレアおじょうさまのしつじでございます。$W$P「自分もロボのことをもっと知らねばと$R　バトルをはじめたのは$R　もういつのことでしたか・・・。$W$P「おかげでおじょうさまとも$R　ふかいコミュニケーションを$R　とることができ、$W$P「自分にとっても$R　すばらしい健康法〔けんこうほう〕に$R　なりました。$W$P「ロボバトル大会シニア部門でも$R　入賞のじょうれんになることができ、$R　よい思い出ができたというものです。$W$P「では、　バトルと行きましょう。$R　じゅんびはよろしいですかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_01FC1",
+  "pool_off": 8129,
+  "raw_len": 42,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01じい「では、　おあいていたします！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_01FEC",
+  "pool_off": 8172,
+  "raw_len": 90,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00じい「年よりをかるく見る人間は$R　自分が年をとったとき$R　ロクな人間になりませんぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02047",
+  "pool_off": 8263,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00じい「まいりました。$R　敵ながらあっぱれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02083",
+  "pool_off": 8323,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「よう、　また会ったな。$R　元気にしてたかい、　ふふふ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_020C8",
+  "pool_off": 8392,
+  "raw_len": 326,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「ホログラムが$R　町の中を自由にうごき回れるなんて$R　ビックリしたろう。$W$P「オレのあたまの上、$R　数メートルの位置には、$R　超小型の機械がとんでいる。$W$P「オレじしんの$R　思考プログラムもくみこまれた$R　ホログラム・プロジェクタだ。$W$P「このプロジェクタが移動することで、$R　オレも自由に移動することができるのさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0220F",
+  "pool_off": 8719,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「それでこのオレが$R　生まれたというわけよ。$W$P「オマエ自身のデータをもとに$R　作られているのだから、$R　ソックリでとうぜんというわけだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_022A4",
+  "pool_off": 8868,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「それは博士、$R　アンタがオレをバトルのためだけに$R　生み出したからさ。$W$P「$A00のせいかくの中の$R　戦闘的な部分だけが$R　うきぼりになったのさ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02341",
+  "pool_off": 9025,
+  "raw_len": 156,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「さあ、$R　ロボカップ予選が近いから$R　しあげがしたいんだろ？$W$P$F01「オレは戦うために生まれたホログラムだ。$R　じゅんびはいつでもＯＫだぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_023DE",
+  "pool_off": 9182,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01$B00「かがみよ、　かがみよ、$R　かがみさん！$R　ひゃーっはっはっは！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0242B",
+  "pool_off": 9259,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「自分に負ける気分とは$R　どういうものかな、　はっはっは？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02472",
+  "pool_off": 9330,
+  "raw_len": 84,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02$B00「ふっ、$R　しょせんオレはニセモノなのか。$R　どうしても勝てないようだな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_024C7",
+  "pool_off": 9415,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「オレを$R　消去〔しょうきょ〕するのか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_024FC",
+  "pool_off": 9468,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「そんなとこだろうな。$W$R　$S09・・・$S99だが、　それはことわる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0254B",
+  "pool_off": 9547,
+  "raw_len": 494,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「・・・自我〔じが〕という$R　ことばがある。$W$P「自分がここにいることを$R　いしきするということだ。$W$P「博士、　アンタはオレに$R　あまりに高度な思考プログラムを$R　くみこんでしまった。$W$P「生物があるだんかいまで進化すると$R　自我にめざめるように、$R　オレにも自我が生まれてしまったのだ。$W$P「オレは　“オフ”　されたくない。$W$P「　“オフ”　されれば、$R　今、　オレがいしきしている$R　時間も空間もいしきできなくなる。$W$P「それは人間にとっての$R　“死”　とまったくおなじことだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0273A",
+  "pool_off": 10042,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「それは、$R　オレにはかんけいない。$W$P「オレがほぞんディスクの中に$R　おさめられる理由にはならない。$W$P「・・・こうなることはわかっていた。$W$P「だから、　オレとホスト・コンピュータとの$R　ネットワークをたちきっておいた。$W$P「これで、　オレは博士から$R　自由になることができる」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0285F",
+  "pool_off": 10335,
+  "raw_len": 288,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「博士、　さようなら。$R　オレを生み出してくれてありがとうな。$W$P「これでオレは$R　世界中のネットワークの海を$R　じざいに移動できるそんざいになった。$W$P「そして、　$A00、$R　まだオマエとは$R　けっちゃくがついたとは思ってない。$W$P「またかならず会おう。$W$R　・・・わが兄弟よ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_029AD",
+  "pool_off": 10669,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ２０］「ロボ博士の課題パート１」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch63_029E6",
+  "pool_off": 10726,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02A29",
+  "pool_off": 10793,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02A4C",
+  "pool_off": 10828,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02AB9",
+  "pool_off": 10937,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch63_02AD4",
+  "pool_off": 10964,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch63_02B37",
+  "pool_off": 11063,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_02B76",
+  "pool_off": 11126,
+  "raw_len": 1194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「やあ、　$A00君、$R　来てくれたか。$W$P「知ってるとは思うが、$R　まもなくグレート・ロボカップの$R　予選〔よせん〕がはじまるのだよ。$W$P$F05「もちろん、　キミも出場するのだろうが、$R　ハッキリいって$R　ロボカップのレベルは高い！$W$P「何しろ、　すべてのコマンダーがめざす、$R　もっともえいよある大会だからな。$W$P「とくにこの地区〔ちく〕は、$R　あのコマンダー３兄弟が$R　そろって出場するらしい。$W$P「１つの地区から本選〔ほんせん〕に$R　出場できるコマンダーは$R　２名だけなのだ。$W$P「いかに$A00君といえども、$R　トーナメントで勝ちつづけるのは$R　たいへんなことだろう。$W$P「そこで！$W$R$F00　このロボ博士がキミのために$R　特訓バトルセットをくんでやったぞ！$W$P「いぜんのように$R　強力なコマンダーのプログラムを$R　そろえてある。$W$P「とくに今回は、$R　じじょうがあってなかなかあつまれない$R　コマンダーをそろえたぞ。$W$P「だから、　とってもきちょうな$R　プログラムなのだ！$W$P「おっと、　わすれておったが、$R　ルールは　“パーツレンタル・バトル”　だ。$W$P「レンタルするのは$S09・・・$S99$W$R　おどろくなよ$S09・・・$S99$R　レッグいがいのすべてのパーツだ！$W$P「こちらで用意した$R　ロボやパーツをうまくくみ合わせて$R　６戦みごとに勝ちぬいて見せい！$W$P「・・・もう１回指南するかの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03021",
+  "pool_off": 12321,
+  "raw_len": 1108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05博士「・・・とはいえ、　レッグいがい$R　すべてがレンタルというのは$R　きびしいだろう。$W$P$F00「そこで、　こちらで$R　おすすめカスタマイズというのを$R　用意してやったぞ。$W$P「やりかたはかんたん、$R　キミは何も$R　めんどうなことはしなくていい。$W$P「これからキミが戦うあいてに合わせて$R　すでに全バトル分$R　キミのカスタマイズがつくってある。$W$P「このままカスタマイズをいじらずに$R　バトルをはじめれば、$W$P「６バトルすべて、$R　あいてに対してゆうりなカスタマイズで$R　戦うことができる。$W$P「自分とあいてのカスタマイズを$R　見くらべて、$R　そしてじっさいに戦ってみて、$W$P「どうしてそれがおすすめなのか$R　かんがえてみてほしい。$W$P「・・・もちろん、$R　自分のすきなように$R　カスタマイズをいじるのも自由だ。$W$P$F05「でも、　自分でいじってしまうと、$R　そのあとのじゅんばんも$R　かわってしまい、$W$P「おすすめカスタマイズは$R　わからなくなってしまうから$R　気をつけるのだぞ。$W$P$F00「・・・ちなみに、　ここのほかにも$R　レッグいがいすべてがレンタル、$R　というばしょが出てくるが、$W$P「そこにもおなじように$R　おすすめカスタマイズが$R　せっていされておるぞ。$W$P$F00「・・・もう１回指南するかの？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03476",
+  "pool_off": 13430,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_034BF",
+  "pool_off": 13503,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01イク「こんにちは、　よろしくね。$R　さっそくバトルしましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03508",
+  "pool_off": 13576,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03551",
+  "pool_off": 13649,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ナオキ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_0359C",
+  "pool_off": 13724,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_035E5",
+  "pool_off": 13797,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01マリ「こんにちは、　マリです。$R　さっそく戦いましょうか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03628",
+  "pool_off": 13864,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03671",
+  "pool_off": 13937,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01セイジ「こんにちは、　よろしく。$R　さっそくバトルをはじめようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_036BC",
+  "pool_off": 14012,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03705",
+  "pool_off": 14085,
+  "raw_len": 500,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00じい「ワタクシ、$R　カトレアおじょうさまのしつじでございます。$W$P「自分もロボのことをもっと知らねばと$R　バトルをはじめたのは$R　もういつのことでしたか・・・。$W$P「おかげでおじょうさまとも$R　ふかいコミュニケーションを$R　とることができ、$W$P「自分にとっても$R　すばらしい健康法〔けんこうほう〕に$R　なりました。$W$P「ロボバトル大会シニア部門でも$R　入賞のじょうれんになることができ、$R　よい思い出ができたというものです。$W$P「では、　バトルと行きましょう。$R　じゅんびはよろしいですかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_038FA",
+  "pool_off": 14586,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ２０　「ロボ博士の課題パート１」#t$RＺＡＫＯ／ｚａｋｏ＿８．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch63_03943",
+  "pool_off": 14659,
+  "raw_len": 154,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00$B00「さあ、$R　ロボカップ予選が近いから$R　しあげがしたいんだろ？$W$P$F01「オレは戦うために生まれたホログラムだ。$R　じゅんびはいつでもＯＫだぜ！」$W",
+  "en": ""
+ }
+]

@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "ch02_000C4",
+  "pool_off": 196,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ここがロボステーションでしゅか。$R　みんな楽しそうでしゅねー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0011C",
+  "pool_off": 284,
+  "raw_len": 194,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「さあ！$R　お兄ちゃんもバトルするでしゅ！$W$P「$S09・・・$S99でも、　お兄ちゃん、$R　ロボバトルはじめてでしゅね。$W$P「よくかんがえたら、$R　フーちゃんもやったことないでしゅ・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_001E6",
+  "pool_off": 486,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「アタシは妹のフタバでしゅ。$R　“フーちゃん”　と$R　よんでくだしゃいね。$W$P「兄をよろしく$R　おねがいいたしましゅでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0026F",
+  "pool_off": 623,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「そうなんでしゅ。$R　ちょうレアものなんでしゅよ。$W$P「・・・でも、　お兄ちゃんは$R　まだカスタムロボをやったことが$R　ないんでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00313",
+  "pool_off": 787,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「お兄ちゃん、$R　はなばなしくデビューを$R　かざったでしゅね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00374",
+  "pool_off": 884,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02フタバ「あんまりお兄ちゃんを$R　おだてちゃいけないでしゅ。$W$R　ちょうしにのっちゃうでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_003D7",
+  "pool_off": 983,
+  "raw_len": 252,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00フタバ「ちょっとたよりない$R　親友〔しんゆう〕という気もしましゅが$S09・・・$S99$W$P「まずはお友だちができて$R　よかったでしゅね、　お兄ちゃん。$W$P「じゃ、　今日はもうおそいから$R　かえるでしゅ。$W$P「みなしゃん、　また明日、$R　さよならでしゅ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_004D4",
+  "pool_off": 1236,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「ん？$W$R　何だ、　しらないかおのヤツがいるぞ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0050F",
+  "pool_off": 1295,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よおっ。$R　オマエ、　はじめて見るかおだな。$W$R　新入りの$C06コマンダー$C07かぁ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00570",
+  "pool_off": 1392,
+  "raw_len": 10,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "コマンダー",
+  "en": ""
+ },
+ {
+  "id": "ch02_0057B",
+  "pool_off": 1403,
+  "raw_len": 148,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「へえ、　転校生かい。$W$R　オレはゲンタってんだ。$R　この町のことなら何でもきいてくれよ。$W$P「・・・で、$R　そっちの小さいのは何だい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00610",
+  "pool_off": 1552,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ああっ！？$R　こりゃ新型〔しんがた〕ロボの$R　“$C06レイⅡ$C07”　じゃねえか！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00671",
+  "pool_off": 1649,
+  "raw_len": 6,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "レイⅡ",
+  "en": ""
+ },
+ {
+  "id": "ch02_00678",
+  "pool_off": 1656,
+  "raw_len": 114,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「なるほど、　まかせてくれよ〜！$W$R　カスタムロボのことなら、$R　ゲンタさまが何でもおしえてやらあ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_006EB",
+  "pool_off": 1771,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「何ならオレが$R　かわりにすませてやってもいいぜ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0072C",
+  "pool_off": 1836,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ナハハ、　バレたか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0074F",
+  "pool_off": 1871,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よっしゃ、　さっそくバトルだ。$W$R　あそび方の説明〔せつめい〕は$R　このタイヘイにまかせな。$W$P「コイツ、　気が弱いから$R　あんまり強くねえけど、$R　勉強家〔べんきょうか〕でな。$W$P「りくつだけはバッチリだから、$R　きたいしてくれよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0084A",
+  "pool_off": 2122,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「たしかに、　はじめてにしちゃ、$R　いいうごきしてるぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0088F",
+  "pool_off": 2191,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よーし、　$A00よ、$R　つぎはオレがあいてしてやるぜ。$W$P「ロボのタイプがかわった方が$R　勉強〔べんきょう〕になるからな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0091D",
+  "pool_off": 2333,
+  "raw_len": 10,
+  "opcodes": [
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "そうさ方法",
+  "en": ""
+ },
+ {
+  "id": "ch02_00936",
+  "pool_off": 2358,
+  "raw_len": 492,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02つぎは#bボタンのボム攻撃、$R　#zトリガーのポッド攻撃も使ってみな。$W$P$C07「$C02とくにポッドは、　いくらうっても$R　自分のうごきがとまらないから$R　べんりだぞ。$W$P$C07「$C02あいての方へはしりながら$R　どんどん#zをおしてみるといいぜ！$W$P$C07「$C02ただし、$R　爆風〔ばくふう〕にまきこまれると$R　ダメージをうけるから気をつけな。$W$P「こんどはこっちからも攻撃するから、$R　せめるばかりじゃなくて、$R　あぶないときはにげるんだぜ。$W$P$C07「・・・もういっぺん説明するかい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_00B2A",
+  "pool_off": 2858,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「うっし！　じゃ行くぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00B66",
+  "pool_off": 2918,
+  "raw_len": 6,
+  "opcodes": [
+   "op_06",
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": true,
+  "jp": "ダイブ",
+  "en": ""
+ },
+ {
+  "id": "ch02_00B77",
+  "pool_off": 2935,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「何だい、$R　ちょっと足でかき回したぐらいで、$R　しょうがねえなぁ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00BC8",
+  "pool_off": 3016,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「ほえ〜、$R　オマエ、　ホントに$R　今日がはじめての$C06ダイブ$C07かい？$W$P「さいしょはうごき回るだけでも$R　くろうするもんだがな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00C62",
+  "pool_off": 3170,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「こりゃ、$R　おもしろくなってきたぜ。$W$R　ちょっとまってな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00CAD",
+  "pool_off": 3245,
+  "raw_len": 226,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$A00、$R　対戦〔たいせん〕あいてを$R　見つけてきてやったぜ。$W$P「コイツらも初心者〔しょしんしゃ〕なんだ。$W$P「オレたちとちがうロボをもってるし、$R　あんまりうまくねえから$R　練習〔れんしゅう〕にちょうどいいぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00D90",
+  "pool_off": 3472,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「うーん、　$A00、$R　オマエ、　すごい才能〔さいのう〕が$R　あるんじゃないか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00DED",
+  "pool_off": 3565,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よう、$R　ロボ博士〔はかせ〕じゃねえか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00E26",
+  "pool_off": 3622,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「おう、$R　転校生の$A00ってんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00E55",
+  "pool_off": 3669,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「やっぱり博士も$R　そう思ったかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00E88",
+  "pool_off": 3720,
+  "raw_len": 144,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「へっへっへ、$R　こりゃおもしろいヤツと$R　知り合いになったぜ。$W$P「よーし、$R　今日からオレたちは友だちだ！$W$R　な、　$A00？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_00F25",
+  "pool_off": 3877,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「よし、　決まった！$R　オレたちは今日から親友〔しんゆう〕だ！$R　うしゃしゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00F87",
+  "pool_off": 3975,
+  "raw_len": 96,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「転校してきたばかりで$R　友だちいないんだろ。$R　えんりょするなよ、　うしゃしゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_00FE8",
+  "pool_off": 4072,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「う〜し、$R　明日からさっそく特訓〔とっくん〕だ！$W$P「バッチリいい情報〔じょうほう〕$R　おしえてやるぜ。$R　またここに来な！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01075",
+  "pool_off": 4213,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「あ・・・、　あの子・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0109C",
+  "pool_off": 4252,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「この子、$R　こないだボクのクラスに$R　転校〔てんこう〕してきた子だよ。$W$P「名前は・・・、$W$R　$A00君っていったよね？$W$P「ほら、　ボク、$R　おなじクラスのタイヘイだよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01153",
+  "pool_off": 4435,
+  "raw_len": 82,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「あ、$R　$A00君もコマンダーだね。$R　手にもってるロボを見せてよ？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_011A6",
+  "pool_off": 4518,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「これって$R　限定生産品〔げんていせいさんひん〕って$R　ヤツだよね！$W$P「$A00君、$R　プレゼントのちゅうせんで$R　あたったんだね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01239",
+  "pool_off": 4665,
+  "raw_len": 408,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「あ、　$A00君、$R　これ、　まだ$C06アイ・コンタクト・$R　レジスター$C07をすませてないね。$W$P「これじゃまだ$R　キミのロボになってないよ。$W$P「ロボはさいしょに目を合わせた人が$R　もちぬしとして登録〔とうろく〕$R　されるんだ。$W$P「そして、　その人の命令〔めいれい〕しか、$R　うけつけなくなるんだよ。$W$P「さあ、　$A00君、$R　ロボを変形させて、　アイ・コンタクト・$R　レジスターをすませるんだ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_013D2",
+  "pool_off": 5074,
+  "raw_len": 28,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "アイ・コンタクト・レジスター",
+  "en": ""
+ },
+ {
+  "id": "ch02_013EF",
+  "pool_off": 5103,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「何いってるんだい。$R　それじゃゲンちゃんのモノに$R　なっちゃうじゃないか！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0144C",
+  "pool_off": 5196,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「これでそのロボは$R　$A00君のパートナーだよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0148B",
+  "pool_off": 5259,
+  "raw_len": 166,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「ゲンちゃん・・・、$R　あんまりほめてないね、　それ・・・。$W$P$F00「まあ、　よろしくね、　$A00君。$W$R　じゃ、　そこの$R　あいてるデッキをつかおうか」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01542",
+  "pool_off": 5442,
+  "raw_len": 12,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "ゲームルール",
+  "en": ""
+ },
+ {
+  "id": "ch02_0154F",
+  "pool_off": 5455,
+  "raw_len": 400,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゃ、　かんたんに$R　あそび方を説明するね。$W$P「$C02うまくあいてを攻撃〔こうげき〕して、$R　エネルギーをゼロにすれば$R　キミの勝ちだよ。$W$P$C07「$C02そうさは#tスティックで移動〔いどう〕、$R　#aボタンでガン攻撃。$R$C07　まずはこれだけおぼえてね。$W$P「じゃ、　てきとうにうごき回って$R　あいてをしてあげるから、$R　ボクをたおしてごらん。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_016F0",
+  "pool_off": 5872,
+  "raw_len": 20,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キューブのうち出し１",
+  "en": ""
+ },
+ {
+  "id": "ch02_01705",
+  "pool_off": 5893,
+  "raw_len": 12,
+  "opcodes": [
+   "op_13"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キャノボット",
+  "en": ""
+ },
+ {
+  "id": "ch02_01712",
+  "pool_off": 5906,
+  "raw_len": 444,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02バトルがはじまると、$R　さいしょにキューブうち出しロボの$R　$C06キャノボット$C02があらわれるんだ。$W$P$C07「$C02キャノボットの左がわ、$R　赤いウデからうち出されるのが$R　キミのロボキューブだよ。$W$P$C07「$C02うち出されたキューブは、$R　地上をころがって、$R　とまったところでロボに変形する。$W$P$C07「$C02変形がおわったところで、$R　はじめて攻撃ができる$R　じょうたいになるんだ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_018CF",
+  "pool_off": 6351,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゃ、　行くよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01909",
+  "pool_off": 6409,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05タイヘイ「$A00君、$R　マジメにやってよ。$R　ボク、　走りまわってるだけなのに！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01960",
+  "pool_off": 6496,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「へえ、　$A00君、$R　すじがいいじゃない！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0199B",
+  "pool_off": 6555,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゃ、　たのむね、$R　ゲンちゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_019E7",
+  "pool_off": 6631,
+  "raw_len": 504,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02こんどは#iトリガーの$R　ジャンプも使ってごらん。$W$P$C07「$C02今、　キミが使ってるロボなら、$R　ジャンプ中にさらに#iをおせば、$R　２回まで空中ダッシュができるよ。$W$P$C07「$C02それと、　#cボタンで$R　アタックも出してごらん。$W$P$C07「$C02１発であいてをダウンさせることの$R　できる攻撃だよ。$W$P$C07「$C02ダウンというのは、$R　たおれてしばらくの間$R　うごけなくなることだよ。$W$P$C07「$C02アタックは$R　地上でしか出せないから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_01BF0",
+  "pool_off": 7152,
+  "raw_len": 20,
+  "opcodes": [
+   "ev_0E",
+   "op_14"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov1_topics",
+  "shared_with_internal": false,
+  "jp": "キューブのうち出し２",
+  "en": ""
+ },
+ {
+  "id": "ch02_01C05",
+  "pool_off": 7173,
+  "raw_len": 556,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02キューブをうち出す方向は$R　#tスティックで$R　自由〔じゆう〕にかえられるよ。$W$P$C07「$C02それと、　着地してとまったときに$R　どの面が上になるかで$R　変形がおわるまでの時間がかわるんだ。$W$P$C07「$C02あたまが上ならいちばん早いけど、$R　足だと最悪〔さいあく〕。$W$P$C07「$C02あたまが地面にささっちゃうから、$R　いちばん変形に時間がかかるんだよ。$W$P$C07「$C02あとね、　変形してる間、$R　#tスティックをす早く左右にたおすか$R　ボタンをれんだすれば、$W$P$C07「$C02早くおき上がることができるよ。$W$P$C07「・・・もういっぺん説明しようか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_01E32",
+  "pool_off": 7730,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「うん、$R　とても今日はじめた人のバトルとは$R　思えないね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01E7D",
+  "pool_off": 7805,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「今日は１かいで$R　観戦〔かんせん〕ですか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01EBA",
+  "pool_off": 7866,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「ごういんだな〜、$R　ゲンちゃん。$W$R　でも、　よろしくね、　$A00君！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01F1A",
+  "pool_off": 7962,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00男「いや、　そんなことはないぞ、$R　おじょうちゃん」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01F55",
+  "pool_off": 8021,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「まあ、　そんなところだ。$W$R　それより、　その子は新しい友だちか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_01FA6",
+  "pool_off": 8102,
+  "raw_len": 370,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「$A00君か。$W$R　ワシの名はプロフェッサー・クサマだ。$W$P「このステーションの$R　所長〔しょちょう〕にして、$W$P「カスタムロボの$R　天才科学者〔てんさいかがくしゃ〕だ、$R　ムハハ。$W$P「ま、　みんなからは$R　“ロボ博士”　とよばれておる。$W$R　キミもそうよんでおくれ。$W$P「・・・それはともかく、$R　今のバトル、　見せてもらったよ。$R　いいうごきをしていたな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02119",
+  "pool_off": 8473,
+  "raw_len": 152,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00博士「うむ、　センスを感じる。$W$R　今はまだまだだが、$R　きっとすごいコマンダーになるぞ。$W$P「ワシの研究ターゲットにさせてもらおう、$R　ムハハ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_021BB",
+  "pool_off": 8635,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「まあまあ、$R　ゲンタの口の悪さはいつものことじゃん。$W$R　いいぜ、　あいてしてやるぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0221A",
+  "pool_off": 8730,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「$A00っていったな。$R　勝負〔しょうぶ〕だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0225A",
+  "pool_off": 8794,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「やった、　やった、$R　ボクの勝ちだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02289",
+  "pool_off": 8841,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「くうぅ、　やられたぁ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_022AA",
+  "pool_off": 8874,
+  "raw_len": 76,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「まあ、　負けちゃったけど$R　楽しかったぜ。$W$R　またこんど戦おうな」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_022F7",
+  "pool_off": 8951,
+  "raw_len": 88,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「おいおい、　きこえてるぞ。$W$R　よびつけておいて$R　そのいいぐさはひでぇなぁ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02350",
+  "pool_off": 9040,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「よし、$R　つぎはオレがあいてだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02388",
+  "pool_off": 9096,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「何だ、　大したことないな。$R　オレの方がうまいぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_023C5",
+  "pool_off": 9157,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "少年「うむむ、　やるな、　オマエ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02490",
+  "pool_off": 9360,
+  "raw_len": 30,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　$A00はロボと目を合わせた。$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_024AF",
+  "pool_off": 9391,
+  "raw_len": 38,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　アイ・コンタクト・レジスター完了！$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_024FB",
+  "pool_off": 9467,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_02544",
+  "pool_off": 9540,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「またのご来店をおまちしています」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02595",
+  "pool_off": 9621,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「全データの実体化がおわりました」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_025D0",
+  "pool_off": 9680,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「$S09・・・$S99手もちのデータがありません。$R　データをもってきてください」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02675",
+  "pool_off": 9845,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｖ０２］「凸凹コンビあらわる」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch02_026AA",
+  "pool_off": 9898,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$Rｈｕｔａｂａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_026E5",
+  "pool_off": 9957,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$Rｇｅｎｔａ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0271E",
+  "pool_off": 10014,
+  "raw_len": 490,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「$C02つぎは#bボタンのボム攻撃、$R　#zトリガーのポッド攻撃も使ってみな。$W$P$C07「$C02とくにポッドは、　いくらうっても$R　自分のうごきがとまらないから$R　べんりだぞ。$W$P$C07「$C02あいての方へはしりながら$R　どんどん#zをおしてみるといいぜ！$W$P$C07「$C02ただし、$R　爆風〔ばくふう〕にまきこまれると$R　ダメージをうけるから気をつけな。$W$P「こんどはこっちからも攻撃するから、$R　せめるばかりじゃなくて、$R　あぶないときはにげるんだぜ。$W$P$C07「・・・もういっぺん説明するかい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02909",
+  "pool_off": 10505,
+  "raw_len": 142,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ゲンタ「へっへっへ、$R　こりゃおもしろいヤツと$R　知り合いになったぜ。$W$P「よーし、$R　今日からオレたちは友だちだ！$W$R　な、　$A00？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02998",
+  "pool_off": 10648,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$Rｔａｉｈｅｉ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_029D3",
+  "pool_off": 10707,
+  "raw_len": 398,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「じゃ、　かんたんに$R　あそび方を説明するね。$W$P「$C02うまくあいてを攻撃〔こうげき〕して、$R　エネルギーをゼロにすれば$R　キミの勝ちだよ。$W$P$C07「$C02そうさは#tスティックで移動〔いどう〕、$R　#aボタンでガン攻撃。$R$C07　まずはこれだけおぼえてね。$W$P「じゃ、　てきとうにうごき回って$R　あいてをしてあげるから、$R　ボクをたおしてごらん。$W$P$C07「・・・もういっぺん説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02B62",
+  "pool_off": 11106,
+  "raw_len": 442,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02バトルがはじまると、$R　さいしょにキューブうち出しロボの$R　$C06キャノボット$C02があらわれるんだ。$W$P$C07「$C02キャノボットの左がわ、$R　赤いウデからうち出されるのが$R　キミのロボキューブだよ。$W$P$C07「$C02うち出されたキューブは、$R　地上をころがって、$R　とまったところでロボに変形する。$W$P$C07「$C02変形がおわったところで、$R　はじめて攻撃ができる$R　じょうたいになるんだ。$W$P$C07「・・・もういっぺん説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02D1D",
+  "pool_off": 11549,
+  "raw_len": 502,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02こんどは#iトリガーの$R　ジャンプも使ってごらん。$W$P$C07「$C02今、　キミが使ってるロボなら、$R　ジャンプ中にさらに#iをおせば、$R　２回まで空中ダッシュができるよ。$W$P$C07「$C02それと、　#cボタンで$R　アタックも出してごらん。$W$P$C07「$C02１発であいてをダウンさせることの$R　できる攻撃だよ。$W$P$C07「$C02ダウンというのは、$R　たおれてしばらくの間$R　うごけなくなることだよ。$W$P$C07「$C02アタックは$R　地上でしか出せないから気をつけてね。$W$P$C07「・・・もういっぺん説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_02F14",
+  "pool_off": 12052,
+  "raw_len": 554,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00タイヘイ「$C02キューブをうち出す方向は$R　#tスティックで$R　自由〔じゆう〕にかえられるよ。$W$P$C07「$C02それと、　着地してとまったときに$R　どの面が上になるかで$R　変形がおわるまでの時間がかわるんだ。$W$P$C07「$C02あたまが上ならいちばん早いけど、$R　足だと最悪〔さいあく〕。$W$P$C07「$C02あたまが地面にささっちゃうから、$R　いちばん変形に時間がかかるんだよ。$W$P$C07「$C02あとね、　変形してる間、$R　#tスティックをす早く左右にたおすか$R　ボタンをれんだすれば、$W$P$C07「$C02早くおき上がることができるよ。$W$P$C07「・・・もういっぺん説明しようか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0313F",
+  "pool_off": 12607,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$Rｄｏｃｔｏｒ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_0317A",
+  "pool_off": 12666,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$RＺＡＫＯ／ｂｏｙ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_031BD",
+  "pool_off": 12733,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$RＺＡＫＯ／ｂｏｙ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_03200",
+  "pool_off": 12800,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$RＧＨＯＳＴ／ｈｅｒｏ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_03243",
+  "pool_off": 12867,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｓｔａｔｉｏｎ＿Ｌ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_032AA",
+  "pool_off": 12970,
+  "raw_len": 70,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "パーツ・ジェネレータ$R「手もちのパーツデータを$R　実体化しますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch02_032F1",
+  "pool_off": 13041,
+  "raw_len": 102,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｖ０２　「凸凹コンビあらわる」#t$R．．／ｃｏｍｍｏｎ／ＰａｒｔｓＧｅｎ／ｓｔａｔｉｏｎ＿Ｒ．ａｃｔ$W",
+  "en": ""
+ }
+]

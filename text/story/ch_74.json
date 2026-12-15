@@ -1,0 +1,695 @@
+[
+ {
+  "id": "ch74_00000",
+  "pool_off": 0,
+  "raw_len": 16,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ボロンジの老人力",
+  "en": ""
+ },
+ {
+  "id": "ch74_000D7",
+  "pool_off": 215,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_0012F",
+  "pool_off": 303,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_001A7",
+  "pool_off": 423,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_001D4",
+  "pool_off": 468,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_00433",
+  "pool_off": 1075,
+  "raw_len": 170,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_0054C",
+  "pool_off": 1356,
+  "raw_len": 606,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「おう、　オヌシ、$R　たしか$S09・・・$S99$R　$A00といったな。$W$P「オヌシ、　このおくの$R　ゴライアスのやかたに$R　むかっておるのだな？$W$P「それなら、$R　まずこのやかたをクリアしてみせい！$W$R　さすれば道はひらけよう。$W$P「ここのルールは$R　“パーツレンタル・バトル”　じゃ！$W$P「オヌシには$R　“ファニーオールドマン型”　だけを$R　使ってもらう！$W$P$F01「それいがいのロボはダメじゃ！$W$P$F00「よいか。$R　一つだけじょげんをしよう。$W$R　$S09・・・$S99とぶのじゃ！$W$P「ファニーオールドマンは$R　空から攻撃するロボ。$W$R$F01　とんでとんでとぶのじゃ！$W$P$F00「では、　けんとうをいのる！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00807",
+  "pool_off": 2055,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「戦うかくごができたなら$R　デッキの前に立つのじゃ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_0084A",
+  "pool_off": 2122,
+  "raw_len": 136,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「うぬぅ、　オヌシの強さには$R　ほとほとおそれいる。$W$P$F01「では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_008DC",
+  "pool_off": 2268,
+  "raw_len": 94,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ボロンジ「こえはしわがれ、$R　かみは白くなろうとも、$R　まだまだわかい者に負けはせん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00945",
+  "pool_off": 2373,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ボロンジ「みじゅく者よ！$R　このジジイに勝てぬようでは$R　話にならんわ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_009A3",
+  "pool_off": 2467,
+  "raw_len": 146,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ボロンジ「くっ$S09・・・$S99$R　みごとじゃ$S09・・・$S99。$W$P「やくそくどおり、$R　ゴライアスのやかたへすすむことを$R　きょかしよう・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00A52",
+  "pool_off": 2642,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「アタシをたおさないと$R先へはすすめないよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00A89",
+  "pool_off": 2697,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00AC2",
+  "pool_off": 2754,
+  "raw_len": 160,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいわよ！$W$R　店でまちがっておつりを多くもらっても$R　知らんぷりできちゃうんだから！$W$P$F01「さあ、　行くわよ、$R　キョキョキョーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_00B63",
+  "pool_off": 2915,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「ゴライアスにえいこうあれ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00B90",
+  "pool_off": 2960,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「ホーッホッホッホ！$R　　ゴライアスはふめつよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00BD1",
+  "pool_off": 3025,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「う$S09・・・$S99うぐぐ$S09・・・$S99、$R　またアンタに$R　メチャメチャにされるのか・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00C4E",
+  "pool_off": 3150,
+  "raw_len": 32,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "　（気をうしなってるみたいだ）$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00C81",
+  "pool_off": 3201,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「オレをたおさないと$R　先へはすすめないぜ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00CBC",
+  "pool_off": 3260,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「戦うかくごができたなら$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00CF9",
+  "pool_off": 3321,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　犬のかおにふといマユゲをかいても$R　いいんだからな！$W$P「さあ、　行くぞ、$R　ギニョギニョギニョーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_00D86",
+  "pool_off": 3462,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「わーっはっはっはっは！$R　ゴライアスはふめつだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00DC9",
+  "pool_off": 3529,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02やみ戦士「ゴ$S09・・・$S99ゴライアスは、$R　ぜったいに$S09・・・$S99ほろびん$S09・・・$S99」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00E33",
+  "pool_off": 3635,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　トイレでつぎの人が$R　まってるのを知りながら、$W$P「トイレットペーパーをムリして$R　ぜんぶ使いきってもいいんだからな！$W$P$F01「さあ、　行くぞ、$R　ベムベムベムーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_00F00",
+  "pool_off": 3840,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01やみ戦士「わーっはっはっはっは！$R　ゴライアスはふめつだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_00F4A",
+  "pool_off": 3914,
+  "raw_len": 218,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　すきな子と自分の名前の$R　あいあいがさを、$W$P「目立つところに自分でかいて、$R　ウワサをでっち上げることも$R　ゆるされるんだからな！$W$P$F01「さあ、　行くぞ、$R　ダミダミダミーッ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_01044",
+  "pool_off": 4164,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「オイラをたおさないと$R　先へはすすめないぜー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01083",
+  "pool_off": 4227,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00コテング「戦うかくごができたなら$R　デッキの前に立てよー」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_010C4",
+  "pool_off": 4292,
+  "raw_len": 204,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「出たなー、$R　イモ$A00！$R　さっきはよくもやってくれたな！$W$P$F00「ひみつへいきの$R　キャッチガンをもってきたから$R　こんどこそ負けないぞ！$W$P$F01「行くぜ、　コンニャロー！　勝負だ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_01191",
+  "pool_off": 4497,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「これこそホンキでホントの$R　コテング殺法だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_011D0",
+  "pool_off": 4560,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01コテング「こんどこそオイラの勝ちだぁい！$R　やーい、　イモ$A00！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01219",
+  "pool_off": 4633,
+  "raw_len": 106,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「ま、　また負けた$S09・・・$S99。$W$R　チキショー！$R　天才児のオイラが何でどうしてぇ！？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_012B1",
+  "pool_off": 4785,
+  "raw_len": 50,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ３１］「ボロンジの老人力」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch74_012E4",
+  "pool_off": 4836,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01321",
+  "pool_off": 4897,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01344",
+  "pool_off": 4932,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_013B1",
+  "pool_off": 5041,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch74_013CC",
+  "pool_off": 5068,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch74_0142F",
+  "pool_off": 5167,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＦＬＡＧ／ｔｒａｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01470",
+  "pool_off": 5232,
+  "raw_len": 168,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「これはたてものの外へ出るための$R　トランスポータです。$W$P「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01519",
+  "pool_off": 5401,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_0154E",
+  "pool_off": 5454,
+  "raw_len": 134,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ボロンジ「うぬぅ、　オヌシの強さには$R　ほとほとおそれいる。$W$P$F01「では、　このジジイめがおあいてしよう。$R　用意はよいか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_015D5",
+  "pool_off": 5589,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01618",
+  "pool_off": 5656,
+  "raw_len": 158,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいわよ！$W$R　店でまちがっておつりを多くもらっても$R　知らんぷりできちゃうんだから！$W$P$F01「さあ、　行くわよ、$R　キョキョキョーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_016B7",
+  "pool_off": 5815,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_016FA",
+  "pool_off": 5882,
+  "raw_len": 138,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　犬のかおにふといマユゲをかいても$R　いいんだからな！$W$P「さあ、　行くぞ、$R　ギニョギニョギニョーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01785",
+  "pool_off": 6021,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＺＡＫＯ／ｚａｋｏ＿５．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_017C8",
+  "pool_off": 6088,
+  "raw_len": 202,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　トイレでつぎの人が$R　まってるのを知りながら、$W$P「トイレットペーパーをムリして$R　ぜんぶ使いきってもいいんだからな！$W$P$F01「さあ、　行くぞ、$R　ベムベムベムーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_01893",
+  "pool_off": 6291,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＺＡＫＯ／ｚａｋｏ＿６．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_018D6",
+  "pool_off": 6358,
+  "raw_len": 216,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00やみ戦士「悪はいいぞ！$W$R　すきな子と自分の名前の$R　あいあいがさを、$W$P「目立つところに自分でかいて、$R　ウワサをでっち上げることも$R　ゆるされるんだからな！$W$P$F01「さあ、　行くぞ、$R　ダミダミダミーッ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_019AF",
+  "pool_off": 6575,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ３１　「ボロンジの老人力」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch74_019F2",
+  "pool_off": 6642,
+  "raw_len": 202,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02コテング「出たなー、$R　イモ$A00！$R　さっきはよくもやってくれたな！$W$P$F00「ひみつへいきの$R　キャッチガンをもってきたから$R　こんどこそ負けないぞ！$W$P$F01「行くぜ、　コンニャロー！　勝負だ！」$W",
+  "en": ""
+ }
+]

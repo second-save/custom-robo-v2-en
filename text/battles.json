@@ -1,0 +1,3467 @@
+[
+ {
+  "id": "battle_000",
+  "index": 0,
+  "rom_off": "0x980424",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=初バトル１ＶＳタイヘイ"
+ },
+ {
+  "id": "battle_001",
+  "index": 1,
+  "rom_off": "0x98065C",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=初バトル２ＶＳゲンタ"
+ },
+ {
+  "id": "battle_002",
+  "index": 2,
+  "rom_off": "0x980894",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=初バトル３"
+ },
+ {
+  "id": "battle_003",
+  "index": 3,
+  "rom_off": "0x980ACC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=初バトル４"
+ },
+ {
+  "id": "battle_004",
+  "index": 4,
+  "rom_off": "0x980D04",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=バトルスクウェア１"
+ },
+ {
+  "id": "battle_005",
+  "index": 5,
+  "rom_off": "0x980F3C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=バトルスクウェア２"
+ },
+ {
+  "id": "battle_006",
+  "index": 6,
+  "rom_off": "0x981174",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=バトルスクウェア３"
+ },
+ {
+  "id": "battle_007",
+  "index": 7,
+  "rom_off": "0x9813AC",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=バトルスクウェア４"
+ },
+ {
+  "id": "battle_008",
+  "index": 8,
+  "rom_off": "0x9815E4",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳシンイチ"
+ },
+ {
+  "id": "battle_009",
+  "index": 9,
+  "rom_off": "0x98181C",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳカリン"
+ },
+ {
+  "id": "battle_010",
+  "index": 10,
+  "rom_off": "0x981A54",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳフカシ"
+ },
+ {
+  "id": "battle_011",
+  "index": 11,
+  "rom_off": "0x981C8C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=闇バトル跡１"
+ },
+ {
+  "id": "battle_012",
+  "index": 12,
+  "rom_off": "0x981EC4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=闇バトル跡２"
+ },
+ {
+  "id": "battle_013",
+  "index": 13,
+  "rom_off": "0x9820FC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=闇バトル跡３"
+ },
+ {
+  "id": "battle_014",
+  "index": 14,
+  "rom_off": "0x982334",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=闇バトル跡４"
+ },
+ {
+  "id": "battle_015",
+  "index": 15,
+  "rom_off": "0x98256C",
+  "slot_cap": 32,
+  "jp": "シーザー",
+  "en": "",
+  "notes": "battle_key=闇バトル跡５ＶＳシーザー"
+ },
+ {
+  "id": "battle_016",
+  "index": 16,
+  "rom_off": "0x9827A4",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=（ヤイバ）"
+ },
+ {
+  "id": "battle_017",
+  "index": 17,
+  "rom_off": "0x9829DC",
+  "slot_cap": 32,
+  "jp": "ロボキチ",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳロボキチ"
+ },
+ {
+  "id": "battle_018",
+  "index": 18,
+  "rom_off": "0x982C14",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳカトレア"
+ },
+ {
+  "id": "battle_019",
+  "index": 19,
+  "rom_off": "0x982E4C",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳジェイク"
+ },
+ {
+  "id": "battle_020",
+  "index": 20,
+  "rom_off": "0x983084",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=おばけロボ事件ＶＳケンゴ"
+ },
+ {
+  "id": "battle_021",
+  "index": 21,
+  "rom_off": "0x9832BC",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=サンデーマッチ１ＶＳゲンタ"
+ },
+ {
+  "id": "battle_022",
+  "index": 22,
+  "rom_off": "0x9834F4",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=サンデーマッチ２ＶＳタイヘイ"
+ },
+ {
+  "id": "battle_023",
+  "index": 23,
+  "rom_off": "0x98372C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=サンデーマッチ３"
+ },
+ {
+  "id": "battle_024",
+  "index": 24,
+  "rom_off": "0x983964",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=サンデーマッチ４"
+ },
+ {
+  "id": "battle_025",
+  "index": 25,
+  "rom_off": "0x983B9C",
+  "slot_cap": 32,
+  "jp": "？？？",
+  "en": "",
+  "notes": "battle_key=なぞの少女ＶＳユリエ"
+ },
+ {
+  "id": "battle_026",
+  "index": 26,
+  "rom_off": "0x983DD4",
+  "slot_cap": 32,
+  "jp": "？？？",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳジロウ"
+ },
+ {
+  "id": "battle_027",
+  "index": 27,
+  "rom_off": "0x98400C",
+  "slot_cap": 32,
+  "jp": "マモル",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳマモル"
+ },
+ {
+  "id": "battle_028",
+  "index": 28,
+  "rom_off": "0x984244",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳ博士"
+ },
+ {
+  "id": "battle_029",
+  "index": 29,
+  "rom_off": "0x98447C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=入門試験１"
+ },
+ {
+  "id": "battle_030",
+  "index": 30,
+  "rom_off": "0x9846B4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=入門試験２"
+ },
+ {
+  "id": "battle_031",
+  "index": 31,
+  "rom_off": "0x9848EC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=入門試験３"
+ },
+ {
+  "id": "battle_032",
+  "index": 32,
+  "rom_off": "0x984B24",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=入門試験４"
+ },
+ {
+  "id": "battle_033",
+  "index": 33,
+  "rom_off": "0x984D5C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=急流訓練場１"
+ },
+ {
+  "id": "battle_034",
+  "index": 34,
+  "rom_off": "0x984F94",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=急流訓練場２"
+ },
+ {
+  "id": "battle_035",
+  "index": 35,
+  "rom_off": "0x9851CC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=急流訓練場３"
+ },
+ {
+  "id": "battle_036",
+  "index": 36,
+  "rom_off": "0x985404",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=急流訓練場４"
+ },
+ {
+  "id": "battle_037",
+  "index": 37,
+  "rom_off": "0x98563C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=急流訓練場５"
+ },
+ {
+  "id": "battle_038",
+  "index": 38,
+  "rom_off": "0x985874",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=峡谷訓練場１"
+ },
+ {
+  "id": "battle_039",
+  "index": 39,
+  "rom_off": "0x985AAC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=峡谷訓練場２"
+ },
+ {
+  "id": "battle_040",
+  "index": 40,
+  "rom_off": "0x985CE4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=峡谷訓練場３"
+ },
+ {
+  "id": "battle_041",
+  "index": 41,
+  "rom_off": "0x985F1C",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=峡谷訓練場４ＶＳツルギ"
+ },
+ {
+  "id": "battle_042",
+  "index": 42,
+  "rom_off": "0x986154",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=峡谷訓練場５ＶＳトラジ"
+ },
+ {
+  "id": "battle_043",
+  "index": 43,
+  "rom_off": "0x98638C",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=鍾乳洞訓練場ＶＳヤイバ"
+ },
+ {
+  "id": "battle_044",
+  "index": 44,
+  "rom_off": "0x9865C4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=卒業試験１"
+ },
+ {
+  "id": "battle_045",
+  "index": 45,
+  "rom_off": "0x9867FC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=卒業試験２"
+ },
+ {
+  "id": "battle_046",
+  "index": 46,
+  "rom_off": "0x986A34",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=卒業試験３ＶＳトラジ"
+ },
+ {
+  "id": "battle_047",
+  "index": 47,
+  "rom_off": "0x986C6C",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=卒業試験４ＶＳジロウ"
+ },
+ {
+  "id": "battle_048",
+  "index": 48,
+  "rom_off": "0x986EA4",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=卒業試験５ＶＳユリエ"
+ },
+ {
+  "id": "battle_049",
+  "index": 49,
+  "rom_off": "0x9870DC",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=卒業試験６ＶＳナナセ"
+ },
+ {
+  "id": "battle_050",
+  "index": 50,
+  "rom_off": "0x987314",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=卒業試験７ＶＳタクマ"
+ },
+ {
+  "id": "battle_051",
+  "index": 51,
+  "rom_off": "0x98754C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=大会へのパスポート"
+ },
+ {
+  "id": "battle_052",
+  "index": 52,
+  "rom_off": "0x987784",
+  "slot_cap": 32,
+  "jp": "ーーー",
+  "en": "",
+  "notes": "battle_key=博士の部屋ＶＳ自律機動ロボ"
+ },
+ {
+  "id": "battle_053",
+  "index": 53,
+  "rom_off": "0x9879BC",
+  "slot_cap": 32,
+  "jp": "友情コンビ",
+  "en": "",
+  "notes": "battle_key=マリンパーク１ＶＳゲン＆タイ"
+ },
+ {
+  "id": "battle_054",
+  "index": 54,
+  "rom_off": "0x987BF4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=マリンパーク２"
+ },
+ {
+  "id": "battle_055",
+  "index": 55,
+  "rom_off": "0x987E2C",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=マリンパーク３ＶＳユリエ"
+ },
+ {
+  "id": "battle_056",
+  "index": 56,
+  "rom_off": "0x988064",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=マリンパーク４ＶＳヤイバ"
+ },
+ {
+  "id": "battle_057",
+  "index": 57,
+  "rom_off": "0x98829C",
+  "slot_cap": 32,
+  "jp": "クレオパトラ",
+  "en": "",
+  "notes": "battle_key=マリンパーク５ＶＳクレオパトラ"
+ },
+ {
+  "id": "battle_058",
+  "index": 58,
+  "rom_off": "0x9884D4",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=タイヘイをすくえ！ＶＳタイヘイ"
+ },
+ {
+  "id": "battle_059",
+  "index": 59,
+  "rom_off": "0x98870C",
+  "slot_cap": 32,
+  "jp": "ーーー",
+  "en": "",
+  "notes": "battle_key=狂気のうたげ１"
+ },
+ {
+  "id": "battle_060",
+  "index": 60,
+  "rom_off": "0x988944",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=狂気のうたげ２ＶＳトラジ"
+ },
+ {
+  "id": "battle_061",
+  "index": 61,
+  "rom_off": "0x988B7C",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=狂気のうたげ３ＶＳツルギ"
+ },
+ {
+  "id": "battle_062",
+  "index": 62,
+  "rom_off": "0x988DB4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ユリエをおって"
+ },
+ {
+  "id": "battle_063",
+  "index": 63,
+  "rom_off": "0x988FEC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿１"
+ },
+ {
+  "id": "battle_064",
+  "index": 64,
+  "rom_off": "0x989224",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿２"
+ },
+ {
+  "id": "battle_065",
+  "index": 65,
+  "rom_off": "0x98945C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿３"
+ },
+ {
+  "id": "battle_066",
+  "index": 66,
+  "rom_off": "0x989694",
+  "slot_cap": 32,
+  "jp": "あやつられ少女",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿４"
+ },
+ {
+  "id": "battle_067",
+  "index": 67,
+  "rom_off": "0x9898CC",
+  "slot_cap": 32,
+  "jp": "あやつられ少年",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿５"
+ },
+ {
+  "id": "battle_068",
+  "index": 68,
+  "rom_off": "0x989B04",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿６"
+ },
+ {
+  "id": "battle_069",
+  "index": 69,
+  "rom_off": "0x989D3C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ１＿７"
+ },
+ {
+  "id": "battle_070",
+  "index": 70,
+  "rom_off": "0x989F74",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ２＿１"
+ },
+ {
+  "id": "battle_071",
+  "index": 71,
+  "rom_off": "0x98A1AC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ２＿２"
+ },
+ {
+  "id": "battle_072",
+  "index": 72,
+  "rom_off": "0x98A3E4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地Ｂ２＿３"
+ },
+ {
+  "id": "battle_073",
+  "index": 73,
+  "rom_off": "0x98A61C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地ろうごく１"
+ },
+ {
+  "id": "battle_074",
+  "index": 74,
+  "rom_off": "0x98A854",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=基地ろうごく２ＶＳコテング"
+ },
+ {
+  "id": "battle_075",
+  "index": 75,
+  "rom_off": "0x98AA8C",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=基地ろうごく３ＶＳケンゴ"
+ },
+ {
+  "id": "battle_076",
+  "index": 76,
+  "rom_off": "0x98ACC4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地トイレ"
+ },
+ {
+  "id": "battle_077",
+  "index": 77,
+  "rom_off": "0x98AEFC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=基地食堂"
+ },
+ {
+  "id": "battle_078",
+  "index": 78,
+  "rom_off": "0x98B134",
+  "slot_cap": 32,
+  "jp": "ーーー",
+  "en": "",
+  "notes": "battle_key=基地通気こう１"
+ },
+ {
+  "id": "battle_079",
+  "index": 79,
+  "rom_off": "0x98B36C",
+  "slot_cap": 32,
+  "jp": "ーーー",
+  "en": "",
+  "notes": "battle_key=基地通気こう２"
+ },
+ {
+  "id": "battle_080",
+  "index": 80,
+  "rom_off": "0x98B5A4",
+  "slot_cap": 32,
+  "jp": "ーーー",
+  "en": "",
+  "notes": "battle_key=基地闘技場１"
+ },
+ {
+  "id": "battle_081",
+  "index": 81,
+  "rom_off": "0x98B7DC",
+  "slot_cap": 32,
+  "jp": "ホムラ",
+  "en": "",
+  "notes": "battle_key=基地闘技場２ＶＳホムラ１"
+ },
+ {
+  "id": "battle_082",
+  "index": 82,
+  "rom_off": "0x98BA14",
+  "slot_cap": 32,
+  "jp": "ホムラ",
+  "en": "",
+  "notes": "battle_key=基地闘技場３ＶＳホムラ２"
+ },
+ {
+  "id": "battle_083",
+  "index": 83,
+  "rom_off": "0x98BC4C",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=五重の塔１ＶＳコテング"
+ },
+ {
+  "id": "battle_084",
+  "index": 84,
+  "rom_off": "0x98BE84",
+  "slot_cap": 32,
+  "jp": "ボロンジ",
+  "en": "",
+  "notes": "battle_key=五重の塔２ＶＳボロンジ"
+ },
+ {
+  "id": "battle_085",
+  "index": 85,
+  "rom_off": "0x98C0BC",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=五重の塔３ＶＳジロウ"
+ },
+ {
+  "id": "battle_086",
+  "index": 86,
+  "rom_off": "0x98C2F4",
+  "slot_cap": 32,
+  "jp": "ツルギ＆ヤイバ",
+  "en": "",
+  "notes": "battle_key=五重の塔４ＶＳツル＆ヤイ"
+ },
+ {
+  "id": "battle_087",
+  "index": 87,
+  "rom_off": "0x98C52C",
+  "slot_cap": 32,
+  "jp": "ツルギ＆ヤイバ",
+  "en": "",
+  "notes": "battle_key=五重の塔５ＶＳツル＆ヤイ"
+ },
+ {
+  "id": "battle_088",
+  "index": 88,
+  "rom_off": "0x98C764",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=五重の塔６ＶＳタクマ"
+ },
+ {
+  "id": "battle_089",
+  "index": 89,
+  "rom_off": "0x98C99C",
+  "slot_cap": 32,
+  "jp": "ロウガ",
+  "en": "",
+  "notes": "battle_key=五重の塔７ＶＳロウガ"
+ },
+ {
+  "id": "battle_090",
+  "index": 90,
+  "rom_off": "0x98CBD4",
+  "slot_cap": 32,
+  "jp": "ロクドウ",
+  "en": "",
+  "notes": "battle_key=五重の塔８ＶＳロクドウ"
+ },
+ {
+  "id": "battle_091",
+  "index": 91,
+  "rom_off": "0x98CE0C",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=五重の塔９ＶＳナナセ"
+ },
+ {
+  "id": "battle_092",
+  "index": 92,
+  "rom_off": "0x98D044",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿１"
+ },
+ {
+  "id": "battle_093",
+  "index": 93,
+  "rom_off": "0x98D27C",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿２"
+ },
+ {
+  "id": "battle_094",
+  "index": 94,
+  "rom_off": "0x98D4B4",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿３"
+ },
+ {
+  "id": "battle_095",
+  "index": 95,
+  "rom_off": "0x98D6EC",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿４"
+ },
+ {
+  "id": "battle_096",
+  "index": 96,
+  "rom_off": "0x98D924",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿５"
+ },
+ {
+  "id": "battle_097",
+  "index": 97,
+  "rom_off": "0x98DB5C",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿６"
+ },
+ {
+  "id": "battle_098",
+  "index": 98,
+  "rom_off": "0x98DD94",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿７"
+ },
+ {
+  "id": "battle_099",
+  "index": 99,
+  "rom_off": "0x98DFCC",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＮＬ１＿８"
+ },
+ {
+  "id": "battle_100",
+  "index": 100,
+  "rom_off": "0x98E204",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿１"
+ },
+ {
+  "id": "battle_101",
+  "index": 101,
+  "rom_off": "0x98E43C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿２"
+ },
+ {
+  "id": "battle_102",
+  "index": 102,
+  "rom_off": "0x98E674",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿３"
+ },
+ {
+  "id": "battle_103",
+  "index": 103,
+  "rom_off": "0x98E8AC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿４"
+ },
+ {
+  "id": "battle_104",
+  "index": 104,
+  "rom_off": "0x98EAE4",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿５"
+ },
+ {
+  "id": "battle_105",
+  "index": 105,
+  "rom_off": "0x98ED1C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿６"
+ },
+ {
+  "id": "battle_106",
+  "index": 106,
+  "rom_off": "0x98EF54",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿７"
+ },
+ {
+  "id": "battle_107",
+  "index": 107,
+  "rom_off": "0x98F18C",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=ＮＬ２＿８"
+ },
+ {
+  "id": "battle_108",
+  "index": 108,
+  "rom_off": "0x98F3C4",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿１"
+ },
+ {
+  "id": "battle_109",
+  "index": 109,
+  "rom_off": "0x98F5FC",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿２"
+ },
+ {
+  "id": "battle_110",
+  "index": 110,
+  "rom_off": "0x98F834",
+  "slot_cap": 32,
+  "jp": "ロボキチ",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿３"
+ },
+ {
+  "id": "battle_111",
+  "index": 111,
+  "rom_off": "0x98FA6C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿４"
+ },
+ {
+  "id": "battle_112",
+  "index": 112,
+  "rom_off": "0x98FCA4",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿７"
+ },
+ {
+  "id": "battle_113",
+  "index": 113,
+  "rom_off": "0x98FEDC",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿８"
+ },
+ {
+  "id": "battle_114",
+  "index": 114,
+  "rom_off": "0x990114",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿５"
+ },
+ {
+  "id": "battle_115",
+  "index": 115,
+  "rom_off": "0x99034C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＮＬ３＿６"
+ },
+ {
+  "id": "battle_116",
+  "index": 116,
+  "rom_off": "0x990584",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿１"
+ },
+ {
+  "id": "battle_117",
+  "index": 117,
+  "rom_off": "0x9907BC",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿２"
+ },
+ {
+  "id": "battle_118",
+  "index": 118,
+  "rom_off": "0x9909F4",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿４"
+ },
+ {
+  "id": "battle_119",
+  "index": 119,
+  "rom_off": "0x990C2C",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿６"
+ },
+ {
+  "id": "battle_120",
+  "index": 120,
+  "rom_off": "0x990E64",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿７"
+ },
+ {
+  "id": "battle_121",
+  "index": 121,
+  "rom_off": "0x99109C",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿８"
+ },
+ {
+  "id": "battle_122",
+  "index": 122,
+  "rom_off": "0x9912D4",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿３"
+ },
+ {
+  "id": "battle_123",
+  "index": 123,
+  "rom_off": "0x99150C",
+  "slot_cap": 32,
+  "jp": "シーザー",
+  "en": "",
+  "notes": "battle_key=ＮＬ４＿５"
+ },
+ {
+  "id": "battle_124",
+  "index": 124,
+  "rom_off": "0x991744",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿１"
+ },
+ {
+  "id": "battle_125",
+  "index": 125,
+  "rom_off": "0x99197C",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿２"
+ },
+ {
+  "id": "battle_126",
+  "index": 126,
+  "rom_off": "0x991BB4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿３"
+ },
+ {
+  "id": "battle_127",
+  "index": 127,
+  "rom_off": "0x991DEC",
+  "slot_cap": 32,
+  "jp": "ロボキチ",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿４"
+ },
+ {
+  "id": "battle_128",
+  "index": 128,
+  "rom_off": "0x992024",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿７"
+ },
+ {
+  "id": "battle_129",
+  "index": 129,
+  "rom_off": "0x99225C",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿８"
+ },
+ {
+  "id": "battle_130",
+  "index": 130,
+  "rom_off": "0x992494",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿５"
+ },
+ {
+  "id": "battle_131",
+  "index": 131,
+  "rom_off": "0x9926CC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=ＮＬ５＿６"
+ },
+ {
+  "id": "battle_132",
+  "index": 132,
+  "rom_off": "0x992904",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿１"
+ },
+ {
+  "id": "battle_133",
+  "index": 133,
+  "rom_off": "0x992B3C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿２"
+ },
+ {
+  "id": "battle_134",
+  "index": 134,
+  "rom_off": "0x992D74",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿３"
+ },
+ {
+  "id": "battle_135",
+  "index": 135,
+  "rom_off": "0x992FAC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿４"
+ },
+ {
+  "id": "battle_136",
+  "index": 136,
+  "rom_off": "0x9931E4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿５"
+ },
+ {
+  "id": "battle_137",
+  "index": 137,
+  "rom_off": "0x99341C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿６"
+ },
+ {
+  "id": "battle_138",
+  "index": 138,
+  "rom_off": "0x993654",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿７"
+ },
+ {
+  "id": "battle_139",
+  "index": 139,
+  "rom_off": "0x99388C",
+  "slot_cap": 32,
+  "jp": "スバル",
+  "en": "",
+  "notes": "battle_key=ＮＬ６＿８"
+ },
+ {
+  "id": "battle_140",
+  "index": 140,
+  "rom_off": "0x993AC4",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿１"
+ },
+ {
+  "id": "battle_141",
+  "index": 141,
+  "rom_off": "0x993CFC",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿２"
+ },
+ {
+  "id": "battle_142",
+  "index": 142,
+  "rom_off": "0x993F34",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿３"
+ },
+ {
+  "id": "battle_143",
+  "index": 143,
+  "rom_off": "0x99416C",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿４"
+ },
+ {
+  "id": "battle_144",
+  "index": 144,
+  "rom_off": "0x9943A4",
+  "slot_cap": 32,
+  "jp": "じいや",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿５"
+ },
+ {
+  "id": "battle_145",
+  "index": 145,
+  "rom_off": "0x9945DC",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿６"
+ },
+ {
+  "id": "battle_146",
+  "index": 146,
+  "rom_off": "0x994814",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿７"
+ },
+ {
+  "id": "battle_147",
+  "index": 147,
+  "rom_off": "0x994A4C",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=ＮＬ７＿８"
+ },
+ {
+  "id": "battle_148",
+  "index": 148,
+  "rom_off": "0x994C84",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＮＬ８＿１"
+ },
+ {
+  "id": "battle_149",
+  "index": 149,
+  "rom_off": "0x994EBC",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ８＿２"
+ },
+ {
+  "id": "battle_150",
+  "index": 150,
+  "rom_off": "0x9950F4",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ８＿３"
+ },
+ {
+  "id": "battle_151",
+  "index": 151,
+  "rom_off": "0x99532C",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=ＮＬ８＿４"
+ },
+ {
+  "id": "battle_152",
+  "index": 152,
+  "rom_off": "0x995564",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=ＮＬ８＿５"
+ },
+ {
+  "id": "battle_153",
+  "index": 153,
+  "rom_off": "0x99579C",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿１"
+ },
+ {
+  "id": "battle_154",
+  "index": 154,
+  "rom_off": "0x9959D4",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿２"
+ },
+ {
+  "id": "battle_155",
+  "index": 155,
+  "rom_off": "0x995C0C",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿３"
+ },
+ {
+  "id": "battle_156",
+  "index": 156,
+  "rom_off": "0x995E44",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿４"
+ },
+ {
+  "id": "battle_157",
+  "index": 157,
+  "rom_off": "0x99607C",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿５"
+ },
+ {
+  "id": "battle_158",
+  "index": 158,
+  "rom_off": "0x9962B4",
+  "slot_cap": 32,
+  "jp": "ツルギ・ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿６"
+ },
+ {
+  "id": "battle_159",
+  "index": 159,
+  "rom_off": "0x9964EC",
+  "slot_cap": 32,
+  "jp": "チャンピオン",
+  "en": "",
+  "notes": "battle_key=ＮＬ９＿７"
+ },
+ {
+  "id": "battle_160",
+  "index": 160,
+  "rom_off": "0x996724",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿１"
+ },
+ {
+  "id": "battle_161",
+  "index": 161,
+  "rom_off": "0x99695C",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿２"
+ },
+ {
+  "id": "battle_162",
+  "index": 162,
+  "rom_off": "0x996B94",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿３"
+ },
+ {
+  "id": "battle_163",
+  "index": 163,
+  "rom_off": "0x996DCC",
+  "slot_cap": 32,
+  "jp": "シーザー",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿４"
+ },
+ {
+  "id": "battle_164",
+  "index": 164,
+  "rom_off": "0x997004",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿５"
+ },
+ {
+  "id": "battle_165",
+  "index": 165,
+  "rom_off": "0x99723C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿６"
+ },
+ {
+  "id": "battle_166",
+  "index": 166,
+  "rom_off": "0x997474",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿７"
+ },
+ {
+  "id": "battle_167",
+  "index": 167,
+  "rom_off": "0x9976AC",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１＿８"
+ },
+ {
+  "id": "battle_168",
+  "index": 168,
+  "rom_off": "0x9978E4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿１"
+ },
+ {
+  "id": "battle_169",
+  "index": 169,
+  "rom_off": "0x997B1C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿２"
+ },
+ {
+  "id": "battle_170",
+  "index": 170,
+  "rom_off": "0x997D54",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿３"
+ },
+ {
+  "id": "battle_171",
+  "index": 171,
+  "rom_off": "0x997F8C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿４"
+ },
+ {
+  "id": "battle_172",
+  "index": 172,
+  "rom_off": "0x9981C4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿５"
+ },
+ {
+  "id": "battle_173",
+  "index": 173,
+  "rom_off": "0x9983FC",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿６"
+ },
+ {
+  "id": "battle_174",
+  "index": 174,
+  "rom_off": "0x998634",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿７"
+ },
+ {
+  "id": "battle_175",
+  "index": 175,
+  "rom_off": "0x99886C",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＭＰ２＿８"
+ },
+ {
+  "id": "battle_176",
+  "index": 176,
+  "rom_off": "0x998AA4",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿１"
+ },
+ {
+  "id": "battle_177",
+  "index": 177,
+  "rom_off": "0x998CDC",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿２"
+ },
+ {
+  "id": "battle_178",
+  "index": 178,
+  "rom_off": "0x998F14",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿３"
+ },
+ {
+  "id": "battle_179",
+  "index": 179,
+  "rom_off": "0x99914C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿４"
+ },
+ {
+  "id": "battle_180",
+  "index": 180,
+  "rom_off": "0x999384",
+  "slot_cap": 32,
+  "jp": "ツルギ",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿５"
+ },
+ {
+  "id": "battle_181",
+  "index": 181,
+  "rom_off": "0x9995BC",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿６"
+ },
+ {
+  "id": "battle_182",
+  "index": 182,
+  "rom_off": "0x9997F4",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿７"
+ },
+ {
+  "id": "battle_183",
+  "index": 183,
+  "rom_off": "0x999A2C",
+  "slot_cap": 32,
+  "jp": "マモル",
+  "en": "",
+  "notes": "battle_key=ＭＰ３＿８"
+ },
+ {
+  "id": "battle_184",
+  "index": 184,
+  "rom_off": "0x999C64",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿１"
+ },
+ {
+  "id": "battle_185",
+  "index": 185,
+  "rom_off": "0x999E9C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿２"
+ },
+ {
+  "id": "battle_186",
+  "index": 186,
+  "rom_off": "0x99A0D4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿３"
+ },
+ {
+  "id": "battle_187",
+  "index": 187,
+  "rom_off": "0x99A30C",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿４"
+ },
+ {
+  "id": "battle_188",
+  "index": 188,
+  "rom_off": "0x99A544",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿５"
+ },
+ {
+  "id": "battle_189",
+  "index": 189,
+  "rom_off": "0x99A77C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿６"
+ },
+ {
+  "id": "battle_190",
+  "index": 190,
+  "rom_off": "0x99A9B4",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿７"
+ },
+ {
+  "id": "battle_191",
+  "index": 191,
+  "rom_off": "0x99ABEC",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＭＰ４＿８"
+ },
+ {
+  "id": "battle_192",
+  "index": 192,
+  "rom_off": "0x99AE24",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿１"
+ },
+ {
+  "id": "battle_193",
+  "index": 193,
+  "rom_off": "0x99B05C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿２"
+ },
+ {
+  "id": "battle_194",
+  "index": 194,
+  "rom_off": "0x99B294",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿３"
+ },
+ {
+  "id": "battle_195",
+  "index": 195,
+  "rom_off": "0x99B4CC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿４"
+ },
+ {
+  "id": "battle_196",
+  "index": 196,
+  "rom_off": "0x99B704",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿５"
+ },
+ {
+  "id": "battle_197",
+  "index": 197,
+  "rom_off": "0x99B93C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿６"
+ },
+ {
+  "id": "battle_198",
+  "index": 198,
+  "rom_off": "0x99BB74",
+  "slot_cap": 32,
+  "jp": "ゴウセツ",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿７"
+ },
+ {
+  "id": "battle_199",
+  "index": 199,
+  "rom_off": "0x99BDAC",
+  "slot_cap": 32,
+  "jp": "ミナモ",
+  "en": "",
+  "notes": "battle_key=ＭＰ５＿８"
+ },
+ {
+  "id": "battle_200",
+  "index": 200,
+  "rom_off": "0x99BFE4",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿１"
+ },
+ {
+  "id": "battle_201",
+  "index": 201,
+  "rom_off": "0x99C21C",
+  "slot_cap": 32,
+  "jp": "ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿３"
+ },
+ {
+  "id": "battle_202",
+  "index": 202,
+  "rom_off": "0x99C454",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿４"
+ },
+ {
+  "id": "battle_203",
+  "index": 203,
+  "rom_off": "0x99C68C",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿５"
+ },
+ {
+  "id": "battle_204",
+  "index": 204,
+  "rom_off": "0x99C8C4",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿７"
+ },
+ {
+  "id": "battle_205",
+  "index": 205,
+  "rom_off": "0x99CAFC",
+  "slot_cap": 32,
+  "jp": "ロボキチ",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿８"
+ },
+ {
+  "id": "battle_206",
+  "index": 206,
+  "rom_off": "0x99CD34",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿６"
+ },
+ {
+  "id": "battle_207",
+  "index": 207,
+  "rom_off": "0x99CF6C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ６＿２"
+ },
+ {
+  "id": "battle_208",
+  "index": 208,
+  "rom_off": "0x99D1A4",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿１"
+ },
+ {
+  "id": "battle_209",
+  "index": 209,
+  "rom_off": "0x99D3DC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿３"
+ },
+ {
+  "id": "battle_210",
+  "index": 210,
+  "rom_off": "0x99D614",
+  "slot_cap": 32,
+  "jp": "シーザー",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿５"
+ },
+ {
+  "id": "battle_211",
+  "index": 211,
+  "rom_off": "0x99D84C",
+  "slot_cap": 32,
+  "jp": "あやしい大男",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿６"
+ },
+ {
+  "id": "battle_212",
+  "index": 212,
+  "rom_off": "0x99DA84",
+  "slot_cap": 32,
+  "jp": "ロウガ",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿７"
+ },
+ {
+  "id": "battle_213",
+  "index": 213,
+  "rom_off": "0x99DCBC",
+  "slot_cap": 32,
+  "jp": "クレオパトラ",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿８"
+ },
+ {
+  "id": "battle_214",
+  "index": 214,
+  "rom_off": "0x99DEF4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿２"
+ },
+ {
+  "id": "battle_215",
+  "index": 215,
+  "rom_off": "0x99E12C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ７＿４"
+ },
+ {
+  "id": "battle_216",
+  "index": 216,
+  "rom_off": "0x99E364",
+  "slot_cap": 32,
+  "jp": "あやつられ少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿１"
+ },
+ {
+  "id": "battle_217",
+  "index": 217,
+  "rom_off": "0x99E59C",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿２"
+ },
+ {
+  "id": "battle_218",
+  "index": 218,
+  "rom_off": "0x99E7D4",
+  "slot_cap": 32,
+  "jp": "あやつられ少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿３"
+ },
+ {
+  "id": "battle_219",
+  "index": 219,
+  "rom_off": "0x99EA0C",
+  "slot_cap": 32,
+  "jp": "あやつられ少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿４"
+ },
+ {
+  "id": "battle_220",
+  "index": 220,
+  "rom_off": "0x99EC44",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿５"
+ },
+ {
+  "id": "battle_221",
+  "index": 221,
+  "rom_off": "0x99EE7C",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿６"
+ },
+ {
+  "id": "battle_222",
+  "index": 222,
+  "rom_off": "0x99F0B4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿７"
+ },
+ {
+  "id": "battle_223",
+  "index": 223,
+  "rom_off": "0x99F2EC",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=ＭＰ８＿８"
+ },
+ {
+  "id": "battle_224",
+  "index": 224,
+  "rom_off": "0x99F524",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿１"
+ },
+ {
+  "id": "battle_225",
+  "index": 225,
+  "rom_off": "0x99F75C",
+  "slot_cap": 32,
+  "jp": "タイヘイ",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿４"
+ },
+ {
+  "id": "battle_226",
+  "index": 226,
+  "rom_off": "0x99F994",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿５"
+ },
+ {
+  "id": "battle_227",
+  "index": 227,
+  "rom_off": "0x99FBCC",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿６"
+ },
+ {
+  "id": "battle_228",
+  "index": 228,
+  "rom_off": "0x99FE04",
+  "slot_cap": 32,
+  "jp": "あやしい大男",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿７"
+ },
+ {
+  "id": "battle_229",
+  "index": 229,
+  "rom_off": "0x9A003C",
+  "slot_cap": 32,
+  "jp": "トラジ",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿８"
+ },
+ {
+  "id": "battle_230",
+  "index": 230,
+  "rom_off": "0x9A0274",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿２"
+ },
+ {
+  "id": "battle_231",
+  "index": 231,
+  "rom_off": "0x9A04AC",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ９＿３"
+ },
+ {
+  "id": "battle_232",
+  "index": 232,
+  "rom_off": "0x9A06E4",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿２"
+ },
+ {
+  "id": "battle_233",
+  "index": 233,
+  "rom_off": "0x9A091C",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿３"
+ },
+ {
+  "id": "battle_234",
+  "index": 234,
+  "rom_off": "0x9A0B54",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿４"
+ },
+ {
+  "id": "battle_235",
+  "index": 235,
+  "rom_off": "0x9A0D8C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿６"
+ },
+ {
+  "id": "battle_236",
+  "index": 236,
+  "rom_off": "0x9A0FC4",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿７"
+ },
+ {
+  "id": "battle_237",
+  "index": 237,
+  "rom_off": "0x9A11FC",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿８"
+ },
+ {
+  "id": "battle_238",
+  "index": 238,
+  "rom_off": "0x9A1434",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿１"
+ },
+ {
+  "id": "battle_239",
+  "index": 239,
+  "rom_off": "0x9A166C",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=ＭＰ１０＿５"
+ },
+ {
+  "id": "battle_240",
+  "index": 240,
+  "rom_off": "0x9A18A4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿１"
+ },
+ {
+  "id": "battle_241",
+  "index": 241,
+  "rom_off": "0x9A1ADC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿２"
+ },
+ {
+  "id": "battle_242",
+  "index": 242,
+  "rom_off": "0x9A1D14",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿３"
+ },
+ {
+  "id": "battle_243",
+  "index": 243,
+  "rom_off": "0x9A1F4C",
+  "slot_cap": 32,
+  "jp": "ゴウセツ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿４"
+ },
+ {
+  "id": "battle_244",
+  "index": 244,
+  "rom_off": "0x9A2184",
+  "slot_cap": 32,
+  "jp": "ミナモ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿５"
+ },
+ {
+  "id": "battle_245",
+  "index": 245,
+  "rom_off": "0x9A23BC",
+  "slot_cap": 32,
+  "jp": "ホムラ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿６"
+ },
+ {
+  "id": "battle_246",
+  "index": 246,
+  "rom_off": "0x9A25F4",
+  "slot_cap": 32,
+  "jp": "スバル",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿７"
+ },
+ {
+  "id": "battle_247",
+  "index": 247,
+  "rom_off": "0x9A282C",
+  "slot_cap": 32,
+  "jp": "シノノメ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１１＿８"
+ },
+ {
+  "id": "battle_248",
+  "index": 248,
+  "rom_off": "0x9A2A64",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿１"
+ },
+ {
+  "id": "battle_249",
+  "index": 249,
+  "rom_off": "0x9A2C9C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿２"
+ },
+ {
+  "id": "battle_250",
+  "index": 250,
+  "rom_off": "0x9A2ED4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿３"
+ },
+ {
+  "id": "battle_251",
+  "index": 251,
+  "rom_off": "0x9A310C",
+  "slot_cap": 32,
+  "jp": "ホムラ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿４"
+ },
+ {
+  "id": "battle_252",
+  "index": 252,
+  "rom_off": "0x9A3344",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿５"
+ },
+ {
+  "id": "battle_253",
+  "index": 253,
+  "rom_off": "0x9A357C",
+  "slot_cap": 32,
+  "jp": "ボロンジ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿６"
+ },
+ {
+  "id": "battle_254",
+  "index": 254,
+  "rom_off": "0x9A37B4",
+  "slot_cap": 32,
+  "jp": "ロウガ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿７"
+ },
+ {
+  "id": "battle_255",
+  "index": 255,
+  "rom_off": "0x9A39EC",
+  "slot_cap": 32,
+  "jp": "ロクドウ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１２＿８"
+ },
+ {
+  "id": "battle_256",
+  "index": 256,
+  "rom_off": "0x9A3C24",
+  "slot_cap": 32,
+  "jp": "パンチ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿１"
+ },
+ {
+  "id": "battle_257",
+  "index": 257,
+  "rom_off": "0x9A3E5C",
+  "slot_cap": 32,
+  "jp": "ゴロー",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿３"
+ },
+ {
+  "id": "battle_258",
+  "index": 258,
+  "rom_off": "0x9A4094",
+  "slot_cap": 32,
+  "jp": "ロディ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿５"
+ },
+ {
+  "id": "battle_259",
+  "index": 259,
+  "rom_off": "0x9A42CC",
+  "slot_cap": 32,
+  "jp": "ペペ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿６"
+ },
+ {
+  "id": "battle_260",
+  "index": 260,
+  "rom_off": "0x9A4504",
+  "slot_cap": 32,
+  "jp": "シーザー",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿８"
+ },
+ {
+  "id": "battle_261",
+  "index": 261,
+  "rom_off": "0x9A473C",
+  "slot_cap": 32,
+  "jp": "サルエ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿２"
+ },
+ {
+  "id": "battle_262",
+  "index": 262,
+  "rom_off": "0x9A4974",
+  "slot_cap": 32,
+  "jp": "サルヅカ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿４"
+ },
+ {
+  "id": "battle_263",
+  "index": 263,
+  "rom_off": "0x9A4BAC",
+  "slot_cap": 32,
+  "jp": "サルムラ",
+  "en": "",
+  "notes": "battle_key=ＭＰ１３＿７"
+ },
+ {
+  "id": "battle_264",
+  "index": 264,
+  "rom_off": "0x9A4DE4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿１"
+ },
+ {
+  "id": "battle_265",
+  "index": 265,
+  "rom_off": "0x9A501C",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿２"
+ },
+ {
+  "id": "battle_266",
+  "index": 266,
+  "rom_off": "0x9A5254",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿３"
+ },
+ {
+  "id": "battle_267",
+  "index": 267,
+  "rom_off": "0x9A548C",
+  "slot_cap": 32,
+  "jp": "あやしい少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿４"
+ },
+ {
+  "id": "battle_268",
+  "index": 268,
+  "rom_off": "0x9A56C4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿５"
+ },
+ {
+  "id": "battle_269",
+  "index": 269,
+  "rom_off": "0x9A58FC",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿６"
+ },
+ {
+  "id": "battle_270",
+  "index": 270,
+  "rom_off": "0x9A5B34",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿７"
+ },
+ {
+  "id": "battle_271",
+  "index": 271,
+  "rom_off": "0x9A5D6C",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿８"
+ },
+ {
+  "id": "battle_272",
+  "index": 272,
+  "rom_off": "0x9A5FA4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿９"
+ },
+ {
+  "id": "battle_273",
+  "index": 273,
+  "rom_off": "0x9A61DC",
+  "slot_cap": 32,
+  "jp": "あやしい少女",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿１０"
+ },
+ {
+  "id": "battle_274",
+  "index": 274,
+  "rom_off": "0x9A6414",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿１１"
+ },
+ {
+  "id": "battle_275",
+  "index": 275,
+  "rom_off": "0x9A664C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＭＰ１４＿１２"
+ },
+ {
+  "id": "battle_276",
+  "index": 276,
+  "rom_off": "0x9A6884",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿１"
+ },
+ {
+  "id": "battle_277",
+  "index": 277,
+  "rom_off": "0x9A6ABC",
+  "slot_cap": 32,
+  "jp": "あやしい少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿２"
+ },
+ {
+  "id": "battle_278",
+  "index": 278,
+  "rom_off": "0x9A6CF4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿３"
+ },
+ {
+  "id": "battle_279",
+  "index": 279,
+  "rom_off": "0x9A6F2C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿４"
+ },
+ {
+  "id": "battle_280",
+  "index": 280,
+  "rom_off": "0x9A7164",
+  "slot_cap": 32,
+  "jp": "あやしい少女",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿５"
+ },
+ {
+  "id": "battle_281",
+  "index": 281,
+  "rom_off": "0x9A739C",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿６"
+ },
+ {
+  "id": "battle_282",
+  "index": 282,
+  "rom_off": "0x9A75D4",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿７"
+ },
+ {
+  "id": "battle_283",
+  "index": 283,
+  "rom_off": "0x9A780C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＲＰ１＿８"
+ },
+ {
+  "id": "battle_284",
+  "index": 284,
+  "rom_off": "0x9A7A44",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿２"
+ },
+ {
+  "id": "battle_285",
+  "index": 285,
+  "rom_off": "0x9A7C7C",
+  "slot_cap": 32,
+  "jp": "あやしい少女",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿４"
+ },
+ {
+  "id": "battle_286",
+  "index": 286,
+  "rom_off": "0x9A7EB4",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿５"
+ },
+ {
+  "id": "battle_287",
+  "index": 287,
+  "rom_off": "0x9A80EC",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿６"
+ },
+ {
+  "id": "battle_288",
+  "index": 288,
+  "rom_off": "0x9A8324",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿７"
+ },
+ {
+  "id": "battle_289",
+  "index": 289,
+  "rom_off": "0x9A855C",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿８"
+ },
+ {
+  "id": "battle_290",
+  "index": 290,
+  "rom_off": "0x9A8794",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿３"
+ },
+ {
+  "id": "battle_291",
+  "index": 291,
+  "rom_off": "0x9A89CC",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＲＰ２＿１"
+ },
+ {
+  "id": "battle_292",
+  "index": 292,
+  "rom_off": "0x9A8C04",
+  "slot_cap": 32,
+  "jp": "イク",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿１"
+ },
+ {
+  "id": "battle_293",
+  "index": 293,
+  "rom_off": "0x9A8E3C",
+  "slot_cap": 32,
+  "jp": "ナオキ",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿２"
+ },
+ {
+  "id": "battle_294",
+  "index": 294,
+  "rom_off": "0x9A9074",
+  "slot_cap": 32,
+  "jp": "マリ",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿３"
+ },
+ {
+  "id": "battle_295",
+  "index": 295,
+  "rom_off": "0x9A92AC",
+  "slot_cap": 32,
+  "jp": "セイジ",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿４"
+ },
+ {
+  "id": "battle_296",
+  "index": 296,
+  "rom_off": "0x9A94E4",
+  "slot_cap": 32,
+  "jp": "クレオパトラ",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿５"
+ },
+ {
+  "id": "battle_297",
+  "index": 297,
+  "rom_off": "0x9A971C",
+  "slot_cap": 32,
+  "jp": "マモル",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿６"
+ },
+ {
+  "id": "battle_298",
+  "index": 298,
+  "rom_off": "0x9A9954",
+  "slot_cap": 32,
+  "jp": "じいや",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿７"
+ },
+ {
+  "id": "battle_299",
+  "index": 299,
+  "rom_off": "0x9A9B8C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＲＰ３＿８"
+ },
+ {
+  "id": "battle_300",
+  "index": 300,
+  "rom_off": "0x9A9DC4",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿１"
+ },
+ {
+  "id": "battle_301",
+  "index": 301,
+  "rom_off": "0x9A9FFC",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿３"
+ },
+ {
+  "id": "battle_302",
+  "index": 302,
+  "rom_off": "0x9AA234",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿５"
+ },
+ {
+  "id": "battle_303",
+  "index": 303,
+  "rom_off": "0x9AA46C",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿７"
+ },
+ {
+  "id": "battle_304",
+  "index": 304,
+  "rom_off": "0x9AA6A4",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿８"
+ },
+ {
+  "id": "battle_305",
+  "index": 305,
+  "rom_off": "0x9AA8DC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿２"
+ },
+ {
+  "id": "battle_306",
+  "index": 306,
+  "rom_off": "0x9AAB14",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿４"
+ },
+ {
+  "id": "battle_307",
+  "index": 307,
+  "rom_off": "0x9AAD4C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ４＿６"
+ },
+ {
+  "id": "battle_308",
+  "index": 308,
+  "rom_off": "0x9AAF84",
+  "slot_cap": 32,
+  "jp": "タクマ塾少女",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿１"
+ },
+ {
+  "id": "battle_309",
+  "index": 309,
+  "rom_off": "0x9AB1BC",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿３"
+ },
+ {
+  "id": "battle_310",
+  "index": 310,
+  "rom_off": "0x9AB3F4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿５"
+ },
+ {
+  "id": "battle_311",
+  "index": 311,
+  "rom_off": "0x9AB62C",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿６"
+ },
+ {
+  "id": "battle_312",
+  "index": 312,
+  "rom_off": "0x9AB864",
+  "slot_cap": 32,
+  "jp": "カトレア",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿７"
+ },
+ {
+  "id": "battle_313",
+  "index": 313,
+  "rom_off": "0x9ABA9C",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿８"
+ },
+ {
+  "id": "battle_314",
+  "index": 314,
+  "rom_off": "0x9ABCD4",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿２"
+ },
+ {
+  "id": "battle_315",
+  "index": 315,
+  "rom_off": "0x9ABF0C",
+  "slot_cap": 32,
+  "jp": "タクマ塾少年",
+  "en": "",
+  "notes": "battle_key=ＲＰ５＿４"
+ },
+ {
+  "id": "battle_316",
+  "index": 316,
+  "rom_off": "0x9AC144",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿１"
+ },
+ {
+  "id": "battle_317",
+  "index": 317,
+  "rom_off": "0x9AC37C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿２"
+ },
+ {
+  "id": "battle_318",
+  "index": 318,
+  "rom_off": "0x9AC5B4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿３"
+ },
+ {
+  "id": "battle_319",
+  "index": 319,
+  "rom_off": "0x9AC7EC",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿４"
+ },
+ {
+  "id": "battle_320",
+  "index": 320,
+  "rom_off": "0x9ACA24",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿５"
+ },
+ {
+  "id": "battle_321",
+  "index": 321,
+  "rom_off": "0x9ACC5C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿６"
+ },
+ {
+  "id": "battle_322",
+  "index": 322,
+  "rom_off": "0x9ACE94",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿７"
+ },
+ {
+  "id": "battle_323",
+  "index": 323,
+  "rom_off": "0x9AD0CC",
+  "slot_cap": 32,
+  "jp": "ボロンジ",
+  "en": "",
+  "notes": "battle_key=ＲＰ６＿８"
+ },
+ {
+  "id": "battle_324",
+  "index": 324,
+  "rom_off": "0x9AD304",
+  "slot_cap": 32,
+  "jp": "$A",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿１"
+ },
+ {
+  "id": "battle_325",
+  "index": 325,
+  "rom_off": "0x9AD53C",
+  "slot_cap": 32,
+  "jp": "ジュウゾウ",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿２"
+ },
+ {
+  "id": "battle_326",
+  "index": 326,
+  "rom_off": "0x9AD774",
+  "slot_cap": 32,
+  "jp": "サチコ",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿３"
+ },
+ {
+  "id": "battle_327",
+  "index": 327,
+  "rom_off": "0x9AD9AC",
+  "slot_cap": 32,
+  "jp": "ミツル",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿４"
+ },
+ {
+  "id": "battle_328",
+  "index": 328,
+  "rom_off": "0x9ADBE4",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿５"
+ },
+ {
+  "id": "battle_329",
+  "index": 329,
+  "rom_off": "0x9ADE1C",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿６"
+ },
+ {
+  "id": "battle_330",
+  "index": 330,
+  "rom_off": "0x9AE054",
+  "slot_cap": 32,
+  "jp": "ロウガ",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿７"
+ },
+ {
+  "id": "battle_331",
+  "index": 331,
+  "rom_off": "0x9AE28C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＲＰ７＿８"
+ },
+ {
+  "id": "battle_332",
+  "index": 332,
+  "rom_off": "0x9AE4C4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿１"
+ },
+ {
+  "id": "battle_333",
+  "index": 333,
+  "rom_off": "0x9AE6FC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿２"
+ },
+ {
+  "id": "battle_334",
+  "index": 334,
+  "rom_off": "0x9AE934",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿３"
+ },
+ {
+  "id": "battle_335",
+  "index": 335,
+  "rom_off": "0x9AEB6C",
+  "slot_cap": 32,
+  "jp": "あやしい少女",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿６"
+ },
+ {
+  "id": "battle_336",
+  "index": 336,
+  "rom_off": "0x9AEDA4",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿７"
+ },
+ {
+  "id": "battle_337",
+  "index": 337,
+  "rom_off": "0x9AEFDC",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿８"
+ },
+ {
+  "id": "battle_338",
+  "index": 338,
+  "rom_off": "0x9AF214",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿４"
+ },
+ {
+  "id": "battle_339",
+  "index": 339,
+  "rom_off": "0x9AF44C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＴＡ１＿５"
+ },
+ {
+  "id": "battle_340",
+  "index": 340,
+  "rom_off": "0x9AF684",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿１"
+ },
+ {
+  "id": "battle_341",
+  "index": 341,
+  "rom_off": "0x9AF8BC",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿２"
+ },
+ {
+  "id": "battle_342",
+  "index": 342,
+  "rom_off": "0x9AFAF4",
+  "slot_cap": 32,
+  "jp": "ハヤオ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿３"
+ },
+ {
+  "id": "battle_343",
+  "index": 343,
+  "rom_off": "0x9AFD2C",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿４"
+ },
+ {
+  "id": "battle_344",
+  "index": 344,
+  "rom_off": "0x9AFF64",
+  "slot_cap": 32,
+  "jp": "ツルギ＆ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿５"
+ },
+ {
+  "id": "battle_345",
+  "index": 345,
+  "rom_off": "0x9B019C",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿６"
+ },
+ {
+  "id": "battle_346",
+  "index": 346,
+  "rom_off": "0x9B03D4",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿７"
+ },
+ {
+  "id": "battle_347",
+  "index": 347,
+  "rom_off": "0x9B060C",
+  "slot_cap": 32,
+  "jp": "マモル",
+  "en": "",
+  "notes": "battle_key=ＳＶ１＿８"
+ },
+ {
+  "id": "battle_348",
+  "index": 348,
+  "rom_off": "0x9B0844",
+  "slot_cap": 32,
+  "jp": "フカシ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿１"
+ },
+ {
+  "id": "battle_349",
+  "index": 349,
+  "rom_off": "0x9B0A7C",
+  "slot_cap": 32,
+  "jp": "ゲンタ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿２"
+ },
+ {
+  "id": "battle_350",
+  "index": 350,
+  "rom_off": "0x9B0CB4",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿３"
+ },
+ {
+  "id": "battle_351",
+  "index": 351,
+  "rom_off": "0x9B0EEC",
+  "slot_cap": 32,
+  "jp": "カリン",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿４"
+ },
+ {
+  "id": "battle_352",
+  "index": 352,
+  "rom_off": "0x9B1124",
+  "slot_cap": 32,
+  "jp": "ユリエ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿５"
+ },
+ {
+  "id": "battle_353",
+  "index": 353,
+  "rom_off": "0x9B135C",
+  "slot_cap": 32,
+  "jp": "ジェイク",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿６"
+ },
+ {
+  "id": "battle_354",
+  "index": 354,
+  "rom_off": "0x9B1594",
+  "slot_cap": 32,
+  "jp": "ジロウ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿７"
+ },
+ {
+  "id": "battle_355",
+  "index": 355,
+  "rom_off": "0x9B17CC",
+  "slot_cap": 32,
+  "jp": "タクマ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿８"
+ },
+ {
+  "id": "battle_356",
+  "index": 356,
+  "rom_off": "0x9B1A04",
+  "slot_cap": 32,
+  "jp": "ケンゴ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿９"
+ },
+ {
+  "id": "battle_357",
+  "index": 357,
+  "rom_off": "0x9B1C3C",
+  "slot_cap": 32,
+  "jp": "ツルギ・ヤイバ",
+  "en": "",
+  "notes": "battle_key=ＢＲ１＿１０"
+ },
+ {
+  "id": "battle_358",
+  "index": 358,
+  "rom_off": "0x9B1E74",
+  "slot_cap": 32,
+  "jp": "ミナモ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿１"
+ },
+ {
+  "id": "battle_359",
+  "index": 359,
+  "rom_off": "0x9B20AC",
+  "slot_cap": 32,
+  "jp": "コテング",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿２"
+ },
+ {
+  "id": "battle_360",
+  "index": 360,
+  "rom_off": "0x9B22E4",
+  "slot_cap": 32,
+  "jp": "ゴウセツ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿３"
+ },
+ {
+  "id": "battle_361",
+  "index": 361,
+  "rom_off": "0x9B251C",
+  "slot_cap": 32,
+  "jp": "ボロンジ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿４"
+ },
+ {
+  "id": "battle_362",
+  "index": 362,
+  "rom_off": "0x9B2754",
+  "slot_cap": 32,
+  "jp": "ホムラ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿５"
+ },
+ {
+  "id": "battle_363",
+  "index": 363,
+  "rom_off": "0x9B298C",
+  "slot_cap": 32,
+  "jp": "リヒト",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿６"
+ },
+ {
+  "id": "battle_364",
+  "index": 364,
+  "rom_off": "0x9B2BC4",
+  "slot_cap": 32,
+  "jp": "スバル",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿７"
+ },
+ {
+  "id": "battle_365",
+  "index": 365,
+  "rom_off": "0x9B2DFC",
+  "slot_cap": 32,
+  "jp": "ロウガ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿８"
+ },
+ {
+  "id": "battle_366",
+  "index": 366,
+  "rom_off": "0x9B3034",
+  "slot_cap": 32,
+  "jp": "シノノメ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿９"
+ },
+ {
+  "id": "battle_367",
+  "index": 367,
+  "rom_off": "0x9B326C",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=ＳＬ１＿１０"
+ },
+ {
+  "id": "battle_368",
+  "index": 368,
+  "rom_off": "0x9B34A4",
+  "slot_cap": 32,
+  "jp": "フタバ",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿１"
+ },
+ {
+  "id": "battle_369",
+  "index": 369,
+  "rom_off": "0x9B36DC",
+  "slot_cap": 32,
+  "jp": "ロボ博士",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿２"
+ },
+ {
+  "id": "battle_370",
+  "index": 370,
+  "rom_off": "0x9B3914",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿３"
+ },
+ {
+  "id": "battle_371",
+  "index": 371,
+  "rom_off": "0x9B3B4C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿４"
+ },
+ {
+  "id": "battle_372",
+  "index": 372,
+  "rom_off": "0x9B3D84",
+  "slot_cap": 32,
+  "jp": "マモル",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿５"
+ },
+ {
+  "id": "battle_373",
+  "index": 373,
+  "rom_off": "0x9B3FBC",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿６"
+ },
+ {
+  "id": "battle_374",
+  "index": 374,
+  "rom_off": "0x9B41F4",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿７"
+ },
+ {
+  "id": "battle_375",
+  "index": 375,
+  "rom_off": "0x9B442C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿８"
+ },
+ {
+  "id": "battle_376",
+  "index": 376,
+  "rom_off": "0x9B4664",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿９"
+ },
+ {
+  "id": "battle_377",
+  "index": 377,
+  "rom_off": "0x9B489C",
+  "slot_cap": 32,
+  "jp": "$B",
+  "en": "",
+  "notes": "battle_key=ＧＤ１＿１０"
+ },
+ {
+  "id": "battle_378",
+  "index": 378,
+  "rom_off": "0x9B4AD4",
+  "slot_cap": 32,
+  "jp": "ピータロウ",
+  "en": "",
+  "notes": "battle_key=ＨＹ１＿１"
+ },
+ {
+  "id": "battle_379",
+  "index": 379,
+  "rom_off": "0x9B4D0C",
+  "slot_cap": 32,
+  "jp": "少女",
+  "en": "",
+  "notes": "battle_key=かくしステージ１"
+ },
+ {
+  "id": "battle_380",
+  "index": 380,
+  "rom_off": "0x9B4F44",
+  "slot_cap": 32,
+  "jp": "少年",
+  "en": "",
+  "notes": "battle_key=かくしステージ２"
+ },
+ {
+  "id": "battle_381",
+  "index": 381,
+  "rom_off": "0x9B517C",
+  "slot_cap": 32,
+  "jp": "やみ戦士",
+  "en": "",
+  "notes": "battle_key=かくしステージ３"
+ },
+ {
+  "id": "battle_382",
+  "index": 382,
+  "rom_off": "0x9B53B4",
+  "slot_cap": 32,
+  "jp": "スタッフ",
+  "en": "",
+  "notes": "battle_key=試し撃ち"
+ },
+ {
+  "id": "battle_383",
+  "index": 383,
+  "rom_off": "0x9B55EC",
+  "slot_cap": 32,
+  "jp": "シンイチ",
+  "en": "",
+  "notes": "battle_key=シナリオデモ１"
+ },
+ {
+  "id": "battle_384",
+  "index": 384,
+  "rom_off": "0x9B5824",
+  "slot_cap": 32,
+  "jp": "ナナセ",
+  "en": "",
+  "notes": "battle_key=シナリオデモ２"
+ }
+]

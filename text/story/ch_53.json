@@ -1,0 +1,838 @@
+[
+ {
+  "id": "ch53_00000",
+  "pool_off": 0,
+  "raw_len": 30,
+  "opcodes": [
+   "actor_name",
+   "ev_0C",
+   "hdr_map",
+   "op_2F",
+   "op_30"
+  ],
+  "kind": "dual_key",
+  "sync_group": "ov11_arenas",
+  "shared_with_internal": true,
+  "jp": "ツルギとヤイバのバトルフォート",
+  "en": ""
+ },
+ {
+  "id": "ch53_000DD",
+  "pool_off": 221,
+  "raw_len": 36,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_00138",
+  "pool_off": 312,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_001B0",
+  "pool_off": 432,
+  "raw_len": 28,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_001D6",
+  "pool_off": 470,
+  "raw_len": 100,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_003D7",
+  "pool_off": 983,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ＆ヤイバ$R「行くぞ！　バトル・スタートだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0041E",
+  "pool_off": 1054,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ようこそ、$R　オレたち兄弟のバトルフォートへ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0045D",
+  "pool_off": 1117,
+  "raw_len": 150,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ここのルールは$R　“ノンリミット・バトル”　だ！$W$P「自分のとくいなカスタマイズで$R　ここにいる強ごうメンバーを$R　げきはしてみせろ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00513",
+  "pool_off": 1299,
+  "raw_len": 44,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「オレのじゅんばんはまだだぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00562",
+  "pool_off": 1378,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「じゅんびがよければ$R　デッキの前に立て」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00599",
+  "pool_off": 1433,
+  "raw_len": 184,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99$R　この間のユリエとのデート・・・$W$R　どうだった？$W$P「い、　いや、　何でもない。$W$R$F01　では、　これがこのフォートの$R　ラストバトルだ。　行くぞ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_00667",
+  "pool_off": 1639,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ「いでよ、　スピア！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00694",
+  "pool_off": 1684,
+  "raw_len": 72,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ツルギ「ちゃらちゃらデートなんか$R　してるうちにウデがおちたな！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_006EA",
+  "pool_off": 1770,
+  "raw_len": 250,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「くっ$S09・・・$S99$R　まあ、　いいだろう。$R　今回は負けをみとめてやろう。$W$P「それと、　ここをクリアしたほうびに$R　タクマ塾エリアへ行けるように$R　話をつけといてやる。$W$P「このフォートのすぐ先、$R　左手の道だ。$R　行ってみるがいい」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_007E5",
+  "pool_off": 2021,
+  "raw_len": 46,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「うるさい！　な、　何でもない！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0081D",
+  "pool_off": 2077,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「ゆっくりしゃべってる$R　時間などないぞ！$R　さあ、　バトルだ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0087C",
+  "pool_off": 2172,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「じゅんびがよければ$R　デッキの前に立って！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_008B7",
+  "pool_off": 2231,
+  "raw_len": 256,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！$R　元気じるしのコマンダーむすめカリンだよ。$W$P「今回は、　自分のすきなカスタマイズで$R　まとめてみたよ。$W$P「きょねんのグレート・ロボカップ出場を$R　のがしたときに$R　使ってたカスタマイズなんだ。$W$P$F01「じゃ、　バトルしよっか？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_009B8",
+  "pool_off": 2488,
+  "raw_len": 54,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01カリン「勝っても負けても$R　うらみっこなしよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_009EF",
+  "pool_off": 2543,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「おおっ！？$W$R　ウワサの$A00を$R　たおしちゃったぞ！$W$P「知らないうちに、　アタシ・・・$R　こんなに力をつけてたんだ・・・！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00A7C",
+  "pool_off": 2684,
+  "raw_len": 166,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05カリン「うーん、$R　おなじそうびにこだわりすぎるのも$R　かんがえものね・・・。$W$P$F00「つぎはまた新しいカスタマイズで$R　ちょうせんするよ。$R　また戦おうね！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00B33",
+  "pool_off": 2867,
+  "raw_len": 60,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「じゅんびができたら$R　デッキの前に立ってね」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00B70",
+  "pool_off": 2928,
+  "raw_len": 408,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ！$W$P「ノンリミット・バトルだと$R　ついおなじそうびで$R　ずっとすすんじゃおうとするよね。$W$P$F05「でも、　それだとこれから先、$R　きびしくなってくると思うよ。$W$P「カスタマイズには$R　あいてとの相性というものが$R　あるからね。$W$P$F00「なかなか勝てないなと思ったら$R　そうびをかえてみるといいよ。$W$P$F01「じゃ、　はじめようか。$R　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_00D09",
+  "pool_off": 3337,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01シンイチ「ボクの理論派バトル、$R　見せてあげるよ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00D44",
+  "pool_off": 3396,
+  "raw_len": 62,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「カスタマイズ、$R　見なおしてみたら？　うふふ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00D83",
+  "pool_off": 3459,
+  "raw_len": 172,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05シンイチ「カスタマイズがよかったのか、$R　力おしで勝ったのか、$R　そのちがいもだいじだよ。$W$P$F00「・・・って、　負けたボクがいうと$R　負けおしみにきこえる・・・？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00E40",
+  "pool_off": 3648,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「じゅんびがよければ$R　デッキの前に立つのじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00E81",
+  "pool_off": 3713,
+  "raw_len": 294,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「・・・ヌハハハハ！$R　ワシの名は人よんでロボキチ！$W$P$F01「オヌシのひょうばんは$R　このワシの耳にも入っておるぞ。$W$P「ワシはオヌシのような$R　ゆうぼうなコマンダーを見ると$R　戦わずにはいられないのじゃ！$W$P「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_00FA8",
+  "pool_off": 4008,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ロボキチ「オヌシのコマンダーだましい、$R　見せてもらおうぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_00FED",
+  "pool_off": 4077,
+  "raw_len": 140,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ワシがすきなのは$R　強いコマンダーの子どもじゃ！$W$P「このオジさんを$R　もっとワクワクさせてくれんかのぅ、$R　ヌハハハハ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0107A",
+  "pool_off": 4218,
+  "raw_len": 214,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「ヌハハ、$R　オヌシ、　いいウデをしておるわ！$W$P「だが、　カスタムロボ道のちょうてんは、$R　エベレスト山の$R　そのまた上にあると人はいう！$W$P「さらなるしょうじんをせい！$W$R　では、　さらばじゃ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01161",
+  "pool_off": 4449,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「じゅんびがよければ$R　デッキの前に立ってよ」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0119A",
+  "pool_off": 4506,
+  "raw_len": 110,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_01209",
+  "pool_off": 4617,
+  "raw_len": 22,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「勝負だ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01220",
+  "pool_off": 4640,
+  "raw_len": 52,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00少年「よーし、$R　今日はちょうしがいいぞぉ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01255",
+  "pool_off": 4693,
+  "raw_len": 58,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02少年「うーむ、$R　ちょうしはよかったんだけど・・・」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01297",
+  "pool_off": 4759,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「このフォートのガイドは$R　オレたち２人でやらせてもらうぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_012E9",
+  "pool_off": 4841,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "ヤイバ「オレのじゅんばんはまだだぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01312",
+  "pool_off": 4882,
+  "raw_len": 56,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「じゅんびがよければ$R　デッキの前に立て！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0134B",
+  "pool_off": 4939,
+  "raw_len": 438,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ヤイバ「$S09・・・$S99こんなこと、$R　かんがえちゃいけないんだろうが・・・$W$P「あの合体ロボ・ベイオネットを$R　コマンドしたときのことは$R　わすれられねえぜ・・・。$W$P「あふれんばかりにエネルギーが$R　わき上がってくるような$S09・・・$S99$R　すごいたいけんだった。$W$P$F00「・・・まあ、　やめよう。$W$R　あんな違法ロボで強くなったって$R　いみがないからな、　へへ。$W$P$F01「さあ、　ここからオレとツルギの$R　２連戦だ、　行くぜ！」$W$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_01502",
+  "pool_off": 5378,
+  "raw_len": 68,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01ヤイバ「われらコマンダー３兄弟の$R　上に立つことはゆるさん！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01547",
+  "pool_off": 5447,
+  "raw_len": 86,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「オレたちのバトルフォートは$R　そうあまくないぜ！$W$R　出なおして来な！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0159E",
+  "pool_off": 5534,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F02ヤイバ「チ・・・チクショウ！$W$R$F05　$A00、$R　このままじゃすまさんぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_015F6",
+  "pool_off": 5622,
+  "raw_len": 40,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ヤイバ「このままじゃすまさんぜ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0161F",
+  "pool_off": 5663,
+  "raw_len": 92,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ヤイバ「ツルギよぉ、$R　どうでもいいけど、　何だよ、$R　そのユリエとデートって話は？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_016A2",
+  "pool_off": 5794,
+  "raw_len": 64,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00［ｕ１０］「ツルギとヤイバのバトルフォート」$R　聞くかい？$D",
+  "en": ""
+ },
+ {
+  "id": "ch53_016E3",
+  "pool_off": 5859,
+  "raw_len": 74,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＤＩＲＥＣＴＯＲ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0172E",
+  "pool_off": 5934,
+  "raw_len": 34,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「シナリオをスキップしますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01751",
+  "pool_off": 5969,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「外へ出てしまうと、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうに外へ出ますか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_017BE",
+  "pool_off": 6078,
+  "raw_len": 26,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「バトルをつづけますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch53_017D9",
+  "pool_off": 6105,
+  "raw_len": 98,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "「今やめると、　ここでのバトルは$R　さいしょからやりなおしになります。$R　ほんとうにやめますか？」",
+  "en": ""
+ },
+ {
+  "id": "ch53_0183C",
+  "pool_off": 6204,
+  "raw_len": 78,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＦＬＡＧ／ｔｗｉｎｓ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_0188B",
+  "pool_off": 6283,
+  "raw_len": 66,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$Rｈｏｓｔ．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_018CE",
+  "pool_off": 6350,
+  "raw_len": 182,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ツルギ「$S09・・・$S99$R　この間のユリエとのデート・・・$W$R　どうだった？$W$P「い、　いや、　何でもない。$W$R$F01　では、　これがこのフォートの$R　ラストバトルだ。　行くぞ！」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01985",
+  "pool_off": 6533,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿１．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_019D6",
+  "pool_off": 6614,
+  "raw_len": 254,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00カリン「ヨッ！$R　元気じるしのコマンダーむすめカリンだよ。$W$P「今回は、　自分のすきなカスタマイズで$R　まとめてみたよ。$W$P「きょねんのグレート・ロボカップ出場を$R　のがしたときに$R　使ってたカスタマイズなんだ。$W$P$F01「じゃ、　バトルしよっか？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01AD5",
+  "pool_off": 6869,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿２．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01B26",
+  "pool_off": 6950,
+  "raw_len": 406,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00シンイチ「やあ、$R　“理論派のシンちゃん”　だよ！$W$P「ノンリミット・バトルだと$R　ついおなじそうびで$R　ずっとすすんじゃおうとするよね。$W$P$F05「でも、　それだとこれから先、$R　きびしくなってくると思うよ。$W$P「カスタマイズには$R　あいてとの相性というものが$R　あるからね。$W$P$F00「なかなか勝てないなと思ったら$R　そうびをかえてみるといいよ。$W$P$F01「じゃ、　はじめようか。$R　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01CBD",
+  "pool_off": 7357,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿３．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01D0E",
+  "pool_off": 7438,
+  "raw_len": 292,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F00ロボキチ「・・・ヌハハハハ！$R　ワシの名は人よんでロボキチ！$W$P$F01「オヌシのひょうばんは$R　このワシの耳にも入っておるぞ。$W$P「ワシはオヌシのような$R　ゆうぼうなコマンダーを見ると$R　戦わずにはいられないのじゃ！$W$P「さあ、　ゆうがにバトルとまいろうぞ！$R　心のじゅんびはよいかな？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01E33",
+  "pool_off": 7731,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿４．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01E84",
+  "pool_off": 7812,
+  "raw_len": 108,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F01少年「さいきん、　ちょうしがいいんだ。$R　いいバトルができると思うよ。$W$R　さあ、　じゅんびはいい？」$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01EF1",
+  "pool_off": 7921,
+  "raw_len": 80,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "#tｕ１０　「ツルギとヤイバのバトルフォート」#t$RＺＡＫＯ／ｚａｋｏ＿７．ａｃｔ$W",
+  "en": ""
+ },
+ {
+  "id": "ch53_01F42",
+  "pool_off": 8002,
+  "raw_len": 436,
+  "opcodes": [
+   "op_10"
+  ],
+  "kind": "display",
+  "sync_group": "",
+  "shared_with_internal": false,
+  "jp": "$F05ヤイバ「$S09・・・$S99こんなこと、$R　かんがえちゃいけないんだろうが・・・$W$P「あの合体ロボ・ベイオネットを$R　コマンドしたときのことは$R　わすれられねえぜ・・・。$W$P「あふれんばかりにエネルギーが$R　わき上がってくるような$S09・・・$S99$R　すごいたいけんだった。$W$P$F00「・・・まあ、　やめよう。$W$R　あんな違法ロボで強くなったって$R　いみがないからな、　へへ。$W$P$F01「さあ、　ここからオレとツルギの$R　２連戦だ、　行くぜ！」$W",
+  "en": ""
+ }
+]
