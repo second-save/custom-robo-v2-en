@@ -115,7 +115,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ダウン・システム | Down System | | | |
 | スコア・システム | Score System | | | |
 | ノルマスコア | Target Score | | | Quota Score |
-| バトルフォート | Battle Fort | | | |
+| バトルフォート | Battle Fort / Fort | | `Fort` only in `Tsurugi & Yaiba's Fort` (width) | |
 | ロボ・ショップ | Robo Shop | | | |
 | カスタムロボ・ワールド | Custom Robo World | | | |
 | メイジェル | Majell | | Illegal Robo | |
@@ -124,7 +124,6 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | レイⅡダーク / レイＩＩダーク | Ray Mk II Dark | | `$B00`'s Robo | |
 | ヒロシ | Hiroshi | | Boy Commander | |
 | ヨシオ | Yoshio | | Boy Commander | |
-| サザエ | Sazae | | NPC | |
 
 ## General terms (advisory: use these unless the sentence needs another word)
 | JP | EN | max | notes | Avoid |
@@ -151,7 +150,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | バトル | battle | | Lowercase in prose | |
 | カスタマイズ | customize / customization | | | |
 | ガン / ボム / ポッド / レッグ | Gun / Bomb / Pod / Legs | | Parts; capitalized | |
-| ロボ | Robo | | Plural `Robos` | robot |
+| ロボ | Robo | | Plural `Robos`; never `robot` for a Custom Robo | |
+| サザエのつぼやき | grilled turban shell | | Seafood snack; Yurie's craving is a running gag | |
 | ダッシュ / 空中ダッシュ | dash / air dash | | | |
 | アタック | attack | | The Robo's dash attack | |
 | ダウン | knockdown / down | | | |
